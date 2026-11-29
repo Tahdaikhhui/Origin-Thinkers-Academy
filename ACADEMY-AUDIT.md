@@ -13,3 +13,8 @@
 - Current content is original, independent expert review pending. No external textbook passages copied. The pre-existing official Astra Nova links are context/inspiration, not curriculum sources.
 ## Release evidence
 Use GitHub Actions logs and static artifact; do not merge if the required validation fails. Pages settings require repository owner activation if not already enabled. Keep valuation as an aspiration only.
+
+## Learning-depth increment
+- Added 13 Junior and 12 Advanced original subject lessons, bringing the inventory to 39 Junior and 48 Advanced lessons, plus the existing 26 alphabet activities. Original IDs and storage keys remain unchanged.
+- Six recommended concept pathways with 36 real lesson links, and three case-specific Thinking Engine investigations with nine structured fields each, local autosave, and plain-text report export. This is an initial reasoning workspace, not automated evaluation of originality or a full interactive graph.
+- New content remains independently unreviewed. The 500-lesson milestone, full stage coverage, PWA/offline packs, import restoration, full source review, and formal accessibility/child safety evaluations are outstanding. Actual release validation is recorded by GitHub Actions.
