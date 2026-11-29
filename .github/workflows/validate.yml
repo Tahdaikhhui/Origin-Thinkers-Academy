@@ -28,6 +28,7 @@ jobs:
           node --check junior/progression.js
           node --check junior/content.js
           node --check junior/app.js
+          node --check junior/writing.js
           node --test tests/content.test.cjs
       - uses: actions/setup-python@v5
         with:
