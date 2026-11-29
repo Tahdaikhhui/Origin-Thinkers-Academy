@@ -1,0 +1,44 @@
+name: Origin academy release validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: origin-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Curriculum and model tests
+        run: |
+          node --check app.js
+          node --check curriculum.js
+          node --check advanced-content.js
+          node --check junior/content.js
+          node --check junior/app.js
+          node --test tests/content.test.cjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Browser acceptance
+        run: python tests/browser.py
+      - name: Package static deployment
+        run: |
+          mkdir -p dist
+          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js style.css mark.svg orbit.svg .nojekyll junior
+      - uses: actions/upload-artifact@v4
+        with:
+          name: origin-static-release
+          path: dist/
