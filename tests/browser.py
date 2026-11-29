@@ -16,6 +16,10 @@ with TemporaryDirectory() as temp:
             page=b.new_page(viewport={"width":1360,"height":900},accept_downloads=True)
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
+            # Mock browser speech service to verify the exact spoken content, not acoustic quality.
+            page.add_init_script("""window.__spoken=[];
+            Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{getVoices:()=>[],cancel:()=>{},speak:u=>window.__spoken.push(u.text)}});
+            window.SpeechSynthesisUtterance=function(text){this.text=text};""")
             page.goto(url)
             expect(page.get_by_role("heading",name="Origin Junior",exact=True)).to_be_visible()
             page.get_by_role("link",name="Enter Discovery Academy →").click()
@@ -26,13 +30,45 @@ with TemporaryDirectory() as temp:
             for i,a in enumerate(alphabet):
                 page.goto(url+"junior/#alphabet/"+a["id"])
                 expect(page.locator("h1")).to_have_text("Letter "+a["letter"])
+                for label in ["Hear letter name","Hear example word","Hear sound in words"]:
+                    page.get_by_role("button",name=label,exact=True).click()
+                assert page.evaluate("window.__spoken.slice(-3)") == ["The letter "+a["letter"],a["word"],a["word"]+". "+a["match"]+"."]
+                expect(page.locator("canvas.writing-canvas")).to_be_visible()
+                expect(page.get_by_role("textbox",name="My letter practice")).to_be_visible()
                 page.locator("input[name=answer]").nth(i%2).check()
                 page.get_by_role("button",name="Check my answer").click()
                 expect(page.get_by_text("Correct!",exact=False)).to_be_visible()
+            page.goto(url+"junior/#alphabet/letter-a")
+            expect(page.locator("h1")).to_have_text("Letter A")
+            page.get_by_role("textbox",name="My letter practice").fill("A a")
+            page.get_by_role("button",name="Check my letters").click()
+            expect(page.get_by_text("Great! You typed both letter shapes in order.")).to_be_visible()
+            page.get_by_label("Choose a guide").select_option("lower")
+            board=page.locator("canvas.writing-canvas")
+            board.scroll_into_view_if_needed()
+            r=board.bounding_box()
+            page.mouse.move(r["x"]+r["width"]*.25,r["y"]+r["height"]*.25)
+            page.mouse.down()
+            page.mouse.move(r["x"]+r["width"]*.45,r["y"]+r["height"]*.6,steps=8)
+            page.mouse.up()
+            expect(page.get_by_text("Drawing saved on this device.")).to_be_visible()
+            page.reload()
+            expect(page.get_by_role("textbox",name="My letter practice")).to_have_value("A a")
+            expect(page.get_by_label("Choose a guide")).to_have_value("lower")
+            assert page.evaluate("JSON.parse(localStorage.getItem('origin-junior-local-v1')).drawings['letter-a'].strokes.length")==1
+            with page.expect_download():page.get_by_role("button",name="Download drawing").click()
+            page.get_by_role("button",name="Undo stroke").click()
+            assert page.evaluate("JSON.parse(localStorage.getItem('origin-junior-local-v1')).drawings['letter-a'].strokes.length")==0
+            page.set_viewport_size({"width":390,"height":844})
+            expect(board).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            page.set_viewport_size({"width":1360,"height":900})
             lessons=page.evaluate("ORIGIN_JUNIOR.lessons")
             for l in lessons:
                 page.goto(url+"junior/#lesson/"+l["id"])
                 expect(page.locator("h1")).to_have_text(l["title"])
+                expect(page.locator("canvas.writing-canvas")).to_be_visible()
+                expect(page.get_by_role("textbox",name="My idea or observation")).to_be_visible()
                 page.locator("input[name=answer]").nth(l["answer"]).check()
                 page.get_by_role("button",name="Check my answer").click()
                 expect(page.get_by_text("Correct!",exact=False)).to_be_visible()

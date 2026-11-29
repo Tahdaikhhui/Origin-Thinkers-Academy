@@ -14,3 +14,6 @@ Run `node --test tests/content.test.cjs` and `python tests/browser.py` after ins
 The 65 advanced domains and thousands of content targets in the product directive are future milestones, not published inventory. Phase I does not yet include all reading, secondary, university and research subjects, selective offline packs, formal readiness testing, parental account controls or full accessibility certification. See ACADEMY-AUDIT.md.
 
 Educational inspiration: https://www.astranova.org/ and https://www.astranova.org/school-profile
+
+## Junior sound and writing atelier
+Every alphabet activity has three explicit speech actions: letter name, example word and two example words demonstrating the target letter. Speech is device-generated, local English voices are preferred, and no isolated phoneme recordings are claimed. Every Junior lesson has a freehand drawing board and an adjacent typing workspace. Alphabet boards provide both/uppercase/lowercase/blank guide options, undo, clear and PNG export. Drawings use bounded coordinate data stored with existing local records and included in JSON export; handwriting is not automatically graded. On narrow screens the board and typing area stack. Browser tests mock the speech API to validate requests, not acoustic quality.
