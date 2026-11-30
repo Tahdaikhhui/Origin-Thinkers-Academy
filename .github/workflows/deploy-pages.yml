@@ -1,0 +1,59 @@
+name: Publish Origin Thinkers Academy to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: origin-pages-production
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser test environment
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Validate original workspaces
+        run: |
+          node --test tests/content.test.cjs
+          python tests/browser.py
+      - name: Build and verify repository-subpath website
+        working-directory: platform
+        env:
+          NEXT_PUBLIC_BASE_PATH: /Origin-Thinkers-Academy
+        run: |
+          npm install --no-fund --no-audit
+          npm audit --audit-level=high
+          npm test
+          npm run typecheck
+          npm run build
+          python tests/browser.py /Origin-Thinkers-Academy
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: platform/out
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the validated website
+        id: deployment
+        uses: actions/deploy-pages@v4
