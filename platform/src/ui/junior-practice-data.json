@@ -1,0 +1,801 @@
+[
+  {
+    "level": 1,
+    "name": "Genesis",
+    "focus": "Hear, recognize, count and explore",
+    "phonics": [
+      [
+        "s",
+        "sun",
+        "/s/"
+      ],
+      [
+        "a",
+        "ant",
+        "short a"
+      ],
+      [
+        "t",
+        "tap",
+        "/t/"
+      ],
+      [
+        "p",
+        "pin",
+        "/p/"
+      ],
+      [
+        "i",
+        "ink",
+        "short i"
+      ],
+      [
+        "n",
+        "net",
+        "/n/"
+      ],
+      [
+        "m",
+        "map",
+        "/m/"
+      ],
+      [
+        "d",
+        "dot",
+        "/d/"
+      ],
+      [
+        "g",
+        "gap",
+        "hard g"
+      ],
+      [
+        "o",
+        "on",
+        "short o"
+      ],
+      [
+        "c",
+        "cot",
+        "/k/"
+      ],
+      [
+        "k",
+        "kit",
+        "/k/"
+      ],
+      [
+        "e",
+        "egg",
+        "short e"
+      ],
+      [
+        "u",
+        "up",
+        "short u"
+      ],
+      [
+        "r",
+        "run",
+        "r (accent varies)"
+      ],
+      [
+        "h",
+        "hat",
+        "/h/"
+      ],
+      [
+        "b",
+        "bed",
+        "/b/"
+      ],
+      [
+        "f",
+        "fan",
+        "/f/"
+      ],
+      [
+        "l",
+        "lip",
+        "/l/"
+      ]
+    ],
+    "books": [
+      {
+        "title": "The red ball",
+        "mode": "Grown-up read-aloud",
+        "pages": [
+          "A red ball rolls.",
+          "It stops by a box.",
+          "Mina picks it up."
+        ],
+        "question": "What rolls?",
+        "options": [
+          "A ball",
+          "A book",
+          "A cup"
+        ],
+        "answer": 0,
+        "teach": "Listen, point and retell. The adult reads the text."
+      },
+      {
+        "title": "Three little leaves",
+        "mode": "Grown-up read-aloud",
+        "pages": [
+          "Jo sees one leaf.",
+          "Then Jo sees two more.",
+          "Now there are three leaves."
+        ],
+        "question": "How many leaves are there at the end?",
+        "options": [
+          "One",
+          "Two",
+          "Three"
+        ],
+        "answer": 2,
+        "teach": "Count drawn leaves together."
+      },
+      {
+        "title": "A round lid",
+        "mode": "Grown-up read-aloud",
+        "pages": [
+          "A lid lies on a table.",
+          "Rafi draws around it.",
+          "The drawing is a circle."
+        ],
+        "question": "What shape does Rafi draw?",
+        "options": [
+          "Square",
+          "Circle",
+          "Triangle"
+        ],
+        "answer": 1,
+        "teach": "Trace a safe round object."
+      }
+    ],
+    "spelling": [
+      "s",
+      "a",
+      "t",
+      "p",
+      "i",
+      "n",
+      "m",
+      "d",
+      "g",
+      "o",
+      "c",
+      "k",
+      "e",
+      "u",
+      "r",
+      "h",
+      "b",
+      "f",
+      "l"
+    ],
+    "project": [
+      {
+        "title": "My number museum",
+        "steps": [
+          "Draw groups of zero, one, two and three objects.",
+          "Write or copy each matching numeral.",
+          "Count each group aloud to a grown-up."
+        ],
+        "evidence": "Matches each numeral with a new collection of objects."
+      },
+      {
+        "title": "Shape treasure hunt",
+        "steps": [
+          "Find a safe round object and a rectangular object.",
+          "Draw their outlines.",
+          "Point to sides and corners and explain the difference."
+        ],
+        "evidence": "Recognizes a shape even when it is turned."
+      }
+    ],
+    "game": [
+      {
+        "q": "Which letter is the same as S?",
+        "o": [
+          "s",
+          "p",
+          "t"
+        ],
+        "a": 0,
+        "why": "S and s are uppercase and lowercase."
+      },
+      {
+        "q": "Which number means no objects?",
+        "o": [
+          "1",
+          "0",
+          "2"
+        ],
+        "a": 1,
+        "why": "Zero describes an empty group."
+      },
+      {
+        "q": "Which shape has three straight sides?",
+        "o": [
+          "circle",
+          "triangle",
+          "square"
+        ],
+        "a": 1,
+        "why": "A triangle has three sides."
+      },
+      {
+        "q": "What comes next: ● ▲ ● ▲ ?",
+        "o": [
+          "▲",
+          "■",
+          "●"
+        ],
+        "a": 2,
+        "why": "Circle and triangle alternate."
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "name": "Discovery",
+    "focus": "Blend words and work with quantities",
+    "phonics": [
+      [
+        "j",
+        "jam",
+        "/dʒ/"
+      ],
+      [
+        "v",
+        "van",
+        "/v/"
+      ],
+      [
+        "w",
+        "web",
+        "/w/"
+      ],
+      [
+        "x",
+        "fox",
+        "/ks/ at the end"
+      ],
+      [
+        "y",
+        "yes",
+        "/j/"
+      ],
+      [
+        "z",
+        "zip",
+        "/z/"
+      ],
+      [
+        "qu",
+        "quit",
+        "/kw/"
+      ],
+      [
+        "a",
+        "sat",
+        "short a"
+      ],
+      [
+        "i",
+        "pin",
+        "short i"
+      ],
+      [
+        "o",
+        "pot",
+        "short o"
+      ],
+      [
+        "e",
+        "bed",
+        "short e"
+      ],
+      [
+        "u",
+        "cup",
+        "short u"
+      ]
+    ],
+    "books": [
+      {
+        "title": "Sam can tap",
+        "mode": "Short-vowel reading",
+        "pages": [
+          "Sam can sit.",
+          "Sam can tap.",
+          "Sam can pat a mat."
+        ],
+        "question": "What can Sam pat?",
+        "options": [
+          "A mat",
+          "A dog",
+          "A cup"
+        ],
+        "answer": 0,
+        "teach": "Teach can and a if needed. Blend each regular word."
+      },
+      {
+        "title": "A cat and a dog",
+        "mode": "Short-vowel reading",
+        "pages": [
+          "A cat sat.",
+          "A dog ran.",
+          "A cat hid."
+        ],
+        "question": "Which animal ran?",
+        "options": [
+          "A cat",
+          "A dog",
+          "A pig"
+        ],
+        "answer": 1,
+        "teach": "Teach a as a frequent word; sound out cat, sat, dog, ran, hid."
+      },
+      {
+        "title": "Ben and the pen",
+        "mode": "Short-vowel reading",
+        "pages": [
+          "Ben has a pen.",
+          "Ben can get a pad.",
+          "Ben can jot."
+        ],
+        "question": "What can Ben get?",
+        "options": [
+          "A hat",
+          "A cup",
+          "A pad"
+        ],
+        "answer": 2,
+        "teach": "Teach has and a first; blend the other words."
+      }
+    ],
+    "spelling": [
+      "sat",
+      "mat",
+      "tap",
+      "pin",
+      "sit",
+      "pot",
+      "dog",
+      "bed",
+      "red",
+      "cup",
+      "sun",
+      "fun"
+    ],
+    "project": [
+      {
+        "title": "A book of words",
+        "steps": [
+          "Choose four short-vowel words you can sound out.",
+          "Write each on a page and draw its meaning after reading.",
+          "Read the words in a different order to a grown-up."
+        ],
+        "evidence": "Blends unfamiliar short-vowel words without picture guessing."
+      },
+      {
+        "title": "Paper shape town",
+        "steps": [
+          "Draw two rectangles and three triangles.",
+          "Combine them to design houses.",
+          "Count all shapes and explain which have three corners."
+        ],
+        "evidence": "Sorts shapes by properties, not color or orientation."
+      }
+    ],
+    "game": [
+      {
+        "q": "Which letters spell pin?",
+        "o": [
+          "p a n",
+          "p i n",
+          "p o t"
+        ],
+        "a": 1,
+        "why": "Blend p-i-n."
+      },
+      {
+        "q": "What is 8 + 3?",
+        "o": [
+          "10",
+          "11",
+          "12"
+        ],
+        "a": 1,
+        "why": "Eight plus three is eleven."
+      },
+      {
+        "q": "A square turned sideways has how many sides?",
+        "o": [
+          "3",
+          "5",
+          "4"
+        ],
+        "a": 2,
+        "why": "Rotation preserves four sides."
+      },
+      {
+        "q": "Which number is larger?",
+        "o": [
+          "17",
+          "12",
+          "9"
+        ],
+        "a": 0,
+        "why": "Seventeen is the largest."
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "name": "Explorer",
+    "focus": "Read connected text and compare models",
+    "phonics": [
+      [
+        "sh",
+        "ship",
+        "/ʃ/"
+      ],
+      [
+        "ch",
+        "chat",
+        "/tʃ/"
+      ],
+      [
+        "th",
+        "thin",
+        "unvoiced th"
+      ],
+      [
+        "th",
+        "this",
+        "voiced th"
+      ],
+      [
+        "ck",
+        "duck",
+        "/k/"
+      ],
+      [
+        "ng",
+        "ring",
+        "/ŋ/"
+      ],
+      [
+        "st",
+        "stop",
+        "two sounds"
+      ],
+      [
+        "fl",
+        "flag",
+        "two sounds"
+      ],
+      [
+        "pl",
+        "plan",
+        "two sounds"
+      ],
+      [
+        "cl",
+        "clap",
+        "two sounds"
+      ]
+    ],
+    "books": [
+      {
+        "title": "A trip to the shop",
+        "mode": "Digraph and blend practice",
+        "pages": [
+          "Sam and Beth went to a shop.",
+          "Beth got a red bag.",
+          "Sam put a snack in the bag."
+        ],
+        "question": "Who got the red bag?",
+        "options": [
+          "Sam",
+          "Beth",
+          "Jo"
+        ],
+        "answer": 1,
+        "teach": "Preview the, to, and; model sh, th and ck. Read aloud before answering."
+      },
+      {
+        "title": "The lost sock",
+        "mode": "Digraph and blend practice",
+        "pages": [
+          "A sock fell off a shelf.",
+          "Kim did not spot it.",
+          "Then Kim got the sock."
+        ],
+        "question": "Where did the sock fall from?",
+        "options": [
+          "A shelf",
+          "A bag",
+          "A mat"
+        ],
+        "answer": 0,
+        "teach": "Preview the and off; blend shelf and spot."
+      },
+      {
+        "title": "A frog in a pond",
+        "mode": "Connected reading",
+        "pages": [
+          "A frog sat on a log.",
+          "A fish swam past.",
+          "The frog did not jump."
+        ],
+        "question": "What swam past?",
+        "options": [
+          "A bird",
+          "A frog",
+          "A fish"
+        ],
+        "answer": 2,
+        "teach": "Preview the; practice frog, fish, swam and jump."
+      }
+    ],
+    "spelling": [
+      "ship",
+      "shop",
+      "chat",
+      "chip",
+      "thin",
+      "duck",
+      "ring",
+      "stop",
+      "flag",
+      "plan",
+      "clap",
+      "step"
+    ],
+    "project": [
+      {
+        "title": "Measure my desk",
+        "steps": [
+          "Choose a repeated paper unit.",
+          "Measure two edges with no gaps.",
+          "Draw and label the measurements and compare."
+        ],
+        "evidence": "Uses the same unit and explains length as a count of units."
+      },
+      {
+        "title": "Story reporter",
+        "steps": [
+          "Read a short story aloud.",
+          "Draw first, next and last events.",
+          "Retell the story without looking and write one sentence."
+        ],
+        "evidence": "Retells key events in the correct order."
+      }
+    ],
+    "game": [
+      {
+        "q": "Which pair starts ship?",
+        "o": [
+          "ch",
+          "sh",
+          "th"
+        ],
+        "a": 1,
+        "why": "Sh represents the first sound."
+      },
+      {
+        "q": "Four tens and two ones make?",
+        "o": [
+          "24",
+          "6",
+          "42"
+        ],
+        "a": 2,
+        "why": "40 + 2 = 42."
+      },
+      {
+        "q": "12 shared among 3 equal groups gives?",
+        "o": [
+          "4",
+          "3",
+          "6"
+        ],
+        "a": 0,
+        "why": "Each group receives four."
+      },
+      {
+        "q": "Which solid has six square faces?",
+        "o": [
+          "sphere",
+          "cube",
+          "cone"
+        ],
+        "a": 1,
+        "why": "A cube has six square faces."
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "name": "Architect",
+    "focus": "Reason, read for meaning and design",
+    "phonics": [
+      [
+        "a-e",
+        "cape",
+        "long a"
+      ],
+      [
+        "i-e",
+        "kite",
+        "long i"
+      ],
+      [
+        "o-e",
+        "hope",
+        "long o"
+      ],
+      [
+        "u-e",
+        "cube",
+        "long u (accent varies)"
+      ],
+      [
+        "ee",
+        "seed",
+        "long e"
+      ],
+      [
+        "ai",
+        "rain",
+        "long a"
+      ],
+      [
+        "oa",
+        "boat",
+        "long o"
+      ],
+      [
+        "ar",
+        "park",
+        "r-controlled vowel (accent varies)"
+      ]
+    ],
+    "books": [
+      {
+        "title": "The kite",
+        "mode": "Long-vowel and comprehension practice",
+        "pages": [
+          "Mina made a kite.",
+          "She ran in the park.",
+          "The wind lifted the kite.",
+          "Mina held the line tight."
+        ],
+        "question": "Why did Mina hold the line?",
+        "options": [
+          "To keep the kite from flying away",
+          "To paint it",
+          "To count the trees"
+        ],
+        "answer": 0,
+        "teach": "Preview made, she, wind and tight as needed; discuss the clue."
+      },
+      {
+        "title": "The seed experiment",
+        "mode": "Comprehension and sequence",
+        "pages": [
+          "Jo put a seed in a pot.",
+          "Jo gave it water and light.",
+          "A green shoot grew.",
+          "Jo drew the change each day."
+        ],
+        "question": "What did Jo do after planting?",
+        "options": [
+          "Removed the pot",
+          "Gave it water and light",
+          "Painted the shoot"
+        ],
+        "answer": 1,
+        "teach": "Discuss what a fair experiment would compare; this story is not proof that light is always needed for germination."
+      },
+      {
+        "title": "A room for reading",
+        "mode": "Applied reading",
+        "pages": [
+          "Rafi drew a room four units wide and three units long.",
+          "A table used four square units.",
+          "The rest of the room was open.",
+          "Rafi checked that people could move around."
+        ],
+        "question": "How many square units were open?",
+        "options": [
+          "4",
+          "6",
+          "8"
+        ],
+        "answer": 2,
+        "teach": "Draw 12 squares, mark four, count the rest."
+      }
+    ],
+    "spelling": [
+      "cape",
+      "kite",
+      "hope",
+      "cube",
+      "seed",
+      "rain",
+      "boat",
+      "park",
+      "tape",
+      "note",
+      "time",
+      "gate"
+    ],
+    "project": [
+      {
+        "title": "Design a reading corner",
+        "steps": [
+          "Draw a 5 by 4 unit grid.",
+          "Reserve six connected squares for a reading area.",
+          "Calculate remaining area and the room perimeter. Explain the path to the reading area."
+        ],
+        "evidence": "Distinguishes area from perimeter and accounts for every square."
+      },
+      {
+        "title": "My illustrated explanation",
+        "steps": [
+          "Pick a safe object or natural event.",
+          "Read or ask about it, then write three connected sentences.",
+          "Draw a labeled illustration and explain what you know and what you still wonder."
+        ],
+        "evidence": "Uses clear sentences and separates observation from a guess."
+      }
+    ],
+    "game": [
+      {
+        "q": "Which word has a long i sound?",
+        "o": [
+          "kit",
+          "kite",
+          "sit"
+        ],
+        "a": 1,
+        "why": "Final e changes the vowel in kite."
+      },
+      {
+        "q": "What is 36 + 17?",
+        "o": [
+          "43",
+          "53",
+          "63"
+        ],
+        "a": 1,
+        "why": "30 + 10 + 6 + 7 = 53."
+      },
+      {
+        "q": "Area of a 5 by 3 rectangle?",
+        "o": [
+          "8",
+          "16",
+          "15"
+        ],
+        "a": 2,
+        "why": "Five times three is fifteen square units."
+      },
+      {
+        "q": "How many quarter turns make a full turn?",
+        "o": [
+          "2",
+          "3",
+          "4"
+        ],
+        "a": 2,
+        "why": "Four quarter turns make one full turn."
+      }
+    ]
+  }
+]
