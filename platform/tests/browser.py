@@ -146,6 +146,40 @@ with TemporaryDirectory() as temp:
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),name
             page.get_by_role("button",name="Increase Red birds",exact=True).click()
             expect(page.get_by_text("Total: 13 birds",exact=True)).to_be_visible()
+            for name,expected in [("Clock explorer","2:15"),("Market maths","Remaining: 8 coins"),("Mirror mosaic","3 left + 3 right = 6 tiles"),("Chance garden","Chance of green: 3/5")]:
+                page.get_by_role("button",name=name,exact=True).click()
+                expect(page.get_by_text(expected,exact=True)).to_be_visible()
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),name
+            page.get_by_role("button",name="Draw and return").click()
+            expect(page.get_by_text("Draws: 1 · Green:",exact=False)).to_be_visible()
+            page.goto(url+"#junior/invention")
+            expect(page.get_by_role("heading",name="Little inventor studio")).to_be_visible()
+            expect(page.get_by_text("Game support score: 3",exact=True)).to_be_visible()
+            page.get_by_role("button",name="It decreases or stays the same").click()
+            page.get_by_role("button",name="Check my prediction").click()
+            expect(page.locator(".feedback")).to_contain_text("Correct!")
+            page.get_by_role("button",name="Gear machine",exact=False).click()
+            expect(page.get_by_text("Driven turns: 1",exact=True)).to_be_visible()
+            page.get_by_label("Driven gear teeth").select_option("12")
+            expect(page.get_by_text("Driven turns: 2",exact=True)).to_be_visible()
+            page.get_by_role("button",name="Lever builder",exact=False).click()
+            expect(page.get_by_text("Ideal effort: 4 force units",exact=True)).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            page.goto(url+"#junior/logic")
+            expect(page.get_by_role("heading",name="Number machine coding lab")).to_be_visible()
+            logic_solutions=[("Store a number",["Repeat 3 times: add 1"]),("The doubling machine",["Double","Add 1"]),("Make it odd",["If even, add 1"]),("Two-input test",["If even, add 1"]),("Repeat and transform",["Repeat 3 times: add 1","Double"]),("A reusable rule",["Double","Double","Add 1"])]
+            for name,program in logic_solutions:
+                page.get_by_role("button",name=name,exact=False).click()
+                for op in program:
+                    page.locator(".logic-blocks button").filter(has=page.get_by_text(op,exact=True)).click()
+                page.get_by_role("button",name="Run machine").click()
+                expect(page.locator(".code-editor .feedback")).to_contain_text("Mission complete!")
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),name
+            expect(page.get_by_role("heading",name="Test 2",exact=True)).to_be_visible()
+            for path in ["#advanced/invention","#advanced/logic"]:
+                page.goto(url+path)
+                expect(page.get_by_role("heading",name="Think beyond the obvious.")).to_be_visible()
+                expect(page.get_by_role("link",name="Little inventor studio")).to_have_count(0)
             page.goto(url+"#junior/play")
             expect(page.get_by_role("heading",name="Discovery game lab")).to_be_visible()
             page.get_by_role("button",name="●",exact=True).click()
