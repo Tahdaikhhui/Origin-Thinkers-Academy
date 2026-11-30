@@ -3,18 +3,20 @@ import {resolve,dirname} from "node:path";
 import {fileURLToPath} from "node:url";
 import vm from "node:vm";
 import {partition} from "./catalog-core.mjs";
+import {reviewAudit} from "./review-audit.mjs";
 const platform=resolve(dirname(fileURLToPath(import.meta.url)),".."),repo=resolve(platform,".."),read=p=>readFileSync(resolve(repo,p),"utf8");
-const advanced=["curriculum.js","advanced-content.js","advanced-progression.js","advanced-library.js"].filter(p=>existsSync(resolve(repo,p)));
-const junior=["junior/content.js","junior/progression.js","junior/library-expansion.js"].filter(p=>existsSync(resolve(repo,p)));
+const advanced=["curriculum.js","advanced-content.js","advanced-progression.js","advanced-library.js","advanced-depth.js"];
+const junior=["junior/content.js","junior/progression.js","junior/library-expansion.js","junior/deeper-learning.js"];
 const ctx=vm.createContext(Object.create(null));
 vm.runInContext(advanced.map(read).join("\n")+"\n;globalThis.advanced={TRACKS,LESSONS};",ctx,{timeout:3000});
 vm.runInContext(junior.map(read).join("\n"),ctx,{timeout:3000});
 const J=ctx.ORIGIN_JUNIOR,A=ctx.advanced,reviewStatus="original-review-pending";
-function lesson(l,academy,domain){return {id:academy+":"+l.id,legacyId:l.id,academy,kind:"lesson",title:l.title,domain,stage:l.stage||l.level,summary:l.example,reviewStatus,legacyHref:(academy==="junior"?"legacy/junior/":"legacy/")+"#lesson/"+l.id,body:l.body,example:l.example,task:l.task,question:l.question,options:l.options,answer:l.answer,explanation:l.why}}
+function lesson(l,academy,domain){return {id:academy+":"+l.id,legacyId:l.id,academy,kind:"lesson",title:l.title,domain,stage:l.stage||l.level,summary:l.example,reviewStatus,legacyHref:(academy==="junior"?"legacy/junior/":"legacy/")+"#lesson/"+l.id,body:l.body,example:l.example,task:l.task,question:l.question,options:l.options,answer:l.answer,explanation:l.why,...(l.objective?{objective:l.objective}:{}),...(l.misconception?{misconception:l.misconception}:{}),...(l.reference?{reference:l.reference}:{})}}
 const entries=[...A.LESSONS.map(l=>lesson(l,"advanced",A.TRACKS.find(t=>t.id===l.track).name)),...J.lessons.map(l=>lesson(l,"junior",J.tracks.find(t=>t[0]===l.track)[1])),...J.alphabet.map((a,i)=>({id:"junior:"+a.id,legacyId:a.id,academy:"junior",kind:"alphabet",title:"Letter "+a.letter,domain:"Alphabet A–Z",stage:"Genesis",summary:a.word+" · "+a.sound,reviewStatus,legacyHref:"legacy/junior/#alphabet/"+a.id,body:a.letter+" "+a.letter.toLowerCase()+" — "+a.sound,example:a.word,task:"Trace both letter shapes, then type them and listen to the example words.",question:"Which other word uses this letter "+(a.letter==="X"?"in the word":"at the start")+"?",options:i%2?[a.other,a.match]:[a.match,a.other],answer:i%2,explanation:a.match+" uses "+a.letter+"."}))];
 const {manifest,files}=partition(entries),catalog=resolve(platform,"public/catalog"),legacy=resolve(platform,"public/legacy"),generated=resolve(platform,".generated");
 for(const dir of [catalog,legacy,generated]){rmSync(dir,{recursive:true,force:true});mkdirSync(dir,{recursive:true})}
 for(const [path,content] of files){const target=resolve(catalog,path);mkdirSync(dirname(target),{recursive:true});writeFileSync(target,content)}
+const audit=reviewAudit(entries,manifest.revision);writeFileSync(resolve(catalog,"review-audit.json"),JSON.stringify(audit,null,2)+"\n");console.log("Curriculum audit:",JSON.stringify({total:audit.total,flaggedForDepth:audit.flaggedForDepth,withObjectives:audit.withObjectives,withMisconceptions:audit.withMisconceptions,withFurtherReading:audit.withFurtherReading,independentlyReviewed:audit.independentlyReviewed}));
 const json=JSON.stringify(manifest,null,2)+"\n";writeFileSync(resolve(catalog,"manifest.json"),json);writeFileSync(resolve(generated,"manifest.json"),json);
 const assets=["index.html","app.js","style.css","mark.svg","orbit.svg",...advanced,"thinking-content.js","thinking-studio.js","journey.js","junior/index.html","junior/app.js","junior/junior.css","junior/writing.js",...junior];
 for(const name of new Set(assets)){if(!existsSync(resolve(repo,name))){if(name==="journey.js")continue;throw Error("Missing legacy asset "+name)}const dest=resolve(legacy,name);mkdirSync(dirname(dest),{recursive:true});copyFileSync(resolve(repo,name),dest)}

@@ -12,7 +12,7 @@ export function validate(entries){
   if(e.legacyHref!==(e.academy==="junior"?"legacy/junior/":"legacy/")+"#"+(e.kind==="alphabet"?"alphabet/":"lesson/")+e.legacyId)throw Error("Invalid legacy link "+e.id);
  }
 }
-function metadata(e){const {body,example,task,question,options,answer,explanation,...rest}=e;return rest}
+function metadata(e){const {body,example,task,question,options,answer,explanation,objective,misconception,reference,...rest}=e;return rest}
 export function partition(entries){validate(entries);const files=new Map(),chunks=[],counts={junior:0,advanced:0},kinds={lesson:0,alphabet:0};for(const e of entries){counts[e.academy]++;kinds[e.kind]++}
  for(const academy of ["junior","advanced"]){
   const subset=entries.filter(e=>e.academy===academy).sort((a,b)=>a.id.localeCompare(b.id,"en"));let batch=[],bytes=2,seq=0;
