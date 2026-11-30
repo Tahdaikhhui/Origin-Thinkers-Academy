@@ -1,0 +1,47 @@
+name: AetherForge Phase 1 validation
+on:
+  pull_request:
+    paths:
+      - 'platform/**'
+      - '.github/workflows/platform-phase1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  architecture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: platform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: npm install --no-fund --no-audit
+      - name: Validate dependency advisories
+        run: npm audit --audit-level=high
+      - name: Test 50000 synthetic records and validation
+        run: npm test
+      - name: Validate TypeScript
+        run: npm run typecheck
+      - name: Build Cloudflare root static export
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: origin-phase1-cloudflare-preview
+          path: platform/out/
+      - name: Validate repository subpath static export
+        env:
+          NEXT_PUBLIC_BASE_PATH: /Origin-Thinkers-Academy
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: origin-phase1-github-preview
+          path: platform/out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: origin-phase1-resolved-dependencies
+          path: platform/package-lock.json
