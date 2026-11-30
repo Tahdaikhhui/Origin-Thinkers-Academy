@@ -1,0 +1,848 @@
+[
+  {
+    "id": "immersive-1-literacy",
+    "level": 1,
+    "domain": "literacy",
+    "title": "Blend a word",
+    "idea": "Say the sounds in mat together. A grown-up can model each sound without an extra vowel.",
+    "observation": "Read an unfamiliar three-letter word aloud with a grown-up.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Build mat.",
+        "tiles": [
+          "t",
+          "m",
+          "a",
+          "s"
+        ],
+        "answer": [
+          "m",
+          "a",
+          "t"
+        ]
+      },
+      {
+        "prompt": "Build sat.",
+        "tiles": [
+          "a",
+          "p",
+          "t",
+          "s"
+        ],
+        "answer": [
+          "s",
+          "a",
+          "t"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-literacy",
+    "level": 2,
+    "domain": "literacy",
+    "title": "Build a sentence",
+    "idea": "A sentence communicates a complete thought. Begin with a capital and finish with punctuation.",
+    "observation": "Read a new sentence aloud and explain its meaning.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Build: The cat can jump.",
+        "tiles": [
+          "jump.",
+          "cat",
+          "The",
+          "can"
+        ],
+        "answer": [
+          "The",
+          "cat",
+          "can",
+          "jump."
+        ]
+      },
+      {
+        "prompt": "Build: A dog can run.",
+        "tiles": [
+          "can",
+          "run.",
+          "A",
+          "dog"
+        ],
+        "answer": [
+          "A",
+          "dog",
+          "can",
+          "run."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-literacy",
+    "level": 3,
+    "domain": "literacy",
+    "title": "Read for meaning",
+    "idea": "An event may lead to a result. Read the story and reconstruct the order.",
+    "observation": "Read an unfamiliar short paragraph and retell it without looking.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Mia planted a seed. Rain fell. A shoot appeared. Arrange the events.",
+        "tiles": [
+          "Rain fell",
+          "A shoot appeared",
+          "Mia planted a seed"
+        ],
+        "answer": [
+          "Mia planted a seed",
+          "Rain fell",
+          "A shoot appeared"
+        ]
+      },
+      {
+        "prompt": "The cup fell. Water spilled. Jo wiped the table. Arrange the events.",
+        "tiles": [
+          "Jo wiped the table",
+          "The cup fell",
+          "Water spilled"
+        ],
+        "answer": [
+          "The cup fell",
+          "Water spilled",
+          "Jo wiped the table"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-literacy",
+    "level": 4,
+    "domain": "literacy",
+    "title": "Explain in a paragraph",
+    "idea": "An explanation connects a situation, a cause and a result.",
+    "observation": "Write an independent explanation of an everyday event; an adult checks meaning and punctuation.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Arrange an explanation of a wet path.",
+        "tiles": [
+          "Therefore the path became wet.",
+          "Rain fell on the path.",
+          "Water collected on its surface."
+        ],
+        "answer": [
+          "Rain fell on the path.",
+          "Water collected on its surface.",
+          "Therefore the path became wet."
+        ]
+      },
+      {
+        "prompt": "Arrange an explanation of melting ice.",
+        "tiles": [
+          "The ice absorbed energy.",
+          "A cube sat in a warm room.",
+          "The solid changed to liquid water."
+        ],
+        "answer": [
+          "A cube sat in a warm room.",
+          "The ice absorbed energy.",
+          "The solid changed to liquid water."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-1-numbers",
+    "level": 1,
+    "domain": "numbers",
+    "title": "Count one object once",
+    "idea": "Touch each object once. The last number tells how many objects there are.",
+    "observation": "Give a grown-up exactly four large safe objects and count them aloud.",
+    "kind": "count",
+    "rounds": [
+      {
+        "prompt": "Select three objects.",
+        "answer": 3,
+        "max": 8
+      },
+      {
+        "prompt": "Select five objects.",
+        "answer": 5,
+        "max": 8
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-numbers",
+    "level": 2,
+    "domain": "numbers",
+    "title": "Combine groups",
+    "idea": "Addition combines groups: four and three make seven.",
+    "observation": "Make two different groups totaling nine using large safe objects.",
+    "kind": "count",
+    "rounds": [
+      {
+        "prompt": "Select the total of 4 + 3.",
+        "answer": 7,
+        "max": 12
+      },
+      {
+        "prompt": "Select the total of 6 + 4.",
+        "answer": 10,
+        "max": 14
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-numbers",
+    "level": 3,
+    "domain": "numbers",
+    "title": "Equal groups",
+    "idea": "Three groups of four contain twelve objects. Multiplication counts equal groups.",
+    "observation": "Draw three equal groups of five and explain the total.",
+    "kind": "count",
+    "rounds": [
+      {
+        "prompt": "Select the total for 3 groups of 4.",
+        "answer": 12,
+        "max": 20
+      },
+      {
+        "prompt": "Select the total for 4 groups of 3 plus 2.",
+        "answer": 14,
+        "max": 20
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-numbers",
+    "level": 4,
+    "domain": "numbers",
+    "title": "Fraction of a group",
+    "idea": "Three quarters of 12 means three of four equal groups of three.",
+    "observation": "Draw equal groups to show two thirds of 15.",
+    "kind": "count",
+    "rounds": [
+      {
+        "prompt": "Select 3/4 of 16.",
+        "answer": 12,
+        "max": 16
+      },
+      {
+        "prompt": "Select 2/3 of 18.",
+        "answer": 12,
+        "max": 18
+      }
+    ]
+  },
+  {
+    "id": "immersive-1-geometry",
+    "level": 1,
+    "domain": "geometry",
+    "title": "Construct a square",
+    "idea": "A square has four equal sides and four right angles.",
+    "observation": "Find a square object and point to its sides.",
+    "kind": "rect",
+    "rounds": [
+      {
+        "prompt": "Make a 2 by 2 square.",
+        "measure": "dimensions",
+        "answer": [
+          2,
+          2
+        ]
+      },
+      {
+        "prompt": "Make a 3 by 3 square.",
+        "measure": "dimensions",
+        "answer": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-geometry",
+    "level": 2,
+    "domain": "geometry",
+    "title": "Cover an area",
+    "idea": "Area counts unit squares inside a rectangle. Multiply rows by columns.",
+    "observation": "Cover a rectangle with paper squares without gaps or overlaps.",
+    "kind": "rect",
+    "rounds": [
+      {
+        "prompt": "Make a rectangle with area 12.",
+        "measure": "area",
+        "answer": 12
+      },
+      {
+        "prompt": "Make a rectangle with area 15.",
+        "measure": "area",
+        "answer": 15
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-geometry",
+    "level": 3,
+    "domain": "geometry",
+    "title": "Measure the boundary",
+    "idea": "Perimeter is the distance around a rectangle: two widths plus two heights.",
+    "observation": "Measure the edges of a page in the same unit and add them.",
+    "kind": "rect",
+    "rounds": [
+      {
+        "prompt": "Make perimeter 14 units.",
+        "measure": "perimeter",
+        "answer": 14
+      },
+      {
+        "prompt": "Make perimeter 18 units.",
+        "measure": "perimeter",
+        "answer": 18
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-geometry",
+    "level": 4,
+    "domain": "geometry",
+    "title": "Design with constraints",
+    "idea": "Equal areas may have different perimeters. Check both constraints.",
+    "observation": "Draw two rectangles with equal area and compare their perimeters.",
+    "kind": "rect",
+    "rounds": [
+      {
+        "prompt": "Make area 12 and perimeter 14.",
+        "measure": "both",
+        "answer": [
+          12,
+          14
+        ]
+      },
+      {
+        "prompt": "Make area 16 and perimeter 16.",
+        "measure": "both",
+        "answer": [
+          16,
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-1-coding",
+    "level": 1,
+    "domain": "coding",
+    "title": "Direct a robot",
+    "idea": "One command moves the robot one square.",
+    "observation": "Give someone two directions on a paper grid.",
+    "kind": "robot",
+    "rounds": [
+      {
+        "prompt": "Reach the star in two moves.",
+        "goal": [
+          2,
+          0
+        ],
+        "blocks": [],
+        "limit": 2
+      },
+      {
+        "prompt": "Reach the new star in two moves.",
+        "goal": [
+          0,
+          2
+        ],
+        "blocks": [],
+        "limit": 2
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-coding",
+    "level": 2,
+    "domain": "coding",
+    "title": "Sequence a route",
+    "idea": "The order of moves matters. Blocks cannot be crossed.",
+    "observation": "Draw a two-turn route and ask someone to follow it literally.",
+    "kind": "robot",
+    "rounds": [
+      {
+        "prompt": "Reach the star in four moves or fewer.",
+        "goal": [
+          2,
+          2
+        ],
+        "blocks": [
+          [
+            1,
+            0
+          ]
+        ],
+        "limit": 4
+      },
+      {
+        "prompt": "Reach the star around the barrier in four moves or fewer.",
+        "goal": [
+          3,
+          1
+        ],
+        "blocks": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "limit": 4
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-coding",
+    "level": 3,
+    "domain": "coding",
+    "title": "Debug a route",
+    "idea": "A program fails at an obstacle or grid boundary. Repair the first failing command.",
+    "observation": "Explain and repair a failing route on paper.",
+    "kind": "robot",
+    "rounds": [
+      {
+        "prompt": "Navigate around the wall in six moves.",
+        "goal": [
+          3,
+          3
+        ],
+        "blocks": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "limit": 6
+      },
+      {
+        "prompt": "Navigate around a different wall in six moves.",
+        "goal": [
+          3,
+          3
+        ],
+        "blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "limit": 6
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-coding",
+    "level": 4,
+    "domain": "coding",
+    "title": "Plan a short detour",
+    "idea": "A shortest route contains no unnecessary commands.",
+    "observation": "Draw two routes and compare their lengths.",
+    "kind": "robot",
+    "rounds": [
+      {
+        "prompt": "Reach the star with at most five commands.",
+        "goal": [
+          3,
+          0
+        ],
+        "blocks": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "limit": 5
+      },
+      {
+        "prompt": "Reach the new star with at most five commands.",
+        "goal": [
+          0,
+          3
+        ],
+        "blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "limit": 5
+      }
+    ]
+  },
+  {
+    "id": "immersive-1-science",
+    "level": 1,
+    "domain": "science",
+    "title": "Make a shadow",
+    "idea": "An object blocks light. In this ideal model the lamp is twice the object height, so shadow length equals its distance from the lamp.",
+    "observation": "With a grown-up, compare safe indoor shadows. Never look at the Sun or bright lights.",
+    "kind": "shadow",
+    "rounds": [
+      {
+        "prompt": "Make a shadow 2 units long.",
+        "ratio": 2,
+        "answer": 2
+      },
+      {
+        "prompt": "Make a shadow 4 units long.",
+        "ratio": 2,
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-science",
+    "level": 2,
+    "domain": "science",
+    "title": "Compare shadows",
+    "idea": "With heights fixed, moving the object farther from the ideal point lamp makes the shadow longer.",
+    "observation": "Predict and observe two safe indoor shadow lengths with adult help.",
+    "kind": "shadow",
+    "rounds": [
+      {
+        "prompt": "Make a shadow 3 units long.",
+        "ratio": 2,
+        "answer": 3
+      },
+      {
+        "prompt": "Make a shadow 5 units long.",
+        "ratio": 2,
+        "answer": 5
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-science",
+    "level": 3,
+    "domain": "science",
+    "title": "Change one variable",
+    "idea": "If the lamp is three times the object height, shadow length is half its distance from the lamp. Keep heights fixed.",
+    "observation": "Record two predictions and observations using a safe indoor light.",
+    "kind": "shadow",
+    "rounds": [
+      {
+        "prompt": "Make a shadow 2 units long.",
+        "ratio": 3,
+        "answer": 2
+      },
+      {
+        "prompt": "Make a shadow 3 units long.",
+        "ratio": 3,
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-science",
+    "level": 4,
+    "domain": "science",
+    "title": "Test a model",
+    "idea": "For ideal point light on flat ground, shadow length equals distance divided by (lamp-to-object height ratio minus one).",
+    "observation": "Explain why a broad real lamp may produce a different shadow.",
+    "kind": "shadow",
+    "rounds": [
+      {
+        "prompt": "Lamp height is four times object height. Make shadow length 1.",
+        "ratio": 4,
+        "answer": 1
+      },
+      {
+        "prompt": "Lamp height is four times object height. Make shadow length 2.",
+        "ratio": 4,
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "immersive-1-engineering",
+    "level": 1,
+    "domain": "engineering",
+    "title": "Balance a seesaw",
+    "idea": "Equal weights at equal distances balance an ideal seesaw.",
+    "observation": "Draw a seesaw with equal objects at equal distances.",
+    "kind": "lever",
+    "rounds": [
+      {
+        "prompt": "Balance 2 weight units at equal distance.",
+        "load": 2,
+        "left": 1,
+        "right": 1,
+        "max": 6
+      },
+      {
+        "prompt": "Balance 3 weight units at equal distance.",
+        "load": 3,
+        "left": 1,
+        "right": 1,
+        "max": 6
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-engineering",
+    "level": 2,
+    "domain": "engineering",
+    "title": "Change the weight",
+    "idea": "A larger weight creates a larger turning effect at the same distance.",
+    "observation": "Compare pretend weights at equal distances from a drawn pivot.",
+    "kind": "lever",
+    "rounds": [
+      {
+        "prompt": "Balance 4 at distance 1 with a weight at distance 2.",
+        "load": 4,
+        "left": 1,
+        "right": 2,
+        "max": 8
+      },
+      {
+        "prompt": "Balance 6 at distance 1 with a weight at distance 2.",
+        "load": 6,
+        "left": 1,
+        "right": 2,
+        "max": 8
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-engineering",
+    "level": 3,
+    "domain": "engineering",
+    "title": "Use leverage",
+    "idea": "Turning effect equals weight times distance from the pivot.",
+    "observation": "Draw a smaller weight balancing a bigger one and label distances.",
+    "kind": "lever",
+    "rounds": [
+      {
+        "prompt": "Balance 3 at distance 4 with a weight at distance 2.",
+        "load": 3,
+        "left": 4,
+        "right": 2,
+        "max": 10
+      },
+      {
+        "prompt": "Balance 4 at distance 3 with a weight at distance 4.",
+        "load": 4,
+        "left": 3,
+        "right": 4,
+        "max": 10
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-engineering",
+    "level": 4,
+    "domain": "engineering",
+    "title": "Design a balance",
+    "idea": "Engineers work within constraints. This ideal model ignores friction and beam mass.",
+    "observation": "Propose two lever arrangements with equal turning effects and explain a limitation.",
+    "kind": "lever",
+    "rounds": [
+      {
+        "prompt": "Balance 6 at distance 3 with a weight at distance 3 (maximum 6).",
+        "load": 6,
+        "left": 3,
+        "right": 3,
+        "max": 6
+      },
+      {
+        "prompt": "Balance 8 at distance 3 with a weight at distance 4 (maximum 6).",
+        "load": 8,
+        "left": 3,
+        "right": 4,
+        "max": 6
+      }
+    ]
+  },
+  {
+    "id": "immersive-1-games",
+    "level": 1,
+    "domain": "games",
+    "title": "Pattern parade",
+    "idea": "A repeating pattern has a unit that repeats.",
+    "observation": "Make a two-object pattern using large safe objects.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Continue red, blue, red, blue, ... with three tiles.",
+        "tiles": [
+          "🔴",
+          "🔵",
+          "🟢"
+        ],
+        "answer": [
+          "🔴",
+          "🔵",
+          "🔴"
+        ]
+      },
+      {
+        "prompt": "Continue circle, square, circle, square, ...",
+        "tiles": [
+          "■",
+          "●",
+          "▲"
+        ],
+        "answer": [
+          "●",
+          "■",
+          "●"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-2-games",
+    "level": 2,
+    "domain": "games",
+    "title": "Three-part rhythm",
+    "idea": "Look for the three-part unit that repeats.",
+    "observation": "Invent a three-part clapping pattern.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Continue triangle, circle, circle, triangle, circle, circle, ...",
+        "tiles": [
+          "●",
+          "▲",
+          "■"
+        ],
+        "answer": [
+          "▲",
+          "●",
+          "●"
+        ]
+      },
+      {
+        "prompt": "Continue star, square, star, star, square, star, ...",
+        "tiles": [
+          "★",
+          "●",
+          "■"
+        ],
+        "answer": [
+          "★",
+          "■",
+          "★"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-3-games",
+    "level": 3,
+    "domain": "games",
+    "title": "Number detective",
+    "idea": "Find a constant difference between neighboring numbers.",
+    "observation": "Invent a growing number pattern and explain its rule.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Continue 2, 5, 8 with three numbers.",
+        "tiles": [
+          "17",
+          "11",
+          "14",
+          "12"
+        ],
+        "answer": [
+          "11",
+          "14",
+          "17"
+        ]
+      },
+      {
+        "prompt": "Continue 20, 16, 12 with three numbers.",
+        "tiles": [
+          "0",
+          "6",
+          "8",
+          "4"
+        ],
+        "answer": [
+          "8",
+          "4",
+          "0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immersive-4-games",
+    "level": 4,
+    "domain": "games",
+    "title": "Double rule",
+    "idea": "Two rules can alternate. Check each step.",
+    "observation": "Invent an alternating-rule puzzle and explain its next three terms.",
+    "kind": "tiles",
+    "rounds": [
+      {
+        "prompt": "Continue 2, 4, 5, 10, 11, ... using ×2 then +1.",
+        "tiles": [
+          "23",
+          "44",
+          "22",
+          "24",
+          "46"
+        ],
+        "answer": [
+          "22",
+          "23",
+          "46"
+        ]
+      },
+      {
+        "prompt": "Continue 3, 6, 8, 16, 18, ... using ×2 then +2.",
+        "tiles": [
+          "38",
+          "40",
+          "36",
+          "76",
+          "72"
+        ],
+        "answer": [
+          "36",
+          "38",
+          "76"
+        ]
+      }
+    ]
+  }
+]
