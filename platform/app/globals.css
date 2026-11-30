@@ -37,3 +37,45 @@
 
 /* Multidisciplinary level hubs */
 .worlds-banner{padding:clamp(20px,4vw,42px);border:1px solid #a9bda5;border-radius:28px;margin:0 0 22px;background:#e8efda}.worlds-level-2{background:#f8e5bc}.worlds-level-3{background:#e0e8f6}.worlds-level-4{background:#f1e3ef}.worlds-level-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}.worlds-level-nav button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;text-align:left;background:#fffaf0;border-radius:12px}.worlds-level-nav button[aria-pressed=true]{background:#205f45;color:#fff}.worlds-level-nav small{font-size:10px}.worlds-method progress{width:min(100%,400px);accent-color:#205f45}.worlds-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 30px}.worlds-grid button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:9px;min-height:150px;border-radius:18px;padding:18px;min-width:0;color:#243f35;background:#eef1de}.worlds-grid button>span{font-size:32px;font-weight:850;line-height:1.2}.worlds-grid button>strong{font-size:17px;line-height:1.3}.worlds-grid button small{font-size:12px;color:#435c50}.worlds-grid .tile-1,.worlds-grid .tile-5{background:#f8e5bc}.worlds-grid .tile-2,.worlds-grid .tile-6{background:#e0e8f6}.worlds-grid .tile-3,.worlds-grid .tile-7{background:#f1e3ef}.worlds-grid button[aria-pressed=true]{outline:3px solid #205f45;outline-offset:2px}.core-worlds{grid-template-columns:repeat(3,minmax(0,1fr))}.world-lesson{border:2px solid #a9bda5;padding:clamp(16px,4vw,32px)}.world-activity{border:1px solid #a9bda5;border-radius:18px;background:#f6f1e3;padding:18px;margin:16px 0}.world-sequence{min-height:50px;margin:16px 0;padding:12px 12px 12px 36px;background:#fffaf0;border:1px dashed #a9bda5;border-radius:12px}.world-sequence li{padding:7px 4px}.world-lesson>button{margin:8px 8px 8px 0}@media(max-width:1050px){.worlds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.core-worlds{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:550px){.worlds-level-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.core-worlds{grid-template-columns:1fr}.core-worlds button{min-height:100px}.worlds-grid button{padding:12px;min-height:140px}.worlds-grid button>strong{font-size:15px}.world-activity{padding:12px}}
+
+/* Dimensional design: lightweight CSS depth, readable text and distinct level environments. */
+.entrance-shell .entrance-hero h1{color:#eef7e9;text-shadow:0 2px #5e7975,0 4px #2b4649,0 8px 22px #0005}
+.entrance-shell .division-card{box-shadow:0 5px 0 #101f28,0 14px 28px #0003;border-radius:24px}
+.entrance-shell .portrait-card{box-shadow:0 3px 0 #101f28,0 8px 22px #0003}
+.junior-dimensional{--bg:#f4eddd;--ink:#213d37;--surface:#fffcf4;--panel:#fffcf4;--line:#9fb9aa}
+.junior-dimensional h1,.junior-dimensional h2{letter-spacing:-.035em;color:#23483d;text-shadow:0 1px #fff,0 2px #b5c8b6}
+.junior-dimensional .hero{box-shadow:0 7px 0 #b7c8a5,0 18px 35px #4c68431a;border:1px solid #a9bda5}
+.junior-dimensional .panel{box-shadow:0 3px 0 #ced8c8,0 8px 18px #3a5b4210}
+.junior-dimensional button{min-height:44px}
+.junior-dimensional .primary{box-shadow:0 3px 0 #153e2f;transform:translateY(-1px)}
+.junior-dimensional .primary:active:not(:disabled){transform:translateY(2px);box-shadow:none}
+.junior-dimensional .world-tile,.junior-dimensional .foundation-level,.junior-dimensional .play-worlds button,.junior-dimensional .path-card{box-shadow:0 4px 0 #a9bda5,0 9px 16px #263f3515}
+.junior-dimensional .world-tile>span,.junior-dimensional .play-worlds button>span{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#fffaf0;box-shadow:0 3px 0 #a9bda5;text-shadow:0 2px #c0ceb9;color:#205f45}
+.first-steps{max-width:920px;margin:auto}
+.zero-stage{border-radius:32px;padding:clamp(18px,4vw,40px);background:radial-gradient(circle at 85% 15%,#f7d78b,transparent 42%),linear-gradient(140deg,#e9f2d5,#c4e4d4);border:1px solid #a2b6a4;box-shadow:0 6px 0 #94b4a1,0 16px 30px #46695020;margin-bottom:30px}
+.zero-stage h1{font-size:clamp(32px,5vw,52px)}
+.zero-trail{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}
+.zero-trail button{width:44px;height:44px;border-radius:50%;justify-content:center;background:#fffaf0;box-shadow:0 3px 0 #b0c5ae}
+.zero-trail button[aria-current=step]{background:#205f45;color:#fff;outline:3px solid #fff}
+.zero-play{padding:clamp(20px,4vw,40px);border-radius:32px;border:1px solid #b3c6b0;background:#fffcf4;box-shadow:0 6px 0 #ced8c8,0 15px 28px #3a5b4218;margin-bottom:25px;text-align:center}
+.zero-play h2{font-size:clamp(26px,4vw,38px)}
+.zero-instruction{font-size:clamp(19px,3vw,25px);font-weight:650}
+.zero-model{font-size:64px;color:#205f45;margin:14px auto;text-shadow:0 4px #99b8a7}
+.zero-play .foundation-audio,.zero-play .actions{justify-content:center}
+.zero-options{display:flex;justify-content:center;gap:clamp(10px,3vw,22px);flex-wrap:wrap;margin:22px 0 28px}
+.zero-options button{display:grid;place-items:center;min-width:0;width:clamp(86px,23vw,155px);height:clamp(86px,23vw,155px);padding:10px;border-radius:24px;background:linear-gradient(150deg,#fdf8e8,#dbe9d4);box-shadow:0 6px 0 #9cb99f,0 12px 18px #48634a24;border:1px solid #9cb99f;font-size:clamp(32px,7vw,68px);color:#205f45;line-height:1.1;white-space:pre-wrap}
+.zero-options button:active:not(:disabled){transform:translateY(4px);box-shadow:0 2px 0 #9cb99f}
+.zero-options button:disabled{opacity:.85}
+.zero-size button:first-child span{font-size:32px}.zero-size button:last-child span{font-size:74px}
+.zero-count button{font-size:52px}.zero-feedback{min-height:28px;font-size:22px;font-weight:800;color:#205f45}.zero-play details{text-align:left;margin-top:20px}
+.voice-studio{max-width:850px}.voice-stop{min-width:44px}.voice-audio{align-items:center}.voice-audio .voice-stop{background:#fff9eb}
+.level-experience{--level-bg:#e8efda;--level-edge:#a7c3a9;--level-ink:#23483d}
+.level-experience .foundation-banner,.level-experience .worlds-banner{background:linear-gradient(145deg,#fffaf0,var(--level-bg));border-color:var(--level-edge);box-shadow:0 5px 0 var(--level-edge)}
+.level-experience.experience-1 .foundation-lesson,.level-experience.experience-1 .world-lesson{border-radius:32px;background:#fffdf3}.experience-1 .worlds-grid button>span{border-radius:50%}.experience-1 .game-choices button{font-size:20px;border-radius:18px;min-height:58px}
+.experience-2{--level-bg:#f4d9a3;--level-edge:#c5a16d;--level-ink:#704a20}.experience-2 .foundation-banner,.experience-2 .worlds-banner{border-radius:8px 30px 30px 8px;border-left:9px solid #b58d4e}.experience-2 .world-sequence{display:flex;flex-direction:column;gap:8px;border:none;background:#f8edd5}.experience-2 .world-sequence li{padding:13px;background:#fffaf0;border:1px solid #c5a16d;border-radius:9px;box-shadow:0 3px #d9c5a2}.experience-2 .world-tile{border-radius:10px 20px 20px 10px;border-left:5px solid #c5a16d}
+.experience-3{--level-bg:#dce8fa;--level-edge:#93aeca;--level-ink:#314e76}.experience-3 .world-lesson,.experience-3 .foundation-lesson{background-image:linear-gradient(#7590b008 1px,transparent 1px),linear-gradient(90deg,#7590b008 1px,transparent 1px);background-size:22px 22px;border-radius:12px}.experience-3 .world-tile{background:#e1e8f8;border-radius:12px}.experience-3 .method-prediction{background:#e8eef9;border-left:5px solid #6f91bb}.experience-3 .worlds-method{border-left:5px solid #6f91bb}
+.experience-4{--level-bg:#eaddef;--level-edge:#b6a1c2;--level-ink:#624c76}.experience-4 .worlds-banner,.experience-4 .foundation-banner{border-radius:10px;background-image:linear-gradient(#967db008 1px,transparent 1px),linear-gradient(90deg,#967db008 1px,transparent 1px),linear-gradient(145deg,#fffaf0,#eaddef);background-size:18px 18px,18px 18px,100% 100%}.experience-4 .world-tile{background:#eee4f1;border-radius:8px;border-top:4px solid #a38ab3}.experience-4 .method-design{background:#f1e8f4;border:2px solid #b6a1c2}.experience-4 .method-design .game-choices{display:grid;grid-template-columns:1fr}.experience-4 .method-design .game-choices button{text-align:left;justify-content:flex-start;border-radius:8px;padding:16px}.experience-4 .world-lesson{border-radius:10px}
+.level-experience .worlds-method h2,.level-experience .foundation-banner h1{color:var(--level-ink)}
+@media(max-width:530px){.zero-options{gap:8px}.zero-options button{border-radius:18px;width:clamp(65px,23vw,95px);height:clamp(65px,23vw,95px)}.zero-size button:last-child span{font-size:54px}.zero-trail{gap:5px}.zero-trail button{width:40px;min-height:40px;height:40px}.zero-play{padding:16px}}
+@media(prefers-reduced-motion:reduce){.junior-dimensional button,.entrance-shell .division-card{transition:none!important;animation:none!important;transform:none!important}}
+@media(forced-colors:active){.junior-dimensional h1,.junior-dimensional h2,.entrance-shell .entrance-hero h1{text-shadow:none}.zero-options button,.world-tile{border:2px solid ButtonText}}
