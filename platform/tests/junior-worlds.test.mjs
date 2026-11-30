@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 const data=JSON.parse(readFileSync(new URL("../src/ui/junior-worlds.json",import.meta.url)));
 test("four distinct levels contain every one of the eight supplementary domains",()=>{
- assert.equal(data.domains.length,8);assert.equal(data.lessons.length,32);assert.equal(new Set(data.lessons.map(l=>l.id)).size,32);
+ assert.equal(data.domains.length,8);assert.equal(data.lessons.length,64);assert.equal(new Set(data.lessons.map(l=>l.id)).size,64);
  const methods=["match","sequence","prediction","design"];
  for(let level=1;level<=4;level++){
   const rows=data.lessons.filter(l=>l.level===level);
-  assert.deepEqual(rows.map(l=>l.domain),data.domains.map(d=>d[0]));
+  assert.equal(rows.length,16);for(const [domain] of data.domains)assert.equal(rows.filter(l=>l.domain===domain).length,2);
   for(const l of rows){
-   assert.equal(l.id,"level-"+level+"-"+l.domain);
+   assert.ok(["level-"+level+"-"+l.domain,"level-"+level+"-"+l.domain+"-2"].includes(l.id));
    assert.ok(l.title.trim().length>=3,l.id);for(const k of ["theory","guide","practice"])assert.ok(l[k].length>15,l.id+" "+k);
    assert.equal(l.activity.mode,methods[level-1]);
    for(const q of [l.activity,l.check]){
