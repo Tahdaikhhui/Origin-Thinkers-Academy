@@ -1,9 +1,9 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
 import type {Academy} from "../catalog/types";
-export default function Constellation({academy,onExplore}:{academy:Academy;onExplore:(domain:string)=>void}){
+export default function Constellation({academy,domains,onExplore}:{academy:Academy;domains:string[];onExplore:(domain:string)=>void}){
  const host=useRef<HTMLDivElement>(null),[error,setError]=useState(false),[active,setActive]=useState(false);
- const domains=academy==="junior"?["Alphabet A–Z","Words & stories","Numbers & patterns","Nature & science","Make & imagine","Code & machines","People & choices"]:["First Principles","Systems & Complexity","Mathematics & Models","Science & Discovery","Engineering & Innovation","Ethics & Civilization"];
+
  useEffect(()=>{if(!active||!host.current)return;const node=host.current;let disposed=false,cleanup=()=>{};
  (async()=>{try{const T=await import("three");if(disposed)return;const scene=new T.Scene(),camera=new T.PerspectiveCamera(45,1,.1,100),renderer=new T.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.5));camera.position.set(0,0,11);node.append(renderer.domElement);renderer.domElement.setAttribute("aria-hidden","true");const group=new T.Group();scene.add(group);const material=new T.MeshBasicMaterial({color:academy==="junior"?0x16685d:0x92a6ff}),hub=new T.Mesh(new T.SphereGeometry(.6,20,16),material);group.add(hub);
  const clickable:import("three").Mesh[]=[];const dots=new T.MeshBasicMaterial({color:academy==="junior"?0xe6a83e:0x73e5d9}),lineMaterial=new T.LineBasicMaterial({color:academy==="junior"?0x8ab6a5:0x586ca2,transparent:true,opacity:.7});
