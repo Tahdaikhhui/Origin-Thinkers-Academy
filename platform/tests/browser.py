@@ -287,6 +287,7 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".foundation-question .feedback")).to_contain_text("Correct!")
             page.get_by_role("button",name="Writing & spelling",exact=True).click()
             board=page.locator(".practice-writing")
+            board.scroll_into_view_if_needed()
             box=board.bounding_box()
             page.mouse.move(box["x"]+20,box["y"]+20)
             page.mouse.down()
