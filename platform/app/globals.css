@@ -79,3 +79,31 @@
 @media(max-width:530px){.zero-options{gap:8px}.zero-options button{border-radius:18px;width:clamp(65px,23vw,95px);height:clamp(65px,23vw,95px)}.zero-size button:last-child span{font-size:54px}.zero-trail{gap:5px}.zero-trail button{width:40px;min-height:40px;height:40px}.zero-play{padding:16px}}
 @media(prefers-reduced-motion:reduce){.junior-dimensional button,.entrance-shell .division-card{transition:none!important;animation:none!important;transform:none!important}}
 @media(forced-colors:active){.junior-dimensional h1,.junior-dimensional h2,.entrance-shell .entrance-hero h1{text-shadow:none}.zero-options button,.world-tile{border:2px solid ButtonText}}
+
+/* Illustrated dimensional subject pathways */
+.level-experience .worlds-grid .world-tile{position:relative;overflow:hidden;min-height:218px;gap:8px;padding:16px;isolation:isolate;background:linear-gradient(145deg,#fffaf0,var(--level-bg));border:1px solid var(--level-edge);box-shadow:0 5px 0 var(--level-edge),0 12px 25px #263f3514}
+.level-experience .world-tile .domain-art{display:block;width:100%;height:92px;filter:drop-shadow(0 5px 3px #263f3517);margin:0 auto 2px}
+.level-experience .world-tile>strong{font-size:clamp(15px,2vw,19px);color:var(--level-ink)}
+.level-experience .world-tile>small{line-height:1.5;font-size:12px}
+.level-experience .world-tile .world-unit-open{display:block;width:auto;height:auto;padding:0;border-radius:0;background:none;box-shadow:none;text-shadow:none;color:var(--level-ink);font-size:12px;font-weight:800;margin-top:auto}
+.level-experience .world-tile[aria-pressed=true]{outline:3px solid var(--level-ink);outline-offset:2px}
+.experience-1 .world-tile{border-radius:27px!important}
+.experience-2 .world-tile{border-left:6px solid var(--level-edge)!important;border-radius:8px 20px 20px 8px!important}
+.experience-3 .world-tile{border-radius:12px!important;background-image:linear-gradient(#6f91bb13 1px,transparent 1px),linear-gradient(90deg,#6f91bb13 1px,transparent 1px),linear-gradient(145deg,#fffaf0,var(--level-bg))!important;background-size:18px 18px,18px 18px,100% 100%!important}
+.experience-4 .world-tile{border-top:5px solid var(--level-edge)!important;border-radius:9px!important}
+.subject-unit{padding:20px;margin:28px 0 14px;background:var(--level-bg);border:1px solid var(--level-edge);border-radius:18px;box-shadow:0 4px 0 var(--level-edge)}
+.subject-unit-lessons{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.subject-unit-lessons button{min-width:0;text-align:left;align-items:center;justify-content:flex-start;display:flex;gap:12px;background:#fffaf0;padding:12px;border-radius:12px}
+.subject-unit-lessons button[aria-pressed=true]{outline:2px solid var(--level-ink);background:#fffdf8}
+.unit-step{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:12px;background:var(--level-bg);color:var(--level-ink);font-weight:850;box-shadow:0 2px 0 var(--level-edge)}
+.subject-unit-lessons strong,.subject-unit-lessons small{display:block}.subject-unit-lessons small{margin-top:6px;font-size:12px;color:#435c50}
+.world-model-card{display:grid;grid-template-columns:minmax(100px,180px) 1fr;gap:18px;align-items:center;padding:18px;margin:20px 0;background:linear-gradient(145deg,#fffdf5,var(--level-bg));border:1px solid var(--level-edge);border-radius:16px}
+.world-model-card .domain-art{width:100%;max-height:130px}.world-model-card p{margin:8px 0 0}
+.foundation-home-grid>div{box-shadow:0 4px 0 #a9bda5;background:linear-gradient(145deg,#fffdf4,#e3ecd4)}
+.foundation-home-grid>div:nth-child(2){background:linear-gradient(145deg,#fffdf4,#f4dfb8)}
+.foundation-home-grid>div:nth-child(3){background:linear-gradient(145deg,#fffdf4,#dce8fa)}
+.foundation-home-grid>div:nth-child(4){background:linear-gradient(145deg,#fffdf4,#eaddef)}
+.foundation-home-grid>div>strong{font-size:36px;text-shadow:0 2px #bed2b5}
+.foundation-home-grid>div>button{margin-top:12px;min-width:0;max-width:100%;white-space:normal;text-align:left}
+@media(max-width:550px){.level-experience .worlds-grid .world-tile{min-height:200px;padding:12px}.level-experience .world-tile .domain-art{height:68px}.subject-unit-lessons,.world-model-card{grid-template-columns:1fr}.world-model-card .domain-art{height:85px}.subject-unit{padding:14px}.world-model-card{gap:7px}}
+@media(forced-colors:active){.unit-step,.subject-unit-lessons button,.level-experience .world-tile{border:2px solid ButtonText}}
