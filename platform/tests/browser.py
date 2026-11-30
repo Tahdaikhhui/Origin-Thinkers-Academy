@@ -1,0 +1,75 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from functools import partial
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from threading import Thread
+import sys,json
+from playwright.sync_api import sync_playwright,expect
+OUT=Path(__file__).resolve().parents[1]/"out"
+prefix=sys.argv[1] if len(sys.argv)>1 else ""
+with TemporaryDirectory() as temp:
+    serve=OUT
+    if prefix:
+        Path(temp,prefix.strip("/")).symlink_to(OUT,target_is_directory=True)
+        serve=Path(temp)
+    server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(serve)))
+    Thread(target=server.serve_forever,daemon=True).start()
+    url=f"http://127.0.0.1:{server.server_port}{prefix}/"
+    manifest=json.loads((OUT/"catalog/manifest.json").read_text())
+    advanced=next(c for c in manifest["chunks"] if c["academy"]=="advanced")
+    target=next(l for l in json.loads((OUT/"catalog"/advanced["content"]).read_text()) if l["legacyId"]=="decompose")
+    try:
+        with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page(viewport={"width":1360,"height":900},accept_downloads=True)
+            errors=[]
+            page.on("pageerror",lambda e:errors.append(str(e)))
+            page.goto(url)
+            expect(page.get_by_role("heading",name="Small steps. Infinite discoveries.")).to_be_visible()
+            page.get_by_role("button",name="Advanced",exact=True).click()
+            expect(page.get_by_role("heading",name="Think beyond the obvious.")).to_be_visible()
+            page.get_by_role("button",name="Explore the library →").click()
+            expect(page.get_by_label("Search lessons")).to_be_visible()
+            page.get_by_label("Search lessons").fill("decompose")
+            expect(page.locator(".lesson-card").filter(has_text=target["title"]).first).to_be_visible(timeout=15000)
+            page.locator(".lesson-card").filter(has_text=target["title"]).first.click()
+            expect(page.get_by_role("heading",name=target["title"],exact=True)).to_be_visible(timeout=15000)
+            page.get_by_role("radio").nth(target["answer"]).check()
+            page.get_by_role("button",name="Check answer",exact=True).click()
+            expect(page.locator(".feedback")).to_contain_text("Correct.")
+            page.get_by_label("My notes").fill("A saved test observation")
+            page.reload()
+            expect(page.get_by_label("My notes")).to_have_value("A saved test observation",timeout=15000)
+            page.get_by_role("link",name="My learning",exact=True).click()
+            expect(page.get_by_role("heading",name=f"1 of {manifest['counts']['advanced']} checks correct")).to_be_visible()
+            with page.expect_download() as download:page.get_by_role("button",name="Download backup").click()
+            saved=Path(temp,"backup.json")
+            download.value.save_as(saved)
+            page.evaluate("localStorage.removeItem('origin-platform-learning-v1')")
+            page.reload()
+            expect(page.get_by_role("heading",name=f"0 of {manifest['counts']['advanced']} checks correct")).to_be_visible()
+            page.locator("input[type=file]").set_input_files(saved)
+            expect(page.get_by_text("1 knowledge checks restored.",exact=False)).to_be_visible(timeout=15000)
+            expect(page.get_by_role("heading",name=f"1 of {manifest['counts']['advanced']} checks correct")).to_be_visible()
+            page.keyboard.press("Control+k")
+            expect(page.get_by_role("dialog")).to_be_visible()
+            page.get_by_label("Find a destination or lesson").fill("variance")
+            page.get_by_label("Find a destination or lesson").press("Enter")
+            expect(page.get_by_label("Search lessons")).to_have_value("variance")
+            page.get_by_role("link",name="Knowledge map",exact=True).click()
+            expect(page.get_by_role("heading",name="Explore connected disciplines")).to_be_visible()
+            page.get_by_role("button",name="Mathematics & Models",exact=False).click()
+            expect(page.get_by_label("Discipline")).to_have_value("Mathematics & Models")
+            page.get_by_role("button",name="Junior",exact=True).click()
+            page.set_viewport_size({"width":390,"height":844})
+            for path in ["#junior/home","#junior/library","#junior/journey","#junior/atlas","#advanced/home","#advanced/library"]:
+                page.goto(url+path)
+                expect(page.locator("h1")).to_be_visible()
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),path
+            page.goto(url+"legacy/junior/#alphabet/letter-a")
+            expect(page.get_by_role("heading",name="Letter A",exact=True)).to_be_visible()
+            expect(page.locator("canvas.writing-canvas")).to_be_visible()
+            assert not errors,errors
+            b.close()
+    finally:server.shutdown()
+print("PASS: platform worker search, virtual results, lesson checks, local records, backup restore, command palette, atlas, mobile layouts and legacy Junior writing at "+(prefix or "/"))
