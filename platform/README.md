@@ -1,0 +1,26 @@
+# Origin Thinkers Academy — AetherForge platform
+The Next.js static platform lives in platform/. The validated original academy remains at repository root; copied legacy interfaces in the build preserve their existing activity routes, local storage keys, handwriting, audio, model labs, dilemmas and investigations. The new player links to these complete tools. It does not replace the original academy until public deployment and parity checks are accepted.
+
+## Build and validate
+Node 22. From repository root: cd platform; npm install; npm test; npm run typecheck; npm run build; npm run preview. CI also executes Playwright at the root URL and the GitHub repository subpath. Resolved dependencies are exported as a CI artifact; a committed lockfile is still required for fully reproducible dependency resolution. No credentials for the static build.
+
+## Cloudflare Pages
+Connect the GitHub repo in Workers & Pages using a separate preview project and the aetherforge-phase-1 branch. Root directory platform; framework Next.js Static HTML Export (or None); build command npm run build; output out; Node 22. Leave NEXT_PUBLIC_BASE_PATH empty for a root domain. The included wrangler.toml supports Pages static export. No deprecated next-on-pages, server runtime, D1 binding or billing enrollment is needed. Confirm project before running Wrangler deploy. Use a distinct preview project rather than overwrite existing production.
+
+For a GitHub Pages preview at /Origin-Thinkers-Academy/, set NEXT_PUBLIC_BASE_PATH=/Origin-Thinkers-Academy at build time and publish platform/out via an approved Pages configuration. Existing root Pages source remains unchanged. CI artifacts are deployment packages, not proof of live deployment.
+
+## Current functionality
+- Distinct Junior and Advanced design tokens and responsive navigation; keyboard command palette (Ctrl/Cmd+K), discipline filters, stage and progress filters, a local learning journal.
+- Worker-side inverted token index with prefix matching and faceted search. Metadata is loaded independently from complete content, in batches of four chunks. Bounded 100-result pages; TanStack Virtual renders the visible rows; full content fetched from the selected chunk with a bounded cache. No per-learner search server.
+- Reusable lesson player, objective check and notes. Existing complete practical workspaces remain linked. Same-origin earlier answers can be imported and rechecked against published curriculum. JSON backup/restore of new checks and notes recomputes correctness. Drawings and lab/portfolio data remain in the original academy exports. Browser storage is origin-specific.
+- Optional Three.js constellation: dynamically imported only on activation, clickable nodes with accessible discipline buttons, reduced-motion handling and fallback. Abstract domains, not a scientific prerequisite graph.
+- Original 110 subject lessons and 26 alphabet activities are imported from the validated production curriculum. Test fixtures are never included as curriculum. Independent content review pending.
+- Static asset guard 18,000 files / 20 MiB; 200 entries and 1 MiB per chunk; SHA-256 manifest checks. Synthetic 50,000-record tests exercise partitioning and search, not real content or a low-end device benchmark.
+- D1 schema remains optional/unprovisioned. No account, public child profiles, ads or analytics; local records. Free-tier quota and valuation are not guarantees.
+- Custom CSS tokens and lightweight CSS effects instead of Tailwind and multiple motion frameworks; custom worker index instead of FlexSearch. This keeps dependency scope lean. No external video embeds or live AI. No full offline pack manager yet. Visual approval, independent accessibility/educational review, real-device performance tests, and actual hosting activation remain distinct release gates.
+
+## References
+https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/
+https://developers.cloudflare.com/pages/platform/limits/
+https://developers.cloudflare.com/d1/platform/pricing/
+https://nextjs.org/docs/app/guides/static-exports

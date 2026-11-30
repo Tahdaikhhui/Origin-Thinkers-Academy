@@ -1,0 +1,10 @@
+import type { Academy, LessonContent } from "./types";
+export type CheckRecord={choice:number;correct:boolean;updatedAt:number};
+export type LearningRecords={checks:Record<string,CheckRecord>;notes:Record<string,string>};
+export const KEY="origin-platform-learning-v1";
+export const empty=():LearningRecords=>({checks:{},notes:{}});
+export function loadRecords():LearningRecords{try{const raw=JSON.parse(localStorage.getItem(KEY)||"null");if(!raw||typeof raw!=="object")return empty();const checks:LearningRecords["checks"]={},notes:LearningRecords["notes"]={};for(const [k,v] of Object.entries(raw.checks||{})){const a=v as CheckRecord;if(/^(junior|advanced):[a-z0-9-]+$/.test(k)&&a&&Number.isInteger(a.choice)&&a.choice>=0&&typeof a.correct==="boolean"&&Number.isFinite(a.updatedAt))checks[k]=a}for(const [k,v] of Object.entries(raw.notes||{}))if(/^(junior|advanced):[a-z0-9-]+$/.test(k)&&typeof v==="string")notes[k]=v.slice(0,6000);return {checks,notes}}catch{return empty()}}
+export function saveRecords(r:LearningRecords){try{localStorage.setItem(KEY,JSON.stringify(r));return true}catch{return false}}
+export function legacyChoice(l:LessonContent):number|undefined{try{const key=l.academy==="junior"?"origin-junior-local-v1":"origin-thinkers-local-v1",r=JSON.parse(localStorage.getItem(key)||"null"),n=r?.answers?.[l.legacyId];return Number.isInteger(n)&&n>=0&&n<l.options.length?n:undefined}catch{return undefined}}
+export function writeLegacy(l:LessonContent,choice:number){try{const key=l.academy==="junior"?"origin-junior-local-v1":"origin-thinkers-local-v1",raw=JSON.parse(localStorage.getItem(key)||"null"),r=raw&&typeof raw==="object"&&!Array.isArray(raw)?raw:{};r.answers={...(r.answers||{}),[l.legacyId]:choice};localStorage.setItem(key,JSON.stringify(r));return true}catch{return false}}
+export function counts(r:LearningRecords,academy:Academy){const rows=Object.entries(r.checks).filter(([id])=>id.startsWith(academy+":"));return {attempted:rows.length,correct:rows.filter(([,v])=>v.correct).length,review:rows.filter(([,v])=>!v.correct).length}}
