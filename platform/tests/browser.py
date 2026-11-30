@@ -171,7 +171,7 @@ with TemporaryDirectory() as temp:
             for name,program in logic_solutions:
                 page.get_by_role("button",name=name,exact=False).click()
                 for op in program:
-                    page.locator(".logic-blocks button").filter(has=page.locator("strong").get_by_text(op,exact=True)).click()
+                    page.locator(".logic-blocks button").filter(has=page.get_by_text(op,exact=True)).click()
                 page.get_by_role("button",name="Run machine").click()
                 expect(page.locator(".code-editor .feedback")).to_contain_text("Mission complete!")
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),name
