@@ -7,4 +7,5 @@ writeFileSync(resolve(root,".nojekyll"),"");
 let files=0,bytes=0,largest=0;
 function walk(dir){for(const item of readdirSync(dir,{withFileTypes:true})){const p=resolve(dir,item.name);if(item.isDirectory())walk(p);else{const n=statSync(p).size;files++;bytes+=n;largest=Math.max(largest,n);if(n>maxFile)throw Error("Asset exceeds internal 20 MiB budget: "+p)}}}walk(root);if(files>limit)throw Error("Export exceeds internal 18,000 file budget");
 const catalog=resolve(root,"catalog"),m=JSON.parse(readFileSync(resolve(catalog,"manifest.json"),"utf8"));for(const c of m.chunks){for(const [name,expected] of [[c.index,c.sha256],[c.content,c.contentSha256]]){const text=readFileSync(resolve(catalog,name),"utf8");if(hash(text)!==expected||JSON.parse(text).length!==c.count)throw Error("Catalog checksum/count mismatch: "+name)}}
-console.log(JSON.stringify({files,bytes,largest,actualCatalogEntries:m.total},null,2));
+const audit=JSON.parse(readFileSync(resolve(catalog,"review-audit.json"),"utf8"));if(audit.revision!==m.revision||audit.total!==m.total||audit.entries.length!==m.total)throw Error("Review register mismatch");
+console.log(JSON.stringify({files,bytes,largest,actualCatalogEntries:m.total,independentlyReviewed:audit.independentlyReviewed},null,2));
