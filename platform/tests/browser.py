@@ -76,6 +76,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("link",name="Original image",exact=True)).to_be_visible()
             page.goto(url+"#junior/inspiration")
             expect(page.get_by_role("heading",name="Inspirational Board",exact=True)).to_be_visible()
+            page.get_by_role("button",name="Clear filters").click()
             page.get_by_label("Field of contribution").select_option("Mathematics")
             expect(page.locator(".inspiration-tile")).to_have_count(4)
             expect(page.get_by_role("heading",name="Origin Thinkers Academy",exact=True)).to_be_visible()
