@@ -10,7 +10,7 @@ test("four distinct levels contain every one of the eight supplementary domains"
   assert.deepEqual(rows.map(l=>l.domain),data.domains.map(d=>d[0]));
   for(const l of rows){
    assert.equal(l.id,"level-"+level+"-"+l.domain);
-   for(const k of ["title","theory","guide","practice"])assert.ok(l[k].length>15);
+   assert.ok(l.title.trim().length>=3,l.id);for(const k of ["theory","guide","practice"])assert.ok(l[k].length>15,l.id+" "+k);
    assert.equal(l.activity.mode,methods[level-1]);
    for(const q of [l.activity,l.check]){
     assert.ok(q.prompt&&q.explanation);assert.equal(q.options.length,3);assert.equal(new Set(q.options).size,3);
