@@ -7,12 +7,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Philosophy & reasoning",
     "contribution": "Systematized deductive logic and profoundly influenced philosophy, ethics and natural inquiry.",
     "file": "Aristotle Altemps Inv8575.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/500px-Aristotle_Altemps_Inv8575.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
     "credit": "Jastrow (2006); Roman bust after Lysippos",
     "license": "Public domain",
     "source": "https://plato.stanford.edu/entries/aristotle/",
-    "portraitKind": "Historical sculpture"
+    "portraitKind": "Historical sculpture",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg"
   },
   {
     "id": "newton",
@@ -21,12 +22,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Physics & science",
     "contribution": "Formulated laws of motion and universal gravitation; independently developed calculus.",
     "file": "GodfreyKneller-IsaacNewton-1689.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/3/39/GodfreyKneller-IsaacNewton-1689.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/GodfreyKneller-IsaacNewton-1689.jpg/500px-GodfreyKneller-IsaacNewton-1689.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
     "credit": "Godfrey Kneller",
     "license": "Public domain",
     "source": "https://plato.stanford.edu/entries/newton/",
-    "portraitKind": "Historical painting"
+    "portraitKind": "Historical painting",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/GodfreyKneller-IsaacNewton-1689.jpg"
   },
   {
     "id": "musk",
@@ -35,13 +37,14 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Engineering & computing",
     "contribution": "Founded SpaceX and became an early major investor and leader at Tesla. Their teams advanced reusable rockets, commercial spaceflight and electric vehicles.",
     "file": "Elon Musk Royal Society.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Elon_Musk_Royal_Society.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Elon_Musk_Royal_Society.jpg/500px-Elon_Musk_Royal_Society.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society.jpg",
     "credit": "The Royal Society; Debbie Rowe; Duncan.Hull",
     "license": "CC BY-SA 3.0",
     "source": "https://ir.tesla.com/corporate/elon-musk",
     "portraitKind": "2018 photograph",
-    "additionalSource": "https://www.nasa.gov/humans-in-space/spaceships-and-rockets/commercial-crew-rockets/"
+    "additionalSource": "https://www.nasa.gov/humans-in-space/spaceships-and-rockets/commercial-crew-rockets/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Elon_Musk_Royal_Society.jpg"
   },
   {
     "id": "einstein",
@@ -50,12 +53,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Physics & science",
     "contribution": "Transformed modern physics through relativity, the photoelectric effect and contributions to quantum theory.",
     "file": "Albert Einstein 1921.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/80/Albert_Einstein_1921.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Albert_Einstein_1921.jpg/500px-Albert_Einstein_1921.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_1921.jpg",
     "credit": "Wikimedia Commons; historical photograph",
     "license": "Public domain",
     "source": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
-    "portraitKind": "1921 photograph"
+    "portraitKind": "1921 photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Albert_Einstein_1921.jpg"
   },
   {
     "id": "galileo",
@@ -64,12 +68,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Physics & science",
     "contribution": "Advanced telescopic astronomy and mathematical experimental investigation of motion.",
     "file": "Galileo-sustermans.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Galileo-sustermans.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Galileo-sustermans.jpg/500px-Galileo-sustermans.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Galileo-sustermans.jpg",
     "credit": "Justus Sustermans",
     "license": "Public domain",
     "source": "https://plato.stanford.edu/entries/galileo/",
-    "portraitKind": "Historical painting"
+    "portraitKind": "Historical painting",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Galileo-sustermans.jpg"
   },
   {
     "id": "leonardo",
@@ -78,12 +83,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Engineering & computing",
     "contribution": "Combined art, anatomy, observation and inventive engineering in an extraordinary body of drawings and studies.",
     "file": "A portrait of Leonardo, by Francesco Melzi.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/b/b8/A_portrait_of_Leonardo%2C_by_Francesco_Melzi.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/A_portrait_of_Leonardo%2C_by_Francesco_Melzi.jpg/500px-A_portrait_of_Leonardo%2C_by_Francesco_Melzi.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:A_portrait_of_Leonardo%2C_by_Francesco_Melzi.jpg",
     "credit": "Attributed to Francesco Melzi",
     "license": "Public domain",
     "source": "https://www.britannica.com/biography/Leonardo-da-Vinci",
-    "portraitKind": "Historical drawing"
+    "portraitKind": "Historical drawing",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/A_portrait_of_Leonardo%2C_by_Francesco_Melzi.jpg"
   },
   {
     "id": "darwin",
@@ -92,12 +98,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Physics & science",
     "contribution": "Developed the theory of evolution by natural selection, alongside the independent work of Alfred Russel Wallace.",
     "file": "Charles Darwin 1880.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/4/45/Charles_Darwin_1880.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Charles_Darwin_1880.jpg/500px-Charles_Darwin_1880.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_1880.jpg",
     "credit": "Elliott & Fry",
     "license": "Public domain",
     "source": "https://www.britannica.com/biography/Charles-Darwin",
-    "portraitKind": "Historical photograph"
+    "portraitKind": "Historical photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Charles_Darwin_1880.jpg"
   },
   {
     "id": "curie",
@@ -106,12 +113,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Physics & science",
     "contribution": "Pioneered radioactivity research and helped discover polonium and radium; received Nobel Prizes in physics and chemistry.",
     "file": "Marie Curie, portrait, 1900.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/d/db/Marie_Curie%2C_portrait%2C_1900.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Marie_Curie%2C_portrait%2C_1900.jpg/500px-Marie_Curie%2C_portrait%2C_1900.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Marie_Curie%2C_portrait%2C_1900.jpg",
     "credit": "Wikimedia Commons; historical photograph",
     "license": "Public domain",
     "source": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/",
-    "portraitKind": "Historical photograph"
+    "portraitKind": "Historical photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Marie_Curie%2C_portrait%2C_1900.jpg"
   },
   {
     "id": "tesla",
@@ -120,12 +128,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Engineering & computing",
     "contribution": "Developed influential alternating-current motors and power-system technologies.",
     "file": "Nikola Tesla around 1890.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/65/Nikola_Tesla_around_1890.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Nikola_Tesla_around_1890.jpg/500px-Nikola_Tesla_around_1890.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_around_1890.jpg",
     "credit": "Sarony studio; see original file credits",
     "license": "CC BY-SA 4.0",
     "source": "https://www.britannica.com/biography/Nikola-Tesla",
-    "portraitKind": "Historical photograph"
+    "portraitKind": "Historical photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Nikola_Tesla_around_1890.jpg"
   },
   {
     "id": "faraday",
@@ -176,12 +185,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Engineering & computing",
     "contribution": "Published influential notes on the Analytical Engine, including a procedure for computing Bernoulli numbers.",
     "file": "Ada Lovelace Chalon portrait.jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ada_Lovelace_Chalon_portrait.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Ada_Lovelace_Chalon_portrait.jpg/500px-Ada_Lovelace_Chalon_portrait.jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_Chalon_portrait.jpg",
     "credit": "Alfred Edward Chalon",
     "license": "Public domain",
     "source": "https://www.computerhistory.org/babbage/adalovelace",
-    "portraitKind": "Historical painting"
+    "portraitKind": "Historical painting",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ada_Lovelace_Chalon_portrait.jpg"
   },
   {
     "id": "turing",
@@ -190,12 +200,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Engineering & computing",
     "contribution": "Established foundations of theoretical computation and contributed to codebreaking and early machine intelligence.",
     "file": "Alan Turing (1951).jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alan_Turing_(1951).jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alan_Turing_(1951).jpg/500px-Alan_Turing_(1951).jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg",
     "credit": "Elliott & Fry",
     "license": "Public domain (Commons designation)",
     "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/",
-    "portraitKind": "1951 photograph"
+    "portraitKind": "1951 photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alan_Turing_(1951).jpg"
   },
   {
     "id": "ramanujan",
@@ -218,12 +229,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Mathematics",
     "contribution": "Calculated and verified trajectories crucial to NASA’s early crewed space missions.",
     "file": "Katherine Johnson.jpeg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/8/85/Katherine_Johnson.jpeg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Katherine_Johnson.jpeg/500px-Katherine_Johnson.jpeg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson.jpeg",
     "credit": "NASA",
     "license": "Public domain (US government)",
     "source": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
-    "portraitKind": "NASA photograph"
+    "portraitKind": "NASA photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Katherine_Johnson.jpeg"
   },
   {
     "id": "khwarizmi",
@@ -302,12 +314,13 @@ globalThis.ORIGIN_INSPIRATION=[
     "domain": "Engineering & computing",
     "contribution": "Co-founded NVIDIA, whose teams helped make accelerated computing and GPU-based AI infrastructure widely adopted.",
     "file": "Jensen Huang (cropped) (2024).jpg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_(cropped)_(2024).jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Jensen_Huang_(cropped)_(2024).jpg/500px-Jensen_Huang_(cropped)_(2024).jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped)_(2024).jpg",
     "credit": "Peter Dasilva; © European Union, 2025",
     "license": "CC BY 4.0",
     "source": "https://www.nvidia.com/en-us/about-nvidia/",
-    "portraitKind": "2024 photograph"
+    "portraitKind": "2024 photograph",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_(cropped)_(2024).jpg"
   },
   {
     "id": "socrates",
