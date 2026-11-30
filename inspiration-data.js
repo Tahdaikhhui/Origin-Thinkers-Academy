@@ -304,7 +304,7 @@ globalThis.ORIGIN_INSPIRATION=[
     "file": "Jensen Huang (cropped) (2024).jpg",
     "portrait": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_(cropped)_(2024).jpg",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped)_(2024).jpg",
-    "credit": "See original Wikimedia Commons file for photographer attribution",
+    "credit": "Peter Dasilva; © European Union, 2025",
     "license": "CC BY 4.0",
     "source": "https://www.nvidia.com/en-us/about-nvidia/",
     "portraitKind": "2024 photograph"
