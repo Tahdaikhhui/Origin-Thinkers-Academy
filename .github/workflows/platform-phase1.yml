@@ -1,4 +1,4 @@
-name: AetherForge Phase 1 validation
+name: AetherForge platform validation
 on:
   pull_request:
     paths:
@@ -29,19 +29,30 @@ jobs:
         run: npm run typecheck
       - name: Build Cloudflare root static export
         run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chromium test environment
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Root browser acceptance
+        run: python tests/browser.py
       - uses: actions/upload-artifact@v4
         with:
-          name: origin-phase1-cloudflare-preview
+          name: origin-platform-cloudflare-preview
           path: platform/out/
       - name: Validate repository subpath static export
         env:
           NEXT_PUBLIC_BASE_PATH: /Origin-Thinkers-Academy
         run: npm run build
+      - name: GitHub subpath browser acceptance
+        run: python tests/browser.py /Origin-Thinkers-Academy
       - uses: actions/upload-artifact@v4
         with:
-          name: origin-phase1-github-preview
+          name: origin-platform-github-preview
           path: platform/out/
       - uses: actions/upload-artifact@v4
         with:
-          name: origin-phase1-resolved-dependencies
+          name: origin-platform-resolved-dependencies
           path: platform/package-lock.json
