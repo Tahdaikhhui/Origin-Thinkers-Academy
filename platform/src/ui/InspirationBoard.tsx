@@ -1,9 +1,9 @@
 "use client";
 import {useState} from "react";
 import data from "../../.generated/inspiration.json";
-type Profile={id:string;name:string;era:string;domain:string;contribution:string;portrait:string;imageSource:string;credit:string;license:string;source:string;portraitKind:string;additionalSource?:string};
+type Profile={id:string;name:string;era:string;domain:string;contribution:string;portrait:string;original?:string;imageSource:string;credit:string;license:string;source:string;portraitKind:string;additionalSource?:string};
 const profiles:Profile[]=data;
-function Portrait({p}:{p:Profile}){const [failed,setFailed]=useState(false);return <div className="portrait-frame">{failed?<a className="portrait-fallback" href={p.imageSource} target="_blank" rel="noopener noreferrer">View original portrait ↗</a>:<img src={p.portrait} alt={p.name+" — "+p.portraitKind} width={400} height={480} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>}</div>}
+function Portrait({p}:{p:Profile}){const [failed,setFailed]=useState(false),[original,setOriginal]=useState(false);return <div className="portrait-frame">{failed?<a className="portrait-fallback" href={p.imageSource} target="_blank" rel="noopener noreferrer">View original portrait ↗</a>:<img src={original&&p.original?p.original:p.portrait} alt={p.name+" — "+p.portraitKind} width={400} height={480} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>{if(p.original&&!original)setOriginal(true);else setFailed(true)}}/>}</div>}
 function licenseURL(s:string){return s.startsWith("CC BY-SA")?"https://creativecommons.org/licenses/by-sa/"+s.split(" ").at(-1)+"/":s.startsWith("CC BY")?"https://creativecommons.org/licenses/by/"+s.split(" ").at(-1)+"/":"https://creativecommons.org/publicdomain/mark/1.0/"}
 export default function InspirationBoard(){
  const [q,setQ]=useState(""),[field,setField]=useState("");
