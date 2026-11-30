@@ -1630,5 +1630,413 @@
         "explanation": "20 − 6 = 14."
       }
     ]
+  },
+  {
+    "id": "l1-reading-5",
+    "level": 1,
+    "strand": "reading",
+    "unit": "First sounds in spoken words",
+    "title": "Hear the first sound",
+    "theory": "Words begin with sounds. Before reading letters, listen for a sound shared by two words. Sun and sock start with the same /s/ sound.",
+    "guide": "A grown-up says sun, sock and map without showing the written words. Repeat them slowly and listen for the sound at the beginning.",
+    "visual": "sun · sock · map",
+    "game": "Sound partners",
+    "practice": "Say fish and fan with a grown-up. Notice that they begin with the same sound.",
+    "checks": [
+      {
+        "prompt": "Which word starts like sun?",
+        "options": [
+          "map",
+          "sock",
+          "dog"
+        ],
+        "answer": 1,
+        "explanation": "Sun and sock start with /s/."
+      },
+      {
+        "prompt": "Which word starts like fish?",
+        "options": [
+          "fan",
+          "cup",
+          "net"
+        ],
+        "answer": 0,
+        "explanation": "Fish and fan begin with /f/."
+      }
+    ]
+  },
+  {
+    "id": "l1-numbers-5",
+    "level": 1,
+    "strand": "numbers",
+    "unit": "Small number relationships",
+    "title": "Make five in different ways",
+    "theory": "Five objects stay five when you rearrange them. They can be separated into smaller groups, such as two and three, then joined again.",
+    "guide": "Draw five big dots. Draw a line between two dots and three dots. Count each group and then count all five.",
+    "visual": 5,
+    "game": "Five-finger families",
+    "practice": "On paper, split five dots into one and four. Join them again. Ask a grown-up to show another arrangement.",
+    "checks": [
+      {
+        "prompt": "Two dots and three more make how many?",
+        "options": [
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Two and three combine to make five."
+      },
+      {
+        "prompt": "Four dots and one more make how many?",
+        "options": [
+          "5",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "explanation": "Four and one make five."
+      }
+    ]
+  },
+  {
+    "id": "l1-geometry-5",
+    "level": 1,
+    "strand": "geometry",
+    "unit": "First shape properties",
+    "title": "Shape outlines and corners",
+    "theory": "A straight side connects corners. A circle has a curved boundary and no corners. A triangle has three corners and a square has four.",
+    "guide": "Trace a triangle and a square on paper, stopping at each corner. Compare their outlines with a circle.",
+    "visual": "sort",
+    "game": "Trace and compare",
+    "practice": "Draw a triangle pointing down and a square turned on its corner. Count their corners.",
+    "checks": [
+      {
+        "prompt": "How many corners does the triangle have?",
+        "options": [
+          "4",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "A triangle has three corners."
+      },
+      {
+        "prompt": "Does turning a square change how many corners it has?",
+        "options": [
+          "yes",
+          "no",
+          "only if it is small"
+        ],
+        "answer": 1,
+        "explanation": "Turning preserves all four corners."
+      }
+    ]
+  },
+  {
+    "id": "l2-reading-5",
+    "level": 2,
+    "strand": "reading",
+    "unit": "Short-vowel word families",
+    "title": "Change a sound to make a new word",
+    "theory": "Changing one letter can change one sound and produce a new word. In cat and mat, the first sound changes while the last two sounds stay the same.",
+    "guide": "Write cat. Say its sounds in order. Replace c with m, blend again, then replace m with s.",
+    "visual": "cat → mat → sat",
+    "game": "Word family builder",
+    "practice": "Build pin. Change the first letter to t, then to f. Read each new word aloud.",
+    "checks": [
+      {
+        "prompt": "Change the first letter of cat to m.",
+        "options": [
+          "mat",
+          "met",
+          "cap"
+        ],
+        "answer": 0,
+        "explanation": "M-a-t spells mat."
+      },
+      {
+        "prompt": "Change the first letter of pin to f.",
+        "options": [
+          "fan",
+          "fin",
+          "fit"
+        ],
+        "answer": 1,
+        "explanation": "F-i-n spells fin."
+      }
+    ]
+  },
+  {
+    "id": "l2-numbers-5",
+    "level": 2,
+    "strand": "numbers",
+    "unit": "Number bonds to ten",
+    "title": "Find a missing part",
+    "theory": "A whole can be split into parts. If seven objects and some more make ten, the missing part is three.",
+    "guide": "Draw ten boxes and fill seven. Count the empty boxes. Write 7 + 3 = 10.",
+    "visual": "7 + ? = 10",
+    "game": "Fill the ten-frame",
+    "practice": "Draw ten boxes and fill six. Find the missing part, then check by counting all ten.",
+    "checks": [
+      {
+        "prompt": "7 + ? = 10",
+        "options": [
+          "2",
+          "4",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "Seven needs three more."
+      },
+      {
+        "prompt": "6 + ? = 10",
+        "options": [
+          "4",
+          "3",
+          "5"
+        ],
+        "answer": 0,
+        "explanation": "Six needs four more."
+      }
+    ]
+  },
+  {
+    "id": "l2-geometry-5",
+    "level": 2,
+    "strand": "geometry",
+    "unit": "Compose and decompose",
+    "title": "Make and break shapes",
+    "theory": "A shape can be divided into simpler shapes. A rectangle split along one diagonal forms two matching right triangles.",
+    "guide": "Draw a rectangle and join opposite corners with a diagonal. Trace the three sides of each piece.",
+    "visual": "compose",
+    "game": "Shape puzzle",
+    "practice": "Draw a square and split it into two triangles. Sketch a new arrangement using the pieces.",
+    "checks": [
+      {
+        "prompt": "How many triangles does one diagonal make in a rectangle?",
+        "options": [
+          "one",
+          "two",
+          "four"
+        ],
+        "answer": 1,
+        "explanation": "The diagonal divides the rectangle into two triangles."
+      },
+      {
+        "prompt": "What shape do the two matching pieces reform when their diagonal edges join as before?",
+        "options": [
+          "circle",
+          "rectangle",
+          "sphere"
+        ],
+        "answer": 1,
+        "explanation": "They reform the original rectangle."
+      }
+    ]
+  },
+  {
+    "id": "l3-reading-5",
+    "level": 3,
+    "strand": "reading",
+    "unit": "Read, pause and blend",
+    "title": "Read unfamiliar words in a passage",
+    "theory": "When a word is unfamiliar, look at its letters and known sound patterns. Blend the sounds, then reread the sentence to check its meaning.",
+    "guide": "Read: A frog sat on a log. A fish swam past. Pause at frog and fish; identify the blend and sound pair.",
+    "visual": "A frog sat on a log. A fish swam past.",
+    "game": "Reading detective",
+    "practice": "Read: A frog hid in a pond. Explain what happened without looking. Ask a grown-up to listen to your reading.",
+    "checks": [
+      {
+        "prompt": "Which word contains sh?",
+        "options": [
+          "frog",
+          "fish",
+          "log"
+        ],
+        "answer": 1,
+        "explanation": "Fish ends in sh."
+      },
+      {
+        "prompt": "Where did the frog hide in the new sentence?",
+        "options": [
+          "a pond",
+          "a shop",
+          "a bag"
+        ],
+        "answer": 0,
+        "explanation": "The sentence says in a pond."
+      }
+    ]
+  },
+  {
+    "id": "l3-numbers-5",
+    "level": 3,
+    "strand": "numbers",
+    "unit": "Equal sharing with leftovers",
+    "title": "Find the remainder",
+    "theory": "When a collection cannot be split evenly into a given number of groups, some items remain. The remainder must be smaller than the number of groups.",
+    "guide": "Draw fourteen counters and three baskets. Share one at a time. Each basket gets four, and two remain.",
+    "visual": "14 ÷ 3 = 4 remainder 2",
+    "game": "Basket challenge",
+    "practice": "Share seventeen drawn counters among four groups. Record each share and the leftover.",
+    "checks": [
+      {
+        "prompt": "How many remain when fourteen are shared among three?",
+        "options": [
+          "1",
+          "2",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "Three groups of four use twelve, leaving two."
+      },
+      {
+        "prompt": "How many remain when seventeen are shared among four?",
+        "options": [
+          "1",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "explanation": "Four groups of four use sixteen, leaving one."
+      }
+    ]
+  },
+  {
+    "id": "l3-geometry-5",
+    "level": 3,
+    "strand": "geometry",
+    "unit": "Length and measurement",
+    "title": "Measure between two marks",
+    "theory": "Length is the difference between the start and end of an object on a ruler. The start does not have to be zero.",
+    "guide": "Draw a number line with equal spacing from zero to ten. Mark a ribbon from two to seven. Count the five intervals.",
+    "visual": "length",
+    "game": "Measure without starting at zero",
+    "practice": "Draw a second ribbon from mark four to mark nine. Compare the lengths.",
+    "checks": [
+      {
+        "prompt": "How long is a ribbon from mark 2 to 7?",
+        "options": [
+          "5",
+          "7",
+          "9"
+        ],
+        "answer": 0,
+        "explanation": "7 − 2 = 5 units."
+      },
+      {
+        "prompt": "How long is a ribbon from mark 4 to 9?",
+        "options": [
+          "4",
+          "5",
+          "9"
+        ],
+        "answer": 1,
+        "explanation": "9 − 4 = 5 units."
+      }
+    ]
+  },
+  {
+    "id": "l4-reading-5",
+    "level": 4,
+    "strand": "reading",
+    "unit": "Reading critically",
+    "title": "Separate facts from interpretations",
+    "theory": "A text may state a fact, describe an observation or suggest an explanation. Inferences should fit the evidence but may not be certain.",
+    "guide": "Read: The path was wet. Jo opened an umbrella. The text does not say whether rain was falling.",
+    "visual": "The path was wet. Jo opened an umbrella.",
+    "game": "Evidence reader",
+    "practice": "Write one observation from the text and one possible explanation. Describe what additional clue would help.",
+    "checks": [
+      {
+        "prompt": "Which detail is directly stated?",
+        "options": [
+          "It was raining",
+          "The path was wet",
+          "Jo forgot a coat"
+        ],
+        "answer": 1,
+        "explanation": "Wetness is stated; rain is not."
+      },
+      {
+        "prompt": "Which is a possible interpretation, not a stated fact?",
+        "options": [
+          "Jo opened an umbrella",
+          "The path was wet",
+          "Jo expected rain"
+        ],
+        "answer": 2,
+        "explanation": "Expecting rain is an inference."
+      }
+    ]
+  },
+  {
+    "id": "l4-numbers-5",
+    "level": 4,
+    "strand": "numbers",
+    "unit": "Equivalent fractions",
+    "title": "Compare fractions of the same whole",
+    "theory": "Fractions can represent the same amount even with different numerators and denominators. One half and two quarters are equal when the wholes are the same size.",
+    "guide": "Draw two same-sized rectangles. Divide one into halves and the other into quarters. Shade one half and two quarters.",
+    "visual": "fraction",
+    "game": "Equivalent fraction workshop",
+    "practice": "Draw two same-sized rectangles divided into four and eight equal parts. Shade the same amount in each.",
+    "checks": [
+      {
+        "prompt": "Which fraction equals one half?",
+        "options": [
+          "1/4",
+          "2/4",
+          "3/4"
+        ],
+        "answer": 1,
+        "explanation": "Two of four equal parts make a half."
+      },
+      {
+        "prompt": "How many eighths equal one quarter?",
+        "options": [
+          "2",
+          "4",
+          "6"
+        ],
+        "answer": 0,
+        "explanation": "Two eighths occupy one quarter."
+      }
+    ]
+  },
+  {
+    "id": "l4-geometry-5",
+    "level": 4,
+    "strand": "geometry",
+    "unit": "Compare rectangular designs",
+    "title": "Same area, different perimeter",
+    "theory": "Different rectangles can have the same area while their perimeter differs. Count interior unit squares for area and boundary lengths for perimeter.",
+    "guide": "Draw a 4 by 3 rectangle and a 6 by 2 rectangle. Each covers twelve square units. Compare their outside edges.",
+    "visual": "area",
+    "game": "Design comparison",
+    "practice": "Draw a 1 by 12 rectangle. Compare its perimeter with both previous designs.",
+    "checks": [
+      {
+        "prompt": "Area of a 6 by 2 rectangle?",
+        "options": [
+          "8",
+          "12",
+          "16"
+        ],
+        "answer": 1,
+        "explanation": "6 × 2 = 12 square units."
+      },
+      {
+        "prompt": "Perimeter of a 6 by 2 rectangle?",
+        "options": [
+          "16",
+          "12",
+          "8"
+        ],
+        "answer": 0,
+        "explanation": "6 + 2 + 6 + 2 = 16 units."
+      }
+    ]
   }
 ]

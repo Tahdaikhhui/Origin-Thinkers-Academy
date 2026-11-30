@@ -1,0 +1,2030 @@
+{
+  "domains": [
+    [
+      "nature",
+      "Living world",
+      "✿"
+    ],
+    [
+      "physics",
+      "Physical science",
+      "☀"
+    ],
+    [
+      "engineering",
+      "Engineering & invention",
+      "⚙"
+    ],
+    [
+      "coding",
+      "Computational thinking",
+      "↳"
+    ],
+    [
+      "logic",
+      "Logic & inquiry",
+      "◇"
+    ],
+    [
+      "art",
+      "Art & creative expression",
+      "✎"
+    ],
+    [
+      "world",
+      "People, places & cultures",
+      "◎"
+    ],
+    [
+      "life",
+      "Everyday life & wellbeing",
+      "♡"
+    ]
+  ],
+  "lessons": [
+    {
+      "id": "level-1-nature",
+      "level": 1,
+      "domain": "nature",
+      "title": "Living and nonliving",
+      "theory": "Living things need resources and carry out life processes. A plant grows and a stone does not grow in the same biological way.",
+      "guide": "Look at a plant from a safe distance. Notice its leaves. Compare it with a stone or a drawing of one.",
+      "practice": "Draw one living thing and one nonliving thing. Ask an adult to name a need of the living thing.",
+      "activity": {
+        "prompt": "Which picture-word represents a living thing?",
+        "options": [
+          "🪨 Stone",
+          "🧱 Brick",
+          "🌱 Plant"
+        ],
+        "answer": 2,
+        "explanation": "A plant is alive.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Which living thing needs water?",
+        "options": [
+          "plant",
+          "stone",
+          "chair"
+        ],
+        "answer": 0,
+        "explanation": "Plants need water."
+      }
+    },
+    {
+      "id": "level-1-physics",
+      "level": 1,
+      "domain": "physics",
+      "title": "Light and dark",
+      "theory": "Light helps us see. A shadow forms when an object blocks some light.",
+      "guide": "In a room, compare a lit wall with the shadow cast by your hand. Never look at the Sun or bright lights.",
+      "practice": "Draw a light source, a hand and its shadow. Point to what blocks the light.",
+      "activity": {
+        "prompt": "Which object gives its own visible light?",
+        "options": [
+          "🪑 chair",
+          "💡 lit lamp",
+          "📕 book"
+        ],
+        "answer": 1,
+        "explanation": "A lit lamp emits light.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "What blocks light to make a hand shadow?",
+        "options": [
+          "the sound",
+          "the air alone",
+          "the hand"
+        ],
+        "answer": 2,
+        "explanation": "The hand blocks part of the light."
+      }
+    },
+    {
+      "id": "level-1-engineering",
+      "level": 1,
+      "domain": "engineering",
+      "title": "Build a steady base",
+      "theory": "A stable object is less likely to tip when its weight is supported over its base. A wider base can help.",
+      "guide": "Use a few large, safe blocks on a flat surface with adult supervision. Compare a wide base with a narrow base.",
+      "practice": "Draw a short tower with a wide base. Try a gentle nudge on a model, not real furniture.",
+      "activity": {
+        "prompt": "Which drawing plan has the widest base?",
+        "options": [
+          "▰ ▰ wide base",
+          "• tiny base",
+          "▮ narrow base"
+        ],
+        "answer": 0,
+        "explanation": "The wide base covers more space.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "What should you change first if your toy tower tips easily?",
+        "options": [
+          "make base wider",
+          "add more height",
+          "remove all support"
+        ],
+        "answer": 0,
+        "explanation": "A wider base can improve stability."
+      }
+    },
+    {
+      "id": "level-1-coding",
+      "level": 1,
+      "domain": "coding",
+      "title": "Instructions in order",
+      "theory": "A sequence is a set of steps in order. An instruction should tell someone one clear action.",
+      "guide": "Point to a paper square, move one square right, then stop. Ask an adult to follow your words exactly.",
+      "practice": "Draw two arrows. Say each direction aloud and follow it with a finger.",
+      "activity": {
+        "prompt": "Which instruction means move one square right?",
+        "options": [
+          "↓",
+          "→",
+          "←"
+        ],
+        "answer": 1,
+        "explanation": "The right arrow points right.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "If you want someone to stop moving, which instruction is clearest?",
+        "options": [
+          "stop",
+          "go somewhere",
+          "maybe later"
+        ],
+        "answer": 0,
+        "explanation": "Stop is a clear instruction."
+      }
+    },
+    {
+      "id": "level-1-logic",
+      "level": 1,
+      "domain": "logic",
+      "title": "Same and different",
+      "theory": "We compare objects by a property: shape, size or color. Two things can share one property but differ in another.",
+      "guide": "Draw a large circle and a small circle. Both have the same shape but different sizes.",
+      "practice": "Find two safe objects with one shared property. Tell an adult what is different.",
+      "activity": {
+        "prompt": "Which has the same shape as ●?",
+        "options": [
+          "■",
+          "▲",
+          "○"
+        ],
+        "answer": 2,
+        "explanation": "Both are circles, even if one is filled.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "A big square and a small square share which property?",
+        "options": [
+          "shape",
+          "weight for sure",
+          "size"
+        ],
+        "answer": 0,
+        "explanation": "Both are square."
+      }
+    },
+    {
+      "id": "level-1-art",
+      "level": 1,
+      "domain": "art",
+      "title": "Lines tell a story",
+      "theory": "Straight, curved and zigzag lines can show movement and shape. A drawing can communicate an idea.",
+      "guide": "On paper, draw a straight road, a curved hill and a zigzag path. Say what each line represents.",
+      "practice": "Create a picture using all three kinds of line. Describe it without worrying about neatness.",
+      "activity": {
+        "prompt": "Which mark looks like a zigzag?",
+        "options": [
+          "∿",
+          "────",
+          "╱╲╱╲"
+        ],
+        "answer": 2,
+        "explanation": "A zigzag changes direction at corners.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Which line is useful for drawing a round wheel?",
+        "options": [
+          "a single dot",
+          "curved",
+          "straight only"
+        ],
+        "answer": 1,
+        "explanation": "A curved line can form a circle."
+      }
+    },
+    {
+      "id": "level-1-world",
+      "level": 1,
+      "domain": "world",
+      "title": "My home and surroundings",
+      "theory": "A place is where something is located. Homes, paths, trees and shops are parts of surroundings.",
+      "guide": "Draw a simple imaginary home. Add a tree beside it and a path in front. Use position words.",
+      "practice": "Tell a trusted adult what is near the imaginary home. Do not enter your real address online.",
+      "activity": {
+        "prompt": "Which is a place where books may be borrowed?",
+        "options": [
+          "🪁 kite",
+          "✏ pencil",
+          "📚 library"
+        ],
+        "answer": 2,
+        "explanation": "A library is a place with books.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Which word describes position?",
+        "options": [
+          "beside",
+          "loud",
+          "happy"
+        ],
+        "answer": 0,
+        "explanation": "Beside describes where something is."
+      }
+    },
+    {
+      "id": "level-1-life",
+      "level": 1,
+      "domain": "life",
+      "title": "Clean hands",
+      "theory": "Washing hands with soap and clean running water helps remove germs. Adults can help young children.",
+      "guide": "With a grown-up, wet hands, use soap, rub all surfaces for at least 20 seconds, rinse and dry.",
+      "practice": "Practise at a sink with adult help. Sing a familiar short song while rubbing.",
+      "activity": {
+        "prompt": "What helps clean hands?",
+        "options": [
+          "sand alone",
+          "soap and water",
+          "paint"
+        ],
+        "answer": 1,
+        "explanation": "Soap and water help remove germs.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "When is a good time to wash hands?",
+        "options": [
+          "never after toilet",
+          "only once a year",
+          "before eating"
+        ],
+        "answer": 2,
+        "explanation": "Wash before eating and after using the toilet."
+      }
+    },
+    {
+      "id": "level-2-nature",
+      "level": 2,
+      "domain": "nature",
+      "title": "A plant changes over time",
+      "theory": "Seeds of many plants germinate when suitable water, temperature and oxygen are available. A shoot can grow and develop leaves.",
+      "guide": "Draw a seed, a shoot and a young leafy plant. A grown-up can show pictures of actual plant growth.",
+      "practice": "Arrange the drawings in order. Compare the stages and tell what changed.",
+      "activity": {
+        "prompt": "Put the growth stages in order.",
+        "options": [
+          "Shoot",
+          "Seed",
+          "Young plant"
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explanation": "Seed, shoot, young plant.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "Which stage usually appears first?",
+        "options": [
+          "seed",
+          "young plant",
+          "large tree"
+        ],
+        "answer": 0,
+        "explanation": "The seed comes before the shoot."
+      }
+    },
+    {
+      "id": "level-2-physics",
+      "level": 2,
+      "domain": "physics",
+      "title": "From push to motion",
+      "theory": "A push or pull can change how an object moves. Surface friction can slow it down.",
+      "guide": "With a grown-up, gently push a toy car on a safe level surface and observe it.",
+      "practice": "Draw three scenes: resting car, push, moving car. Compare the scenes.",
+      "activity": {
+        "prompt": "Order a simple investigation.",
+        "options": [
+          "Observe motion",
+          "Place car at rest",
+          "Give gentle push"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explanation": "Start at rest, push, then observe.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "What can a push change?",
+        "options": [
+          "the object's name",
+          "the day of week",
+          "motion"
+        ],
+        "answer": 2,
+        "explanation": "A push can change motion."
+      }
+    },
+    {
+      "id": "level-2-engineering",
+      "level": 2,
+      "domain": "engineering",
+      "title": "Paper bridge design",
+      "theory": "Shape and material influence how a model carries a load. Folding paper can make it stiffer in one direction.",
+      "guide": "Place paper across two low stacks of books with an adult. Compare flat and folded paper using a light paper ball.",
+      "practice": "Draw each design and note which held the ball. This is only a paper model.",
+      "activity": {
+        "prompt": "Order the design steps.",
+        "options": [
+          "Choose a paper shape",
+          "Test the bridge",
+          "Place the paper across supports"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ],
+        "explanation": "Choose, build, test.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "For a fair comparison, what should stay the same?",
+        "options": [
+          "the result",
+          "the load and span",
+          "everything changes"
+        ],
+        "answer": 1,
+        "explanation": "Keep the load and span constant."
+      }
+    },
+    {
+      "id": "level-2-coding",
+      "level": 2,
+      "domain": "coding",
+      "title": "Repeat a pattern",
+      "theory": "Repeating the same action can shorten a set of instructions. A loop can repeat a known number of times.",
+      "guide": "Draw three boxes. Repeat the action 'mark one box' three times, moving to the next each time.",
+      "practice": "Write or say the rule: repeat three times, mark next box. Count the marks.",
+      "activity": {
+        "prompt": "Order the instructions.",
+        "options": [
+          "Start at first box",
+          "Mark and move to next, three times",
+          "Stop after three marks"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "Start, repeat, stop.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "How many times does a repeat-3 instruction run?",
+        "options": [
+          "one",
+          "forever",
+          "three"
+        ],
+        "answer": 2,
+        "explanation": "Three repetitions."
+      }
+    },
+    {
+      "id": "level-2-logic",
+      "level": 2,
+      "domain": "logic",
+      "title": "Sort by a rule",
+      "theory": "A classification rule tells us which group an item belongs to. The same objects can be sorted by different rules.",
+      "guide": "Draw a circle, square, triangle and rectangle. Group shapes with four straight sides.",
+      "practice": "Explain the rule, then sort them by whether they have corners.",
+      "activity": {
+        "prompt": "Order a sorting investigation.",
+        "options": [
+          "Place items in groups",
+          "Explain why each fits",
+          "Choose a property"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ],
+        "explanation": "Choose a rule, sort, explain.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "Which belongs in a four-straight-side group?",
+        "options": [
+          "triangle",
+          "rectangle",
+          "circle"
+        ],
+        "answer": 1,
+        "explanation": "A rectangle has four straight sides."
+      }
+    },
+    {
+      "id": "level-2-art",
+      "level": 2,
+      "domain": "art",
+      "title": "Compose a picture",
+      "theory": "A composition arranges shapes and marks to create a picture. Repetition can make a pattern.",
+      "guide": "Draw three repeated triangles and two circles. Arrange them into a simple imaginary scene.",
+      "practice": "Change the arrangement while keeping the same shapes. Tell how the picture feels different.",
+      "activity": {
+        "prompt": "Order your art activity.",
+        "options": [
+          "Describe the picture",
+          "Arrange and draw them",
+          "Choose shapes"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ],
+        "explanation": "Choose, arrange, describe.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "What stays the same when you rearrange the same five shapes?",
+        "options": [
+          "number of shapes",
+          "positions",
+          "every outline of the whole picture"
+        ],
+        "answer": 0,
+        "explanation": "There are still five shapes."
+      }
+    },
+    {
+      "id": "level-2-world",
+      "level": 2,
+      "domain": "world",
+      "title": "A simple map",
+      "theory": "A map represents places from above. Symbols can stand for objects; a key explains symbols.",
+      "guide": "Draw an imaginary garden from above. Use a square for a bench and a circle for a pond.",
+      "practice": "Add a path between them and make a key. Ask a grown-up to follow your map.",
+      "activity": {
+        "prompt": "Order the map-making steps.",
+        "options": [
+          "Draw their positions",
+          "Choose imaginary places",
+          "Explain the symbols in a key"
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explanation": "Choose places, draw positions, add key.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "What does a map key do?",
+        "options": [
+          "changes the weather",
+          "explains symbols",
+          "makes objects real size"
+        ],
+        "answer": 1,
+        "explanation": "It explains the meaning of symbols."
+      }
+    },
+    {
+      "id": "level-2-life",
+      "level": 2,
+      "domain": "life",
+      "title": "Plan a helpful routine",
+      "theory": "A routine helps us remember steps. Putting tasks in a sensible order can make a task easier.",
+      "guide": "Use a drawing to plan packing a school bag: check what you need, gather, pack.",
+      "practice": "Make a picture checklist for a safe daily routine. Ask an adult to check it.",
+      "activity": {
+        "prompt": "Order the packing routine.",
+        "options": [
+          "Pack the bag",
+          "Check what you need",
+          "Gather supplies"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explanation": "Check, gather, pack.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "Why use a checklist?",
+        "options": [
+          "to guarantee no mistakes ever",
+          "to avoid all learning",
+          "to remember steps"
+        ],
+        "answer": 2,
+        "explanation": "It helps us remember."
+      }
+    },
+    {
+      "id": "level-3-nature",
+      "level": 3,
+      "domain": "nature",
+      "title": "Food and energy in a pond",
+      "theory": "A food chain represents energy transfer between organisms. Arrows show the direction from food to the consumer.",
+      "guide": "Compare a simple chain: algae → small aquatic animal → fish. Real ponds have more complex food webs.",
+      "practice": "Draw a chain with arrows. Discuss what may happen if one food source decreases.",
+      "activity": {
+        "prompt": "If algae decline, what might happen to animals that depend on algae?",
+        "options": [
+          "They all gain food",
+          "Nothing could change",
+          "They may have less food"
+        ],
+        "answer": 2,
+        "explanation": "Less algae can mean less available food; actual effects depend on other sources.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "What do the arrows in this food chain represent?",
+        "options": [
+          "energy transfer",
+          "a road",
+          "the largest animal"
+        ],
+        "answer": 0,
+        "explanation": "They show transfer from food to consumer."
+      }
+    },
+    {
+      "id": "level-3-physics",
+      "level": 3,
+      "domain": "physics",
+      "title": "Fair tests of friction",
+      "theory": "Friction can oppose motion. To investigate surfaces, change only the surface while keeping the toy car and starting conditions similar.",
+      "guide": "Imagine a toy car released from the same low ramp onto smooth card or a rough mat. Compare how far it travels.",
+      "practice": "With adult help, try repeated gentle releases. Record distance in equal units, then compare.",
+      "activity": {
+        "prompt": "Which prediction is reasonable for a rough mat?",
+        "options": [
+          "car never moves",
+          "car may stop sooner",
+          "car always speeds up"
+        ],
+        "answer": 1,
+        "explanation": "A rough surface often increases resistance; test rather than assume.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Which condition should stay constant?",
+        "options": [
+          "the measured distance",
+          "both surfaces",
+          "starting height"
+        ],
+        "answer": 2,
+        "explanation": "Use the same starting height."
+      }
+    },
+    {
+      "id": "level-3-engineering",
+      "level": 3,
+      "domain": "engineering",
+      "title": "Gears and turning",
+      "theory": "Meshing gears turn in opposite directions. An ideal 12-tooth driver turning twice makes a 24-tooth driven gear turn once.",
+      "guide": "Draw two gears labeled 12 and 24. Imagine 24 teeth passing their contact point.",
+      "practice": "Use the existing Gear Machine as optional enrichment. Calculate a new ratio using the tooth counts.",
+      "activity": {
+        "prompt": "Predict driven turns when a 12-tooth driver turns four times against a 24-tooth gear.",
+        "options": [
+          "two",
+          "eight",
+          "four"
+        ],
+        "answer": 0,
+        "explanation": "48 teeth pass the contact point; 48 ÷ 24 = 2.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "If both gears have 12 teeth, two driver turns give how many driven turns?",
+        "options": [
+          "one",
+          "two",
+          "four"
+        ],
+        "answer": 1,
+        "explanation": "Equal tooth counts give equal numbers of turns."
+      }
+    },
+    {
+      "id": "level-3-coding",
+      "level": 3,
+      "domain": "coding",
+      "title": "A decision in a program",
+      "theory": "A condition tests whether a statement is true. An if rule runs its action only when that test is true.",
+      "guide": "Use the rule: if a number is even, add one; otherwise leave it alone. Try 4 and 5.",
+      "practice": "Write a table of inputs 2, 3, 6 and 7. Calculate outputs and explain why they are all odd.",
+      "activity": {
+        "prompt": "Predict the output for input 6.",
+        "options": [
+          "8",
+          "7",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Six is even, so add one.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "What does the rule output for 9?",
+        "options": [
+          "9",
+          "8",
+          "10"
+        ],
+        "answer": 0,
+        "explanation": "Nine is odd, so it stays unchanged."
+      }
+    },
+    {
+      "id": "level-3-logic",
+      "level": 3,
+      "domain": "logic",
+      "title": "Evidence versus guesses",
+      "theory": "An observation describes what was noticed or measured. An inference offers an explanation that may be mistaken.",
+      "guide": "Imagine a wet path in the morning. Wetness is observed; rain overnight is one possible explanation.",
+      "practice": "List another possible explanation, such as a sprinkler. Decide what evidence would help distinguish them.",
+      "activity": {
+        "prompt": "Which statement is directly observed?",
+        "options": [
+          "It rained overnight",
+          "The path is wet",
+          "A sprinkler ran at dawn"
+        ],
+        "answer": 1,
+        "explanation": "Only wetness was given as an observation.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Which would help test the rain explanation?",
+        "options": [
+          "a favorite color",
+          "a guess repeated loudly",
+          "a rain gauge record"
+        ],
+        "answer": 2,
+        "explanation": "A rain record is relevant evidence."
+      }
+    },
+    {
+      "id": "level-3-art",
+      "level": 3,
+      "domain": "art",
+      "title": "Color, contrast and communication",
+      "theory": "Contrast helps viewers notice important parts. Differences in lightness can make text readable even without color.",
+      "guide": "Draw two versions of a sign: pale text on pale paper and dark text on pale paper. Compare readability.",
+      "practice": "Design a sign with a clear symbol and readable words. Ask another person which is easier to understand.",
+      "activity": {
+        "prompt": "Which sign is likely easier to read?",
+        "options": [
+          "pale letters on pale paper",
+          "dark letters on light paper",
+          "no visible letters"
+        ],
+        "answer": 1,
+        "explanation": "Strong lightness contrast can help readability.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Why add a symbol as well as color?",
+        "options": [
+          "to make text impossible",
+          "to communicate without relying only on color",
+          "to hide the meaning"
+        ],
+        "answer": 1,
+        "explanation": "Symbols provide another cue."
+      }
+    },
+    {
+      "id": "level-3-world",
+      "level": 3,
+      "domain": "world",
+      "title": "Compare local environments",
+      "theory": "Communities adapt to surroundings, such as water, hills and climate. People in similar places can still live in different ways.",
+      "guide": "Compare an imaginary coastal village and hill village. Consider travel routes and common resources without stereotyping people.",
+      "practice": "Draw two maps and identify one possible challenge for each community. Ask what evidence would be needed to know more.",
+      "activity": {
+        "prompt": "Which challenge is plausible for a coastal place during storms?",
+        "options": [
+          "guaranteed snow every day",
+          "no weather",
+          "coastal flooding"
+        ],
+        "answer": 2,
+        "explanation": "Storms can raise coastal flood risk; actual risk varies.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Why should we avoid assuming every coastal resident does the same job?",
+        "options": [
+          "people and communities differ",
+          "all people are identical",
+          "maps prove jobs"
+        ],
+        "answer": 0,
+        "explanation": "Location does not determine every person's life."
+      }
+    },
+    {
+      "id": "level-3-life",
+      "level": 3,
+      "domain": "life",
+      "title": "Think before sharing online",
+      "theory": "Private information includes home addresses, passwords and contact details. Ask a trusted adult before sharing information online.",
+      "guide": "Imagine a game asks for your address. You can stop and ask an adult rather than answer.",
+      "practice": "Create a paper decision chart: pause, check with adult, choose a safer action.",
+      "activity": {
+        "prompt": "A stranger asks for your password. What should you do?",
+        "options": [
+          "post it publicly",
+          "share it",
+          "stop and tell a trusted adult"
+        ],
+        "answer": 2,
+        "explanation": "Keep passwords private and seek trusted help.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Which is private information?",
+        "options": [
+          "a drawing of a triangle",
+          "the number four",
+          "a home address"
+        ],
+        "answer": 2,
+        "explanation": "A home address can identify where someone lives."
+      }
+    },
+    {
+      "id": "level-4-nature",
+      "level": 4,
+      "domain": "nature",
+      "title": "Design a habitat plan",
+      "theory": "Habitats provide resources and conditions for living things. A plan should consider water, shelter, food and local species.",
+      "guide": "Compare a bare garden with a garden containing native plants and sheltered areas. Local needs differ.",
+      "practice": "Design a paper habitat for a local insect or bird. Include two resources and explain why they matter. Do not capture wildlife.",
+      "activity": {
+        "prompt": "Choose the plan that best meets the goal of offering shelter and food for local wildlife.",
+        "options": [
+          "remove all vegetation",
+          "bare paved surface only",
+          "native plants and sheltered areas"
+        ],
+        "answer": 2,
+        "explanation": "Native vegetation can provide food and shelter; choose plants appropriate to the area.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "How would you check whether wildlife uses the garden?",
+        "options": [
+          "assume every animal arrived",
+          "observe at regular times without disturbance",
+          "capture every animal"
+        ],
+        "answer": 1,
+        "explanation": "Repeated nonintrusive observations provide evidence."
+      }
+    },
+    {
+      "id": "level-4-physics",
+      "level": 4,
+      "domain": "physics",
+      "title": "Compare energy-saving designs",
+      "theory": "Insulation slows heat transfer; it does not create heat. Comparing designs requires equal starting conditions.",
+      "guide": "Imagine two identical cups of warm, not hot, water. One has a sleeve and one does not. Measure temperatures over time with adult help.",
+      "practice": "Plan a table for starting temperature and readings after equal intervals. Explain why repeating improves confidence.",
+      "activity": {
+        "prompt": "Which design fairly tests a sleeve?",
+        "options": [
+          "same cups and start temperature, one sleeve",
+          "different cups and different temperatures",
+          "measure only one cup"
+        ],
+        "answer": 0,
+        "explanation": "Change only the sleeve.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "If the sleeved cup cools more slowly, what can we infer?",
+        "options": [
+          "the sleeve creates energy",
+          "all materials are identical",
+          "the sleeve may reduce heat loss"
+        ],
+        "answer": 2,
+        "explanation": "The sleeve may reduce heat loss under those conditions."
+      }
+    },
+    {
+      "id": "level-4-engineering",
+      "level": 4,
+      "domain": "engineering",
+      "title": "Optimize a paper structure",
+      "theory": "Engineering balances requirements such as strength, cost and material use. A better design meets the chosen requirements, not just one metric.",
+      "guide": "Use an imaginary paper bridge score table: A uses 2 sheets and holds 3 tokens; B uses 3 sheets and holds 6; C uses 4 sheets and holds 8.",
+      "practice": "Choose a design that holds at least 6 tokens using no more than 3 sheets. Explain your trade-off and a next test.",
+      "activity": {
+        "prompt": "Which paper-model design satisfies both constraints?",
+        "options": [
+          "B: 3 sheets, 6 tokens",
+          "A: 2 sheets, 3 tokens",
+          "C: 4 sheets, 8 tokens"
+        ],
+        "answer": 0,
+        "explanation": "B meets both requirements in the supplied model.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "Why isn't C the best under these constraints?",
+        "options": [
+          "has no score",
+          "uses too many sheets",
+          "holds zero tokens"
+        ],
+        "answer": 1,
+        "explanation": "C exceeds the material limit."
+      }
+    },
+    {
+      "id": "level-4-coding",
+      "level": 4,
+      "domain": "coding",
+      "title": "Test a reusable rule",
+      "theory": "A program should be tested on more than one input. A successful example alone does not establish correctness for all inputs.",
+      "guide": "Design a rule for doubling a whole number and adding one. Test inputs 0, 2 and 5.",
+      "practice": "Write predicted outputs and compare them with the rule. Include zero as a boundary example.",
+      "activity": {
+        "prompt": "Which program matches the rule for all three inputs?",
+        "options": [
+          "double then add one",
+          "double only",
+          "add one then double"
+        ],
+        "answer": 0,
+        "explanation": "Double then add one produces 1, 5, 11.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What output should the correct rule give for 0?",
+        "options": [
+          "0",
+          "2",
+          "1"
+        ],
+        "answer": 2,
+        "explanation": "0 × 2 + 1 = 1."
+      }
+    },
+    {
+      "id": "level-4-logic",
+      "level": 4,
+      "domain": "logic",
+      "title": "Choose using evidence",
+      "theory": "A claim is stronger when supported by relevant observations. A fair comparison considers sample size, conditions and alternative explanations.",
+      "guide": "Imagine two paper-plane trials: A flew 3, 5, 4 units; B flew 5, 6, 7 under similar conditions.",
+      "practice": "Calculate totals and compare averages (A = 4, B = 6). State what the small set can and cannot show.",
+      "activity": {
+        "prompt": "Which conclusion is best supported?",
+        "options": [
+          "A cannot fly",
+          "B flew farther on average in these trials",
+          "B always wins everywhere"
+        ],
+        "answer": 1,
+        "explanation": "B averaged six versus four in these trials.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What would make the comparison stronger?",
+        "options": [
+          "change all conditions at once",
+          "discard all A flights",
+          "more trials in similar conditions"
+        ],
+        "answer": 2,
+        "explanation": "More comparable trials reduce uncertainty."
+      }
+    },
+    {
+      "id": "level-4-art",
+      "level": 4,
+      "domain": "art",
+      "title": "Design for an audience",
+      "theory": "Good design starts with a purpose and audience. Test whether a drawing communicates its intended message.",
+      "guide": "Plan a classroom sign reminding people to return books. Use a clear action word, icon and contrast.",
+      "practice": "Show two paper drafts to a trusted adult. Ask what action each sign suggests, then revise.",
+      "activity": {
+        "prompt": "Which sign best communicates returning books?",
+        "options": [
+          "small pale decoration only",
+          "unrelated picture with no words",
+          "large readable Return books with book icon"
+        ],
+        "answer": 2,
+        "explanation": "Clear words and a relevant icon support the action.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What is useful feedback?",
+        "options": [
+          "the viewer understood the intended action",
+          "only the designer likes it",
+          "the paper is expensive"
+        ],
+        "answer": 0,
+        "explanation": "Understanding the intended action is relevant."
+      }
+    },
+    {
+      "id": "level-4-world",
+      "level": 4,
+      "domain": "world",
+      "title": "Plan a shared community space",
+      "theory": "A community design can balance access, safety and different needs. Maps can help compare possible layouts.",
+      "guide": "Imagine a small park with a path, seating and quiet reading area. Keep routes open and avoid placing obstacles on paths.",
+      "practice": "Draw two layouts on paper. Compare walking routes, clear access and shade. Ask different people what might help.",
+      "activity": {
+        "prompt": "Which plan best supports shared access?",
+        "options": [
+          "remove all entrances",
+          "clear path and seating beside it",
+          "block the path with benches"
+        ],
+        "answer": 1,
+        "explanation": "A clear path supports movement while seating remains available.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "Why ask more than one person about the plan?",
+        "options": [
+          "everyone must agree instantly",
+          "different people may have different needs",
+          "maps are never useful"
+        ],
+        "answer": 1,
+        "explanation": "Different perspectives can reveal overlooked needs."
+      }
+    },
+    {
+      "id": "level-4-life",
+      "level": 4,
+      "domain": "life",
+      "title": "Make a careful spending plan",
+      "theory": "A budget balances available resources and planned expenses. Saving some resources can help meet future needs.",
+      "guide": "You have 20 pretend coins. A pencil kit costs 8 and a notebook costs 7. You want at least 5 coins left.",
+      "practice": "Compare purchase plans, record the amount left, and explain which meets your goal. These are pretend coins.",
+      "activity": {
+        "prompt": "Which plan buys both items and saves at least 5 coins?",
+        "options": [
+          "spend 20",
+          "spend 15",
+          "spend 18"
+        ],
+        "answer": 1,
+        "explanation": "20 − 15 = 5; both items cost 15.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "If the notebook price rises to 9, how many coins remain after buying both?",
+        "options": [
+          "5",
+          "7",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "20 − 8 − 9 = 3."
+      }
+    },
+    {
+      "id": "level-1-nature-2",
+      "level": 1,
+      "domain": "nature",
+      "title": "Leaves and their shapes",
+      "theory": "Leaves grow on many plants. They can have different sizes, edges and shapes. Compare without pulling leaves from a plant.",
+      "guide": "Look at two fallen leaves or drawings. Point to the longer one, then trace its edge with a finger.",
+      "practice": "Draw two different leaf outlines. Tell a grown-up one way they are alike and one way they differ.",
+      "activity": {
+        "prompt": "Which object is a leaf?",
+        "options": [
+          "🧱 brick",
+          "🍃 leaf",
+          "🪨 stone"
+        ],
+        "answer": 1,
+        "explanation": "The leaf is part of a plant.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Can leaves have different shapes?",
+        "options": [
+          "yes",
+          "only when painted",
+          "no"
+        ],
+        "answer": 0,
+        "explanation": "Leaves vary in shape and size."
+      }
+    },
+    {
+      "id": "level-1-physics-2",
+      "level": 1,
+      "domain": "physics",
+      "title": "Listen to sounds",
+      "theory": "Sounds come from vibrations. Some sounds are soft and others are loud; protect your ears from loud sounds.",
+      "guide": "With an adult, gently tap paper and a wooden table. Listen from the same position.",
+      "practice": "Describe two sounds using soft or loud. Never put objects in your ears.",
+      "activity": {
+        "prompt": "Which action can make a sound?",
+        "options": [
+          "look at a still drawing",
+          "gently tap a table",
+          "think silently"
+        ],
+        "answer": 1,
+        "explanation": "Tapping makes the surface vibrate.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "What should you do if a sound hurts your ears?",
+        "options": [
+          "move closer",
+          "make it louder",
+          "move away and tell an adult"
+        ],
+        "answer": 2,
+        "explanation": "Protect your ears and ask for help."
+      }
+    },
+    {
+      "id": "level-1-engineering-2",
+      "level": 1,
+      "domain": "engineering",
+      "title": "Make a useful shape",
+      "theory": "Tools and objects have shapes that help them do jobs. A handle can make an object easier to hold.",
+      "guide": "Compare a spoon handle and a flat drawing of a spoon. Point to where a person holds it.",
+      "practice": "Draw a pretend tool with a handle. Explain what it helps someone do.",
+      "activity": {
+        "prompt": "Which part of a spoon is usually held?",
+        "options": [
+          "handle",
+          "reflection",
+          "bowl"
+        ],
+        "answer": 0,
+        "explanation": "The handle is designed for holding.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Which shape is useful for a wheel?",
+        "options": [
+          "long thin line",
+          "sharp triangle",
+          "round"
+        ],
+        "answer": 2,
+        "explanation": "A round wheel can roll."
+      }
+    },
+    {
+      "id": "level-1-coding-2",
+      "level": 1,
+      "domain": "coding",
+      "title": "Start and stop",
+      "theory": "An instruction tells a person or machine what to do. Starting and stopping are different actions.",
+      "guide": "Draw a green start sign and a red stop sign, adding a triangle and square so color is not the only clue.",
+      "practice": "Ask an adult to move a toy on start and stop it at stop. Swap roles.",
+      "activity": {
+        "prompt": "Which symbol is the stop sign in our game?",
+        "options": [
+          "■",
+          "↑",
+          "▶"
+        ],
+        "answer": 0,
+        "explanation": "The square represents stop here.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "What should a robot do after a stop command?",
+        "options": [
+          "stop moving",
+          "move forever",
+          "jump"
+        ],
+        "answer": 0,
+        "explanation": "It should stop."
+      }
+    },
+    {
+      "id": "level-1-logic-2",
+      "level": 1,
+      "domain": "logic",
+      "title": "Make pairs",
+      "theory": "Matching pairs means connecting one item to another according to a rule. Each item is used once.",
+      "guide": "Draw three cups and three saucers. Draw a line from each cup to one saucer.",
+      "practice": "Try two cups and three saucers. Point to the one without a partner.",
+      "activity": {
+        "prompt": "Which pair shares a shape?",
+        "options": [
+          "■ and ▲",
+          "● and ▲",
+          "● and ○"
+        ],
+        "answer": 2,
+        "explanation": "Both are circular.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Two shoes make how many pairs of shoes?",
+        "options": [
+          "three",
+          "one",
+          "two"
+        ],
+        "answer": 1,
+        "explanation": "Two shoes make one pair."
+      }
+    },
+    {
+      "id": "level-1-art-2",
+      "level": 1,
+      "domain": "art",
+      "title": "Colors and marks",
+      "theory": "A picture can use color, shape and texture. People may see colors differently, so shapes also help convey meaning.",
+      "guide": "Make a picture from one circle and two triangles. Use any colors you like.",
+      "practice": "Show the picture to a grown-up. Name the shapes before naming colors.",
+      "activity": {
+        "prompt": "Which mark is a circle?",
+        "options": [
+          "▲",
+          "●",
+          "■"
+        ],
+        "answer": 1,
+        "explanation": "The circle is round.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Can two different shapes have the same color?",
+        "options": [
+          "no",
+          "yes",
+          "only squares"
+        ],
+        "answer": 1,
+        "explanation": "Shape and color are different properties."
+      }
+    },
+    {
+      "id": "level-1-world-2",
+      "level": 1,
+      "domain": "world",
+      "title": "People help one another",
+      "theory": "People in a community do many kinds of work and help each other. No one job belongs to only one kind of person.",
+      "guide": "Look at drawings of a library, clinic and garden. Talk about helpful activities in each.",
+      "practice": "Draw someone helping another person. Describe the action.",
+      "activity": {
+        "prompt": "Where might someone borrow a book?",
+        "options": [
+          "shoe",
+          "library",
+          "pond"
+        ],
+        "answer": 1,
+        "explanation": "Libraries lend books.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Who can help if you are hurt?",
+        "options": [
+          "a trusted adult",
+          "a toy",
+          "an unknown online stranger"
+        ],
+        "answer": 0,
+        "explanation": "Tell a trusted adult."
+      }
+    },
+    {
+      "id": "level-1-life-2",
+      "level": 1,
+      "domain": "life",
+      "title": "Notice feelings",
+      "theory": "People can feel happy, sad, worried or angry. Feelings can change, and it is okay to ask for help.",
+      "guide": "Draw a face and describe how it might feel. Remember a drawing does not tell us for certain how someone feels.",
+      "practice": "Practise saying 'I need help' to a trusted grown-up.",
+      "activity": {
+        "prompt": "What can you do when you feel worried?",
+        "options": [
+          "hide every feeling",
+          "tell a trusted adult",
+          "hurt someone"
+        ],
+        "answer": 1,
+        "explanation": "Talking with a trusted adult may help.",
+        "mode": "match"
+      },
+      "check": {
+        "prompt": "Can feelings change?",
+        "options": [
+          "never",
+          "only at night",
+          "yes"
+        ],
+        "answer": 2,
+        "explanation": "Feelings can change."
+      }
+    },
+    {
+      "id": "level-2-nature-2",
+      "level": 2,
+      "domain": "nature",
+      "title": "Animals and their needs",
+      "theory": "Animals need suitable food, water and shelter or other safe conditions. Different animals need different habitats.",
+      "guide": "Compare drawings of a fish in water and a bird near a tree. Identify one need of each.",
+      "practice": "Make two habitat drawings. Add food and a safe place for each animal.",
+      "activity": {
+        "prompt": "Arrange a habitat investigation.",
+        "options": [
+          "Compare needs",
+          "Find its usual habitat",
+          "Choose an animal"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ],
+        "explanation": "Choose an animal, find the habitat, compare its needs.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "Which habitat is suitable for a typical freshwater fish?",
+        "options": [
+          "hot stove",
+          "dry shelf",
+          "pond"
+        ],
+        "answer": 2,
+        "explanation": "A freshwater fish needs suitable water."
+      }
+    },
+    {
+      "id": "level-2-physics-2",
+      "level": 2,
+      "domain": "physics",
+      "title": "Water changes state",
+      "theory": "Ice is solid water. When it warms enough, it melts into liquid water.",
+      "guide": "With an adult, put an ice cube in a cup on a tray. Watch it change without using heat.",
+      "practice": "Draw the ice at the beginning and the water later. Explain what changed.",
+      "activity": {
+        "prompt": "Arrange melting observations.",
+        "options": [
+          "Start with ice",
+          "Wait in a warmer place",
+          "Observe liquid water"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "Start with ice, wait, observe liquid water.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "What is melted ice?",
+        "options": [
+          "liquid water",
+          "wood",
+          "sand"
+        ],
+        "answer": 0,
+        "explanation": "Melting changes solid water into liquid."
+      }
+    },
+    {
+      "id": "level-2-engineering-2",
+      "level": 2,
+      "domain": "engineering",
+      "title": "Make a paper ramp",
+      "theory": "A ramp is a sloped surface. A toy can move down a ramp; the slope and surface influence motion.",
+      "guide": "With an adult, make a low ramp from stiff paper and a book. Keep the toy away from edges.",
+      "practice": "Draw two ramp heights. Compare the toy's motion using the same toy.",
+      "activity": {
+        "prompt": "Put the steps in order.",
+        "options": [
+          "Release the toy gently",
+          "Build a low ramp",
+          "Observe the toy"
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "explanation": "Build, release, observe.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "For comparing two ramps, use which toy?",
+        "options": [
+          "no toy",
+          "the same toy",
+          "a different toy each time"
+        ],
+        "answer": 1,
+        "explanation": "Using the same toy helps isolate the ramp change."
+      }
+    },
+    {
+      "id": "level-2-coding-2",
+      "level": 2,
+      "domain": "coding",
+      "title": "Fix instructions",
+      "theory": "Debugging means finding and correcting instructions that do not produce the intended result.",
+      "guide": "Draw a row of four boxes. A finger starts in box one. Two right moves end at box three, not four.",
+      "practice": "Say the corrected instructions and test them on the drawing.",
+      "activity": {
+        "prompt": "Order a debugging process.",
+        "options": [
+          "Test the corrected steps",
+          "Notice the wrong destination",
+          "Change the instructions"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "explanation": "Notice, change, test.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "How many right moves go from box one to box four?",
+        "options": [
+          "three",
+          "two",
+          "four"
+        ],
+        "answer": 0,
+        "explanation": "Three moves cross three spaces."
+      }
+    },
+    {
+      "id": "level-2-logic-2",
+      "level": 2,
+      "domain": "logic",
+      "title": "Find the missing pattern",
+      "theory": "A repeating pattern has a unit that occurs again and again. Identify the whole unit before predicting.",
+      "guide": "Draw triangle, circle, circle twice. Cover the last circle and predict it.",
+      "practice": "Invent a different three-symbol repeating pattern and ask someone to continue it.",
+      "activity": {
+        "prompt": "Arrange pattern-solving steps.",
+        "options": [
+          "Find the repeating unit",
+          "Predict the next symbol",
+          "Look at several symbols"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ],
+        "explanation": "Look, identify the unit, predict.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "Continue ▲ ● ● ▲ ● ...",
+        "options": [
+          "▲",
+          "■",
+          "●"
+        ],
+        "answer": 2,
+        "explanation": "The second circle finishes the unit."
+      }
+    },
+    {
+      "id": "level-2-art-2",
+      "level": 2,
+      "domain": "art",
+      "title": "Tell a picture story",
+      "theory": "Pictures in sequence can communicate events. A beginning, middle and end help a viewer follow the story.",
+      "guide": "Draw a seed, a sprout and a plant in three frames.",
+      "practice": "Make a three-frame story about a safe daily activity and retell it aloud.",
+      "activity": {
+        "prompt": "Arrange picture-story creation.",
+        "options": [
+          "Choose events",
+          "Tell the story",
+          "Draw the frames in order"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ],
+        "explanation": "Choose, draw, tell.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "Which frame usually shows the first event?",
+        "options": [
+          "end",
+          "random frame",
+          "beginning"
+        ],
+        "answer": 2,
+        "explanation": "The beginning introduces the sequence."
+      }
+    },
+    {
+      "id": "level-2-world-2",
+      "level": 2,
+      "domain": "world",
+      "title": "A route to a destination",
+      "theory": "A route joins places. A map can show more than one possible route.",
+      "guide": "Draw a three-by-three grid with a library in one corner and a park in another.",
+      "practice": "Draw two routes between the places. Count steps along each.",
+      "activity": {
+        "prompt": "Order route planning.",
+        "options": [
+          "Check you reached the destination",
+          "Follow the chosen route",
+          "Find the start and goal"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ],
+        "explanation": "Find endpoints, follow, check.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "What is a destination?",
+        "options": [
+          "a number only",
+          "the first color",
+          "where you want to arrive"
+        ],
+        "answer": 2,
+        "explanation": "It is the goal location."
+      }
+    },
+    {
+      "id": "level-2-life-2",
+      "level": 2,
+      "domain": "life",
+      "title": "Prepare a learning space",
+      "theory": "A routine can make study easier. A safe, clear place and short breaks can help.",
+      "guide": "Draw a study area with paper, pencil and space to move safely. Ask an adult for help with anything unsafe.",
+      "practice": "Make a three-picture checklist for beginning a short learning session.",
+      "activity": {
+        "prompt": "Order a study routine.",
+        "options": [
+          "Clear a safe space",
+          "Gather materials",
+          "Begin the activity"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "Clear space, gather, begin.",
+        "mode": "sequence"
+      },
+      "check": {
+        "prompt": "What helps if you are tired or uncomfortable?",
+        "options": [
+          "take a break and tell an adult",
+          "ignore pain",
+          "never stop"
+        ],
+        "answer": 0,
+        "explanation": "A break and adult support can help."
+      }
+    },
+    {
+      "id": "level-3-nature-2",
+      "level": 3,
+      "domain": "nature",
+      "title": "Compare leaf habitats",
+      "theory": "Plants respond to their surroundings, but different species have different needs. A comparison should consider more than one factor.",
+      "guide": "Compare photos or drawings of plants in shade and sunlight. Think about water, species and temperature too.",
+      "practice": "With an adult, record observations of two plants over several days without damaging them.",
+      "activity": {
+        "prompt": "What can a single leaf observation establish?",
+        "options": [
+          "the cause of every difference",
+          "every plant's needs",
+          "what you observed at that time"
+        ],
+        "answer": 2,
+        "explanation": "One observation does not establish all causes.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Which helps make a comparison clearer?",
+        "options": [
+          "ignore differences",
+          "record conditions and repeat",
+          "change every condition"
+        ],
+        "answer": 1,
+        "explanation": "Recording conditions supports comparison."
+      }
+    },
+    {
+      "id": "level-3-physics-2",
+      "level": 3,
+      "domain": "physics",
+      "title": "Magnetic attraction",
+      "theory": "Some materials, especially iron and many steels, are attracted to ordinary magnets. Not all metals are magnetic.",
+      "guide": "With adult supervision, compare a large magnet and safe objects such as a steel spoon, paper and wood. Keep magnets away from young children and electronics.",
+      "practice": "Record a prediction for each object and the actual result. Do not use small magnets.",
+      "activity": {
+        "prompt": "Which is most likely attracted to an ordinary magnet?",
+        "options": [
+          "steel paper clip",
+          "paper sheet",
+          "wood block"
+        ],
+        "answer": 0,
+        "explanation": "Many steel objects contain magnetic iron.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Does every metal stick to a magnet?",
+        "options": [
+          "no",
+          "yes",
+          "only if painted"
+        ],
+        "answer": 0,
+        "explanation": "Many metals are not attracted strongly."
+      }
+    },
+    {
+      "id": "level-3-engineering-2",
+      "level": 3,
+      "domain": "engineering",
+      "title": "Measure a ramp fairly",
+      "theory": "A prototype is a test version of a design. Compare performance using the same measurement method and repeat trials.",
+      "guide": "Imagine two ramps with different slopes. Use the same toy, starting position and distance units.",
+      "practice": "Make a table for three trials of each ramp. Record actual results with adult help.",
+      "activity": {
+        "prompt": "Which change would make slope comparison harder?",
+        "options": [
+          "keeping units equal",
+          "switching toys as well",
+          "repeating runs"
+        ],
+        "answer": 1,
+        "explanation": "Changing two factors makes causes harder to separate.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "What should a result table record?",
+        "options": [
+          "measured distances",
+          "guesses as facts",
+          "only favorite design"
+        ],
+        "answer": 0,
+        "explanation": "Record measurements."
+      }
+    },
+    {
+      "id": "level-3-coding-2",
+      "level": 3,
+      "domain": "coding",
+      "title": "Track a variable",
+      "theory": "A variable holds a value that can change. Each instruction uses the current value, not just the starting value.",
+      "guide": "Start a counter at 2. Add 3, double, then subtract 1. Trace 2, 5, 10, 9.",
+      "practice": "Make a trace for start 4, add 2, then double. Compare the result with doubling first.",
+      "activity": {
+        "prompt": "Predict the final value starting at 3, adding 2, then doubling.",
+        "options": [
+          "10",
+          "8",
+          "12"
+        ],
+        "answer": 0,
+        "explanation": "3 + 2 = 5, then double to 10.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Why record each step?",
+        "options": [
+          "to change the answer randomly",
+          "to avoid testing",
+          "to locate mistakes"
+        ],
+        "answer": 2,
+        "explanation": "The trace helps find errors."
+      }
+    },
+    {
+      "id": "level-3-logic-2",
+      "level": 3,
+      "domain": "logic",
+      "title": "Compare two explanations",
+      "theory": "Evidence can support more than one explanation. Seek a new observation that distinguishes them.",
+      "guide": "A plant's leaves droop. Low water is one possible explanation; heat or damaged roots are others.",
+      "practice": "List two observations that could help, without harming the plant.",
+      "activity": {
+        "prompt": "Which observation helps test the low-water explanation?",
+        "options": [
+          "soil moisture",
+          "a random number",
+          "pot color alone"
+        ],
+        "answer": 0,
+        "explanation": "Soil moisture is relevant, although not conclusive.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Can one symptom have multiple causes?",
+        "options": [
+          "only in machines",
+          "no",
+          "yes"
+        ],
+        "answer": 2,
+        "explanation": "Different causes can produce similar observations."
+      }
+    },
+    {
+      "id": "level-3-art-2",
+      "level": 3,
+      "domain": "art",
+      "title": "Scale a drawing",
+      "theory": "A scale drawing changes sizes by a common factor while preserving proportions.",
+      "guide": "Draw a rectangle two squares wide and three high. Double both dimensions on a grid.",
+      "practice": "Compare the areas of the original and enlarged drawing. Explain why area changes by four, not two.",
+      "activity": {
+        "prompt": "What are the doubled dimensions?",
+        "options": [
+          "2 by 6",
+          "4 by 3",
+          "4 by 6"
+        ],
+        "answer": 2,
+        "explanation": "Double both dimensions.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "How many unit squares are in the enlarged rectangle?",
+        "options": [
+          "12",
+          "24",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "4 × 6 = 24."
+      }
+    },
+    {
+      "id": "level-3-world-2",
+      "level": 3,
+      "domain": "world",
+      "title": "Weather records",
+      "theory": "Weather describes conditions at a time and place. A record over days helps compare changes; it does not alone establish climate.",
+      "guide": "Draw a seven-day table of observed rain or cloud conditions. Use the same observation time if possible.",
+      "practice": "Compare how many days had rain. Discuss why one week is not a long-term climate record.",
+      "activity": {
+        "prompt": "Which is a direct observation?",
+        "options": [
+          "every day is always rainy",
+          "next year will be dry",
+          "rain fell at noon"
+        ],
+        "answer": 2,
+        "explanation": "Rain at noon describes an observed event.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Why record observations on several days?",
+        "options": [
+          "to avoid looking",
+          "to compare change over time",
+          "to prove the entire future"
+        ],
+        "answer": 1,
+        "explanation": "Several days show more than one moment."
+      }
+    },
+    {
+      "id": "level-3-life-2",
+      "level": 3,
+      "domain": "life",
+      "title": "Check a message",
+      "theory": "Messages can contain claims that need checking. A trusted adult can help verify surprising or frightening claims.",
+      "guide": "Imagine a message says a school is closed, but gives no source. Compare with a notice from the school.",
+      "practice": "Make a decision card: stop, check the source, ask a trusted adult.",
+      "activity": {
+        "prompt": "Which is a stronger source for a school closure?",
+        "options": [
+          "a confirmed school announcement",
+          "an anonymous rumor",
+          "a guessing game"
+        ],
+        "answer": 0,
+        "explanation": "An official announcement is more relevant.",
+        "mode": "prediction"
+      },
+      "check": {
+        "prompt": "Should you forward an unverified alarming message immediately?",
+        "options": [
+          "yes, always",
+          "no, check with an adult",
+          "only at night"
+        ],
+        "answer": 1,
+        "explanation": "Check first."
+      }
+    },
+    {
+      "id": "level-4-nature-2",
+      "level": 4,
+      "domain": "nature",
+      "title": "Reduce waste in a model garden",
+      "theory": "A resource plan considers what materials are needed and what can safely be reused. Some waste requires special handling.",
+      "guide": "Imagine a garden plan using clean paper labels and reusable pots. Compare it with single-use supplies.",
+      "practice": "Design a plan that reuses two suitable items and explains where unsafe waste should go with adult help.",
+      "activity": {
+        "prompt": "Which plan reduces suitable material waste?",
+        "options": [
+          "mix unknown chemicals",
+          "reuse clean pots and labels",
+          "throw away usable pots"
+        ],
+        "answer": 1,
+        "explanation": "Reusing suitable clean items can reduce waste.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "Why avoid using unknown waste?",
+        "options": [
+          "it may be unsafe",
+          "it always grows plants",
+          "it is always valuable"
+        ],
+        "answer": 0,
+        "explanation": "Unknown materials can be hazardous."
+      }
+    },
+    {
+      "id": "level-4-physics-2",
+      "level": 4,
+      "domain": "physics",
+      "title": "Choose a motion experiment",
+      "theory": "An experiment needs a question, a variable to change, a measurement and comparable conditions.",
+      "guide": "Design a toy-car test comparing two safe surfaces using the same car and release point.",
+      "practice": "Write a prediction and a table for three trials. Explain one limitation, such as uneven releases.",
+      "activity": {
+        "prompt": "Which plan isolates the surface?",
+        "options": [
+          "different car and ramp each time",
+          "same car and release point, different surfaces",
+          "measure only the preferred surface"
+        ],
+        "answer": 1,
+        "explanation": "Only the surface changes.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "Why repeat each trial?",
+        "options": [
+          "to guarantee the desired result",
+          "to hide mistakes",
+          "to see variation"
+        ],
+        "answer": 2,
+        "explanation": "Repeats reveal variation."
+      }
+    },
+    {
+      "id": "level-4-engineering-2",
+      "level": 4,
+      "domain": "engineering",
+      "title": "Design within a budget",
+      "theory": "Engineers choose designs that meet requirements and constraints. The strongest or largest option may not be best.",
+      "guide": "A model shelter needs a roof score of at least 5 and a cost of at most 7 tokens. A costs 4 scores 3; B costs 6 scores 5; C costs 9 scores 8.",
+      "practice": "Choose the design and propose a test with paper models. Explain the trade-off.",
+      "activity": {
+        "prompt": "Which design meets both requirements?",
+        "options": [
+          "A: cost 4, score 3",
+          "C: cost 9, score 8",
+          "B: cost 6, score 5"
+        ],
+        "answer": 2,
+        "explanation": "B meets the score and cost limits.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What if the budget rises to 9?",
+        "options": [
+          "B loses its score",
+          "A reaches score 5",
+          "C becomes eligible"
+        ],
+        "answer": 2,
+        "explanation": "C now satisfies both constraints."
+      }
+    },
+    {
+      "id": "level-4-coding-2",
+      "level": 4,
+      "domain": "coding",
+      "title": "Design a safe repeat rule",
+      "theory": "A repeated rule needs a stopping condition or a known number of iterations. Bounded repetitions are easier to inspect.",
+      "guide": "Plan a program that adds two to a counter exactly four times, starting at zero.",
+      "practice": "Trace each value, then test the same loop starting at three. Explain why it stops.",
+      "activity": {
+        "prompt": "Which rule gives 8 from zero?",
+        "options": [
+          "repeat 2 times add 2",
+          "repeat forever add 2",
+          "repeat 4 times add 2"
+        ],
+        "answer": 2,
+        "explanation": "Four additions of two make eight.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What is the result starting at 3?",
+        "options": [
+          "8",
+          "11",
+          "14"
+        ],
+        "answer": 1,
+        "explanation": "3 + 8 = 11."
+      }
+    },
+    {
+      "id": "level-4-logic-2",
+      "level": 4,
+      "domain": "logic",
+      "title": "Evaluate a small sample",
+      "theory": "A sample gives evidence about the observations collected. A small or biased sample may not represent everyone.",
+      "guide": "Imagine asking three friends which of two books they prefer. Two prefer A, one prefers B.",
+      "practice": "Design a more varied, voluntary classroom survey without collecting names. Explain why the small result is uncertain.",
+      "activity": {
+        "prompt": "Which claim is supported by the three responses?",
+        "options": [
+          "B is worthless",
+          "everyone prefers A",
+          "two of these three prefer A"
+        ],
+        "answer": 2,
+        "explanation": "The result describes only those three responses.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What improves the survey?",
+        "options": [
+          "invent answers",
+          "include a wider relevant group",
+          "ask only people who agree"
+        ],
+        "answer": 1,
+        "explanation": "A broader relevant sample can reduce selection bias."
+      }
+    },
+    {
+      "id": "level-4-art-2",
+      "level": 4,
+      "domain": "art",
+      "title": "Design a readable instruction card",
+      "theory": "Information design guides the reader using clear order, contrast and concise words. Test it with a real audience.",
+      "guide": "Make a three-step paper instruction card for returning a borrowed book. Use numbers, symbols and readable text.",
+      "practice": "Ask a grown-up to follow the card without extra hints. Revise the confusing step.",
+      "activity": {
+        "prompt": "Which design is easiest to follow?",
+        "options": [
+          "numbered clear steps with symbols",
+          "tiny unordered pale text",
+          "decoration without instructions"
+        ],
+        "answer": 0,
+        "explanation": "Order and legibility help the reader.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "What tells you the card works?",
+        "options": [
+          "only you like it",
+          "someone follows it correctly",
+          "it has many colors"
+        ],
+        "answer": 1,
+        "explanation": "Successful use is relevant evidence."
+      }
+    },
+    {
+      "id": "level-4-world-2",
+      "level": 4,
+      "domain": "world",
+      "title": "Design a map for different users",
+      "theory": "A useful map considers the user's goal. A park map may need paths, entrances, seating and accessible routes.",
+      "guide": "Draw a park grid with two entrances, benches and a reading area. Keep a continuous path between destinations.",
+      "practice": "Compare two layouts for route length and clear access. Ask a trusted adult to review your design.",
+      "activity": {
+        "prompt": "Which feature best supports navigation?",
+        "options": [
+          "no entrances",
+          "a clear key and connected paths",
+          "unlabeled disconnected lines"
+        ],
+        "answer": 1,
+        "explanation": "Symbols and connected paths support navigation.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "Why test the map with another person?",
+        "options": [
+          "to find unclear directions",
+          "to remove all symbols",
+          "to prove everyone agrees"
+        ],
+        "answer": 0,
+        "explanation": "Another user can reveal confusion."
+      }
+    },
+    {
+      "id": "level-4-life-2",
+      "level": 4,
+      "domain": "life",
+      "title": "Plan a balanced week",
+      "theory": "A plan can balance responsibilities, rest, play and learning. A realistic plan allows time for interruptions.",
+      "guide": "Imagine five free blocks of time after essential routines. Allocate some for learning, play and rest.",
+      "practice": "Make a flexible weekly plan with adult input. Explain how you would adjust it if a task takes longer.",
+      "activity": {
+        "prompt": "Which plan is more flexible?",
+        "options": [
+          "fill every minute with work",
+          "allow rest and spare time",
+          "skip sleep"
+        ],
+        "answer": 1,
+        "explanation": "Spare time allows changes and rest.",
+        "mode": "design"
+      },
+      "check": {
+        "prompt": "If a task takes longer, what is a reasonable action?",
+        "options": [
+          "skip all meals",
+          "never rest",
+          "revise the plan with help"
+        ],
+        "answer": 2,
+        "explanation": "Adjust the plan realistically."
+      }
+    }
+  ]
+}
