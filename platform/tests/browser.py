@@ -121,7 +121,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_text("There are 7 counters.",exact=True)).to_be_visible()
             page.get_by_label("Your answer").fill("7")
             page.get_by_role("button",name="Check my answer").click()
-            expect(page.get_by_role("status")).to_contain_text("Correct!")
+            expect(page.locator(".math-challenge .feedback")).to_contain_text("Correct!")
             page.get_by_role("button",name="Equal groups",exact=True).click()
             expect(page.get_by_text("3 × 4 = 12",exact=True)).to_be_visible()
             page.get_by_role("button",name="Increase groups",exact=True).click()
