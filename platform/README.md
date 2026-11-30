@@ -14,7 +14,7 @@ For a GitHub Pages preview at /Origin-Thinkers-Academy/, set NEXT_PUBLIC_BASE_PA
 - Worker-side inverted token index with prefix matching and faceted search. Metadata is loaded independently from complete content, in batches of four chunks. Bounded 100-result pages; TanStack Virtual renders the visible rows; full content fetched from the selected chunk with a bounded cache. No per-learner search server.
 - Reusable lesson player, objective check and notes. Existing complete practical workspaces remain linked. Same-origin earlier answers can be imported and rechecked against published curriculum. JSON backup/restore of new checks and notes recomputes correctness. Drawings and lab/portfolio data remain in the original academy exports. Browser storage is origin-specific.
 - Optional Three.js constellation: dynamically imported only on activation, clickable nodes with accessible discipline buttons, reduced-motion handling and fallback. Abstract domains, not a scientific prerequisite graph.
-- Original 110 subject lessons and 26 alphabet activities are imported from the validated production curriculum. Test fixtures are never included as curriculum. Independent content review pending.
+- Original 134 subject lessons and 26 alphabet activities are imported from the validated production curriculum. Test fixtures are never included as curriculum. Independent content review pending.
 - Static asset guard 18,000 files / 20 MiB; 200 entries and 1 MiB per chunk; SHA-256 manifest checks. Synthetic 50,000-record tests exercise partitioning and search, not real content or a low-end device benchmark.
 - D1 schema remains optional/unprovisioned. No account, public child profiles, ads or analytics; local records. Free-tier quota and valuation are not guarantees.
 - Custom CSS tokens and lightweight CSS effects instead of Tailwind and multiple motion frameworks; custom worker index instead of FlexSearch. This keeps dependency scope lean. No external video embeds or live AI. No full offline pack manager yet. Visual approval, independent accessibility/educational review, real-device performance tests, and actual hosting activation remain distinct release gates.
@@ -24,3 +24,6 @@ https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-
 https://developers.cloudflare.com/pages/platform/limits/
 https://developers.cloudflare.com/d1/platform/pricing/
 https://nextjs.org/docs/app/guides/static-exports
+
+## Curriculum depth and review
+24 new original lessons with objectives and misconception guidance. Five OpenStax further-reading links are recorded in the source register. The generated catalog/review-audit.json contains structural checks and content fingerprints, not independent approval. See ../CURRICULUM-REVIEW.md. Independent reviewer count remains zero.
