@@ -8,11 +8,11 @@ const missions=[
  {title:"First steps",size:4,start:0,target:3,walls:[],limit:6,tip:"Three steps to the right. Start with single moves."},
  {title:"Around the garden",size:4,start:0,target:15,walls:[5,6,9],limit:10,tip:"Plan around the blocked tiles. Try the top edge."},
  {title:"Repeat a route",size:5,start:0,target:24,walls:[6,7,8,11,13,16,17,18],limit:5,tip:"Repeat right four times, then down four times."},
- {title:"The zigzag bridge",size:5,start:0,target:14,walls:[2,5,7,10,12,16,17,18],limit:12,tip:"Go right, down twice, right, then up to cross the middle? Check the walls carefully."},
+ {title:"The zigzag bridge",size:5,start:0,target:14,walls:[2,5,7,10,16,17,18],limit:12,tip:"Go right, down twice, right, then up to cross the middle? Check the walls carefully."},
  {title:"Debug the delivery",size:4,start:0,target:14,walls:[2,6,10],limit:9,tip:"Try moving down along the left edge, then right at the bottom."},
  {title:"Moon base route",size:5,start:20,target:4,walls:[6,7,8,11,12,13,16,17,18],limit:4,tip:"Use repeated moves along the left and top edges."}
 ];
-missions[3].tip="Try the open path along the first two columns, then the bottom row and right edge. You can test one move at a time.";
+missions[3].tip="Try right once, down twice, then right three times. Inspect each step.";
 const key="origin-junior-code-v1";
 export default function CodeLab(){
  const [level,setLevel]=useState(0),[blocks,setBlocks]=useState<Block[]>([]),[repeat,setRepeat]=useState(1),[cursor,setCursor]=useState(0),[trace,setTrace]=useState<number[]>([]),[step,setStep]=useState(0),[feedback,setFeedback]=useState(""),[completed,setCompleted]=useState<number[]>([]);
