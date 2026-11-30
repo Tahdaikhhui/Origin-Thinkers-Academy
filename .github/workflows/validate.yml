@@ -32,6 +32,8 @@ jobs:
           node --check journey.js
           node --check advanced-library.js
           node --check junior/library-expansion.js
+          node --check advanced-depth.js
+          node --check junior/deeper-learning.js
           node --test tests/content.test.cjs
       - uses: actions/setup-python@v5
         with:
@@ -45,7 +47,7 @@ jobs:
       - name: Package static deployment
         run: |
           mkdir -p dist
-          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js advanced-progression.js thinking-content.js thinking-studio.js journey.js advanced-library.js style.css mark.svg orbit.svg .nojekyll junior
+          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js advanced-progression.js thinking-content.js thinking-studio.js journey.js advanced-library.js advanced-depth.js style.css mark.svg orbit.svg .nojekyll junior
       - uses: actions/upload-artifact@v4
         with:
           name: origin-static-release
