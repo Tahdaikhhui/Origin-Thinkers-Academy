@@ -45,3 +45,6 @@ The Next.js export includes an opt-in offline library. Choose Junior (88 current
 
 ## Junior Visual Mathematics Studio
 Four interactive manipulatives: number garden, equal groups, fractions and place value. Includes 12 independent practice questions with feedback. Studio questions are separate from the official curriculum checks. All controls support keyboard interaction. No additional lesson-count claim.
+
+## Distinct learning divisions
+The single academy entrance owns the portrait gallery. Inside each division, only its own study sequence, curriculum, studio links, offline download controls and learner backup/import scope are displayed. To change divisions, return to the academy entrance. Mismatched lesson IDs and Junior-only studio routes in Advanced are rejected by the route parser. Existing shared storage format is preserved with division-prefixed keys; separation is educational navigation, not authentication or a parental lock. Junior follows Genesis, Discovery, Explorer, Architect; Advanced follows Foundation, Applied. Pathway cards filter the actual catalog; the last checked lesson can be revisited. The Junior science studio offers idealized shadow geometry, turning-effect balance and the water cycle, with prediction and feedback. No additional curriculum lesson count is claimed.
