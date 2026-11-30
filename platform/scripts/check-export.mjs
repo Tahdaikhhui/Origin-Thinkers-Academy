@@ -1,5 +1,7 @@
 import {readdirSync,statSync,writeFileSync,existsSync,readFileSync,mkdirSync} from "node:fs";
-import {resolve} from "node:path";
+import {resolve,relative,dirname} from "node:path";
+import {createHash} from "node:crypto";
+import {fileURLToPath} from "node:url";
 import {hash} from "./catalog-core.mjs";
 const root=resolve("out"),limit=18000,maxFile=20*1024*1024;
 if(!existsSync(resolve(root,"index.html"))||!existsSync(resolve(root,"legacy/junior/index.html")))throw Error("Export missing required pages");
@@ -12,3 +14,17 @@ function walk(dir){for(const item of readdirSync(dir,{withFileTypes:true})){cons
 const catalog=resolve(root,"catalog"),m=JSON.parse(readFileSync(resolve(catalog,"manifest.json"),"utf8"));for(const c of m.chunks){for(const [name,expected] of [[c.index,c.sha256],[c.content,c.contentSha256]]){const text=readFileSync(resolve(catalog,name),"utf8");if(hash(text)!==expected||JSON.parse(text).length!==c.count)throw Error("Catalog checksum/count mismatch: "+name)}}
 const audit=JSON.parse(readFileSync(resolve(catalog,"review-audit.json"),"utf8"));if(audit.revision!==m.revision||audit.total!==m.total||audit.entries.length!==m.total)throw Error("Review register mismatch");
 console.log(JSON.stringify({files,bytes,largest,actualCatalogEntries:m.total,independentlyReviewed:audit.independentlyReviewed},null,2));
+
+/* Opt-in offline plan; hashes cover exact served bytes, not merely lesson counts. */
+const digest=b=>createHash("sha256").update(b).digest("hex");
+function asset(path,source=path){const bytes=readFileSync(resolve(root,source));return {path,bytes:bytes.length,sha256:digest(bytes)}}
+const shell=[asset("","index.html"),asset("catalog-worker.mjs"),asset("search-core.mjs"),asset("catalog/manifest.json"),...m.chunks.map(c=>asset("catalog/"+c.index))];
+function shellWalk(dir){for(const item of readdirSync(dir,{withFileTypes:true})){const p=resolve(dir,item.name);if(item.isDirectory())shellWalk(p);else if(!p.endsWith(".map"))shell.push(asset(relative(root,p).split("\\").join("/")))}}
+shellWalk(resolve(root,"_next/static"));
+const packs=Object.fromEntries(["junior","advanced"].map(a=>[a,{count:m.counts[a],assets:m.chunks.filter(c=>c.academy===a).map(c=>asset("catalog/"+c.content))}]));
+const template=readFileSync(resolve(dirname(fileURLToPath(import.meta.url)),"offline-worker.js"),"utf8");
+const release=digest(JSON.stringify({shell,packs,worker:digest(template)})).slice(0,24);
+const plan={schemaVersion:1,release,catalogRevision:m.revision,shell,packs};
+for(const [a,p] of Object.entries(packs)){const size=[...shell,...p.assets].reduce((n,x)=>n+x.bytes,0);if(size>20*1024*1024||shell.length+p.assets.length>2000)throw Error("Offline pack exceeds current budget "+a);console.log("Offline pack "+a+": "+p.count+" activities; "+size+" bytes")}
+writeFileSync(resolve(root,"offline-plan.json"),JSON.stringify(plan));
+writeFileSync(resolve(root,"offline-worker.js"),"const ORIGIN_OFFLINE_RELEASE="+JSON.stringify(release)+";\n"+template);

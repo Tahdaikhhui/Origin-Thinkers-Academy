@@ -228,14 +228,14 @@ globalThis.ORIGIN_INSPIRATION=[
     "era": "1918–2020",
     "domain": "Mathematics",
     "contribution": "Calculated and verified trajectories crucial to NASA’s early crewed space missions.",
-    "file": "Katherine Johnson.jpeg",
-    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Katherine_Johnson.jpeg/500px-Katherine_Johnson.jpeg",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson.jpeg",
-    "credit": "NASA",
+    "file": "NASA human computers - Katherine Coleman Goble Johnson.jpg",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/NASA_human_computers_-_Katherine_Coleman_Goble_Johnson.jpg/384px-NASA_human_computers_-_Katherine_Coleman_Goble_Johnson.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:NASA_human_computers_-_Katherine_Coleman_Goble_Johnson.jpg",
+    "credit": "NASA Langley Research Center",
     "license": "Public domain (US government)",
     "source": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
-    "portraitKind": "NASA photograph",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Katherine_Johnson.jpeg"
+    "portraitKind": "1971 NASA portrait",
+    "original": "https://images-assets.nasa.gov/image/LRC-1971-B701_P-03033/LRC-1971-B701_P-03033~large.jpg"
   },
   {
     "id": "khwarizmi",
