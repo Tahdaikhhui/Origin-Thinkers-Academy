@@ -27,3 +27,6 @@ https://nextjs.org/docs/app/guides/static-exports
 
 ## Curriculum depth and review
 24 new original lessons with objectives and misconception guidance. Five OpenStax further-reading links are recorded in the source register. The generated catalog/review-audit.json contains structural checks and content fingerprints, not independent approval. See ../CURRICULUM-REVIEW.md. Independent reviewer count remains zero.
+
+## Guided practice
+All 160 existing learning activities receive a consistent read/example/apply/reflect/check workflow. Fifty activities have individually authored practice guides: all 26 alphabet concepts, 12 Junior subject lessons and 12 Advanced lessons. Each guide contains a goal, three practical steps, an independent transfer task, evidence criteria and an optional review cue. The remaining 110 subject lessons use their existing individual examples/tasks with a shared general practice sequence, not bespoke guides. Notes and the existing local assessment data are preserved; evidence criteria require learner or human judgment and are not automatically graded. Independent educator review remains pending. No new content counts or hosting changes are implied.
