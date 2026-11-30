@@ -107,6 +107,9 @@ with TemporaryDirectory() as temp:
             assert page.evaluate("window.__spoken.at(-1)")==["atom","jenny"]
             page.get_by_role("button",name="Hear sound in words",exact=True).click()
             assert page.evaluate("window.__spoken.at(-1)")==["atom. axis.","jenny"]
+            page.goto(url+"junior/#alphabet/letter-a")
+            expect(page.get_by_role("heading",name="Letter A",exact=True)).to_be_visible()
+            assert "/legacy/junior/" in page.url
             page.goto(url+"legacy/junior/#alphabet/letter-a")
             expect(page.get_by_role("heading",name="Letter A",exact=True)).to_be_visible()
             expect(page.locator("canvas.writing-canvas")).to_be_visible()
