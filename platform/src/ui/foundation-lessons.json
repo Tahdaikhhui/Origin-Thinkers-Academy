@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "l1-reading-1",
+    "level": 1,
+    "strand": "reading",
+    "unit": "Listen and match",
+    "title": "Words are made of sounds",
+    "theory": "Listen to map. Stretch the three sounds without adding extra vowel sounds: /m/ /æ/ /p/.",
+    "guide": "Ask a grown-up to say map slowly. Tap once for each sound. Then say the whole word.",
+    "visual": "map",
+    "game": "Sound tapping",
+    "practice": "Say sun slowly. Tap once for /s/, /ʌ/, /n/.",
+    "checks": [
+      {
+        "prompt": "How many sounds are in map?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "Map has three sounds."
+      },
+      {
+        "prompt": "Which spoken word starts with the same sound as map?",
+        "options": [
+          "sun",
+          "moon",
+          "top"
+        ],
+        "answer": 1,
+        "explanation": "Map and moon start with /m/."
+      }
+    ]
+  },
+  {
+    "id": "l1-reading-2",
+    "level": 1,
+    "strand": "reading",
+    "unit": "Listen and match",
+    "title": "First letter family: s a t p i n",
+    "theory": "A letter has a name and can represent a sound. Learn s, a, t, p, i, n; use short vowels as in sat and pin.",
+    "guide": "Point to each lowercase letter, hear the example words and copy the shapes on paper. A grown-up models the sounds.",
+    "visual": "s a t p i n",
+    "game": "Letter finder",
+    "practice": "Find s and t in sat. Say the sounds in order.",
+    "checks": [
+      {
+        "prompt": "Which is lowercase s?",
+        "options": [
+          "n",
+          "s",
+          "p"
+        ],
+        "answer": 1,
+        "explanation": "s is the lowercase letter S."
+      },
+      {
+        "prompt": "Which letter starts pin?",
+        "options": [
+          "p",
+          "t",
+          "n"
+        ],
+        "answer": 0,
+        "explanation": "Pin starts with p."
+      }
+    ]
+  },
+  {
+    "id": "l1-reading-3",
+    "level": 1,
+    "strand": "reading",
+    "unit": "Listen and match",
+    "title": "Second letter family: m d g o c k",
+    "theory": "Learn m, d, g, o, c, k. In these examples c and k can represent /k/; g is hard as in gap.",
+    "guide": "Look at map, dog, cot and kit. Point to the first letter and say its sound with a grown-up.",
+    "visual": "m d g o c k",
+    "game": "Sound detective",
+    "practice": "Find m in map, d in dog and k in kit.",
+    "checks": [
+      {
+        "prompt": "Which letter starts dog?",
+        "options": [
+          "g",
+          "d",
+          "m"
+        ],
+        "answer": 1,
+        "explanation": "Dog begins with d."
+      },
+      {
+        "prompt": "Which letter starts cot?",
+        "options": [
+          "c",
+          "o",
+          "t"
+        ],
+        "answer": 0,
+        "explanation": "Cot begins with c."
+      }
+    ]
+  },
+  {
+    "id": "l1-reading-4",
+    "level": 1,
+    "strand": "reading",
+    "unit": "Listen and match",
+    "title": "Third letter family: e u r h b f l",
+    "theory": "Learn e, u, r, h, b, f, l. Short e occurs in bed and short u in cup in many English accents.",
+    "guide": "Say bed, red, hut, fun, lip and let. Match the first letters, then trace them.",
+    "visual": "e u r h b f l",
+    "game": "Letter hunt",
+    "practice": "Find b in bed and f in fun. Ask an adult to model the vowel sounds.",
+    "checks": [
+      {
+        "prompt": "Which letter starts fun?",
+        "options": [
+          "l",
+          "f",
+          "h"
+        ],
+        "answer": 1,
+        "explanation": "Fun starts with f."
+      },
+      {
+        "prompt": "Which letter starts lip?",
+        "options": [
+          "r",
+          "b",
+          "l"
+        ],
+        "answer": 2,
+        "explanation": "Lip starts with l."
+      }
+    ]
+  },
+  {
+    "id": "l1-numbers-1",
+    "level": 1,
+    "strand": "numbers",
+    "unit": "Count real things",
+    "title": "One, two and three",
+    "theory": "A number tells how many. Point to each object once and say one number for it.",
+    "guide": "Use three large drawn circles. Touch one, two, three. The last number tells how many altogether.",
+    "visual": 3,
+    "game": "Count the dots",
+    "practice": "Draw two dots and one more. Count them all.",
+    "checks": [
+      {
+        "prompt": "How many dots are shown?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "There are three dots."
+      },
+      {
+        "prompt": "If you take one away from three, how many stay?",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "Two stay."
+      }
+    ]
+  },
+  {
+    "id": "l1-numbers-2",
+    "level": 1,
+    "strand": "numbers",
+    "unit": "Count real things",
+    "title": "Zero and empty groups",
+    "theory": "Zero means none. A group with no objects has zero objects.",
+    "guide": "Draw a circle around two counters. Cross both out. Say zero when nothing remains.",
+    "visual": 0,
+    "game": "Empty basket",
+    "practice": "Show an empty space and then put one drawn dot inside it.",
+    "checks": [
+      {
+        "prompt": "How many dots are shown?",
+        "options": [
+          "0",
+          "1",
+          "2"
+        ],
+        "answer": 0,
+        "explanation": "An empty group has zero."
+      },
+      {
+        "prompt": "Which number describes no books?",
+        "options": [
+          "1",
+          "0",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "Zero means none."
+      }
+    ]
+  },
+  {
+    "id": "l1-numbers-3",
+    "level": 1,
+    "strand": "numbers",
+    "unit": "Count real things",
+    "title": "Count four and five",
+    "theory": "Keep one number for each object. The arrangement does not change the total.",
+    "guide": "Draw five dots. Point once to each. Then draw five in a different arrangement and count again.",
+    "visual": 5,
+    "game": "Dot explorer",
+    "practice": "Make a group of four dots and a group of five. Compare.",
+    "checks": [
+      {
+        "prompt": "How many dots are shown?",
+        "options": [
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Five dots."
+      },
+      {
+        "prompt": "Which group has more: four or five?",
+        "options": [
+          "4",
+          "5",
+          "same"
+        ],
+        "answer": 1,
+        "explanation": "Five is one more than four."
+      }
+    ]
+  },
+  {
+    "id": "l1-numbers-4",
+    "level": 1,
+    "strand": "numbers",
+    "unit": "Count real things",
+    "title": "Count six through ten",
+    "theory": "After five, count six, seven, eight, nine and ten. A ten-frame helps organize objects.",
+    "guide": "Fill a row of five dots and then four more. Count nine. Add one to make ten.",
+    "visual": 9,
+    "game": "Ten-frame explorer",
+    "practice": "Draw ten boxes in two rows of five. Fill eight.",
+    "checks": [
+      {
+        "prompt": "How many dots are shown?",
+        "options": [
+          "8",
+          "9",
+          "10"
+        ],
+        "answer": 1,
+        "explanation": "Five plus four is nine."
+      },
+      {
+        "prompt": "What number comes after nine?",
+        "options": [
+          "8",
+          "10",
+          "11"
+        ],
+        "answer": 1,
+        "explanation": "Ten comes after nine."
+      }
+    ]
+  },
+  {
+    "id": "l1-geometry-1",
+    "level": 1,
+    "strand": "geometry",
+    "unit": "Meet shapes",
+    "title": "Circles and curved edges",
+    "theory": "A circle is round. Its boundary has no straight sides or corners.",
+    "guide": "Draw a circle. Trace around it with a finger. Compare it with a square.",
+    "visual": "circle",
+    "game": "Shape hunt",
+    "practice": "Find a round object such as a lid. Trace its outline on paper.",
+    "checks": [
+      {
+        "prompt": "Which shape has no corners?",
+        "options": [
+          "circle",
+          "triangle",
+          "square"
+        ],
+        "answer": 0,
+        "explanation": "A circle has no corners."
+      },
+      {
+        "prompt": "Which shape has four straight sides?",
+        "options": [
+          "circle",
+          "square",
+          "triangle"
+        ],
+        "answer": 1,
+        "explanation": "A square has four straight sides."
+      }
+    ]
+  },
+  {
+    "id": "l1-geometry-2",
+    "level": 1,
+    "strand": "geometry",
+    "unit": "Meet shapes",
+    "title": "Triangles",
+    "theory": "A triangle has three straight sides and three corners. Turning it does not change its name.",
+    "guide": "Draw three dots, join them with straight lines and count the sides.",
+    "visual": "triangle",
+    "game": "Corner counter",
+    "practice": "Draw a triangle pointing sideways and count its corners.",
+    "checks": [
+      {
+        "prompt": "How many sides has a triangle?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "Three straight sides."
+      },
+      {
+        "prompt": "Which shape has three corners?",
+        "options": [
+          "square",
+          "circle",
+          "triangle"
+        ],
+        "answer": 2,
+        "explanation": "A triangle has three corners."
+      }
+    ]
+  },
+  {
+    "id": "l1-geometry-3",
+    "level": 1,
+    "strand": "geometry",
+    "unit": "Meet shapes",
+    "title": "Squares and rectangles",
+    "theory": "A rectangle has four right angles. A square is a special rectangle with four equal sides.",
+    "guide": "Trace a square and a longer rectangle. Count four sides and four corners on both.",
+    "visual": "rectangle",
+    "game": "Shape comparison",
+    "practice": "Draw a square and a rectangle that is not a square.",
+    "checks": [
+      {
+        "prompt": "How many corners has a rectangle?",
+        "options": [
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "explanation": "Four corners."
+      },
+      {
+        "prompt": "Which shape always has four equal sides and four right angles?",
+        "options": [
+          "triangle",
+          "square",
+          "circle"
+        ],
+        "answer": 1,
+        "explanation": "A square has both properties."
+      }
+    ]
+  },
+  {
+    "id": "l1-geometry-4",
+    "level": 1,
+    "strand": "geometry",
+    "unit": "Meet shapes",
+    "title": "Position and direction",
+    "theory": "Words such as above, below, left and right describe where things are.",
+    "guide": "Draw a square. Put a dot above it, then a dot below it.",
+    "visual": "position",
+    "game": "Position play",
+    "practice": "Move a pencil to the left and right of a paper square.",
+    "checks": [
+      {
+        "prompt": "In the picture, where is the dot?",
+        "options": [
+          "above",
+          "below",
+          "inside"
+        ],
+        "answer": 0,
+        "explanation": "The dot is above the square."
+      },
+      {
+        "prompt": "Where is the ground relative to a standing child?",
+        "options": [
+          "above",
+          "below",
+          "inside"
+        ],
+        "answer": 1,
+        "explanation": "The ground is below."
+      }
+    ]
+  },
+  {
+    "id": "l2-reading-1",
+    "level": 2,
+    "strand": "reading",
+    "unit": "Build and read words",
+    "title": "Final letter family: j v w x y z q",
+    "theory": "Learn j, v, w, x, y, z and q. In most beginner English words q is followed by u; x often represents /ks/ at the end.",
+    "guide": "Say jam, van, web, fox, yes, zip and quit. Point to the relevant letter.",
+    "visual": "j v w x y z qu",
+    "game": "Find the letter",
+    "practice": "Trace the seven lowercase letters. Match x with fox and qu with quit.",
+    "checks": [
+      {
+        "prompt": "Which letter ends fox?",
+        "options": [
+          "f",
+          "x",
+          "q"
+        ],
+        "answer": 1,
+        "explanation": "Fox ends in x."
+      },
+      {
+        "prompt": "Which pair starts quit?",
+        "options": [
+          "qu",
+          "wh",
+          "sh"
+        ],
+        "answer": 0,
+        "explanation": "Quit starts with qu."
+      }
+    ]
+  },
+  {
+    "id": "l2-reading-2",
+    "level": 2,
+    "strand": "reading",
+    "unit": "Build and read words",
+    "title": "Blend short a words",
+    "theory": "Blend from left to right: /s/ /æ/ /t/ becomes sat. Do not guess from pictures.",
+    "guide": "Slide your finger under s-a-t, then repeat with mat and tap. Say the whole word.",
+    "visual": "sat mat tap",
+    "game": "Word builder",
+    "practice": "Build the word mat using the tiles m, a, t. Then read it aloud.",
+    "checks": [
+      {
+        "prompt": "Which letters spell sat?",
+        "options": [
+          "s a t",
+          "s i t",
+          "t a p"
+        ],
+        "answer": 0,
+        "explanation": "s-a-t spells sat."
+      },
+      {
+        "prompt": "Which word changes only the first letter of mat to s?",
+        "options": [
+          "map",
+          "sat",
+          "sit"
+        ],
+        "answer": 1,
+        "explanation": "Replace m with s."
+      }
+    ]
+  },
+  {
+    "id": "l2-reading-3",
+    "level": 2,
+    "strand": "reading",
+    "unit": "Build and read words",
+    "title": "Blend short i and o words",
+    "theory": "The middle vowel changes the word. Compare sit with sat, and pot with pit.",
+    "guide": "Read sit, pin, pot, dog. Stretch sounds, then blend them together.",
+    "visual": "sit pin pot dog",
+    "game": "Word builder",
+    "practice": "Build pin, then replace i with a to make pan.",
+    "checks": [
+      {
+        "prompt": "Which word spells p-i-n?",
+        "options": [
+          "pan",
+          "pin",
+          "pot"
+        ],
+        "answer": 1,
+        "explanation": "p-i-n spells pin."
+      },
+      {
+        "prompt": "Change the vowel in pot to i.",
+        "options": [
+          "pit",
+          "pat",
+          "top"
+        ],
+        "answer": 0,
+        "explanation": "p-i-t spells pit."
+      }
+    ]
+  },
+  {
+    "id": "l2-reading-4",
+    "level": 2,
+    "strand": "reading",
+    "unit": "Build and read words",
+    "title": "Blend short e and u words",
+    "theory": "Short vowels help distinguish words: bed and bud, pet and put have different pronunciations; put is not a regular short-u example.",
+    "guide": "Practice bed, red, pen, cup, sun and fun. Read each sound in order, then blend.",
+    "visual": "bed pen cup sun",
+    "game": "Word builder",
+    "practice": "Build sun and then change s to f.",
+    "checks": [
+      {
+        "prompt": "Which word is f-u-n?",
+        "options": [
+          "fan",
+          "fun",
+          "fin"
+        ],
+        "answer": 1,
+        "explanation": "f-u-n spells fun."
+      },
+      {
+        "prompt": "Which word changes cup's first letter to p?",
+        "options": [
+          "pup",
+          "pop",
+          "pip"
+        ],
+        "answer": 0,
+        "explanation": "p-u-p spells pup."
+      }
+    ]
+  },
+  {
+    "id": "l2-numbers-1",
+    "level": 2,
+    "strand": "numbers",
+    "unit": "Numbers and operations",
+    "title": "Numbers eleven to twenty",
+    "theory": "Ten and some extra ones make teen numbers. Eleven is ten plus one; twenty is two tens.",
+    "guide": "Draw a full ten-frame and five extra dots. Count fifteen.",
+    "visual": 15,
+    "game": "Teen number builder",
+    "practice": "Draw ten and two extra dots to make twelve.",
+    "checks": [
+      {
+        "prompt": "How many dots are shown?",
+        "options": [
+          "14",
+          "15",
+          "16"
+        ],
+        "answer": 1,
+        "explanation": "Ten plus five is fifteen."
+      },
+      {
+        "prompt": "What comes after nineteen?",
+        "options": [
+          "18",
+          "20",
+          "21"
+        ],
+        "answer": 1,
+        "explanation": "Twenty comes after nineteen."
+      }
+    ]
+  },
+  {
+    "id": "l2-numbers-2",
+    "level": 2,
+    "strand": "numbers",
+    "unit": "Numbers and operations",
+    "title": "Compare and order",
+    "theory": "More means a larger number; fewer means a smaller number. Match objects one to one to compare.",
+    "guide": "Draw six dots and four dots below. Match each pair. Two are left unmatched.",
+    "visual": 6,
+    "game": "Which is more?",
+    "practice": "Compare seven and nine with drawn dots.",
+    "checks": [
+      {
+        "prompt": "Which number is greater?",
+        "options": [
+          "4",
+          "6",
+          "same"
+        ],
+        "answer": 1,
+        "explanation": "Six is greater than four."
+      },
+      {
+        "prompt": "Which comes first in counting?",
+        "options": [
+          "9",
+          "7",
+          "10"
+        ],
+        "answer": 1,
+        "explanation": "Seven comes before nine."
+      }
+    ]
+  },
+  {
+    "id": "l2-numbers-3",
+    "level": 2,
+    "strand": "numbers",
+    "unit": "Numbers and operations",
+    "title": "Add by joining",
+    "theory": "Addition joins groups. The plus sign tells us to combine and the equals sign says the quantities are equal.",
+    "guide": "Draw three dots and two more. Count five. Write 3 + 2 = 5.",
+    "visual": 5,
+    "game": "Join the groups",
+    "practice": "Draw four dots and three more. Count the total.",
+    "checks": [
+      {
+        "prompt": "3 + 2 = ?",
+        "options": [
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Three and two make five."
+      },
+      {
+        "prompt": "4 + 3 = ?",
+        "options": [
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 1,
+        "explanation": "Four and three make seven."
+      }
+    ]
+  },
+  {
+    "id": "l2-numbers-4",
+    "level": 2,
+    "strand": "numbers",
+    "unit": "Numbers and operations",
+    "title": "Subtract by taking away",
+    "theory": "Subtraction finds what remains or the difference between quantities.",
+    "guide": "Draw seven dots. Cross out three. Count four remaining.",
+    "visual": 4,
+    "game": "Take away",
+    "practice": "Draw nine dots and cross out two.",
+    "checks": [
+      {
+        "prompt": "7 − 3 = ?",
+        "options": [
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "explanation": "Four remain."
+      },
+      {
+        "prompt": "9 − 2 = ?",
+        "options": [
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 1,
+        "explanation": "Seven remain."
+      }
+    ]
+  },
+  {
+    "id": "l2-geometry-1",
+    "level": 2,
+    "strand": "geometry",
+    "unit": "Sort and compose",
+    "title": "Turn a shape",
+    "theory": "A shape keeps its properties when it turns. A triangle can point up, down or sideways.",
+    "guide": "Draw a triangle, turn the page, count its three sides again.",
+    "visual": "turned",
+    "game": "Rotation finder",
+    "practice": "Turn a square drawing a quarter turn. Count its corners.",
+    "checks": [
+      {
+        "prompt": "A turned triangle still has how many sides?",
+        "options": [
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "explanation": "Rotation preserves its three sides."
+      },
+      {
+        "prompt": "A turned square has how many corners?",
+        "options": [
+          "3",
+          "4",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "It still has four corners."
+      }
+    ]
+  },
+  {
+    "id": "l2-geometry-2",
+    "level": 2,
+    "strand": "geometry",
+    "unit": "Sort and compose",
+    "title": "Sort by properties",
+    "theory": "Sort shapes using a rule, such as number of straight sides or number of corners.",
+    "guide": "Draw a circle, triangle, square and rectangle. Group the shapes with four straight sides.",
+    "visual": "sort",
+    "game": "Shape sorter",
+    "practice": "Make a group with three corners and another with four corners.",
+    "checks": [
+      {
+        "prompt": "Which pair both have four sides?",
+        "options": [
+          "circle and triangle",
+          "square and rectangle",
+          "triangle and square"
+        ],
+        "answer": 1,
+        "explanation": "Squares and rectangles both have four sides."
+      },
+      {
+        "prompt": "Which has no straight sides?",
+        "options": [
+          "triangle",
+          "rectangle",
+          "circle"
+        ],
+        "answer": 2,
+        "explanation": "A circle has no straight sides."
+      }
+    ]
+  },
+  {
+    "id": "l2-geometry-3",
+    "level": 2,
+    "strand": "geometry",
+    "unit": "Sort and compose",
+    "title": "Build a bigger shape",
+    "theory": "Shapes can be combined. Two matching right triangles made by cutting a square diagonally can form the square again.",
+    "guide": "Draw a square with a diagonal. Point to the two triangles.",
+    "visual": "compose",
+    "game": "Puzzle builder",
+    "practice": "Draw the two triangular pieces separately, then put their matching diagonal edges together in a sketch.",
+    "checks": [
+      {
+        "prompt": "How many triangles are inside the divided square?",
+        "options": [
+          "1",
+          "2",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "The diagonal creates two triangles."
+      },
+      {
+        "prompt": "What was the whole shape?",
+        "options": [
+          "circle",
+          "square",
+          "triangle"
+        ],
+        "answer": 1,
+        "explanation": "It was a square."
+      }
+    ]
+  },
+  {
+    "id": "l2-geometry-4",
+    "level": 2,
+    "strand": "geometry",
+    "unit": "Sort and compose",
+    "title": "Follow a grid path",
+    "theory": "A grid organizes positions into rows and columns. A move changes position by one square.",
+    "guide": "Start at the top-left square. Move right once and down once.",
+    "visual": "grid",
+    "game": "Path explorer",
+    "practice": "Draw a three-by-three grid. Move right twice then down once.",
+    "checks": [
+      {
+        "prompt": "How many moves in right, right, down?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "There are three moves."
+      },
+      {
+        "prompt": "From the top left, right once moves into which column?",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "It reaches column two."
+      }
+    ]
+  },
+  {
+    "id": "l3-reading-1",
+    "level": 3,
+    "strand": "reading",
+    "unit": "Read connected text",
+    "title": "Two letters, one sound: sh ch th",
+    "theory": "Some pairs of letters represent one sound. Sh in ship, ch in chat, and th in thin are common examples; th in this is voiced.",
+    "guide": "Read ship, shop, chat, chip and thin. Underline the two-letter sound units.",
+    "visual": "ship chat thin",
+    "game": "Sound pair builder",
+    "practice": "Build ship with sh, i, p; change i to o.",
+    "checks": [
+      {
+        "prompt": "Which pair starts ship?",
+        "options": [
+          "ch",
+          "sh",
+          "th"
+        ],
+        "answer": 1,
+        "explanation": "Sh represents the first sound."
+      },
+      {
+        "prompt": "Which word starts with ch?",
+        "options": [
+          "thin",
+          "shop",
+          "chat"
+        ],
+        "answer": 2,
+        "explanation": "Chat starts with ch."
+      }
+    ]
+  },
+  {
+    "id": "l3-reading-2",
+    "level": 3,
+    "strand": "reading",
+    "unit": "Read connected text",
+    "title": "Read words with consonant blends",
+    "theory": "In a blend, each consonant keeps its sound, as in s-t in stop or f-l in flag.",
+    "guide": "Blend s-t-o-p slowly, then read stop, flag, plan and clap.",
+    "visual": "stop flag plan clap",
+    "game": "Blend builder",
+    "practice": "Build stop, then read step with a different vowel.",
+    "checks": [
+      {
+        "prompt": "Which word begins with two separate consonant sounds /s/ /t/?",
+        "options": [
+          "ship",
+          "stop",
+          "top"
+        ],
+        "answer": 1,
+        "explanation": "Stop starts with s and t."
+      },
+      {
+        "prompt": "Which begins with /f/ /l/?",
+        "options": [
+          "flag",
+          "fan",
+          "chat"
+        ],
+        "answer": 0,
+        "explanation": "Flag begins with f and l."
+      }
+    ]
+  },
+  {
+    "id": "l3-reading-3",
+    "level": 3,
+    "strand": "reading",
+    "unit": "Read connected text",
+    "title": "Read a simple sentence",
+    "theory": "Words in a sentence work together. Start at the left, read each word and pause at a full stop.",
+    "guide": "Read aloud: Sam can sit. Sam can tap. A grown-up may model any unfamiliar word.",
+    "visual": "Sam can sit. Sam can tap.",
+    "game": "Sentence explorer",
+    "practice": "Read: Sam can tap. Show the action with your hand.",
+    "checks": [
+      {
+        "prompt": "What can Sam do in the first sentence?",
+        "options": [
+          "sit",
+          "run",
+          "jump"
+        ],
+        "answer": 0,
+        "explanation": "Sam can sit."
+      },
+      {
+        "prompt": "What can Sam do in the second sentence?",
+        "options": [
+          "swim",
+          "tap",
+          "hop"
+        ],
+        "answer": 1,
+        "explanation": "Sam can tap."
+      }
+    ]
+  },
+  {
+    "id": "l3-reading-4",
+    "level": 3,
+    "strand": "reading",
+    "unit": "Read connected text",
+    "title": "Read a short story",
+    "theory": "Reading is understanding what the words say, not just saying them aloud.",
+    "guide": "Read: A cat sat on a mat. A dog ran up. The cat got up. Ask a grown-up to teach the irregular word the if needed.",
+    "visual": "A cat sat on a mat. A dog ran up. The cat got up.",
+    "game": "Story detective",
+    "practice": "Read again. Retell the events in order without looking.",
+    "checks": [
+      {
+        "prompt": "Where did the cat sit?",
+        "options": [
+          "on a mat",
+          "in a box",
+          "on a bed"
+        ],
+        "answer": 0,
+        "explanation": "The cat sat on a mat."
+      },
+      {
+        "prompt": "What happened after the dog ran up?",
+        "options": [
+          "The cat slept",
+          "The cat got up",
+          "The dog sat"
+        ],
+        "answer": 1,
+        "explanation": "The cat got up."
+      }
+    ]
+  },
+  {
+    "id": "l3-numbers-1",
+    "level": 3,
+    "strand": "numbers",
+    "unit": "Groups and place value",
+    "title": "Tens and ones to 99",
+    "theory": "A two-digit number uses tens and ones. Three tens and four ones make thirty-four.",
+    "guide": "Draw three groups of ten and four loose dots. Write 30 + 4 = 34.",
+    "visual": "34",
+    "game": "Bundle builder",
+    "practice": "Build five tens and two ones on paper.",
+    "checks": [
+      {
+        "prompt": "Three tens and four ones make?",
+        "options": [
+          "43",
+          "34",
+          "7"
+        ],
+        "answer": 1,
+        "explanation": "Three tens are 30; add four."
+      },
+      {
+        "prompt": "Five tens and two ones make?",
+        "options": [
+          "25",
+          "52",
+          "7"
+        ],
+        "answer": 1,
+        "explanation": "50 + 2 = 52."
+      }
+    ]
+  },
+  {
+    "id": "l3-numbers-2",
+    "level": 3,
+    "strand": "numbers",
+    "unit": "Groups and place value",
+    "title": "Add across ten",
+    "theory": "Break a number into parts to make ten first. For 8 + 5, split five into two and three.",
+    "guide": "Fill eight boxes in a ten-frame. Add two to make ten, then three more.",
+    "visual": "8 + 5 = 10 + 3",
+    "game": "Make ten",
+    "practice": "Use the same method for 9 + 4.",
+    "checks": [
+      {
+        "prompt": "8 + 5 = ?",
+        "options": [
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": 1,
+        "explanation": "Ten plus three is thirteen."
+      },
+      {
+        "prompt": "9 + 4 = ?",
+        "options": [
+          "12",
+          "13",
+          "15"
+        ],
+        "answer": 1,
+        "explanation": "Ten plus three is thirteen."
+      }
+    ]
+  },
+  {
+    "id": "l3-numbers-3",
+    "level": 3,
+    "strand": "numbers",
+    "unit": "Groups and place value",
+    "title": "Equal groups",
+    "theory": "Multiplication counts equal groups. Three groups of four make twelve.",
+    "guide": "Draw three circles, with four dots inside each. Count by fours.",
+    "visual": "4 + 4 + 4",
+    "game": "Group explorer",
+    "practice": "Draw five groups of two.",
+    "checks": [
+      {
+        "prompt": "Three groups of four make?",
+        "options": [
+          "7",
+          "12",
+          "16"
+        ],
+        "answer": 1,
+        "explanation": "4 + 4 + 4 = 12."
+      },
+      {
+        "prompt": "Five groups of two make?",
+        "options": [
+          "7",
+          "10",
+          "12"
+        ],
+        "answer": 1,
+        "explanation": "Five twos make ten."
+      }
+    ]
+  },
+  {
+    "id": "l3-numbers-4",
+    "level": 3,
+    "strand": "numbers",
+    "unit": "Groups and place value",
+    "title": "Share equally",
+    "theory": "Division separates a collection into equal groups. Twelve shared among three makes four in each.",
+    "guide": "Draw twelve dots and three baskets. Give one dot to each basket in turn.",
+    "visual": "12 ÷ 3",
+    "game": "Fair share",
+    "practice": "Share eight dots among two baskets.",
+    "checks": [
+      {
+        "prompt": "12 shared among 3 gives each?",
+        "options": [
+          "3",
+          "4",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Each receives four."
+      },
+      {
+        "prompt": "8 shared among 2 gives each?",
+        "options": [
+          "2",
+          "4",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Each receives four."
+      }
+    ]
+  },
+  {
+    "id": "l3-geometry-1",
+    "level": 3,
+    "strand": "geometry",
+    "unit": "Measure and explore space",
+    "title": "Length with equal units",
+    "theory": "Measure by placing equal units end to end without gaps or overlaps.",
+    "guide": "Draw a line spanning five equal boxes. Count the boxes.",
+    "visual": "length",
+    "game": "Measure the line",
+    "practice": "Draw two lines, one three units and one five units.",
+    "checks": [
+      {
+        "prompt": "How many units long is the shown line?",
+        "options": [
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "It spans five equal units."
+      },
+      {
+        "prompt": "Which line is longer?",
+        "options": [
+          "3 units",
+          "5 units",
+          "same"
+        ],
+        "answer": 1,
+        "explanation": "Five units is longer."
+      }
+    ]
+  },
+  {
+    "id": "l3-geometry-2",
+    "level": 3,
+    "strand": "geometry",
+    "unit": "Measure and explore space",
+    "title": "Mirror symmetry",
+    "theory": "A mirror line divides a symmetrical figure into matching reflected halves.",
+    "guide": "Draw a vertical line and two matching squares equally far from it.",
+    "visual": "mirror",
+    "game": "Mirror builder",
+    "practice": "Draw a triangle on one side of the line and reflect it on the other.",
+    "checks": [
+      {
+        "prompt": "How many matching tiles for three original tiles?",
+        "options": [
+          "2",
+          "3",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Each tile gets one reflection."
+      },
+      {
+        "prompt": "A reflection changes a shape's side lengths?",
+        "options": [
+          "Yes",
+          "No",
+          "Always doubles them"
+        ],
+        "answer": 1,
+        "explanation": "Reflection preserves length."
+      }
+    ]
+  },
+  {
+    "id": "l3-geometry-3",
+    "level": 3,
+    "strand": "geometry",
+    "unit": "Measure and explore space",
+    "title": "Solid shapes",
+    "theory": "A solid shape takes up space. A cube has flat square faces; a sphere has a curved surface.",
+    "guide": "Look at a box and a ball. Draw both. Compare flat and curved surfaces.",
+    "visual": "solid",
+    "game": "Solid detective",
+    "practice": "Find a safe box and a round ball. Compare how they sit or roll.",
+    "checks": [
+      {
+        "prompt": "Which has six square faces?",
+        "options": [
+          "sphere",
+          "cube",
+          "cone"
+        ],
+        "answer": 1,
+        "explanation": "A cube has six square faces."
+      },
+      {
+        "prompt": "Which can roll in any direction on a flat surface?",
+        "options": [
+          "sphere",
+          "cube",
+          "square tile"
+        ],
+        "answer": 0,
+        "explanation": "A sphere has a curved surface."
+      }
+    ]
+  },
+  {
+    "id": "l3-geometry-4",
+    "level": 3,
+    "strand": "geometry",
+    "unit": "Measure and explore space",
+    "title": "Coordinates and routes",
+    "theory": "A row and column identify a position. Count rows from top and columns from left.",
+    "guide": "Draw a three-by-three grid. Mark row two, column three.",
+    "visual": "grid-target",
+    "game": "Map explorer",
+    "practice": "Mark row three, column one on your own grid.",
+    "checks": [
+      {
+        "prompt": "Which position is marked?",
+        "options": [
+          "row 1 column 3",
+          "row 2 column 3",
+          "row 3 column 2"
+        ],
+        "answer": 1,
+        "explanation": "The mark is in row two, column three."
+      },
+      {
+        "prompt": "Which row is directly below row two?",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "Row three is below row two."
+      }
+    ]
+  },
+  {
+    "id": "l4-reading-1",
+    "level": 4,
+    "strand": "reading",
+    "unit": "Read, understand and express",
+    "title": "Long vowel patterns",
+    "theory": "A final silent e often changes a vowel sound: cap/cape, kit/kite, hop/hope. There are exceptions.",
+    "guide": "Compare cap and cape. Read both words. Notice how the vowel changes.",
+    "visual": "cap cape kit kite hop hope",
+    "game": "Word transformation",
+    "practice": "Read tap and tape. Explain how the final e changes the sound.",
+    "checks": [
+      {
+        "prompt": "Which word has the long i sound?",
+        "options": [
+          "kit",
+          "kite",
+          "sit"
+        ],
+        "answer": 1,
+        "explanation": "Kite has a long i sound."
+      },
+      {
+        "prompt": "Which word is made by adding e to hop?",
+        "options": [
+          "hope",
+          "heap",
+          "shop"
+        ],
+        "answer": 0,
+        "explanation": "Hop + e becomes hope."
+      }
+    ]
+  },
+  {
+    "id": "l4-reading-2",
+    "level": 4,
+    "strand": "reading",
+    "unit": "Read, understand and express",
+    "title": "Read and infer",
+    "theory": "An inference uses clues from the text plus what we know. It is not a fact stated directly.",
+    "guide": "Read: Rain fell. Mina put on boots and took an umbrella. She went out.",
+    "visual": "Rain fell. Mina put on boots and took an umbrella. She went out.",
+    "game": "Clue detective",
+    "practice": "Explain why Mina might have taken an umbrella.",
+    "checks": [
+      {
+        "prompt": "What did Mina take?",
+        "options": [
+          "a book",
+          "an umbrella",
+          "a ball"
+        ],
+        "answer": 1,
+        "explanation": "The text says she took an umbrella."
+      },
+      {
+        "prompt": "Why probably did she take it?",
+        "options": [
+          "To stay dry",
+          "To count",
+          "To sleep"
+        ],
+        "answer": 0,
+        "explanation": "The rain is the clue."
+      }
+    ]
+  },
+  {
+    "id": "l4-reading-3",
+    "level": 4,
+    "strand": "reading",
+    "unit": "Read, understand and express",
+    "title": "Retell in sequence",
+    "theory": "A story has events in an order. Use first, next and last to retell the key actions.",
+    "guide": "Read: Jo planted a seed. Jo watered it. A small shoot grew.",
+    "visual": "Jo planted a seed. Jo watered it. A small shoot grew.",
+    "game": "Story order",
+    "practice": "Tell the three events in your own words.",
+    "checks": [
+      {
+        "prompt": "What happened first?",
+        "options": [
+          "A shoot grew",
+          "Jo planted a seed",
+          "Jo watered it"
+        ],
+        "answer": 1,
+        "explanation": "Planting came first."
+      },
+      {
+        "prompt": "What happened last?",
+        "options": [
+          "Jo planted",
+          "Jo watered",
+          "A shoot grew"
+        ],
+        "answer": 2,
+        "explanation": "The shoot grew last."
+      }
+    ]
+  },
+  {
+    "id": "l4-reading-4",
+    "level": 4,
+    "strand": "reading",
+    "unit": "Read, understand and express",
+    "title": "Write a clear sentence",
+    "theory": "A sentence expresses a complete idea. Start with a capital letter, leave spaces and end with punctuation.",
+    "guide": "Read: The red kite flew. Write a different sentence describing something you see.",
+    "visual": "The red kite flew.",
+    "game": "Sentence workshop",
+    "practice": "Write two connected sentences about a safe object. Read them aloud to a grown-up.",
+    "checks": [
+      {
+        "prompt": "Which is a complete sentence?",
+        "options": [
+          "red kite",
+          "The kite flew.",
+          "flew the"
+        ],
+        "answer": 1,
+        "explanation": "It expresses a complete idea."
+      },
+      {
+        "prompt": "Which punctuation usually ends a statement?",
+        "options": [
+          "?",
+          ";",
+          "."
+        ],
+        "answer": 2,
+        "explanation": "A full stop usually ends a statement."
+      }
+    ]
+  },
+  {
+    "id": "l4-numbers-1",
+    "level": 4,
+    "strand": "numbers",
+    "unit": "Apply arithmetic",
+    "title": "Add two-digit numbers",
+    "theory": "Combine tens with tens and ones with ones. Regroup ten ones as one ten when necessary.",
+    "guide": "For 27 + 15, combine 20 + 10 and 7 + 5. Twelve ones make one ten and two ones.",
+    "visual": "27 + 15 = 42",
+    "game": "Regroup workshop",
+    "practice": "Work out 36 + 17 using tens and ones.",
+    "checks": [
+      {
+        "prompt": "27 + 15 = ?",
+        "options": [
+          "32",
+          "42",
+          "412"
+        ],
+        "answer": 1,
+        "explanation": "30 + 12 = 42."
+      },
+      {
+        "prompt": "36 + 17 = ?",
+        "options": [
+          "43",
+          "53",
+          "63"
+        ],
+        "answer": 1,
+        "explanation": "40 + 13 = 53."
+      }
+    ]
+  },
+  {
+    "id": "l4-numbers-2",
+    "level": 4,
+    "strand": "numbers",
+    "unit": "Apply arithmetic",
+    "title": "Subtract using place value",
+    "theory": "When there are not enough ones, exchange one ten for ten ones.",
+    "guide": "For 42 − 17, exchange one ten: 3 tens and 12 ones. Remove one ten and seven ones.",
+    "visual": "42 − 17 = 25",
+    "game": "Exchange workshop",
+    "practice": "Try 51 − 26 with drawn bundles.",
+    "checks": [
+      {
+        "prompt": "42 − 17 = ?",
+        "options": [
+          "25",
+          "35",
+          "31"
+        ],
+        "answer": 0,
+        "explanation": "Two tens and five ones remain."
+      },
+      {
+        "prompt": "51 − 26 = ?",
+        "options": [
+          "25",
+          "35",
+          "27"
+        ],
+        "answer": 0,
+        "explanation": "Four tens and eleven ones minus two tens and six ones leaves 25."
+      }
+    ]
+  },
+  {
+    "id": "l4-numbers-3",
+    "level": 4,
+    "strand": "numbers",
+    "unit": "Apply arithmetic",
+    "title": "Fractions of equal wholes",
+    "theory": "A fraction describes equal parts of a whole. The denominator counts all equal parts; the numerator counts selected parts.",
+    "guide": "Divide a rectangle into four equal sections. Shade three: three quarters.",
+    "visual": "fraction",
+    "game": "Fraction builder",
+    "practice": "Draw eight equal parts and shade four. Compare with one half.",
+    "checks": [
+      {
+        "prompt": "How many of four parts make three quarters?",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "Three of four equal parts."
+      },
+      {
+        "prompt": "How many of eight equal parts make one half?",
+        "options": [
+          "2",
+          "4",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "Four of eight make half."
+      }
+    ]
+  },
+  {
+    "id": "l4-numbers-4",
+    "level": 4,
+    "strand": "numbers",
+    "unit": "Apply arithmetic",
+    "title": "Solve a two-step problem",
+    "theory": "Read carefully, identify quantities, choose operations, and check whether the answer makes sense.",
+    "guide": "A shelf has 12 books. Four more arrive; three are borrowed. 12 + 4 − 3 = 13.",
+    "visual": "12 + 4 − 3",
+    "game": "Story maths",
+    "practice": "A box has 15 pencils. Add 5 and give away 7.",
+    "checks": [
+      {
+        "prompt": "How many books remain?",
+        "options": [
+          "12",
+          "13",
+          "19"
+        ],
+        "answer": 1,
+        "explanation": "Sixteen minus three is thirteen."
+      },
+      {
+        "prompt": "How many pencils remain?",
+        "options": [
+          "12",
+          "13",
+          "20"
+        ],
+        "answer": 1,
+        "explanation": "Twenty minus seven is thirteen."
+      }
+    ]
+  },
+  {
+    "id": "l4-geometry-1",
+    "level": 4,
+    "strand": "geometry",
+    "unit": "Build with mathematics",
+    "title": "Area in square units",
+    "theory": "Area measures the surface inside a shape. Count unit squares without gaps or overlaps.",
+    "guide": "A rectangle four squares wide and three squares high has 12 unit squares.",
+    "visual": "area",
+    "game": "Tile the floor",
+    "practice": "Draw a rectangle five units wide and two high.",
+    "checks": [
+      {
+        "prompt": "What is the area of the shown rectangle?",
+        "options": [
+          "7",
+          "12",
+          "14"
+        ],
+        "answer": 1,
+        "explanation": "4 × 3 = 12 square units."
+      },
+      {
+        "prompt": "A 5 by 2 rectangle has area?",
+        "options": [
+          "7",
+          "10",
+          "14"
+        ],
+        "answer": 1,
+        "explanation": "5 × 2 = 10 square units."
+      }
+    ]
+  },
+  {
+    "id": "l4-geometry-2",
+    "level": 4,
+    "strand": "geometry",
+    "unit": "Build with mathematics",
+    "title": "Perimeter around a shape",
+    "theory": "Perimeter is the distance around the boundary. Do not count interior grid lines.",
+    "guide": "A four-by-three rectangle has perimeter 4 + 3 + 4 + 3 = 14.",
+    "visual": "area",
+    "game": "Walk the edge",
+    "practice": "Draw a square of side three. Count its boundary length.",
+    "checks": [
+      {
+        "prompt": "Perimeter of the shown rectangle?",
+        "options": [
+          "12",
+          "14",
+          "7"
+        ],
+        "answer": 1,
+        "explanation": "The four sides total fourteen."
+      },
+      {
+        "prompt": "Perimeter of a square of side 3?",
+        "options": [
+          "9",
+          "12",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "3 + 3 + 3 + 3 = 12."
+      }
+    ]
+  },
+  {
+    "id": "l4-geometry-3",
+    "level": 4,
+    "strand": "geometry",
+    "unit": "Build with mathematics",
+    "title": "Right angles and turns",
+    "theory": "A right angle is a quarter of a full turn. Two right angles make a half turn.",
+    "guide": "Use a paper corner to compare right angles. Draw an L-shaped path.",
+    "visual": "angle",
+    "game": "Turn explorer",
+    "practice": "Stand still, face one direction, then turn a quarter turn safely.",
+    "checks": [
+      {
+        "prompt": "How many right angles make a full turn?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "explanation": "Four quarter turns make a full turn."
+      },
+      {
+        "prompt": "How many right angles make a half turn?",
+        "options": [
+          "1",
+          "2",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "Two quarter turns make a half turn."
+      }
+    ]
+  },
+  {
+    "id": "l4-geometry-4",
+    "level": 4,
+    "strand": "geometry",
+    "unit": "Build with mathematics",
+    "title": "Design a miniature room",
+    "theory": "Use a grid to plan a room. Measure lengths and areas before placing furniture.",
+    "guide": "Draw a 4 by 3 room grid. Reserve four unit squares for a table.",
+    "visual": "area",
+    "game": "Room planner",
+    "practice": "Plan a 5 by 4 room with a six-square reading area.",
+    "checks": [
+      {
+        "prompt": "How many of the 12 squares remain after reserving 4?",
+        "options": [
+          "6",
+          "8",
+          "16"
+        ],
+        "answer": 1,
+        "explanation": "12 − 4 = 8."
+      },
+      {
+        "prompt": "In a 5 by 4 room with six reserved squares, how many remain?",
+        "options": [
+          "12",
+          "14",
+          "16"
+        ],
+        "answer": 1,
+        "explanation": "20 − 6 = 14."
+      }
+    ]
+  }
+]
