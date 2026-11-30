@@ -18,7 +18,7 @@ with TemporaryDirectory() as temp:
             page.on("pageerror",lambda e:errors.append(str(e)))
             # Mock browser speech service to verify the exact spoken content, not acoustic quality.
             page.add_init_script("""window.__spoken=[];
-            Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{getVoices:()=>[],cancel:()=>{},speak:u=>window.__spoken.push(u.text)}});
+            Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{getVoices:()=>[{name:'Microsoft David',voiceURI:'david',lang:'en-US',localService:true},{name:'Microsoft Jenny Natural',voiceURI:'jenny',lang:'en-US',localService:true}],cancel:()=>{},speak:u=>{window.__spoken.push(u.text);window.__voice=u.voice.voiceURI}}});
             window.SpeechSynthesisUtterance=function(text){this.text=text};""")
             page.goto(url)
             expect(page.get_by_role("heading",name="Origin Junior",exact=True)).to_be_visible()
@@ -45,6 +45,8 @@ with TemporaryDirectory() as temp:
                 for label in ["Hear letter name","Hear example word","Hear sound in words"]:
                     page.get_by_role("button",name=label,exact=True).click()
                 assert page.evaluate("window.__spoken.slice(-3)") == ["The letter "+a["letter"],a["word"],a["word"]+". "+a["match"]+"."]
+                assert page.evaluate("window.__voice")=="jenny"
+                expect(page.get_by_role("heading",name="Think & discover")).to_be_visible()
                 expect(page.locator("canvas.writing-canvas")).to_be_visible()
                 expect(page.get_by_role("textbox",name="My letter practice")).to_be_visible()
                 page.locator("input[name=answer]").nth(i%2).check()
