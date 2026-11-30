@@ -4,7 +4,7 @@
 24 new original lessons: 12 Junior, 12 Advanced, two per existing subject area in each academy. Both the original and Next.js learning interfaces expose learning objectives and misconceptions when present. The curriculum compiler publishes a per-entry structural audit at catalog/review-audit.json with revision, content fingerprints, counts, optional further reading and review status. Existing IDs and storage keys are preserved.
 
 ## Review workflow
-1. Automated checks: unique IDs, nonempty explanations, assessment option/index integrity, exact duplicate explanations, structured learning guidance, valid reference hosts, stable content fingerprints. These checks cannot establish pedagogical suitability or factual accuracy.
+1. Automated checks: unique IDs, nonempty explanations, short-explanation flags for older lessons, assessment option/index integrity, exact duplicate explanations, structured learning guidance, valid reference hosts, stable content fingerprints. New structured lessons must meet the 35-word explanation threshold; older brief explanations remain accessible and are flagged for later improvement. These checks cannot establish pedagogical suitability or factual accuracy.
 2. Subject-matter reviewer: inspect each claim, calculation, example, assessment and explanation; note limitations and sources; flag any safety or age-suitability concerns.
 3. Education reviewer: evaluate readiness, language, accessibility, misconceptions and task design. For children, assess supervision and privacy needs.
 4. Record reviewer identity/qualification with consent, date, entry ID, exact content fingerprint, decision, and corrections in a version-controlled register. Re-review after substantive changes. No entry may be marked reviewed without evidence.
