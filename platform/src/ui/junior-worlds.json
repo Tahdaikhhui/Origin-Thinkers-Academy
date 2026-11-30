@@ -53,11 +53,11 @@
       "activity": {
         "prompt": "Which picture-word represents a living thing?",
         "options": [
-          "🌱 Plant",
           "🪨 Stone",
-          "🧱 Brick"
+          "🧱 Brick",
+          "🌱 Plant"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A plant is alive.",
         "mode": "match"
       },
@@ -65,8 +65,8 @@
         "prompt": "Which living thing needs water?",
         "options": [
           "plant",
-          "chair",
-          "stone"
+          "stone",
+          "chair"
         ],
         "answer": 0,
         "explanation": "Plants need water."
@@ -83,22 +83,22 @@
       "activity": {
         "prompt": "Which object gives its own visible light?",
         "options": [
+          "🪑 chair",
           "💡 lit lamp",
-          "📕 book",
-          "🪑 chair"
+          "📕 book"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "A lit lamp emits light.",
         "mode": "match"
       },
       "check": {
         "prompt": "What blocks light to make a hand shadow?",
         "options": [
-          "the hand",
+          "the sound",
           "the air alone",
-          "the sound"
+          "the hand"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "The hand blocks part of the light."
       }
     },
@@ -114,8 +114,8 @@
         "prompt": "Which drawing plan has the widest base?",
         "options": [
           "▰ ▰ wide base",
-          "▮ narrow base",
-          "• tiny base"
+          "• tiny base",
+          "▮ narrow base"
         ],
         "answer": 0,
         "explanation": "The wide base covers more space.",
@@ -143,9 +143,9 @@
       "activity": {
         "prompt": "Which instruction means move one square right?",
         "options": [
-          "←",
+          "↓",
           "→",
-          "↓"
+          "←"
         ],
         "answer": 1,
         "explanation": "The right arrow points right.",
@@ -154,11 +154,11 @@
       "check": {
         "prompt": "If you want someone to stop moving, which instruction is clearest?",
         "options": [
-          "go somewhere",
           "stop",
+          "go somewhere",
           "maybe later"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Stop is a clear instruction."
       }
     },
@@ -184,11 +184,11 @@
       "check": {
         "prompt": "A big square and a small square share which property?",
         "options": [
-          "size",
           "shape",
-          "weight for sure"
+          "weight for sure",
+          "size"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Both are square."
       }
     },
@@ -203,8 +203,8 @@
       "activity": {
         "prompt": "Which mark looks like a zigzag?",
         "options": [
-          "────",
           "∿",
+          "────",
           "╱╲╱╲"
         ],
         "answer": 2,
@@ -214,11 +214,11 @@
       "check": {
         "prompt": "Which line is useful for drawing a round wheel?",
         "options": [
+          "a single dot",
           "curved",
-          "straight only",
-          "a single dot"
+          "straight only"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "A curved line can form a circle."
       }
     },
@@ -233,11 +233,11 @@
       "activity": {
         "prompt": "Which is a place where books may be borrowed?",
         "options": [
-          "📚 library",
           "🪁 kite",
-          "✏ pencil"
+          "✏ pencil",
+          "📚 library"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A library is a place with books.",
         "mode": "match"
       },
@@ -245,8 +245,8 @@
         "prompt": "Which word describes position?",
         "options": [
           "beside",
-          "happy",
-          "loud"
+          "loud",
+          "happy"
         ],
         "answer": 0,
         "explanation": "Beside describes where something is."
@@ -263,22 +263,22 @@
       "activity": {
         "prompt": "What helps clean hands?",
         "options": [
+          "sand alone",
           "soap and water",
-          "paint",
-          "sand alone"
+          "paint"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Soap and water help remove germs.",
         "mode": "match"
       },
       "check": {
         "prompt": "When is a good time to wash hands?",
         "options": [
-          "before eating",
+          "never after toilet",
           "only once a year",
-          "never after toilet"
+          "before eating"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Wash before eating and after using the toilet."
       }
     },
@@ -293,14 +293,14 @@
       "activity": {
         "prompt": "Put the growth stages in order.",
         "options": [
-          "Young plant",
+          "Shoot",
           "Seed",
-          "Shoot"
+          "Young plant"
         ],
         "answer": [
           1,
-          2,
-          0
+          0,
+          2
         ],
         "explanation": "Seed, shoot, young plant.",
         "mode": "sequence"
@@ -308,11 +308,11 @@
       "check": {
         "prompt": "Which stage usually appears first?",
         "options": [
-          "young plant",
           "seed",
+          "young plant",
           "large tree"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "The seed comes before the shoot."
       }
     },
@@ -342,11 +342,11 @@
       "check": {
         "prompt": "What can a push change?",
         "options": [
-          "motion",
           "the object's name",
-          "the day of week"
+          "the day of week",
+          "motion"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A push can change motion."
       }
     },
@@ -361,14 +361,14 @@
       "activity": {
         "prompt": "Order the design steps.",
         "options": [
-          "Test the bridge",
           "Choose a paper shape",
+          "Test the bridge",
           "Place the paper across supports"
         ],
         "answer": [
-          1,
+          0,
           2,
-          0
+          1
         ],
         "explanation": "Choose, build, test.",
         "mode": "sequence"
@@ -376,11 +376,11 @@
       "check": {
         "prompt": "For a fair comparison, what should stay the same?",
         "options": [
+          "the result",
           "the load and span",
-          "everything changes",
-          "the result"
+          "everything changes"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Keep the load and span constant."
       }
     },
@@ -395,14 +395,14 @@
       "activity": {
         "prompt": "Order the instructions.",
         "options": [
-          "Stop after three marks",
           "Start at first box",
-          "Mark and move to next, three times"
+          "Mark and move to next, three times",
+          "Stop after three marks"
         ],
         "answer": [
+          0,
           1,
-          2,
-          0
+          2
         ],
         "explanation": "Start, repeat, stop.",
         "mode": "sequence"
@@ -411,10 +411,10 @@
         "prompt": "How many times does a repeat-3 instruction run?",
         "options": [
           "one",
-          "three",
-          "forever"
+          "forever",
+          "three"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Three repetitions."
       }
     },
@@ -429,14 +429,14 @@
       "activity": {
         "prompt": "Order a sorting investigation.",
         "options": [
+          "Place items in groups",
           "Explain why each fits",
-          "Choose a property",
-          "Place items in groups"
+          "Choose a property"
         ],
         "answer": [
-          1,
           2,
-          0
+          0,
+          1
         ],
         "explanation": "Choose a rule, sort, explain.",
         "mode": "sequence"
@@ -444,9 +444,9 @@
       "check": {
         "prompt": "Which belongs in a four-straight-side group?",
         "options": [
-          "circle",
+          "triangle",
           "rectangle",
-          "triangle"
+          "circle"
         ],
         "answer": 1,
         "explanation": "A rectangle has four straight sides."
@@ -464,12 +464,12 @@
         "prompt": "Order your art activity.",
         "options": [
           "Describe the picture",
-          "Choose shapes",
-          "Arrange and draw them"
+          "Arrange and draw them",
+          "Choose shapes"
         ],
         "answer": [
-          1,
           2,
+          1,
           0
         ],
         "explanation": "Choose, arrange, describe.",
@@ -497,14 +497,14 @@
       "activity": {
         "prompt": "Order the map-making steps.",
         "options": [
-          "Explain the symbols in a key",
+          "Draw their positions",
           "Choose imaginary places",
-          "Draw their positions"
+          "Explain the symbols in a key"
         ],
         "answer": [
           1,
-          2,
-          0
+          0,
+          2
         ],
         "explanation": "Choose places, draw positions, add key.",
         "mode": "sequence"
@@ -512,11 +512,11 @@
       "check": {
         "prompt": "What does a map key do?",
         "options": [
-          "explains symbols",
           "changes the weather",
+          "explains symbols",
           "makes objects real size"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "It explains the meaning of symbols."
       }
     },
@@ -546,11 +546,11 @@
       "check": {
         "prompt": "Why use a checklist?",
         "options": [
-          "to remember steps",
           "to guarantee no mistakes ever",
-          "to avoid all learning"
+          "to avoid all learning",
+          "to remember steps"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "It helps us remember."
       }
     },
@@ -565,11 +565,11 @@
       "activity": {
         "prompt": "If algae decline, what might happen to animals that depend on algae?",
         "options": [
-          "They may have less food",
           "They all gain food",
-          "Nothing could change"
+          "Nothing could change",
+          "They may have less food"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Less algae can mean less available food; actual effects depend on other sources.",
         "mode": "prediction"
       },
@@ -577,8 +577,8 @@
         "prompt": "What do the arrows in this food chain represent?",
         "options": [
           "energy transfer",
-          "the largest animal",
-          "a road"
+          "a road",
+          "the largest animal"
         ],
         "answer": 0,
         "explanation": "They show transfer from food to consumer."
@@ -595,22 +595,22 @@
       "activity": {
         "prompt": "Which prediction is reasonable for a rough mat?",
         "options": [
+          "car never moves",
           "car may stop sooner",
-          "car always speeds up",
-          "car never moves"
+          "car always speeds up"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "A rough surface often increases resistance; test rather than assume.",
         "mode": "prediction"
       },
       "check": {
         "prompt": "Which condition should stay constant?",
         "options": [
-          "starting height",
+          "the measured distance",
           "both surfaces",
-          "the measured distance"
+          "starting height"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Use the same starting height."
       }
     },
@@ -626,8 +626,8 @@
         "prompt": "Predict driven turns when a 12-tooth driver turns four times against a 24-tooth gear.",
         "options": [
           "two",
-          "four",
-          "eight"
+          "eight",
+          "four"
         ],
         "answer": 0,
         "explanation": "48 teeth pass the contact point; 48 ÷ 24 = 2.",
@@ -655,9 +655,9 @@
       "activity": {
         "prompt": "Predict the output for input 6.",
         "options": [
-          "6",
+          "8",
           "7",
-          "8"
+          "6"
         ],
         "answer": 1,
         "explanation": "Six is even, so add one.",
@@ -666,11 +666,11 @@
       "check": {
         "prompt": "What does the rule output for 9?",
         "options": [
-          "8",
           "9",
+          "8",
           "10"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Nine is odd, so it stays unchanged."
       }
     },
@@ -696,11 +696,11 @@
       "check": {
         "prompt": "Which would help test the rain explanation?",
         "options": [
-          "a rain gauge record",
           "a favorite color",
-          "a guess repeated loudly"
+          "a guess repeated loudly",
+          "a rain gauge record"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A rain record is relevant evidence."
       }
     },
@@ -715,22 +715,22 @@
       "activity": {
         "prompt": "Which sign is likely easier to read?",
         "options": [
-          "dark letters on light paper",
           "pale letters on pale paper",
+          "dark letters on light paper",
           "no visible letters"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Strong lightness contrast can help readability.",
         "mode": "prediction"
       },
       "check": {
         "prompt": "Why add a symbol as well as color?",
         "options": [
+          "to make text impossible",
           "to communicate without relying only on color",
-          "to hide the meaning",
-          "to make text impossible"
+          "to hide the meaning"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Symbols provide another cue."
       }
     },
@@ -745,11 +745,11 @@
       "activity": {
         "prompt": "Which challenge is plausible for a coastal place during storms?",
         "options": [
-          "coastal flooding",
           "guaranteed snow every day",
-          "no weather"
+          "no weather",
+          "coastal flooding"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Storms can raise coastal flood risk; actual risk varies.",
         "mode": "prediction"
       },
@@ -757,8 +757,8 @@
         "prompt": "Why should we avoid assuming every coastal resident does the same job?",
         "options": [
           "people and communities differ",
-          "maps prove jobs",
-          "all people are identical"
+          "all people are identical",
+          "maps prove jobs"
         ],
         "answer": 0,
         "explanation": "Location does not determine every person's life."
@@ -775,22 +775,22 @@
       "activity": {
         "prompt": "A stranger asks for your password. What should you do?",
         "options": [
+          "post it publicly",
           "share it",
-          "stop and tell a trusted adult",
-          "post it publicly"
+          "stop and tell a trusted adult"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Keep passwords private and seek trusted help.",
         "mode": "prediction"
       },
       "check": {
         "prompt": "Which is private information?",
         "options": [
-          "a home address",
+          "a drawing of a triangle",
           "the number four",
-          "a drawing of a triangle"
+          "a home address"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A home address can identify where someone lives."
       }
     },
@@ -805,22 +805,22 @@
       "activity": {
         "prompt": "Choose the plan that best meets the goal of offering shelter and food for local wildlife.",
         "options": [
-          "native plants and sheltered areas",
+          "remove all vegetation",
           "bare paved surface only",
-          "remove all vegetation"
+          "native plants and sheltered areas"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Native vegetation can provide food and shelter; choose plants appropriate to the area.",
         "mode": "design"
       },
       "check": {
         "prompt": "How would you check whether wildlife uses the garden?",
         "options": [
-          "observe at regular times without disturbance",
           "assume every animal arrived",
+          "observe at regular times without disturbance",
           "capture every animal"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Repeated nonintrusive observations provide evidence."
       }
     },
@@ -846,11 +846,11 @@
       "check": {
         "prompt": "If the sleeved cup cools more slowly, what can we infer?",
         "options": [
-          "the sleeve may reduce heat loss",
           "the sleeve creates energy",
-          "all materials are identical"
+          "all materials are identical",
+          "the sleeve may reduce heat loss"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "The sleeve may reduce heat loss under those conditions."
       }
     },
@@ -865,22 +865,22 @@
       "activity": {
         "prompt": "Which paper-model design satisfies both constraints?",
         "options": [
-          "A: 2 sheets, 3 tokens",
           "B: 3 sheets, 6 tokens",
+          "A: 2 sheets, 3 tokens",
           "C: 4 sheets, 8 tokens"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "B meets both requirements in the supplied model.",
         "mode": "design"
       },
       "check": {
         "prompt": "Why isn't C the best under these constraints?",
         "options": [
+          "has no score",
           "uses too many sheets",
-          "holds zero tokens",
-          "has no score"
+          "holds zero tokens"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "C exceeds the material limit."
       }
     },
@@ -895,11 +895,11 @@
       "activity": {
         "prompt": "Which program matches the rule for all three inputs?",
         "options": [
-          "add one then double",
           "double then add one",
-          "double only"
+          "double only",
+          "add one then double"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Double then add one produces 1, 5, 11.",
         "mode": "design"
       },
@@ -907,10 +907,10 @@
         "prompt": "What output should the correct rule give for 0?",
         "options": [
           "0",
-          "1",
-          "2"
+          "2",
+          "1"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "0 × 2 + 1 = 1."
       }
     },
@@ -925,22 +925,22 @@
       "activity": {
         "prompt": "Which conclusion is best supported?",
         "options": [
+          "A cannot fly",
           "B flew farther on average in these trials",
-          "B always wins everywhere",
-          "A cannot fly"
+          "B always wins everywhere"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "B averaged six versus four in these trials.",
         "mode": "design"
       },
       "check": {
         "prompt": "What would make the comparison stronger?",
         "options": [
-          "more trials in similar conditions",
+          "change all conditions at once",
           "discard all A flights",
-          "change all conditions at once"
+          "more trials in similar conditions"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "More comparable trials reduce uncertainty."
       }
     },
@@ -956,10 +956,10 @@
         "prompt": "Which sign best communicates returning books?",
         "options": [
           "small pale decoration only",
-          "large readable Return books with book icon",
-          "unrelated picture with no words"
+          "unrelated picture with no words",
+          "large readable Return books with book icon"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Clear words and a relevant icon support the action.",
         "mode": "design"
       },
@@ -985,9 +985,9 @@
       "activity": {
         "prompt": "Which plan best supports shared access?",
         "options": [
-          "block the path with benches",
+          "remove all entrances",
           "clear path and seating beside it",
-          "remove all entrances"
+          "block the path with benches"
         ],
         "answer": 1,
         "explanation": "A clear path supports movement while seating remains available.",
@@ -996,11 +996,11 @@
       "check": {
         "prompt": "Why ask more than one person about the plan?",
         "options": [
-          "different people may have different needs",
           "everyone must agree instantly",
+          "different people may have different needs",
           "maps are never useful"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Different perspectives can reveal overlooked needs."
       }
     },
@@ -1026,11 +1026,11 @@
       "check": {
         "prompt": "If the notebook price rises to 9, how many coins remain after buying both?",
         "options": [
-          "3",
           "5",
-          "7"
+          "7",
+          "3"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "20 − 8 − 9 = 3."
       }
     }
