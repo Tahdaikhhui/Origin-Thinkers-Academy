@@ -71,8 +71,16 @@ with TemporaryDirectory() as temp:
                 page.goto(url+path)
                 expect(page.locator("h1")).to_be_visible()
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),path
+            page.goto(url+"#advanced/lesson/advanced%3Aconfidence-interval")
+            expect(page.get_by_role("heading",name="Guided practical steps")).to_be_visible(timeout=15000)
+            expect(page.locator(".practice-steps li")).to_have_count(3)
+            expect(page.get_by_role("heading",name="Independent challenge")).to_be_visible()
+            page.get_by_text("Review a key idea",exact=True).click()
+            expect(page.get_by_text("The 95% refers to the long-run coverage of the procedure.",exact=True)).to_be_visible()
             page.goto(url+"#junior/lesson/junior%3Aletter-a")
             expect(page.get_by_role("heading",name="Think & discover")).to_be_visible(timeout=15000)
+            expect(page.locator(".practice-steps li")).to_have_count(3)
+            expect(page.get_by_role("heading",name="Now try by yourself")).to_be_visible()
             page.get_by_role("button",name="Hear example word",exact=True).click()
             assert page.evaluate("window.__spoken.at(-1)")==["atom","jenny"]
             page.get_by_role("button",name="Hear sound in words",exact=True).click()

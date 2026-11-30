@@ -47,6 +47,8 @@ with TemporaryDirectory() as temp:
                 assert page.evaluate("window.__spoken.slice(-3)") == ["The letter "+a["letter"],a["word"],a["word"]+". "+a["match"]+"."]
                 assert page.evaluate("window.__voice")=="jenny"
                 expect(page.get_by_role("heading",name="Think & discover")).to_be_visible()
+                expect(page.locator(".practice-steps li")).to_have_count(3)
+                expect(page.get_by_role("heading",name="Now try by yourself")).to_be_visible()
                 expect(page.locator("canvas.writing-canvas")).to_be_visible()
                 expect(page.get_by_role("textbox",name="My letter practice")).to_be_visible()
                 page.locator("input[name=answer]").nth(i%2).check()
