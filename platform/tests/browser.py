@@ -24,6 +24,7 @@ with TemporaryDirectory() as temp:
             page=b.new_page(viewport={"width":1360,"height":900},accept_downloads=True)
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
+            page.add_init_script("""window.__spoken=[];Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{getVoices:()=>[{name:'Microsoft David',voiceURI:'david',lang:'en-US',localService:true},{name:'Microsoft Jenny Natural',voiceURI:'jenny',lang:'en-US',localService:true}],cancel:()=>{},speak:u=>window.__spoken.push([u.text,u.voice.voiceURI])}});window.SpeechSynthesisUtterance=function(text){this.text=text};""")
             page.goto(url)
             expect(page.get_by_role("heading",name="Small steps. Infinite discoveries.")).to_be_visible()
             page.get_by_role("button",name="Advanced",exact=True).click()
@@ -70,6 +71,12 @@ with TemporaryDirectory() as temp:
                 page.goto(url+path)
                 expect(page.locator("h1")).to_be_visible()
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),path
+            page.goto(url+"#junior/lesson/junior%3Aletter-a")
+            expect(page.get_by_role("heading",name="Think & discover")).to_be_visible(timeout=15000)
+            page.get_by_role("button",name="Hear example word",exact=True).click()
+            assert page.evaluate("window.__spoken.at(-1)")==["atom","jenny"]
+            page.get_by_role("button",name="Hear sound in words",exact=True).click()
+            assert page.evaluate("window.__spoken.at(-1)")==["atom. axis.","jenny"]
             page.goto(url+"legacy/junior/#alphabet/letter-a")
             expect(page.get_by_role("heading",name="Letter A",exact=True)).to_be_visible()
             expect(page.locator("canvas.writing-canvas")).to_be_visible()
