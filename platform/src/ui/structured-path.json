@@ -150,6 +150,96 @@
     }
   },
   {
+    "id": "trail-0-deep-rhyme",
+    "level": 0,
+    "domain": "Language",
+    "title": "Listen for words that rhyme",
+    "teach": "Words can sound alike at the end. Listen to cat and hat. They end with the same sound. Dog does not rhyme with cat. A grown-up can say the words aloud.",
+    "adult": "Say sun, fun and hat aloud. Ask which two rhyme; accept an answer by pointing or speaking. Do not show written words.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Listen: cat. Hat, dog, fish. Which word rhymes with cat?",
+      "options": [
+        "🎩",
+        "🐶",
+        "🐟"
+      ],
+      "answer": 0,
+      "model": "🐱"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Listen: moon. Ball, spoon, leaf. Which word rhymes with moon?",
+      "options": [
+        "⚽",
+        "🥄",
+        "🍃"
+      ],
+      "answer": 1,
+      "model": "🌙"
+    }
+  },
+  {
+    "id": "trail-0-deep-syllables",
+    "level": 0,
+    "domain": "Language",
+    "title": "Clap the beats in spoken words",
+    "teach": "A spoken word can have little beats. Clap while saying ap-ple. Clap while saying rab-bit. Both have the same number of beats. Say the word naturally first, then clap.",
+    "adult": "Say apple, banana and rabbit naturally. Clap each spoken syllable together; ask the child to find another word with the same rhythm as apple.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Listen: apple. Which name has the same clapping rhythm? Dog, rabbit, banana.",
+      "options": [
+        "🐶",
+        "🐰",
+        "🍌"
+      ],
+      "answer": 1,
+      "model": "🍎"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Listen: banana. Which name has the same clapping rhythm? Fish, apple, elephant.",
+      "options": [
+        "🐟",
+        "🍎",
+        "🐘"
+      ],
+      "answer": 2,
+      "model": "🍌"
+    }
+  },
+  {
+    "id": "trail-0-deep-sound",
+    "level": 0,
+    "domain": "Language",
+    "title": "Listen for the beginning of a word",
+    "teach": "Words begin with sounds. Listen to fish and fan. They begin with the same sound. A grown-up models the sound without adding an extra vowel. You do not need a written letter.",
+    "adult": "Say fish, fan, dog and sun. Ask which two begin alike. Let the child answer orally or by pointing to pictures; do not use printed letters.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Listen: sun. Which begins like sun? Dog, sock, apple.",
+      "options": [
+        "🐶",
+        "🧦",
+        "🍎"
+      ],
+      "answer": 1,
+      "model": "☀"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Listen: moon. Which begins like moon? Map, fish, ball.",
+      "options": [
+        "🗺️",
+        "🐟",
+        "⚽"
+      ],
+      "answer": 0,
+      "model": "🌙"
+    }
+  },
+  {
     "id": "trail-0-6",
     "level": 0,
     "domain": "Language",
@@ -207,6 +297,42 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-0-deep-story",
+    "level": 0,
+    "domain": "Language",
+    "title": "Tell a story with pictures",
+    "teach": "Pictures can tell a story without written words. Listen to what happens first, then what happens next. Tell the story back in your own words.",
+    "adult": "Tell a short familiar story with real objects. Ask the child to show what happened first and next, then retell it orally.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "Put the pictures in order: find a seed, water it, then see a plant grow.",
+      "options": [
+        "🌱",
+        "🌰",
+        "💧"
+      ],
+      "answer": [
+        "🌰",
+        "💧",
+        "🌱"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "Put the pictures in order: get a cup, pour water, then drink.",
+      "options": [
+        "💧",
+        "🥤",
+        "☕"
+      ],
+      "answer": [
+        "☕",
+        "💧",
+        "🥤"
+      ]
     }
   },
   {

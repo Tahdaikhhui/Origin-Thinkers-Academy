@@ -455,7 +455,8 @@
       {
         "text": "Look at lowercase s. Curve down, then curve back; trace the shape. Listen to sun. A grown-up models /s/. Listen for the first sound.",
         "groups": [
-          "s"
+          "s",
+          "☀"
         ]
       }
     ]
@@ -472,7 +473,8 @@
       {
         "text": "Look at lowercase a. Start with a small circle and add a short downstroke. Listen to apple. A grown-up models the short a in cat. Listen for the first sound.",
         "groups": [
-          "a"
+          "a",
+          "🍎"
         ]
       }
     ]
@@ -489,7 +491,8 @@
       {
         "text": "Look at lowercase t. Make a short upright stroke and a small cross stroke. Listen to top. A grown-up models /t/. Listen for the first sound.",
         "groups": [
-          "t"
+          "t",
+          "🔝"
         ]
       }
     ]
@@ -506,7 +509,8 @@
       {
         "text": "Look at lowercase p. Draw a downstroke and a rounded loop on its right. Listen to pen. A grown-up models /p/. Listen for the first sound.",
         "groups": [
-          "p"
+          "p",
+          "🖊"
         ]
       }
     ]
@@ -523,7 +527,8 @@
       {
         "text": "Look at lowercase i. Draw a short stroke with a dot above it. Listen to insect. A grown-up models the short i in sit. Listen for the first sound.",
         "groups": [
-          "i"
+          "i",
+          "🐞"
         ]
       }
     ]
@@ -540,7 +545,8 @@
       {
         "text": "Look at lowercase n. Draw a short stroke and an arch. Listen to nest. A grown-up models /n/. Listen for the first sound.",
         "groups": [
-          "n"
+          "n",
+          "🪺"
         ]
       }
     ]
@@ -557,7 +563,8 @@
       {
         "text": "Look at lowercase m. Draw a short upright stroke and two humps. Listen to moon. A grown-up models /m/. Listen for the first sound.",
         "groups": [
-          "m"
+          "m",
+          "🌙"
         ]
       }
     ]
@@ -574,7 +581,8 @@
       {
         "text": "Look at lowercase d. Draw a small circle and a tall upright stroke on its right. Listen to dog. A grown-up models /d/. Listen for the first sound.",
         "groups": [
-          "d"
+          "d",
+          "🐶"
         ]
       }
     ]
@@ -591,7 +599,8 @@
       {
         "text": "Look at lowercase g. Make a small rounded loop with a stroke that extends below the line; some printed forms differ. Listen to goat. A grown-up models the hard g in goat. Listen for the first sound.",
         "groups": [
-          "g"
+          "g",
+          "🐐"
         ]
       }
     ]
@@ -608,7 +617,8 @@
       {
         "text": "Look at lowercase o. Draw a closed round shape. Listen to octopus. A grown-up models the short o in hot. Listen for the first sound.",
         "groups": [
-          "o"
+          "o",
+          "🐙"
         ]
       }
     ]
@@ -625,7 +635,8 @@
       {
         "text": "Look at lowercase c. Draw a rounded shape that stays open on the right. Listen to cat. A grown-up models /k/ in cat. Listen for the first sound.",
         "groups": [
-          "c"
+          "c",
+          "🐱"
         ]
       }
     ]
@@ -642,7 +653,8 @@
       {
         "text": "Look at lowercase k. Draw a tall line, then two slanting strokes that meet it. Listen to kite. A grown-up models /k/. Listen for the first sound.",
         "groups": [
-          "k"
+          "k",
+          "🪁"
         ]
       }
     ]
@@ -659,7 +671,8 @@
       {
         "text": "Look at lowercase e. Make a small horizontal stroke and a curved open loop. Listen to egg. A grown-up models the short e in bed. Listen for the first sound.",
         "groups": [
-          "e"
+          "e",
+          "🥚"
         ]
       }
     ]
@@ -676,7 +689,8 @@
       {
         "text": "Look at lowercase u. Draw a curved bottom with upright sides. Listen to umbrella. A grown-up models the short u in cup. Listen for the first sound.",
         "groups": [
-          "u"
+          "u",
+          "☂️"
         ]
       }
     ]
@@ -693,7 +707,8 @@
       {
         "text": "Look at lowercase r. Draw a short upright stroke and a small curved shoulder. Listen to rabbit. A grown-up models /r/ at the start of rabbit. Listen for the first sound.",
         "groups": [
-          "r"
+          "r",
+          "🐰"
         ]
       }
     ]
@@ -710,7 +725,8 @@
       {
         "text": "Look at lowercase h. Draw a tall stroke and a rounded hump. Listen to hat. A grown-up models /h/. Listen for the first sound.",
         "groups": [
-          "h"
+          "h",
+          "🎩"
         ]
       }
     ]
@@ -727,7 +743,8 @@
       {
         "text": "Look at lowercase b. Draw a tall stroke and a rounded loop on its right. Listen to ball. A grown-up models /b/. Listen for the first sound.",
         "groups": [
-          "b"
+          "b",
+          "⚽"
         ]
       }
     ]
@@ -744,7 +761,8 @@
       {
         "text": "Look at lowercase f. Draw a curved tall stroke and a small cross stroke. Listen to fish. A grown-up models /f/. Listen for the first sound.",
         "groups": [
-          "f"
+          "f",
+          "🐟"
         ]
       }
     ]
@@ -761,7 +779,8 @@
       {
         "text": "Look at lowercase l. Draw a tall straight stroke. Listen to leaf. A grown-up models /l/. Listen for the first sound.",
         "groups": [
-          "l"
+          "l",
+          "🍃"
         ]
       }
     ]
@@ -778,7 +797,8 @@
       {
         "text": "Look at lowercase j. Draw a stroke that curves below the line, then add a dot. Listen to jam. A grown-up models /dʒ/. Listen for the first sound.",
         "groups": [
-          "j"
+          "j",
+          "🫙"
         ]
       }
     ]
@@ -795,7 +815,8 @@
       {
         "text": "Look at lowercase v. Draw two sloping strokes that meet at the bottom. Listen to van. A grown-up models /v/. Listen for the first sound.",
         "groups": [
-          "v"
+          "v",
+          "🚐"
         ]
       }
     ]
@@ -812,7 +833,8 @@
       {
         "text": "Look at lowercase w. Draw two connected pointed valleys. Listen to web. A grown-up models /w/. Listen for the first sound.",
         "groups": [
-          "w"
+          "w",
+          "🕸️"
         ]
       }
     ]
@@ -829,7 +851,8 @@
       {
         "text": "Look at lowercase x. Cross two diagonal strokes. Listen to box. A grown-up models /ks/ at the end of box. Listen for it at the end of the word.",
         "groups": [
-          "x"
+          "x",
+          "📦"
         ]
       }
     ]
@@ -846,7 +869,8 @@
       {
         "text": "Look at lowercase y. Draw two sloping strokes, with the right stroke extending below the line. Listen to yellow. A grown-up models /j/ at the start of yellow. Listen for the first sound.",
         "groups": [
-          "y"
+          "y",
+          "🟡"
         ]
       }
     ]
@@ -863,7 +887,8 @@
       {
         "text": "Look at lowercase z. Draw a top line, a diagonal and a bottom line. Listen to zebra. A grown-up models /z/. Listen for the first sound.",
         "groups": [
-          "z"
+          "z",
+          "🦓"
         ]
       }
     ]
@@ -880,7 +905,8 @@
       {
         "text": "Look at lowercase q. Draw a round loop with a downward stroke on its right. Listen to queen. A grown-up models the qu sound /kw/. In these words q and u work together.",
         "groups": [
-          "q"
+          "q",
+          "👑"
         ]
       }
     ]
@@ -1721,6 +1747,89 @@
         "text": "Here is a worked example. A bridge game allows 6 tokens and requires score 8. Which design fits? Cost 5, score 8",
         "groups": [
           "Cost 5, score 8"
+        ]
+      }
+    ]
+  },
+  "trail-0-deep-rhyme": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Listen: cat, hat. Both end alike. Say the words together.",
+        "groups": [
+          "🐱",
+          "🎩"
+        ]
+      },
+      {
+        "text": "Listen: cat, dog. Their endings sound different.",
+        "groups": [
+          "🐱",
+          "🐶"
+        ]
+      }
+    ]
+  },
+  "trail-0-deep-syllables": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Say apple naturally. Now clap ap-ple with a grown-up.",
+        "groups": [
+          "🍎",
+          "👏 👏"
+        ]
+      },
+      {
+        "text": "Say rabbit naturally. Clap rab-bit. It has the same rhythm.",
+        "groups": [
+          "🐰",
+          "👏 👏"
+        ]
+      }
+    ]
+  },
+  "trail-0-deep-sound": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Listen to fish and fan. Their first sounds match.",
+        "groups": [
+          "🐟",
+          "🪭"
+        ]
+      },
+      {
+        "text": "Listen to dog. Its first sound differs from fish.",
+        "groups": [
+          "🐶",
+          "🐟"
+        ]
+      }
+    ]
+  },
+  "trail-0-deep-story": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "First put a seed in the soil.",
+        "groups": [
+          "🌰"
+        ]
+      },
+      {
+        "text": "Then give the seed water.",
+        "groups": [
+          "🌰",
+          "💧"
+        ]
+      },
+      {
+        "text": "Later a plant may grow. Tell the story back aloud.",
+        "groups": [
+          "🌰",
+          "💧",
+          "🌱"
         ]
       }
     ]

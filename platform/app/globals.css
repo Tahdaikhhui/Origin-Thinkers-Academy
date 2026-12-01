@@ -161,3 +161,5 @@
 .concrete-scene[data-lesson="trail-0-8"] .concrete-picture{width:45px}.concrete-scene[data-lesson="trail-0-8"][data-step="2"] .concrete-group:last-child .concrete-picture{width:95px}
 .concrete-scene[data-lesson="trail-0-18"][data-step="2"] .concrete-group{gap:clamp(12px,5vw,52px)}
 .concrete-empty{padding:1rem;border:1px dashed #78958a;color:#45635b;border-radius:.5rem}
+
+.adventure-art{width:100%;max-width:260px;display:block;justify-self:center;filter:drop-shadow(0 7px 3px #20333c15)}@media(max-width:540px){.adventure-art{max-width:180px}}

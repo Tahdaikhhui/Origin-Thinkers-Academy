@@ -35,7 +35,7 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".trail-worldcard").nth(1).get_by_role("button")).to_be_disabled()
             page.locator(".trail-worldcard").first.get_by_role("button").click()
             expect(page.get_by_role("heading",name="First Steps",exact=True)).to_be_visible()
-            expect(page.locator(".trail-steps button")).to_have_count(20)
+            expect(page.locator(".trail-steps button")).to_have_count(24)
             expect(page.locator(".trail-steps button").nth(1)).to_be_disabled()
             page.locator(".trail-steps button").first.click()
             expect(page.get_by_role("button",name="Try with me →")).to_be_disabled()
