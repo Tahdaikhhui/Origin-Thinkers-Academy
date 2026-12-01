@@ -632,33 +632,183 @@
     }
   },
   {
-    "id": "trail-1-2",
+    "id": "trail-1-letter-s",
     "level": 1,
     "domain": "Reading",
-    "title": "Meet lowercase letters",
-    "teach": "The written letter s can represent the first sound in sun. The letter m can represent the first sound in map.",
-    "adult": "Model the sounds of s and m, then ask the child to point to the matching letter.",
+    "title": "Meet the letter s",
+    "teach": "Look at lowercase s. Curve down, then curve back; trace the shape. Listen to sun. A grown-up models /s/. Listen for the first sound.",
+    "adult": "s is a continuous sound: let air pass gently between the teeth. Trace s with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
     "guided": {
       "kind": "choose",
-      "prompt": "Find s for sun.",
+      "prompt": "Find the same written letter.",
       "options": [
-        "m",
+        "a",
         "s",
         "t"
       ],
       "answer": 1,
-      "model": "☀"
+      "model": "s"
     },
     "transfer": {
       "kind": "choose",
-      "prompt": "Find m for map.",
+      "prompt": "Which letter represents the first sound in sock?",
       "options": [
         "t",
-        "s",
-        "m"
+        "a",
+        "s"
       ],
       "answer": 2,
-      "model": "🗺️"
+      "model": "🧦"
+    }
+  },
+  {
+    "id": "trail-1-letter-a",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter a",
+    "teach": "Look at lowercase a. Start with a small circle and add a short downstroke. Listen to apple. A grown-up models the short a in cat. Listen for the first sound.",
+    "adult": "Model the short vowel in cat in your own English accent; do not use the letter name as the sound. Trace a with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "t",
+        "a",
+        "p"
+      ],
+      "answer": 1,
+      "model": "a"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in ant?",
+      "options": [
+        "p",
+        "t",
+        "a"
+      ],
+      "answer": 2,
+      "model": "🐜"
+    }
+  },
+  {
+    "id": "trail-1-letter-t",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter t",
+    "teach": "Look at lowercase t. Make a short upright stroke and a small cross stroke. Listen to top. A grown-up models /t/. Listen for the first sound.",
+    "adult": "Release a short /t/ sound; avoid saying tuh. Trace t with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "p",
+        "t",
+        "i"
+      ],
+      "answer": 1,
+      "model": "t"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in tap?",
+      "options": [
+        "i",
+        "p",
+        "t"
+      ],
+      "answer": 2,
+      "model": "🚰"
+    }
+  },
+  {
+    "id": "trail-1-letter-p",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter p",
+    "teach": "Look at lowercase p. Draw a downstroke and a rounded loop on its right. Listen to pen. A grown-up models /p/. Listen for the first sound.",
+    "adult": "Use a short puff of air; avoid saying puh. Trace p with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "i",
+        "p",
+        "n"
+      ],
+      "answer": 1,
+      "model": "p"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in pig?",
+      "options": [
+        "n",
+        "i",
+        "p"
+      ],
+      "answer": 2,
+      "model": "🐷"
+    }
+  },
+  {
+    "id": "trail-1-letter-i",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter i",
+    "teach": "Look at lowercase i. Draw a short stroke with a dot above it. Listen to insect. A grown-up models the short i in sit. Listen for the first sound.",
+    "adult": "Contrast short i in sit with the letter name; use your usual accent. Trace i with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "n",
+        "i",
+        "m"
+      ],
+      "answer": 1,
+      "model": "i"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in ink?",
+      "options": [
+        "m",
+        "n",
+        "i"
+      ],
+      "answer": 2,
+      "model": "🖋"
+    }
+  },
+  {
+    "id": "trail-1-letter-n",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter n",
+    "teach": "Look at lowercase n. Draw a short stroke and an arch. Listen to nest. A grown-up models /n/. Listen for the first sound.",
+    "adult": "Hum the /n/ sound through the nose, without an extra vowel. Trace n with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "s",
+        "n",
+        "a"
+      ],
+      "answer": 1,
+      "model": "n"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in nose?",
+      "options": [
+        "a",
+        "s",
+        "n"
+      ],
+      "answer": 2,
+      "model": "👃"
     }
   },
   {
@@ -666,97 +816,1058 @@
     "level": 1,
     "domain": "Reading",
     "title": "Join sounds into words",
-    "teach": "Use short a as in mat. Blend the sounds m, a, t without a pause to say mat.",
-    "adult": "Model mat, then ask the child to blend sat aloud.",
+    "teach": "The letters s, a, t, p, i and n are familiar now. A grown-up says the sounds in sat slowly, then joins them without a pause. Listen to sat, pat and pin. The letter names are not the sounds.",
+    "adult": "Ask the child to blend sat and then a fresh regular word using the six taught letters, such as tap, without adding a vowel to each consonant.",
     "guided": {
       "kind": "tiles",
-      "prompt": "Build mat.",
+      "prompt": "Build sat.",
       "options": [
         "t",
-        "m",
+        "s",
         "a",
-        "s"
+        "p"
       ],
       "answer": [
-        "m",
+        "s",
         "a",
         "t"
       ]
     },
     "transfer": {
       "kind": "tiles",
-      "prompt": "Build sat.",
+      "prompt": "Build tap.",
       "options": [
-        "a",
+        "p",
         "t",
-        "s",
-        "m"
+        "a",
+        "i"
       ],
       "answer": [
-        "s",
+        "t",
         "a",
-        "t"
+        "p"
       ]
     }
   },
   {
-    "id": "trail-1-4",
+    "id": "trail-1-numeral-0",
     "level": 1,
     "domain": "Numbers",
-    "title": "Spoken quantities and written numerals",
-    "teach": "A numeral is a written symbol for a number. The symbol 1 stands for one thing; 2 stands for two things.",
-    "adult": "Show real groups of one through three objects and ask the child to match numerals.",
+    "title": "Meet numeral 0",
+    "teach": "An empty group has no objects. The spoken word is zero, and its written numeral is 0.",
+    "adult": "Show an empty safe container and a filled container. Ask the child to match the empty one to a handwritten 0.",
     "guided": {
       "kind": "choose",
-      "prompt": "Match this group to its numeral.",
+      "prompt": "Which basket has nothing in it?",
+      "options": [
+        "▱ 🍎",
+        "▱",
+        "▱ ⚽"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "model": "▱"
+    }
+  },
+  {
+    "id": "trail-1-numeral-1",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 1",
+    "teach": "Look at a group of one objects. Touch each object once and say one. The last word, one, tells the total. The written numeral 1 stands for that quantity.",
+    "adult": "Make a fresh group of one large safe objects. Let the child count and select a handwritten numeral 1 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "⚽"
+      ],
+      "answer": 1
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
       "options": [
         "2",
         "1",
         "3"
       ],
       "answer": 1,
-      "model": "🍎"
-    },
-    "transfer": {
-      "kind": "choose",
-      "prompt": "Match this group to its numeral.",
-      "options": [
-        "1",
-        "3",
-        "2"
-      ],
-      "answer": 2,
-      "model": "🍎 🍎"
+      "model": "🧸"
     }
   },
   {
-    "id": "trail-1-5",
+    "id": "trail-1-numeral-2",
     "level": 1,
     "domain": "Numbers",
-    "title": "Count and match three to five",
-    "teach": "Say the count words in order, touching each object once. Match the total to its numeral.",
-    "adult": "Ask the child to count a fresh group of five objects and find the matching numeral.",
+    "title": "Meet numeral 2",
+    "teach": "Look at a group of two objects. Touch each object once and say one, two. The last word, two, tells the total. The written numeral 2 stands for that quantity.",
+    "adult": "Make a fresh group of two large safe objects. Let the child count and select a handwritten numeral 2 without copying the screen.",
     "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🍐",
+        "🍐"
+      ],
+      "answer": 2
+    },
+    "transfer": {
       "kind": "choose",
-      "prompt": "How many apples? Match the numeral.",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "model": "🐟 🐟"
+    }
+  },
+  {
+    "id": "trail-1-numeral-3",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 3",
+    "teach": "Look at a group of three objects. Touch each object once and say one, two, three. The last word, three, tells the total. The written numeral 3 stands for that quantity.",
+    "adult": "Make a fresh group of three large safe objects. Let the child count and select a handwritten numeral 3 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🧸",
+        "🧸",
+        "🧸"
+      ],
+      "answer": 3
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
       "options": [
         "4",
         "3",
         "5"
       ],
       "answer": 1,
-      "model": "🍎 🍎 🍎"
+      "model": "🍃 🍃 🍃"
+    }
+  },
+  {
+    "id": "trail-1-numeral-4",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 4",
+    "teach": "Look at a group of four objects. Touch each object once and say one, two, three, four. The last word, four, tells the total. The written numeral 4 stands for that quantity.",
+    "adult": "Make a fresh group of four large safe objects. Let the child count and select a handwritten numeral 4 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🐟",
+        "🐟",
+        "🐟",
+        "🐟"
+      ],
+      "answer": 4
     },
     "transfer": {
       "kind": "choose",
-      "prompt": "How many balls? Match the numeral.",
+      "prompt": "Match the group to its written numeral.",
       "options": [
+        "5",
         "4",
-        "3",
-        "5"
+        "6"
+      ],
+      "answer": 1,
+      "model": "🌸 🌸 🌸 🌸"
+    }
+  },
+  {
+    "id": "trail-1-numeral-5",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 5",
+    "teach": "Look at a group of five objects. Touch each object once and say one, two, three, four, five. The last word, five, tells the total. The written numeral 5 stands for that quantity.",
+    "adult": "Make a fresh group of five large safe objects. Let the child count and select a handwritten numeral 5 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🍃",
+        "🍃",
+        "🍃",
+        "🍃",
+        "🍃"
+      ],
+      "answer": 5
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "model": "🐚 🐚 🐚 🐚 🐚"
+    }
+  },
+  {
+    "id": "trail-1-letter-m",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter m",
+    "teach": "Look at lowercase m. Draw a short upright stroke and two humps. Listen to moon. A grown-up models /m/. Listen for the first sound.",
+    "adult": "Close the lips and hum /m/ continuously. Trace m with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "a",
+        "m",
+        "t"
+      ],
+      "answer": 1,
+      "model": "m"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in map?",
+      "options": [
+        "t",
+        "a",
+        "m"
       ],
       "answer": 2,
-      "model": "⚽ ⚽ ⚽ ⚽ ⚽"
+      "model": "🗺️"
+    }
+  },
+  {
+    "id": "trail-1-letter-d",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter d",
+    "teach": "Look at lowercase d. Draw a small circle and a tall upright stroke on its right. Listen to dog. A grown-up models /d/. Listen for the first sound.",
+    "adult": "Release a short voiced /d/ sound; avoid duh. Trace d with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "t",
+        "d",
+        "p"
+      ],
+      "answer": 1,
+      "model": "d"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in duck?",
+      "options": [
+        "p",
+        "t",
+        "d"
+      ],
+      "answer": 2,
+      "model": "🦆"
+    }
+  },
+  {
+    "id": "trail-1-letter-g",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter g",
+    "teach": "Look at lowercase g. Make a small rounded loop with a stroke that extends below the line; some printed forms differ. Listen to goat. A grown-up models the hard g in goat. Listen for the first sound.",
+    "adult": "Use hard g in goat, not the soft sound in giant. Trace g with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "p",
+        "g",
+        "i"
+      ],
+      "answer": 1,
+      "model": "g"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in gate?",
+      "options": [
+        "i",
+        "p",
+        "g"
+      ],
+      "answer": 2,
+      "model": "🚪"
+    }
+  },
+  {
+    "id": "trail-1-letter-o",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter o",
+    "teach": "Look at lowercase o. Draw a closed round shape. Listen to octopus. A grown-up models the short o in hot. Listen for the first sound.",
+    "adult": "Use the vowel in hot in your English accent, not the letter name. Trace o with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "i",
+        "o",
+        "n"
+      ],
+      "answer": 1,
+      "model": "o"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in on?",
+      "options": [
+        "n",
+        "i",
+        "o"
+      ],
+      "answer": 2,
+      "model": "🔛"
+    }
+  },
+  {
+    "id": "trail-1-letter-c",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter c",
+    "teach": "Look at lowercase c. Draw a rounded shape that stays open on the right. Listen to cat. A grown-up models /k/ in cat. Listen for the first sound.",
+    "adult": "Explain that c can make /k/ in cat and cup; other words may use a different sound. Trace c with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "s",
+        "c",
+        "a"
+      ],
+      "answer": 1,
+      "model": "c"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in cup?",
+      "options": [
+        "a",
+        "s",
+        "c"
+      ],
+      "answer": 2,
+      "model": "☕"
+    }
+  },
+  {
+    "id": "trail-1-letter-k",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter k",
+    "teach": "Look at lowercase k. Draw a tall line, then two slanting strokes that meet it. Listen to kite. A grown-up models /k/. Listen for the first sound.",
+    "adult": "Show that k and c can represent the same sound in kite and cat. Trace k with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "a",
+        "k",
+        "t"
+      ],
+      "answer": 1,
+      "model": "k"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in key?",
+      "options": [
+        "t",
+        "a",
+        "k"
+      ],
+      "answer": 2,
+      "model": "🔑"
+    }
+  },
+  {
+    "id": "trail-1-blend-more",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Blend a new letter family",
+    "teach": "Now m, d, g, o, c and k are familiar. Blend m-a-p to read map; blend d-o-g to read dog. Read the whole word and connect it to its meaning.",
+    "adult": "Model map once. Ask the child to blend dog and a fresh regular word such as cot without saying the letter names.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "Build map.",
+      "options": [
+        "p",
+        "m",
+        "a",
+        "d"
+      ],
+      "answer": [
+        "m",
+        "a",
+        "p"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "Build dog.",
+      "options": [
+        "g",
+        "o",
+        "d",
+        "c"
+      ],
+      "answer": [
+        "d",
+        "o",
+        "g"
+      ]
+    }
+  },
+  {
+    "id": "trail-1-numeral-6",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 6",
+    "teach": "Look at a group of six objects. Touch each object once and say one, two, three, four, five, six. The last word, six, tells the total. The written numeral 6 stands for that quantity.",
+    "adult": "Make a fresh group of six large safe objects. Let the child count and select a handwritten numeral 6 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🌸",
+        "🌸",
+        "🌸",
+        "🌸",
+        "🌸",
+        "🌸"
+      ],
+      "answer": 6
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "model": "⭐ ⭐ ⭐ ⭐ ⭐ ⭐"
+    }
+  },
+  {
+    "id": "trail-1-numeral-7",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 7",
+    "teach": "Look at a group of seven objects. Touch each object once and say one, two, three, four, five, six, seven. The last word, seven, tells the total. The written numeral 7 stands for that quantity.",
+    "adult": "Make a fresh group of seven large safe objects. Let the child count and select a handwritten numeral 7 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🐚",
+        "🐚",
+        "🐚",
+        "🐚",
+        "🐚",
+        "🐚",
+        "🐚"
+      ],
+      "answer": 7
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": 1,
+      "model": "🍌 🍌 🍌 🍌 🍌 🍌 🍌"
+    }
+  },
+  {
+    "id": "trail-1-numeral-8",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 8",
+    "teach": "Look at a group of eight objects. Touch each object once and say one, two, three, four, five, six, seven, eight. The last word, eight, tells the total. The written numeral 8 stands for that quantity.",
+    "adult": "Make a fresh group of eight large safe objects. Let the child count and select a handwritten numeral 8 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "⭐",
+        "⭐",
+        "⭐",
+        "⭐",
+        "⭐",
+        "⭐",
+        "⭐",
+        "⭐"
+      ],
+      "answer": 8
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "model": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋"
+    }
+  },
+  {
+    "id": "trail-1-numeral-9",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 9",
+    "teach": "Look at a group of nine objects. Touch each object once and say one, two, three, four, five, six, seven, eight, nine. The last word, nine, tells the total. The written numeral 9 stands for that quantity.",
+    "adult": "Make a fresh group of nine large safe objects. Let the child count and select a handwritten numeral 9 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🍌",
+        "🍌",
+        "🍌",
+        "🍌",
+        "🍌",
+        "🍌",
+        "🍌",
+        "🍌",
+        "🍌"
+      ],
+      "answer": 9
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "10",
+        "9",
+        "0"
+      ],
+      "answer": 1,
+      "model": "🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎"
+    }
+  },
+  {
+    "id": "trail-1-numeral-10",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Meet numeral 10",
+    "teach": "Look at a group of ten objects. Touch each object once and say one, two, three, four, five, six, seven, eight, nine, ten. The last word, ten, tells the total. The written numeral 10 stands for that quantity.",
+    "adult": "Make a fresh group of ten large safe objects. Let the child count and select a handwritten numeral 10 without copying the screen.",
+    "guided": {
+      "kind": "count",
+      "prompt": "Touch every object once and count aloud.",
+      "items": [
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋",
+        "🦋"
+      ],
+      "answer": 10
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Match the group to its written numeral.",
+      "options": [
+        "0",
+        "10",
+        "1"
+      ],
+      "answer": 1,
+      "model": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽"
+    }
+  },
+  {
+    "id": "trail-1-letter-e",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter e",
+    "teach": "Look at lowercase e. Make a small horizontal stroke and a curved open loop. Listen to egg. A grown-up models the short e in bed. Listen for the first sound.",
+    "adult": "Use short e as in bed; say the whole example before isolating its initial sound. Trace e with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "t",
+        "e",
+        "p"
+      ],
+      "answer": 1,
+      "model": "e"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in edge?",
+      "options": [
+        "p",
+        "t",
+        "e"
+      ],
+      "answer": 2,
+      "model": "📐"
+    }
+  },
+  {
+    "id": "trail-1-letter-u",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter u",
+    "teach": "Look at lowercase u. Draw a curved bottom with upright sides. Listen to umbrella. A grown-up models the short u in cup. Listen for the first sound.",
+    "adult": "Use the vowel in cup in your accent; the name of the letter sounds different. Trace u with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "p",
+        "u",
+        "i"
+      ],
+      "answer": 1,
+      "model": "u"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in up?",
+      "options": [
+        "i",
+        "p",
+        "u"
+      ],
+      "answer": 2,
+      "model": "⬆️"
+    }
+  },
+  {
+    "id": "trail-1-letter-r",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter r",
+    "teach": "Look at lowercase r. Draw a short upright stroke and a small curved shoulder. Listen to rabbit. A grown-up models /r/ at the start of rabbit. Listen for the first sound.",
+    "adult": "Model your English accent's initial r sound. Trace r with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "i",
+        "r",
+        "n"
+      ],
+      "answer": 1,
+      "model": "r"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in rain?",
+      "options": [
+        "n",
+        "i",
+        "r"
+      ],
+      "answer": 2,
+      "model": "🌧️"
+    }
+  },
+  {
+    "id": "trail-1-letter-h",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter h",
+    "teach": "Look at lowercase h. Draw a tall stroke and a rounded hump. Listen to hat. A grown-up models /h/. Listen for the first sound.",
+    "adult": "Breathe out gently to model the initial sound; avoid huh. Trace h with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "s",
+        "h",
+        "a"
+      ],
+      "answer": 1,
+      "model": "h"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in house?",
+      "options": [
+        "a",
+        "s",
+        "h"
+      ],
+      "answer": 2,
+      "model": "🏠"
+    }
+  },
+  {
+    "id": "trail-1-letter-b",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter b",
+    "teach": "Look at lowercase b. Draw a tall stroke and a rounded loop on its right. Listen to ball. A grown-up models /b/. Listen for the first sound.",
+    "adult": "Contrast b with d visually: the tall line is on the left in this printed b. Trace b with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "a",
+        "b",
+        "t"
+      ],
+      "answer": 1,
+      "model": "b"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in boat?",
+      "options": [
+        "t",
+        "a",
+        "b"
+      ],
+      "answer": 2,
+      "model": "⛵"
+    }
+  },
+  {
+    "id": "trail-1-letter-f",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter f",
+    "teach": "Look at lowercase f. Draw a curved tall stroke and a small cross stroke. Listen to fish. A grown-up models /f/. Listen for the first sound.",
+    "adult": "Let air pass between the upper teeth and lower lip. Trace f with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "t",
+        "f",
+        "p"
+      ],
+      "answer": 1,
+      "model": "f"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in fan?",
+      "options": [
+        "p",
+        "t",
+        "f"
+      ],
+      "answer": 2,
+      "model": "🪭"
+    }
+  },
+  {
+    "id": "trail-1-letter-l",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter l",
+    "teach": "Look at lowercase l. Draw a tall straight stroke. Listen to leaf. A grown-up models /l/. Listen for the first sound.",
+    "adult": "Model l with the tongue near the ridge behind the upper teeth. Trace l with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "p",
+        "l",
+        "i"
+      ],
+      "answer": 1,
+      "model": "l"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in lamp?",
+      "options": [
+        "i",
+        "p",
+        "l"
+      ],
+      "answer": 2,
+      "model": "💡"
+    }
+  },
+  {
+    "id": "trail-1-blend-vowels",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Compare the short vowel sounds",
+    "teach": "The middle vowel can change a word. Listen to bed and bud. Blend each sound, and check that the word means something.",
+    "adult": "Model bed and bud, then ask the child to read a new short-vowel word such as cup or red.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "Build bed.",
+      "options": [
+        "d",
+        "b",
+        "e",
+        "u"
+      ],
+      "answer": [
+        "b",
+        "e",
+        "d"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "Build bud.",
+      "options": [
+        "u",
+        "d",
+        "b",
+        "e"
+      ],
+      "answer": [
+        "b",
+        "u",
+        "d"
+      ]
+    }
+  },
+  {
+    "id": "trail-1-letter-j",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter j",
+    "teach": "Look at lowercase j. Draw a stroke that curves below the line, then add a dot. Listen to jam. A grown-up models /dʒ/. Listen for the first sound.",
+    "adult": "Use the first sound of jam and juice; avoid adding an extra vowel. Trace j with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "i",
+        "j",
+        "n"
+      ],
+      "answer": 1,
+      "model": "j"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in juice?",
+      "options": [
+        "n",
+        "i",
+        "j"
+      ],
+      "answer": 2,
+      "model": "🧃"
+    }
+  },
+  {
+    "id": "trail-1-letter-v",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter v",
+    "teach": "Look at lowercase v. Draw two sloping strokes that meet at the bottom. Listen to van. A grown-up models /v/. Listen for the first sound.",
+    "adult": "Compare the voiced v sound with the unvoiced f sound. Trace v with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "s",
+        "v",
+        "a"
+      ],
+      "answer": 1,
+      "model": "v"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in violin?",
+      "options": [
+        "a",
+        "s",
+        "v"
+      ],
+      "answer": 2,
+      "model": "🎻"
+    }
+  },
+  {
+    "id": "trail-1-letter-w",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter w",
+    "teach": "Look at lowercase w. Draw two connected pointed valleys. Listen to web. A grown-up models /w/. Listen for the first sound.",
+    "adult": "Round the lips for w at the beginning of web. Trace w with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "a",
+        "w",
+        "t"
+      ],
+      "answer": 1,
+      "model": "w"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in water?",
+      "options": [
+        "t",
+        "a",
+        "w"
+      ],
+      "answer": 2,
+      "model": "💧"
+    }
+  },
+  {
+    "id": "trail-1-letter-x",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter x",
+    "teach": "Look at lowercase x. Cross two diagonal strokes. Listen to box. A grown-up models /ks/ at the end of box. Listen for it at the end of the word.",
+    "adult": "Use x at the end of box and fox; do not pretend that x usually begins with /ks/. Trace x with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "t",
+        "x",
+        "p"
+      ],
+      "answer": 1,
+      "model": "x"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the last two sounds in fox?",
+      "options": [
+        "p",
+        "t",
+        "x"
+      ],
+      "answer": 2,
+      "model": "🦊"
+    }
+  },
+  {
+    "id": "trail-1-letter-y",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter y",
+    "teach": "Look at lowercase y. Draw two sloping strokes, with the right stroke extending below the line. Listen to yellow. A grown-up models /j/ at the start of yellow. Listen for the first sound.",
+    "adult": "Model y as in yes; it has other uses later in words. Trace y with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "p",
+        "y",
+        "i"
+      ],
+      "answer": 1,
+      "model": "y"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in yarn?",
+      "options": [
+        "i",
+        "p",
+        "y"
+      ],
+      "answer": 2,
+      "model": "🧶"
+    }
+  },
+  {
+    "id": "trail-1-letter-z",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter z",
+    "teach": "Look at lowercase z. Draw a top line, a diagonal and a bottom line. Listen to zebra. A grown-up models /z/. Listen for the first sound.",
+    "adult": "Compare the voiced z sound with s. Trace z with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "i",
+        "z",
+        "n"
+      ],
+      "answer": 1,
+      "model": "z"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter represents the first sound in zip?",
+      "options": [
+        "n",
+        "i",
+        "z"
+      ],
+      "answer": 2,
+      "model": "🤐"
+    }
+  },
+  {
+    "id": "trail-1-letter-q",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Meet the letter q",
+    "teach": "Look at lowercase q. Draw a round loop with a downward stroke on its right. Listen to queen. A grown-up models the qu sound /kw/. In these words q and u work together.",
+    "adult": "Teach q together with u in queen and quilt; do not model q alone as kw. Trace q with a finger, then find it on a new printed card. Ask the child to point to it and say the taught sound with help as needed.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Find the same written letter.",
+      "options": [
+        "s",
+        "q",
+        "a"
+      ],
+      "answer": 1,
+      "model": "q"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which letter joins u in quilt?",
+      "options": [
+        "a",
+        "s",
+        "q"
+      ],
+      "answer": 2,
+      "model": "🛏️"
     }
   },
   {

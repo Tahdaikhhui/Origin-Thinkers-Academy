@@ -54,6 +54,7 @@ export default function FoundationPathway({onStudio,onPractice,initialLevel=1,in
  const [level,setLevel]=useState(initialLevel),[strand,setStrand]=useState<Strand>(initialStrand==="numbers"||initialStrand==="geometry"?initialStrand:"reading"),[id,setId]=useState(""),[step,setStep]=useState(0),[done,setDone]=useState<RecordMap>({}),[game,setGame]=useState(false),[gameIndex,setGameIndex]=useState(0),[gameReady,setGameReady]=useState(false),[checked,setChecked]=useState(false);
  useEffect(()=>{try{const x=JSON.parse(localStorage.getItem(key)||"{}");if(x&&typeof x==="object")setDone(Object.fromEntries(Object.entries(x).filter(([k,v])=>v===true&&lessons.some(l=>l.id===k))) as RecordMap)}catch{}},[]);
  const active=lessons.filter(l=>l.level===level&&l.strand===strand),lesson=active.find(l=>l.id===id),all=lessons.filter(l=>l.level===level),gameLesson=all[gameIndex];
+ if(lockedLevel===1&&strand==="reading"&&active[active.length-1]?.id==="l1-reading-5")active.unshift(active.pop()!);
  function open(l:Lesson){setId(l.id);setStep(0);setChecked(false);setGame(false)}
  function levelChange(n:number){setLevel(n);setId("");setGame(false);setGameIndex(0);setGameReady(false)}
  function complete(l:Lesson){const next={...done,[l.id]:true as const};setDone(next);try{localStorage.setItem(key,JSON.stringify(next))}catch{}}

@@ -87,7 +87,7 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".trail-worldcard").nth(2).get_by_role("button")).to_be_disabled()
             page.locator(".trail-worldcard").nth(1).get_by_role("button").click()
             expect(page.get_by_role("heading",name="Genesis",exact=True)).to_be_visible()
-            expect(page.locator(".trail-steps button")).to_have_count(8)
+            expect(page.locator(".trail-steps button")).to_have_count(44)
             for i,t in enumerate([t for t in trail if t["level"]==1]): finish_trail_task(i,t)
             page.get_by_role("button",name="Open guided subjects →",exact=True).click()
             expect(page.get_by_role("heading",name="My first learning journey")).to_be_visible()

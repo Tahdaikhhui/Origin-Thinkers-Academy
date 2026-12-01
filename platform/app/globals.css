@@ -141,3 +141,13 @@
 .trail-pairboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:340px}.trail-paircolumn{display:grid;gap:.5rem}.trail-paircolumn button[aria-pressed=true]{outline:3px solid var(--trail-accent)}.trail-observed{display:flex;gap:.7rem;align-items:start;margin:1rem 0}.trail-observed input{width:20px;height:20px;flex-shrink:0}.trail-feedback{min-height:1.5rem;font-weight:700}.trail-shell [hidden]{display:none!important}.trail-shell .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 @media(max-width:540px){.trail-hero{grid-template-columns:minmax(0,1fr)}.trail-sculpture{max-width:170px;margin:auto}.trail-steps button>small{font-size:.7rem}}
 @media(prefers-reduced-motion:reduce){.trail-shell *{animation:none!important;transition:none!important}}
+
+.trail-step-row{display:grid;gap:.5rem}.trail-step-row>button{width:100%}.trail-section-label{font-size:.95rem;letter-spacing:.07em;text-transform:uppercase;color:var(--trail-accent);margin:.65rem 0 0}
+.trail-theme-1 .trail-objects button{border-radius:1rem;transform:perspective(400px) rotateX(4deg);box-shadow:0 6px 0 var(--trail-accent),0 9px 10px #20333c20}
+.trail-theme-2 .trail-lesson{background:linear-gradient(90deg,#b08d5720 0,transparent 12px),var(--surface,#fff9ec);border-left:5px solid #b08d57;border-radius:.6rem 1.4rem 1.4rem .6rem}
+.trail-theme-2 .trail-tray{background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#9e783c25 28px)}
+.trail-theme-3 .trail-round{background-image:linear-gradient(#44799b12 1px,transparent 1px),linear-gradient(90deg,#44799b12 1px,transparent 1px);background-size:20px 20px}
+.trail-theme-3 .trail-objects button{border-radius:.6rem;box-shadow:0 4px 0 var(--trail-accent)}
+.trail-theme-4 .trail-round{border:2px solid var(--trail-accent);border-radius:.5rem;background-image:linear-gradient(135deg,#70538e12 25%,transparent 25%,transparent 75%,#70538e12 75%);background-size:24px 24px}
+.trail-theme-4 .trail-objects button{border-radius:.35rem;box-shadow:3px 4px 0 var(--trail-accent)}
+@media(prefers-reduced-motion:reduce){.trail-theme-1 .trail-objects button{transform:none}}
