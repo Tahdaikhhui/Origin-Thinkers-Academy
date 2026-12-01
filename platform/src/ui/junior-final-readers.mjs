@@ -2694,7 +2694,7 @@ export const finalReaders=[
   "title": "The Triangle Garden",
   "pages": [
    [
-    "Ira draws a triangular garden on paper.",
+    "Ira draws a right-triangular garden on paper.",
     "map",
     "area"
    ],
