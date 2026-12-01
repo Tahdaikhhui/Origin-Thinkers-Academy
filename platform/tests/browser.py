@@ -458,19 +458,28 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".trail-worldcard").nth(2).get_by_role("button")).to_be_disabled()
             # A separate synthetic local fixture checks interaction mechanics in later adventures.
             # This is test-only data and does not affect any real learner or the natural unlock test.
-            baseline=page.evaluate("localStorage.getItem('origin-junior-structured-v1')")
+            original_page=page
             for level in (2,3,4):
                 current=[t for t in trail if t["level"]==level]
-                newids={t["id"] for t in current if t["guided"]["kind"] in ["grid","shade","build"]}
-                for activity in [t for t in current if t["id"] in newids]:
+                for activity in [t for t in current if t["guided"]["kind"] in ["grid","shade","build"]]:
                     payload={"started":list(range(level+1)),"approved":list(range(level)),"finished":[t["id"] for t in trail if t["level"]<level]+[t["id"] for t in current if t["id"]!=activity["id"]],"active":level}
-                    page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',JSON.stringify(s))",payload)
-                    page.reload()
-                    expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
-                    finish_trail_task(current.index(activity),activity)
-                    expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
-                    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
-            page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',s)",baseline)
+                    # Isolate fixture storage and hydration from the preceding learner interaction.
+                    page=b.new_page(viewport={"width":1360,"height":900})
+                    page.on("pageerror",lambda e:errors.append(str(e)))
+                    try:
+                        page.add_init_script("localStorage.setItem('origin-junior-structured-v1',"+json.dumps(json.dumps(payload))+")")
+                        page.goto(url+"#junior/home")
+                        expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
+                        target=page.locator(".trail-steps button").nth(current.index(activity))
+                        expect(target).to_contain_text(activity["title"])
+                        expect(target).to_be_enabled()
+                        assert page.evaluate("JSON.parse(localStorage.getItem('origin-junior-structured-v1')).finished.length")==len(payload["finished"])
+                        finish_trail_task(current.index(activity),activity)
+                        expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
+                        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+                    finally:
+                        page.close()
+                        page=original_page
             page.reload()
             page.get_by_text("For grown-ups",exact=True).click()
             page.get_by_role("button",name="Explore all learning resources").click()
