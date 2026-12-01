@@ -264,3 +264,20 @@
 .legacy-study-nav[hidden]{display:none!important}
 
 .origin-atlas-embed{min-width:0;display:grid;gap:12px}.origin-atlas-embed iframe{display:block;width:100%;height:clamp(480px,72vh,900px);border:1px solid #294355;border-radius:18px;background:#08111b}.origin-workspace-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}.origin-workspace-links h2{grid-column:1/-1}.origin-workspace-links a{display:grid;gap:8px;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);text-decoration:none}.origin-public-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));flex:1 1 540px}.origin-public-nav a{min-width:0;overflow-wrap:normal}.origin-public-nav a:focus-visible{outline:2px solid #80d4ee;outline-offset:3px}@media(max-width:640px){.origin-public-nav{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;flex-basis:100%}.origin-workspace-links{grid-template-columns:1fr}.origin-atlas-embed iframe{height:560px}}
+
+/* Public masthead: labels are text, never sidebar icons. Keep the four routes visible. */
+.entrance-shell .origin-masthead{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:clamp(12px,2vw,24px);width:100%;max-width:1500px;box-sizing:border-box}
+.origin-public-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;justify-content:stretch;width:100%;min-width:0;gap:8px;flex:1 1 auto;margin:0}
+.origin-public-nav a{display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:48px;padding:10px 8px;font-size:clamp(12px,1.1vw,16px);line-height:1.35;text-align:center;white-space:normal;overflow-wrap:anywhere;color:#edf3fb}
+.origin-public-nav a span{display:block;width:auto;min-width:0;max-width:100%;font-size:inherit;line-height:inherit;color:inherit;overflow-wrap:anywhere}
+.origin-public-nav a small{flex:0 0 auto;width:auto;font-size:10px;line-height:1.35;color:#bcd1e9}
+.origin-public-nav a[aria-current=page]{color:#203149;background:#e9ddbd}
+.origin-public-nav a[aria-current=page] span{color:inherit}
+.origin-public-nav a[aria-current=page] small{color:#42536a}
+.origin-section-heading h1,.origin-gateway-intro h1{max-width:none;margin-inline:auto}
+.origin-section-heading .eyebrow{max-width:none;margin-inline:auto}
+@media(max-width:900px){.entrance-shell .origin-masthead{grid-template-columns:minmax(0,1fr)}.origin-public-nav{grid-template-columns:repeat(4,minmax(0,1fr))}.origin-public-nav a{font-size:14px}}
+@media(max-width:600px){.origin-public-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.origin-public-nav a{min-height:46px;font-size:13px;padding:8px 6px}}
+@media(max-width:340px){.origin-public-nav a{font-size:12px;gap:4px}.origin-public-nav a small{font-size:9px}}
+
+body>header:has(>.origin-public-nav){display:grid;grid-template-columns:max-content minmax(0,1fr) auto;align-items:center;gap:12px}body>header>.legacy-study-nav{grid-column:1/-1}body>header>.origin-public-nav a{padding:10px 8px}body>header>.origin-public-nav a[aria-current=page]{background:#e9ddbd;color:#203149}@media(max-width:900px){body>header:has(>.origin-public-nav){grid-template-columns:minmax(0,1fr) auto}body>header>.origin-public-nav{grid-column:1/-1;grid-row:2}body>header>#theme{grid-column:2;grid-row:1}}
