@@ -5,7 +5,7 @@ import vm from "node:vm";
 import {partition} from "./catalog-core.mjs";
 import {reviewAudit} from "./review-audit.mjs";
 const platform=resolve(dirname(fileURLToPath(import.meta.url)),".."),repo=resolve(platform,".."),read=p=>readFileSync(resolve(repo,p),"utf8");
-const advanced=["curriculum.js","advanced-content.js","advanced-progression.js","advanced-library.js","advanced-depth.js"];
+const advanced=["curriculum.js","advanced-content.js","advanced-progression.js","advanced-library.js","advanced-depth.js","advanced-pathways.js"];
 const junior=["junior/content.js","junior/progression.js","junior/library-expansion.js","junior/deeper-learning.js"];
 const ctx=vm.createContext(Object.create(null));
 vm.runInContext(advanced.map(read).join("\n")+"\n;globalThis.advanced={TRACKS,LESSONS};",ctx,{timeout:3000});
@@ -20,6 +20,7 @@ const {manifest,files}=partition(entries),catalog=resolve(platform,"public/catal
 for(const dir of [catalog,legacy,generated]){rmSync(dir,{recursive:true,force:true});mkdirSync(dir,{recursive:true})}
 for(const [path,content] of files){const target=resolve(catalog,path);mkdirSync(dirname(target),{recursive:true});writeFileSync(target,content)}
 const audit=reviewAudit(entries,manifest.revision);writeFileSync(resolve(catalog,"review-audit.json"),JSON.stringify(audit,null,2)+"\n");console.log("Curriculum audit:",JSON.stringify({total:audit.total,withPracticeGuides:audit.withPracticeGuides,flaggedForDepth:audit.flaggedForDepth,withObjectives:audit.withObjectives,withMisconceptions:audit.withMisconceptions,withFurtherReading:audit.withFurtherReading,independentlyReviewed:audit.independentlyReviewed}));
+writeFileSync(resolve(generated,"advanced-pathways.json"),JSON.stringify(ctx.ORIGIN_ADVANCED_PATHS,null,2));
 writeFileSync(resolve(generated,"inspiration.json"),JSON.stringify(ctx.ORIGIN_INSPIRATION,null,2));
 writeFileSync(resolve(generated,"knowledge-chains.json"),JSON.stringify(ctx.ORIGIN_KNOWLEDGE_CHAINS,null,2));
 const json=JSON.stringify(manifest,null,2)+"\n";writeFileSync(resolve(catalog,"manifest.json"),json);writeFileSync(resolve(generated,"manifest.json"),json);

@@ -1,0 +1,874 @@
+/* Original Advanced expansion and ordered subdomain curricula; independent educational review pending. */
+(()=>{
+TRACKS.push(...[
+  {
+    "id": "compute",
+    "name": "Computer Science & AI",
+    "desc": "Algorithms, data representation, learning systems and evaluation.",
+    "color": "#8baaf5",
+    "icon": "⌘",
+    "num": "07"
+  },
+  {
+    "id": "physical",
+    "name": "Physics & Astronomy",
+    "desc": "Forces, waves, orbital science and the measurement of the universe.",
+    "color": "#91c4d4",
+    "icon": "◎",
+    "num": "08"
+  },
+  {
+    "id": "bio",
+    "name": "Life Sciences & Health",
+    "desc": "Cells, genetics, populations and the evidence behind public health.",
+    "color": "#9fc7a3",
+    "icon": "✳",
+    "num": "09"
+  },
+  {
+    "id": "earth",
+    "name": "Earth & Environmental Systems",
+    "desc": "Climate mechanisms, resources, ecosystems and sustainable design.",
+    "color": "#aac9bc",
+    "icon": "◇",
+    "num": "10"
+  },
+  {
+    "id": "economics",
+    "name": "Economics & Decision Science",
+    "desc": "Scarcity, market mechanisms, risk and collective decision-making.",
+    "color": "#d6b58a",
+    "icon": "↔",
+    "num": "11"
+  },
+  {
+    "id": "research",
+    "name": "Research, History & Knowledge",
+    "desc": "Historical evidence, research design, reproducibility and synthesis.",
+    "color": "#c1aed9",
+    "icon": "▤",
+    "num": "12"
+  }
+]);
+LESSONS.push(...[
+  {
+    "track": "compute",
+    "id": "bit-representation",
+    "title": "Bits, encoding and information",
+    "level": "Foundation",
+    "body": "A bit represents one of two possible states. A sequence of n bits has 2^n distinct patterns when all combinations are available. Encoding is a convention that maps these patterns to numbers, characters or other symbols; the same bits can have different meanings under different conventions. An unsigned binary integer assigns weights that are powers of two, while text and images use separate conventions. Storage size alone does not measure semantic meaning. A reliable system specifies its encoding before interpreting any data.",
+    "example": "An unsigned four-bit pattern 1011 represents 8+0+2+1=11. Four bits distinguish 16 values, from 0 through 15.",
+    "task": "Invent a three-bit encoding for eight fictional weather states. Encode and decode five messages, then explain what happens when two partners use different maps.",
+    "question": "How many distinct patterns can five independent bits represent?",
+    "options": [
+      "32",
+      "10",
+      "25"
+    ],
+    "answer": 0,
+    "why": "Each added bit doubles the number of patterns: 2^5=32.",
+    "objective": "Interpret binary patterns and distinguish representation from meaning.",
+    "misconception": "A bit pattern is not inherently a number; its interpretation depends on the agreed encoding.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "search-invariants",
+    "title": "Search algorithms and invariants",
+    "level": "Applied",
+    "body": "An algorithm is a finite, specified procedure. Binary search requires an ordered sequence and maintains an interval that must contain the target if it exists. A comparison at the midpoint eliminates a half of the remaining interval because of the ordering assumption. Repetition ends when the target is found or the interval is empty. This establishes correctness separately from efficiency. In a random-access sorted array, halving takes logarithmically many comparisons, but maintaining order and accessing data also have costs.",
+    "example": "Find 19 in [2,5,8,12,19,22,31,40]. Compare 12, discard the lower half, compare 22, then compare 19.",
+    "task": "Write pseudocode with inclusive lower and upper indices. Trace a present target and an absent one. State the invariant and explain how it proves termination.",
+    "question": "Which requirement makes discarding half safe?",
+    "options": [
+      "The target is the largest value",
+      "The sequence has even length",
+      "The sequence is sorted"
+    ],
+    "answer": 2,
+    "why": "Ordering makes every item on one side of the midpoint too small or too large.",
+    "objective": "Trace a search algorithm, identify its precondition and explain its correctness.",
+    "misconception": "A faster search procedure is not necessarily correct on unsorted data.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "train-test-generalization",
+    "title": "Learning from data and generalization",
+    "level": "Foundation",
+    "body": "A supervised learning model estimates a relationship between input features and target labels using examples. A training set fits model parameters, a validation set helps choose among models, and a test set estimates performance on data not used for those decisions. Leakage occurs when information from the evaluation set or the future enters training. High training accuracy can reflect memorization rather than transferable skill. Appropriate evaluation also depends on the population, label quality and the costs of different errors.",
+    "example": "A model that memorizes 100 training questions answers all 100 correctly but only 60 of 100 new questions. Its training score is not a reliable estimate of generalization.",
+    "task": "Create 20 fictional observations with two features and one label. Split them before defining a rule. Compare training and held-out errors and explain the uncertainty of a small test set.",
+    "question": "Which practice best protects a final test set?",
+    "options": [
+      "Duplicate its examples in training",
+      "Keep it separate from fitting and model selection",
+      "Tune the model on its errors repeatedly"
+    ],
+    "answer": 1,
+    "why": "The final test estimates performance only if it was not used to choose the model.",
+    "objective": "Explain generalization, leakage and the purpose of data splits.",
+    "misconception": "A high training score is not proof that a system learned a useful rule.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "classification-evaluation",
+    "title": "Classification errors and decision thresholds",
+    "level": "Applied",
+    "body": "A binary classifier can produce true positives, false positives, true negatives and false negatives. Precision divides true positives by all predicted positives; recall divides them by all actual positives. A score threshold changes which cases are predicted positive, often creating a trade-off between precision and recall. Accuracy can hide poor minority-class performance. Compare alternatives on the same representative evaluation set, describe the consequences of each error, and avoid claiming that a metric alone establishes fairness or clinical suitability.",
+    "example": "For 100 cases with 20 actual positives, predictions contain 15 true positives and 10 false positives. Recall=15/20=75%; precision=15/25=60%; accuracy=(15+70)/100=85%.",
+    "task": "Make confusion matrices for two thresholds on a fictional equipment-fault dataset. Compute precision and recall, then defend a threshold given different missed-fault and false-alarm costs.",
+    "question": "What is precision in the worked example?",
+    "options": [
+      "60%",
+      "75%",
+      "85%"
+    ],
+    "answer": 0,
+    "why": "Precision is 15/(15+10), or 60%.",
+    "objective": "Compute classification metrics and compare thresholds under explicit costs.",
+    "misconception": "Accuracy alone does not show whether rare but important cases are handled well.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "forces-free-body",
+    "title": "Free-body diagrams and net force",
+    "level": "Foundation",
+    "body": "A free-body diagram isolates one object and represents external forces as vectors. Newton's second law relates the vector sum of forces to the object's acceleration for constant mass in an inertial frame. Equal opposing forces yield zero acceleration, not necessarily zero velocity. Weight is gravitational force, whereas mass describes inertia; normal force is a contact interaction and need not always equal weight. Choosing the system boundary and axes is essential before adding forces.",
+    "example": "A 4 kg cart experiences 12 N rightward and 4 N leftward. Net force is 8 N rightward, so acceleration is 2 m/s² rightward.",
+    "task": "Draw diagrams for a cart moving at constant speed and one accelerating downhill. State assumptions about friction and compare the net forces.",
+    "question": "What is the acceleration of a 3 kg cart under a net 9 N force?",
+    "options": [
+      "27 m/s²",
+      "0 m/s²",
+      "3 m/s²"
+    ],
+    "answer": 2,
+    "why": "Acceleration equals net force divided by mass.",
+    "objective": "Represent forces and calculate acceleration using a chosen system boundary.",
+    "misconception": "Motion does not require an unbalanced force when velocity is constant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "orbital-period",
+    "title": "Circular orbits and gravitational motion",
+    "level": "Applied",
+    "body": "An ideal circular orbit is continuous free fall: gravity supplies inward centripetal acceleration rather than disappearing. For a small satellite orbiting a much larger spherical body, equating GM/r² to v²/r gives v=√(GM/r). The period is 2πr/v. A larger circular orbit has slower speed and a longer period. These relationships assume a central gravitational field and neglect atmospheric drag, other bodies and nonspherical effects. Real mission trajectories require numerical modeling and verification.",
+    "example": "At twice the orbital radius, circular speed becomes 1/√2 of its original value; period becomes 2√2 times the original period.",
+    "task": "Using dimensionless units with GM=1, calculate circular speed and period at radii 1, 2 and 4. Graph the relative trends and list three model limits.",
+    "question": "If orbital radius increases fourfold, how does ideal circular speed change?",
+    "options": [
+      "It stays constant",
+      "It halves",
+      "It quadruples"
+    ],
+    "answer": 1,
+    "why": "Speed is proportional to 1/√r.",
+    "objective": "Derive and compare ideal circular-orbit relationships.",
+    "misconception": "Astronauts in orbit experience weightlessness due to free fall, not an absence of gravity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "wave-model",
+    "title": "Waves, frequency and interference",
+    "level": "Foundation",
+    "body": "A traveling wave transports a disturbance through space; the oscillation of a medium need not travel with the wave over long distances. Wavelength is the distance between successive equal-phase points, frequency is cycles per unit time, and phase speed is their product for a periodic wave. In linear media, overlapping waves add their displacements. Identical in-phase waves reinforce; opposite-phase waves can cancel locally. Such cancellation redistributes energy rather than destroying energy everywhere.",
+    "example": "A wave with frequency 5 Hz and wavelength 2 m has phase speed 10 m/s. Two equal sinusoidal displacements at opposite phase sum to zero at a point.",
+    "task": "Draw two equal sine waves and add their heights at eight equally spaced positions for both in-phase and opposite-phase cases. Compare the result.",
+    "question": "A wave travels at 12 m/s with frequency 3 Hz. What is its wavelength?",
+    "options": [
+      "4 m",
+      "36 m",
+      "0.25 m"
+    ],
+    "answer": 0,
+    "why": "Wavelength equals speed divided by frequency.",
+    "objective": "Relate wave quantities and predict simple interference.",
+    "misconception": "A wave's speed is not necessarily the speed of the oscillating particles.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "spectral-evidence",
+    "title": "Spectra as evidence about distant objects",
+    "level": "Applied",
+    "body": "A spectrum measures radiation intensity as a function of wavelength or frequency. Atoms and molecules interact with particular photon energies, producing characteristic patterns of absorption or emission under suitable conditions. Scientists compare these patterns with laboratory reference measurements to infer composition, temperature and motion. A spectral shift may result from relative motion or other physical mechanisms; an observed feature requires calibration and competing explanations. A single color is not enough to establish composition.",
+    "example": "An illustrative absorption line with rest wavelength 500 nm appears at 501 nm. The fractional shift is 1/500=0.002; interpreting it as a low-speed Doppler shift gives an approximate recession speed of 600 km/s.",
+    "task": "Create a paper table of three rest wavelengths and corresponding shifted measurements. Check whether a common fractional shift fits all three and explain why consistency matters.",
+    "question": "Which evidence strengthens an identification of an element?",
+    "options": [
+      "One bright color without calibration",
+      "The apparent size of the object",
+      "Several matching calibrated spectral lines"
+    ],
+    "answer": 2,
+    "why": "A pattern of independent matching lines is more discriminating than a single feature.",
+    "objective": "Explain how calibrated spectra support indirect physical inference.",
+    "misconception": "A spectral line cannot be interpreted correctly without its context and measurement uncertainty.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "cell-boundaries",
+    "title": "Cells, membranes and concentration gradients",
+    "level": "Foundation",
+    "body": "Cells maintain internal conditions through selective boundaries and regulated exchanges. A concentration gradient is a difference in concentration across space. Passive diffusion tends to produce net movement down a concentration gradient when movement is permitted. Membrane proteins can facilitate transport; active transport uses energy directly or indirectly to maintain gradients. Osmosis concerns water movement across a selectively permeable membrane and depends on water potential and solute conditions. Cellular behavior cannot be predicted from concentration alone when transport mechanisms and other forces matter.",
+    "example": "In a simple model, freely permeable solute diffuses from a region of high concentration to low concentration until no net movement remains; individual particles still move.",
+    "task": "Use colored counters to model two compartments. Simulate random exchanges with and without a selective barrier; record the counts at each round.",
+    "question": "Which mechanism can maintain a solute gradient against passive diffusion?",
+    "options": [
+      "Stopping all molecular motion",
+      "Energy-coupled active transport",
+      "Unrestricted passive diffusion alone"
+    ],
+    "answer": 1,
+    "why": "Active transport can use energy to maintain a nonequilibrium gradient.",
+    "objective": "Compare selective transport mechanisms and describe dynamic equilibrium.",
+    "misconception": "Equilibrium means zero net flux, not that all molecules stop moving.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "genetic-probability",
+    "title": "Inheritance and conditional genetic probability",
+    "level": "Applied",
+    "body": "A gene is a DNA region involved in a biological function; alleles are alternative forms of a genetic locus. Under a simplified Mendelian model, each parent contributes one allele at a locus, and independent gamete combinations have calculable probabilities. A dominant phenotype does not imply that the dominant allele is more common, beneficial or stronger. Many traits involve multiple genes, environment and more complex inheritance. The model is a useful starting point, not a tool for individual medical diagnosis.",
+    "example": "For two heterozygous parents Aa × Aa, the idealized offspring genotype probabilities are 1/4 AA, 1/2 Aa and 1/4 aa. If A is completely dominant, the A phenotype occurs with probability 3/4.",
+    "task": "Draw a Punnett square for Aa × aa. Compare genotype and phenotype probabilities and list assumptions that may fail in real organisms.",
+    "question": "In Aa × Aa, what is the probability of aa under the simplified model?",
+    "options": [
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "answer": 0,
+    "why": "One of four equally likely allele combinations is aa.",
+    "objective": "Use a simple inheritance model and identify its assumptions.",
+    "misconception": "Dominance does not determine allele frequency in a population.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "population-growth",
+    "title": "Population growth and limiting factors",
+    "level": "Foundation",
+    "body": "Population size changes through births, deaths, immigration and emigration. Exponential growth is a mathematical idealization with constant proportional growth. Resource limitation, competition, predation and disease can alter growth rates. A logistic model describes one possible density-dependent pattern, with growth proportional to population size and remaining capacity. Carrying capacity is not a permanent universal constant; it changes with environmental conditions and resource access. A model should be compared against observations before being used to forecast.",
+    "example": "A fictional closed population begins at 100, has 15 births and 8 deaths during one interval, and ends at 107. A change in habitat could alter either rate.",
+    "task": "Build a three-interval population table with births and deaths. Compare a constant proportional growth scenario with one where births decrease as density rises.",
+    "question": "With 12 births, 5 deaths and 3 emigrants, what is the net population change?",
+    "options": [
+      "Increase by 10",
+      "Decrease by 4",
+      "Increase by 4"
+    ],
+    "answer": 2,
+    "why": "Net change is 12−5−3=4.",
+    "objective": "Account for population changes and distinguish exponential assumptions from ecological constraints.",
+    "misconception": "Carrying capacity is not a fixed property independent of the environment.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "health-evidence",
+    "title": "Public-health evidence and absolute risk",
+    "level": "Applied",
+    "body": "A health intervention's effect can be reported as an absolute risk difference or a relative change. Absolute risk compares event proportions directly, while relative reduction divides the difference by baseline risk. Both depend on the population and observation period. Random allocation may reduce confounding in appropriate trials, but attrition, measurement error and external validity still matter. Observational studies can provide useful evidence with different limitations. This lesson uses fictional data and is not a recommendation about medical treatment.",
+    "example": "In a fictional trial, 10 of 100 participants in a comparison group and 6 of 100 in an intervention group experience an event. Absolute reduction is 4 percentage points; relative reduction is 40%.",
+    "task": "Compare fictional studies with baseline risks of 20% and 2%, each reduced by half. Calculate both reductions and explain why context matters.",
+    "question": "In the worked example, what is the absolute risk reduction?",
+    "options": [
+      "60 percentage points",
+      "4 percentage points",
+      "40 percentage points"
+    ],
+    "answer": 1,
+    "why": "Subtract 6% from 10%; relative reduction is a different measure.",
+    "objective": "Interpret absolute and relative changes and assess limits of health evidence.",
+    "misconception": "Large relative risk reductions can correspond to small absolute changes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "carbon-reservoirs",
+    "title": "Carbon reservoirs and flows",
+    "level": "Foundation",
+    "body": "Carbon moves among atmosphere, oceans, soils, organisms and geological reservoirs. A reservoir is a stock; photosynthesis, respiration, combustion and other exchanges are flows. A stock increases when inflows exceed outflows. Fossil fuel combustion transfers carbon from long-term geological storage into faster-cycling reservoirs, and natural uptake does not instantly cancel every emission. Distinguish mass of carbon from mass of carbon dioxide, and use consistent units and timescales. A simple budget helps explain why reducing an inflow does not necessarily reduce a stock immediately.",
+    "example": "In a fictional annual budget, 10 units enter the atmosphere and 6 leave. The atmospheric stock rises by 4 units; reducing inflow to 8 still yields a rise of 2.",
+    "task": "Construct a three-reservoir model with conservation of carbon. Change one transfer rate and track total carbon and each reservoir separately.",
+    "question": "If emissions are 8 units and net uptake 6 units, what happens to the atmospheric stock?",
+    "options": [
+      "It increases by 2 units",
+      "It decreases by 2 units",
+      "It remains constant"
+    ],
+    "answer": 0,
+    "why": "A positive net inflow increases the stock.",
+    "objective": "Explain stock-flow carbon budgets and conservation across reservoirs.",
+    "misconception": "A falling emission rate does not automatically mean a falling atmospheric concentration.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "radiative-balance",
+    "title": "Radiative balance and climate feedbacks",
+    "level": "Applied",
+    "body": "Earth receives solar energy and emits thermal infrared radiation. The reflected fraction of incoming sunlight is described by planetary albedo. Greenhouse gases interact with infrared radiation and alter the energy balance; surface and atmospheric temperatures adjust through physical processes. A positive feedback amplifies an initial change, while a negative feedback counteracts it. Ice-albedo feedback is an example of amplification: less reflective ice can increase absorbed sunlight. A simplified balance omits regional dynamics and cannot by itself predict a particular year's weather.",
+    "example": "If average incoming energy is modeled as 340 W/m² and albedo is 0.30, absorbed energy is 238 W/m². At albedo 0.25, absorption rises to 255 W/m², all else equal.",
+    "task": "Calculate absorbed energy for three albedos. Draw a feedback diagram and separate the initial forcing from the response. Identify two missing processes.",
+    "question": "What happens to absorbed sunlight when albedo decreases, other things equal?",
+    "options": [
+      "It decreases",
+      "It becomes zero",
+      "It increases"
+    ],
+    "answer": 2,
+    "why": "The absorbed fraction is 1−albedo.",
+    "objective": "Calculate a simple absorbed-energy budget and classify feedback.",
+    "misconception": "Weather variability does not invalidate a long-term energy-balance mechanism.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "watershed-budget",
+    "title": "Watersheds, runoff and water storage",
+    "level": "Foundation",
+    "body": "A watershed is an area that drains toward a shared outlet. Water entering as precipitation can infiltrate, evaporate, be taken up by plants, flow out as runoff or change storage in soil and groundwater. The balance depends on the chosen spatial boundary and time interval. Impermeable surfaces often increase rapid runoff, while vegetation and soil conditions can slow it; the effects vary by site and saturation. A useful model records volumes or equivalent depths with consistent area and units.",
+    "example": "In a simplified monthly watershed budget, precipitation is 100 mm, evapotranspiration 45 mm and runoff 30 mm, giving a 25 mm increase in storage.",
+    "task": "Sketch two equal-area fictional catchments, one with more paved surfaces. Propose a rain event budget and a measurement to compare peak runoff.",
+    "question": "With 80 mm precipitation, 25 mm evaporation and 35 mm runoff, what is storage change?",
+    "options": [
+      "−20 mm",
+      "20 mm",
+      "60 mm"
+    ],
+    "answer": 1,
+    "why": "Storage change equals inputs minus outputs: 80−25−35.",
+    "objective": "Construct a water budget and explain the role of boundaries.",
+    "misconception": "A watershed is defined by drainage, not necessarily a political boundary.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "resource-lifecycle",
+    "title": "Life-cycle boundaries and environmental trade-offs",
+    "level": "Applied",
+    "body": "A life-cycle comparison traces relevant inputs and outputs through material extraction, production, use and end-of-life treatment. A functional unit states the equivalent service being compared, such as delivering 1,000 liters of drinking water. Results depend on energy sources, transport distances, lifespan, reuse frequency and what is excluded. A product can have higher manufacturing impacts but lower impacts per use over time. Comparing unlike functional units or ignoring important boundaries creates misleading rankings.",
+    "example": "A fictional reusable container has 120 impact units to manufacture and 2 per use; a single-use alternative costs 8 per use. Equality occurs at 20 uses in this simplified model.",
+    "task": "Calculate the crossover if reusable cleaning increases to 4 units per use. List omitted impacts and test a scenario where the container is lost early.",
+    "question": "At 30 uses in the original model, which has lower modeled impact?",
+    "options": [
+      "Reusable: 180 versus 240",
+      "Single-use: 8 versus 120",
+      "They are equal"
+    ],
+    "answer": 0,
+    "why": "Reusable impact is 120+2×30=180; single-use is 8×30=240.",
+    "objective": "Compare designs using a functional unit and sensitivity analysis.",
+    "misconception": "Reusable is not automatically preferable under every lifecycle assumption.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "marginal-choice",
+    "title": "Marginal analysis and scarce resources",
+    "level": "Foundation",
+    "body": "Economic choices arise because time, resources and attention are limited. Marginal benefit is the additional benefit from one more unit of an activity, while marginal cost is the additional cost. A rational comparison depends on the objective and relevant alternatives. Sunk costs cannot be recovered and should not alone determine future choices. Opportunity cost is the value of the best forgone alternative, not the sum of every possible alternative. Nonmonetary consequences may be important.",
+    "example": "A project has already cost 100 units. Continuing costs 20 more and produces a benefit valued at 15; stopping avoids that future cost. The sunk 100 does not change the comparison.",
+    "task": "Allocate six hours among three fictional study activities with declining marginal benefits. Select units in order of incremental benefit under the time constraint.",
+    "question": "Which cost should govern the decision to continue a failed project?",
+    "options": [
+      "Only the money already spent",
+      "Every past expense regardless of alternatives",
+      "Relevant future costs and benefits"
+    ],
+    "answer": 2,
+    "why": "Sunk expenditure is not recoverable; compare consequences that can still change.",
+    "objective": "Apply marginal analysis and distinguish opportunity and sunk costs.",
+    "misconception": "A large past investment does not prove that continuing is worthwhile.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "market-equilibrium",
+    "title": "Supply, demand and equilibrium",
+    "level": "Applied",
+    "body": "A demand schedule describes quantities buyers would purchase at different prices, holding other factors fixed; supply describes quantities sellers offer under comparable assumptions. A competitive equilibrium is a price-quantity pair where planned supply equals planned demand. A movement along a curve differs from a shift caused by changes in income, costs, technology or other determinants. Real markets may feature market power, externalities, imperfect information and institutional constraints, so the simple model is not a universal policy verdict.",
+    "example": "In a fictional market, Qd=100−2P and Qs=20+2P. Equating gives P=20 and Q=60. If demand rises to 120−2P, equilibrium becomes P=25 and Q=70.",
+    "task": "Draw both schedules and solve for equilibrium after a cost increase changes supply to Qs=10+2P. Explain the assumptions and possible limits.",
+    "question": "What is equilibrium price for Qd=100−2P and Qs=20+2P?",
+    "options": [
+      "60",
+      "20",
+      "40"
+    ],
+    "answer": 1,
+    "why": "Setting quantities equal yields 80=4P, so P=20.",
+    "objective": "Solve and interpret a simple market equilibrium.",
+    "misconception": "A higher observed price does not by itself identify a demand shift.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "risk-diversification",
+    "title": "Risk, dependence and diversification",
+    "level": "Foundation",
+    "body": "Risk describes uncertainty about consequences, not simply the possibility of a loss. Expected value averages outcomes weighted by probabilities, but does not capture the full distribution or a decision-maker's tolerance for risk. Combining exposures may reduce variability when their outcomes are not perfectly positively correlated. Common causes can make apparently separate risks fail together. Diversification cannot remove all uncertainty, particularly system-wide shocks. Use fictional examples and do not infer investment recommendations from a simple model.",
+    "example": "Two independent fair binary outcomes each pay either 0 or 10 points. Their average pays 0 with probability 1/4, 5 with probability 1/2 and 10 with probability 1/4; mean remains 5.",
+    "task": "Compare two independent outcomes with two perfectly correlated outcomes. Write the probability distribution of their average and compare variability.",
+    "question": "If two outcomes are perfectly positively correlated and identical, what happens to variability when averaging them?",
+    "options": [
+      "It is unchanged",
+      "It becomes zero",
+      "It always doubles"
+    ],
+    "answer": 0,
+    "why": "Identical outcomes move together, so their average equals either outcome.",
+    "objective": "Explain how dependence changes diversification and outcome variability.",
+    "misconception": "The number of exposures alone does not determine how much risk is reduced.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "collective-choice",
+    "title": "Strategic interaction and collective action",
+    "level": "Applied",
+    "body": "A strategic situation occurs when the outcome of one person's action depends on the choices of others. A payoff table makes these dependencies explicit. A best response maximizes a participant's specified payoff given another choice; a Nash equilibrium is a combination in which no participant improves by changing alone. An equilibrium need not maximize collective welfare. Institutions, commitments, repeated interaction and information can change incentives. A numerical game represents assumptions about behavior and payoffs, not universal human motivation.",
+    "example": "Two fictional users choose conserve or overuse. Mutual conservation pays (3,3), unilateral overuse pays (5,0) to the overuser and conserver, and mutual overuse pays (1,1). Each has an individual incentive to overuse, despite better collective outcomes from conservation.",
+    "task": "Draw the payoff matrix, mark best responses, and redesign one rule to make conservation attractive. Consider how measurement errors might undermine the rule.",
+    "question": "What is the Nash equilibrium in the stated one-shot game?",
+    "options": [
+      "Both conserve",
+      "Either player unilaterally conserves",
+      "Both overuse"
+    ],
+    "answer": 2,
+    "why": "Overuse is each player's best response to either action by the other.",
+    "objective": "Identify strategic incentives and evaluate an institutional change.",
+    "misconception": "An individually stable outcome need not be socially desirable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "primary-secondary-evidence",
+    "title": "Historical sources and corroboration",
+    "level": "Foundation",
+    "body": "Historical inquiry reconstructs past events from incomplete evidence. A primary source originates in the period or activity under study, while a secondary source interprets or synthesizes evidence afterward; the distinction depends on the research question. A contemporary source may contain errors, bias or selective memory. Corroboration compares independent evidence and asks whether apparent agreement arises from copying the same account. Interpret records in their institutional, linguistic and social context rather than treating age as proof of accuracy.",
+    "example": "A fictional inventor's diary claims a prototype worked. An independent test notebook records repeated failures, and a later biography repeats the diary. The biography is not a second independent confirmation of success.",
+    "task": "Create a source matrix for the three fictional documents. Record author, date, proximity, purpose, possible bias and whether each supports the claim.",
+    "question": "Which evidence most strengthens the claim that a prototype worked?",
+    "options": [
+      "A later unverified celebratory speech",
+      "Independent contemporaneous test records with a clear method",
+      "Multiple biographies copying the same diary"
+    ],
+    "answer": 1,
+    "why": "Independent records with inspectable methods provide stronger corroboration.",
+    "objective": "Classify historical evidence and evaluate source independence.",
+    "misconception": "Primary sources are not automatically true or unbiased.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "innovation-lineage",
+    "title": "Innovation lineages and causal claims",
+    "level": "Applied",
+    "body": "A knowledge lineage describes relationships among ideas, instruments, methods, institutions and later applications. Documented influence requires evidence such as correspondence, citations, records of collaboration or clear technical dependence. A thematic parallel is weaker: two people may independently pursue similar problems. An enabling technology can be necessary within one historical pathway without being sufficient to cause the final innovation. Histories of invention should recognize teams, material resources, prior traditions and failures rather than retrospectively constructing an inevitable chain.",
+    "example": "Electromagnetic induction supports generator design, but a functioning electricity grid also needs materials, safety standards, transformers, investment and many engineers. Faraday's work is a technical foundation, not the sole cause of the grid.",
+    "task": "Choose three thinkers from the academy's board. Create a graph with documented, technical and thematic edge labels; identify what evidence would change each classification.",
+    "question": "Which label is appropriate when no evidence of direct influence exists but methods resemble one another?",
+    "options": [
+      "Thematic parallel",
+      "Documented personal influence",
+      "Proof of sole invention"
+    ],
+    "answer": 0,
+    "why": "Similarity supports a comparison, not a claim of documented transmission.",
+    "objective": "Build a historically qualified knowledge graph from source evidence.",
+    "misconception": "Chronological order alone cannot establish causation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "study-design",
+    "title": "Operational definitions and study design",
+    "level": "Foundation",
+    "body": "Research starts with a question that can be answered using a specified method. An operational definition translates a concept into observable measures; it is not identical to the concept itself. A comparison group, sampling plan and measurement protocol help isolate relevant effects. Random assignment in an experiment can reduce systematic group differences in expectation, but small samples may remain imbalanced. Before collecting data, specify the primary outcome and plausible confounders. Ethical constraints and feasibility determine which designs are appropriate.",
+    "example": "A fictional study asks whether retrieval practice improves recall. It defines recall as the number of correct responses on an equivalent delayed test, assigns comparable study time and uses randomly allocated groups.",
+    "task": "Design a harmless study comparing two note-taking methods. Specify outcome, assignment, timing, consent, possible bias and an interpretation limit.",
+    "question": "Which is an operational definition of delayed recall?",
+    "options": [
+      "Being a clever learner",
+      "Having a good feeling about learning",
+      "Correct answers on a defined test after 48 hours"
+    ],
+    "answer": 2,
+    "why": "The first is a measurable procedure tied to the concept.",
+    "objective": "Specify a testable question, observable outcome and comparison design.",
+    "misconception": "A precise numerical measure is not necessarily a valid representation of the intended concept.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "reproducible-synthesis",
+    "title": "Reproducibility, replication and synthesis",
+    "level": "Applied",
+    "body": "A computational analysis is reproducible when the same inputs, code and specified environment can produce the stated results within appropriate tolerances. Replication tests a finding using new observations or independent implementations. Synthesis compares studies that may differ in populations, definitions and methods. A pooled estimate can conceal important heterogeneity; transparent inclusion criteria and uncertainty are essential. Preserve a record of data transformations and avoid selectively excluding inconvenient results. Independent review remains valuable even when code runs correctly.",
+    "example": "Two fictional studies report improvements of 2 and 8 points using different tests and populations. A simple average of 5 may be mathematically correct but scientifically misleading if the scales or contexts are not comparable.",
+    "task": "Prepare a reproducibility checklist for a small spreadsheet analysis. Then compare two fictional results, list sources of heterogeneity and decide whether pooling is defensible.",
+    "question": "What is the strongest reason not to average two effect estimates immediately?",
+    "options": [
+      "An average is always forbidden",
+      "Their measurements may represent different outcomes or populations",
+      "Their numbers have different digits"
+    ],
+    "answer": 1,
+    "why": "Comparability must be established before synthesis.",
+    "objective": "Design reproducible work and distinguish repetition of code from independent replication.",
+    "misconception": "A reproducible analysis can still rely on biased data or an invalid model.",
+    "review": "original; independent review pending"
+  }
+]);
+const plans=[
+  {
+    "track": "reason",
+    "paths": [
+      {
+        "id": "reason-1",
+        "title": "Reasoning & logic",
+        "lessons": [
+          "decompose",
+          "assumptions",
+          "necessary-sufficient",
+          "argument-validity"
+        ]
+      },
+      {
+        "id": "reason-2",
+        "title": "Evidence & causal inference",
+        "lessons": [
+          "evidence",
+          "falsifiability",
+          "base-rate",
+          "causal-graph"
+        ]
+      },
+      {
+        "id": "reason-3",
+        "title": "Decision & intellectual revision",
+        "lessons": [
+          "revision",
+          "calibration",
+          "decision-tree",
+          "value-information"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "systems",
+    "paths": [
+      {
+        "id": "systems-1",
+        "title": "Stocks & feedback",
+        "lessons": [
+          "boundaries",
+          "stocks-flows",
+          "feedback",
+          "feedback-delay"
+        ]
+      },
+      {
+        "id": "systems-2",
+        "title": "Flow & nonlinear dynamics",
+        "lessons": [
+          "bottlenecks",
+          "queue",
+          "capacity-utilization",
+          "threshold"
+        ]
+      },
+      {
+        "id": "systems-3",
+        "title": "Resilience & modeling",
+        "lessons": [
+          "resilience",
+          "network-resilience",
+          "redundancy",
+          "sensitivity-analysis"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "quant",
+    "paths": [
+      {
+        "id": "quant-1",
+        "title": "Algebra & measurement",
+        "lessons": [
+          "units",
+          "rates",
+          "linear-equation",
+          "linear-inequality"
+        ]
+      },
+      {
+        "id": "quant-2",
+        "title": "Functions & optimization",
+        "lessons": [
+          "vectors",
+          "exponential",
+          "derivative",
+          "optimization"
+        ]
+      },
+      {
+        "id": "quant-3",
+        "title": "Probability & statistics",
+        "lessons": [
+          "expected",
+          "sampling",
+          "variance",
+          "confidence-interval"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "science",
+    "paths": [
+      {
+        "id": "science-1",
+        "title": "Experimental reasoning",
+        "lessons": [
+          "hypothesis",
+          "measurement",
+          "comparison",
+          "replication"
+        ]
+      },
+      {
+        "id": "science-2",
+        "title": "Physical measurements & energy",
+        "lessons": [
+          "measurement-uncertainty",
+          "energy-balance",
+          "heat-transfer",
+          "electric-energy"
+        ]
+      },
+      {
+        "id": "science-3",
+        "title": "Matter, motion & living systems",
+        "lessons": [
+          "conservation-mass",
+          "momentum",
+          "work-potential",
+          "natural-selection"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "build",
+    "paths": [
+      {
+        "id": "build-1",
+        "title": "Design & verification",
+        "lessons": [
+          "requirements",
+          "acceptance-tests",
+          "prototype",
+          "prototype-test"
+        ]
+      },
+      {
+        "id": "build-2",
+        "title": "Algorithms & optimization",
+        "lessons": [
+          "algorithm",
+          "complexity",
+          "invariant",
+          "gradient"
+        ]
+      },
+      {
+        "id": "build-3",
+        "title": "Reliable & accessible systems",
+        "lessons": [
+          "failure",
+          "fault-isolation",
+          "accessibility-test",
+          "portfolio"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "human",
+    "paths": [
+      {
+        "id": "human-1",
+        "title": "Ethics & deliberation",
+        "lessons": [
+          "values",
+          "debate",
+          "steelman",
+          "future"
+        ]
+      },
+      {
+        "id": "human-2",
+        "title": "Institutions & incentives",
+        "lessons": [
+          "incentives",
+          "public-goods",
+          "scientific-institutions",
+          "measurement-incentives"
+        ]
+      },
+      {
+        "id": "human-3",
+        "title": "Policy & trade-offs",
+        "lessons": [
+          "opportunity",
+          "externalities",
+          "price-elasticity",
+          "uncertainty-policy"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "compute",
+    "paths": [
+      {
+        "id": "compute-1",
+        "title": "Representation & algorithms",
+        "lessons": [
+          "bit-representation",
+          "search-invariants"
+        ]
+      },
+      {
+        "id": "compute-2",
+        "title": "Machine learning & evaluation",
+        "lessons": [
+          "train-test-generalization",
+          "classification-evaluation"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "physical",
+    "paths": [
+      {
+        "id": "physical-1",
+        "title": "Mechanics & orbital science",
+        "lessons": [
+          "forces-free-body",
+          "orbital-period"
+        ]
+      },
+      {
+        "id": "physical-2",
+        "title": "Waves & astronomical evidence",
+        "lessons": [
+          "wave-model",
+          "spectral-evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "bio",
+    "paths": [
+      {
+        "id": "bio-1",
+        "title": "Cell biology & inheritance",
+        "lessons": [
+          "cell-boundaries",
+          "genetic-probability"
+        ]
+      },
+      {
+        "id": "bio-2",
+        "title": "Population & public-health evidence",
+        "lessons": [
+          "population-growth",
+          "health-evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "earth",
+    "paths": [
+      {
+        "id": "earth-1",
+        "title": "Carbon & climate systems",
+        "lessons": [
+          "carbon-reservoirs",
+          "radiative-balance"
+        ]
+      },
+      {
+        "id": "earth-2",
+        "title": "Water & resource engineering",
+        "lessons": [
+          "watershed-budget",
+          "resource-lifecycle"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "economics",
+    "paths": [
+      {
+        "id": "economics-1",
+        "title": "Choices & market models",
+        "lessons": [
+          "marginal-choice",
+          "market-equilibrium"
+        ]
+      },
+      {
+        "id": "economics-2",
+        "title": "Risk & strategic institutions",
+        "lessons": [
+          "risk-diversification",
+          "collective-choice"
+        ]
+      }
+    ]
+  },
+  {
+    "track": "research",
+    "paths": [
+      {
+        "id": "research-1",
+        "title": "Historical inquiry & innovation",
+        "lessons": [
+          "primary-secondary-evidence",
+          "innovation-lineage"
+        ]
+      },
+      {
+        "id": "research-2",
+        "title": "Scientific design & synthesis",
+        "lessons": [
+          "study-design",
+          "reproducible-synthesis"
+        ]
+      }
+    ]
+  }
+];
+globalThis.ORIGIN_ADVANCED_PATHS=plans.map(d=>({track:d.track,title:TRACKS.find(t=>t.id===d.track).name,description:TRACKS.find(t=>t.id===d.track).desc,paths:d.paths.map(p=>({...p,lessons:p.lessons.map(id=>{const l=LESSONS.find(x=>x.id===id&&x.track===d.track);if(!l)throw Error('Missing pathway lesson '+id);return {id,title:l.title,level:l.level}})}))}));
+})();
