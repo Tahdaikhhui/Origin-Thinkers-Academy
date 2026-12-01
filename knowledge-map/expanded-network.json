@@ -389,6 +389,15 @@
             "url": "https://plato.stanford.edu/entries/francis-bacon/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-Francis-Bacon.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait-Francis-Bacon.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -592,6 +601,15 @@
             "url": "https://plato.stanford.edu/entries/epicurus/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Epicurus.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Epicurus.jpg",
+        "credit": "Dudva",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "Photograph of historical sculpture",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -624,6 +642,15 @@
             "url": "https://plato.stanford.edu/archives/sum2025/entries/stoicism/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Zeno_of_Citium-Ancient_Roman_busts_in_the_Neues_Museum.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Zeno_of_Citium-Ancient_Roman_busts_in_the_Neues_Museum.jpg",
+        "credit": "Yair Haklai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "Photograph of historical sculpture",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -688,6 +715,15 @@
             "url": "https://plato.stanford.edu/entries/seneca/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Double_herm_of_Socrates_and_Seneca_(Berlin_Ant_Sk_397)_02.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Double_herm_of_Socrates_and_Seneca_(Berlin_Ant_Sk_397)_02.jpg",
+        "credit": "Choliamb, Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "Roman double herm of Seneca and Socrates; later sculpture",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -720,6 +756,15 @@
             "url": "https://plato.stanford.edu/entries/epictetus/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epictetus.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Epictetus.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Later artistic depiction; not an authenticated likeness",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -792,6 +837,15 @@
             "url": "https://plato.stanford.edu/entries/spinoza/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous_-_Portret_van_Baruch_de_Spinoza_-_MB01920_-_Jewish_Museum.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portret_van_Baruch_de_Spinoza_-_MB01920_-_Jewish_Museum.jpg",
+        "credit": "Anonymous artist; Jewish Museum",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -815,6 +869,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859.jpg",
+        "credit": "Johann Schäfer, 1859",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -843,6 +906,15 @@
             "url": "https://plato.stanford.edu/archives/spr2023/entries/existentialism/index.html"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kierkegaard.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Kierkegaard.jpg",
+        "credit": "Historical sketch; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical drawing",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1031,6 +1103,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CiceroBust.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:CiceroBust.jpg",
+        "credit": "Prado Gallery sculpture; historical photogravure",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photogravure of marble bust",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1117,6 +1198,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hobbes_by_John_Michael_Wright.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright.jpg",
+        "credit": "John Michael Wright",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1140,6 +1230,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnLocke.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:JohnLocke.jpg",
+        "credit": "Godfrey Kneller",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1163,6 +1262,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Montesquieu.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Charles_Montesquieu.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1186,6 +1294,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice_Quentin_de_La_Tour_-_Portrait_de_Jean-Jacques_Rousseau.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_de_Jean-Jacques_Rousseau.jpg",
+        "credit": "Maurice Quentin de La Tour",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical pastel portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1209,6 +1326,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AdamSmith.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:AdamSmith.jpg",
+        "credit": "After James Tassie",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait after a life medallion",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1232,6 +1358,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg",
+        "credit": "John Opie",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1255,6 +1390,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John-stuart-mill_1.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:John-stuart-mill_1.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1278,6 +1422,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png",
+        "credit": "John Jabez Edwin Mayall, 1875; restoration credited on source record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Restored historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1301,6 +1454,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile_Durkheim.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg",
+        "credit": "Historical photograph; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1324,6 +1486,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Weber_1894.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Max_Weber_1894.jpg",
+        "credit": "Historical photograph, 1894; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1434,6 +1605,15 @@
             "url": "https://www.lw.uni-leipzig.de/en/wilhelm-wundt-institute-for-psychology/working-groups-1/cognitive-and-biological-psychology/history-of-experimental-psychology-in-leipzig"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/W._Wundt.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:W._Wundt.jpg",
+        "credit": "Historical photograph; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1466,6 +1646,15 @@
             "url": "https://psychology.fas.harvard.edu/people/william-james"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_James_in_1890s.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:William_James_in_1890s.jpg",
+        "credit": "Houghton Library, Harvard University; original photograph record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1494,6 +1683,15 @@
             "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Pavlov_by_M.Nesterov_(1930).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_by_M.Nesterov_(1930).jpg",
+        "credit": "Mikhail Nesterov, 1930",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1526,6 +1724,15 @@
             "url": "https://www.york.ac.uk/depts/maths/histstat/ebbinghaus_biog.htm"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ebbinghaus.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Ebbinghaus.jpg",
+        "credit": "Marie Müller; Humboldt University collection",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1838,6 +2045,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Kahneman_(3283955327).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327).jpg",
+        "credit": "nrkbeta.no",
+        "license": "CC BY-SA 3.0 Norway",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/no/",
+        "kind": "Photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2153,6 +2369,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blaise_Pascal_2.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_2.jpg",
+        "credit": "Anonymous artist",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2185,6 +2410,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottfried_Wilhelm_Leibniz_c1700.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Gottfried_Wilhelm_Leibniz_c1700.jpg",
+        "credit": "Johann Friedrich Wentzel",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2249,6 +2483,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EulerLeonhard.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:EulerLeonhard.jpg",
+        "credit": "Jakob Emanuel Handmann",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2281,6 +2524,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss.jpg",
+        "credit": "Christian Albrecht Jensen",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2313,6 +2565,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Boole.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:George_Boole.jpg",
+        "credit": "Unknown photographer, c. 1860",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2345,6 +2606,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernhard_riemann.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Bernhard_riemann.jpg",
+        "credit": "Historical photograph; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2377,6 +2647,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Emmy_Noether.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emmy_Noether.jpg",
+        "credit": "Historical photograph, c. 1900–1910; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2409,6 +2688,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1925_kurt_g%C3%B6del.png?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:1925_kurt_g%C3%B6del.png",
+        "credit": "Anonymous photographer, 1925",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2455,6 +2743,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaus_Copernicus.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Nicolaus_Copernicus.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2547,6 +2844,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Kepler.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Kepler.jpg",
+        "credit": "Smithsonian historical image collection; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2716,6 +3022,15 @@
             "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Planck_1878.GIF?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Max_Planck_1878.GIF",
+        "credit": "Historical photograph, 1878; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -2997,6 +3312,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_boyle.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_boyle.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3020,6 +3344,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine_Laurent_de_Lavoisier.png?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Antoine_Laurent_de_Lavoisier.png",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3043,6 +3376,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Dalton_Stephenson.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:John_Dalton_Stephenson.jpg",
+        "credit": "National Portrait Gallery; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3089,6 +3431,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dimitri_Mendelejew.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Dimitri_Mendelejew.jpg",
+        "credit": "Historical photograph before 1907; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3311,6 +3662,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred-Russel-Wallace-c1895.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Alfred-Russel-Wallace-c1895.jpg",
+        "credit": "Historical photograph, c. 1895; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3334,6 +3694,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gregor_Mendel.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel.jpg",
+        "credit": "Historical photograph; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3584,6 +3953,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Harvey.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:William_Harvey.jpg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3607,6 +3985,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Jenner.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Edward_Jenner.jpg",
+        "credit": "US National Library of Medicine; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3653,6 +4040,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_John_Snow_by_Thomas_Jones_Barker.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Snow_by_Thomas_Jones_Barker.jpg",
+        "credit": "Thomas Jones Barker",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3776,6 +4172,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JosephLister.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:JosephLister.jpg",
+        "credit": "Historical photograph; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3945,6 +4350,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Watt_(1736%E2%80%931819).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:James_Watt_(1736%E2%80%931819).jpg",
+        "credit": "Sir William Beechey, c. 1802",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3991,6 +4405,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandro_Volta.jpeg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Alessandro_Volta.jpeg",
+        "credit": "Historical artwork; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -5086,6 +5509,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Berners-Lee.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee.jpg",
+        "credit": "Uldis Bojārs (captsolo); enhanced version on Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "kind": "Photograph, 2005",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -5178,6 +5610,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoshua_Bengio_2019.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_2019.jpg",
+        "credit": "Maryse Boyce",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "Photograph, 2019",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -6026,6 +6467,15 @@
             "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer_Doudna_by_Chris_Michel_02.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Jennifer_Doudna_by_Chris_Michel_02.jpg",
+        "credit": "Chris Michel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "Photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -6055,6 +6505,15 @@
             "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmanuelle_Charpentier.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier.jpg",
+        "credit": "Bianca Fioretti, Hallbauer & Fioretti; copyright Emmanuelle Charpentier",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "Photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
