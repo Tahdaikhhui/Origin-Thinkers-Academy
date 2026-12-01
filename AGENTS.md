@@ -8,3 +8,5 @@
 - Treat a release as complete only after production publication is verified; merge validated upgrades, preserve a full Cloudflare root artifact, and distinguish any remaining deployment blocker. Never bypass failed checks.
 
 - Keep the Knowledge Map as one connected, dark network of all thinkers, without discipline filters. Preserve evidence-linked relationships, keyboard access and contained mobile scrolling. Institutional entrance uses editorial messaging, not release notes.
+
+- Public navigation has four distinct destinations: Home (#home), Origin Academy (#academy), Knowledge Map (#knowledge), Inspiration (#inspiration). The two division cards only appear in the academy gateway; never embed them beneath the network or the biography gallery. Preserve existing division and lesson routes, and use the shared gateway to return from each division.
