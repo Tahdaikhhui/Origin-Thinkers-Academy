@@ -12,7 +12,7 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,6 +29,21 @@ jobs:
         run: |
           node --test tests/content.test.cjs
           python tests/browser.py
+      - name: Build and verify Cloudflare root website
+        working-directory: platform
+        env:
+          NEXT_PUBLIC_BASE_PATH: ""
+        run: |
+          npm install --no-fund --no-audit
+          npm audit --audit-level=high
+          npm test
+          npm run typecheck
+          npm run build
+          python tests/browser.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: origin-cloudflare-production-${{ github.sha }}
+          path: platform/out/
       - name: Build and verify repository-subpath website
         working-directory: platform
         env:

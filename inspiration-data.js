@@ -1461,3 +1461,529 @@ globalThis.ORIGIN_INSPIRATION=[
     }
   }
 ];
+
+/* Curated pathways are thematic and technical, not a universal genealogy. */
+globalThis.ORIGIN_KNOWLEDGE_CHAINS=[
+  {
+    "id": "space",
+    "title": "Reason, motion & space",
+    "outcome": "Orbital science and reusable launch systems",
+    "nodes": [
+      [
+        "socrates",
+        "Examine claims",
+        "Questioning"
+      ],
+      [
+        "aristotle",
+        "Organize inference",
+        "Intellectual lineage via Plato"
+      ],
+      [
+        "galileo",
+        "Measure motion",
+        "Challenge to inherited physics"
+      ],
+      [
+        "newton",
+        "Unify motion and gravity",
+        "Scientific synthesis"
+      ],
+      [
+        "johnson",
+        "Verify orbital trajectories",
+        "Applied mechanics"
+      ],
+      [
+        "musk",
+        "Organize reusable launch systems",
+        "Technical lineage & engineering teams"
+      ]
+    ],
+    "hub": "Space exploration",
+    "graphNodes": [
+      {
+        "id": "socrates",
+        "label": "Socrates",
+        "idea": "Critical inquiry",
+        "x": 18,
+        "y": 18
+      },
+      {
+        "id": "aristotle",
+        "label": "Aristotle",
+        "idea": "Formal reasoning",
+        "x": 50,
+        "y": 18
+      },
+      {
+        "id": "galileo",
+        "label": "Galileo",
+        "idea": "Measured motion",
+        "x": 82,
+        "y": 18
+      },
+      {
+        "id": "newton",
+        "label": "Newton",
+        "idea": "Universal gravity",
+        "x": 18,
+        "y": 82
+      },
+      {
+        "id": "johnson",
+        "label": "Katherine Johnson",
+        "idea": "Orbital verification",
+        "x": 50,
+        "y": 82
+      },
+      {
+        "id": "musk",
+        "label": "Elon Musk",
+        "idea": "Reusable rockets",
+        "x": 82,
+        "y": 82
+      }
+    ],
+    "graphEdges": [
+      {
+        "from": "socrates",
+        "to": "aristotle",
+        "kind": "Documented intellectual lineage",
+        "explanation": "Socrates influenced Plato, whose Academy trained Aristotle; the link runs through Plato, not a direct meeting."
+      },
+      {
+        "from": "socrates",
+        "to": "galileo",
+        "kind": "Shared method",
+        "explanation": "Galileo's challenge to inherited explanations illustrates the value of testing authority against reasons and evidence."
+      },
+      {
+        "from": "aristotle",
+        "to": "galileo",
+        "kind": "Historical challenge",
+        "explanation": "Galileo challenged parts of Aristotelian natural philosophy using quantitative accounts of motion."
+      },
+      {
+        "from": "galileo",
+        "to": "newton",
+        "kind": "Documented scientific lineage",
+        "explanation": "Galilean mechanics and Kepler's planetary relationships became important foundations for Newtonian synthesis."
+      },
+      {
+        "from": "newton",
+        "to": "johnson",
+        "kind": "Technical foundation",
+        "explanation": "Newtonian mechanics underlies the orbital calculations used in much early spaceflight."
+      },
+      {
+        "from": "johnson",
+        "to": "musk",
+        "kind": "Technical lineage",
+        "explanation": "Modern commercial spaceflight builds on generations of orbital science, navigation and verification, including NASA's research."
+      },
+      {
+        "from": "musk",
+        "to": "newton",
+        "kind": "Technical foundation",
+        "explanation": "Rocket motion and orbital trajectories are grounded in mechanics developed through Newton and subsequent researchers."
+      }
+    ]
+  },
+  {
+    "id": "compute",
+    "title": "Numbers, computation & AI",
+    "outcome": "Accelerated computing and digital infrastructure",
+    "nodes": [
+      [
+        "khwarizmi",
+        "Systematic calculation",
+        "Mathematical procedures"
+      ],
+      [
+        "lovelace",
+        "Encode symbolic operations",
+        "Conceptual bridge"
+      ],
+      [
+        "turing",
+        "Define computability",
+        "Conceptual bridge"
+      ],
+      [
+        "hopper",
+        "Translate programming languages",
+        "Complementary computing foundations"
+      ],
+      [
+        "shannon",
+        "Quantify information",
+        "Complementary digital foundations"
+      ],
+      [
+        "huang",
+        "Scale parallel processing",
+        "Technical infrastructure & teams"
+      ]
+    ],
+    "hub": "Digital intelligence",
+    "graphNodes": [
+      {
+        "id": "khwarizmi",
+        "label": "Al-Khwarizmi",
+        "idea": "Algorithms",
+        "x": 18,
+        "y": 18
+      },
+      {
+        "id": "lovelace",
+        "label": "Ada Lovelace",
+        "idea": "Symbolic programs",
+        "x": 50,
+        "y": 18
+      },
+      {
+        "id": "turing",
+        "label": "Alan Turing",
+        "idea": "Computability",
+        "x": 82,
+        "y": 18
+      },
+      {
+        "id": "hopper",
+        "label": "Grace Hopper",
+        "idea": "Compilers",
+        "x": 18,
+        "y": 82
+      },
+      {
+        "id": "shannon",
+        "label": "Claude Shannon",
+        "idea": "Information theory",
+        "x": 50,
+        "y": 82
+      },
+      {
+        "id": "huang",
+        "label": "Jensen Huang",
+        "idea": "Parallel AI",
+        "x": 82,
+        "y": 82
+      }
+    ],
+    "graphEdges": [
+      {
+        "from": "khwarizmi",
+        "to": "lovelace",
+        "kind": "Conceptual connection",
+        "explanation": "The idea of an explicit calculation procedure becomes especially powerful when a machine can carry it out."
+      },
+      {
+        "from": "khwarizmi",
+        "to": "turing",
+        "kind": "Conceptual connection",
+        "explanation": "The modern theory of effective computation formalizes the limits of procedures, not a direct extension of one medieval text."
+      },
+      {
+        "from": "lovelace",
+        "to": "turing",
+        "kind": "Conceptual connection",
+        "explanation": "Turing later gave a rigorous account of general computation; a direct historical dependency on Lovelace is not claimed."
+      },
+      {
+        "from": "lovelace",
+        "to": "hopper",
+        "kind": "Technical lineage",
+        "explanation": "Both belong to the broader development of programmable machines and the abstraction of instructions."
+      },
+      {
+        "from": "turing",
+        "to": "shannon",
+        "kind": "Shared formal foundations",
+        "explanation": "Turing studied computability; Shannon studied information and switching. Together these distinct disciplines help explain digital systems."
+      },
+      {
+        "from": "hopper",
+        "to": "turing",
+        "kind": "Shared computational foundations",
+        "explanation": "The theory of general computation and practical language translation address complementary parts of computer science."
+      },
+      {
+        "from": "hopper",
+        "to": "huang",
+        "kind": "Technical infrastructure",
+        "explanation": "Compiler and programming-model development makes complex parallel hardware usable by scientific and AI developers."
+      },
+      {
+        "from": "shannon",
+        "to": "huang",
+        "kind": "Technical infrastructure",
+        "explanation": "Digital storage, coding and transmission support large-scale accelerated computing."
+      },
+      {
+        "from": "huang",
+        "to": "turing",
+        "kind": "Technical foundation",
+        "explanation": "The theory of computation explains what programmable systems can do; accelerator design changes the resources required for particular tasks."
+      }
+    ]
+  },
+  {
+    "id": "energy",
+    "title": "Fields, energy & machines",
+    "outcome": "Electric grids, motors and transport",
+    "nodes": [
+      [
+        "faraday",
+        "Discover induction",
+        "Physical mechanism"
+      ],
+      [
+        "maxwell",
+        "Unify electromagnetic fields",
+        "Documented scientific influence"
+      ],
+      [
+        "tesla",
+        "Engineer rotating-field motors",
+        "Technical foundation"
+      ],
+      [
+        "musk",
+        "Integrate electric propulsion",
+        "Technical lineage & engineering teams"
+      ]
+    ],
+    "hub": "Electrical systems",
+    "graphNodes": [
+      {
+        "id": "faraday",
+        "label": "Faraday",
+        "idea": "Induction",
+        "x": 18,
+        "y": 19
+      },
+      {
+        "id": "maxwell",
+        "label": "Maxwell",
+        "idea": "Field theory",
+        "x": 82,
+        "y": 19
+      },
+      {
+        "id": "tesla",
+        "label": "Nikola Tesla",
+        "idea": "Electric motors",
+        "x": 18,
+        "y": 81
+      },
+      {
+        "id": "musk",
+        "label": "Elon Musk",
+        "idea": "Electric transport",
+        "x": 82,
+        "y": 81
+      }
+    ],
+    "graphEdges": [
+      {
+        "from": "faraday",
+        "to": "maxwell",
+        "kind": "Documented scientific influence",
+        "explanation": "Maxwell mathematized Faraday's field and induction ideas in electromagnetic theory."
+      },
+      {
+        "from": "faraday",
+        "to": "tesla",
+        "kind": "Technical foundation",
+        "explanation": "Tesla's alternating-current motor designs exploited electromagnetic induction and rotating magnetic fields."
+      },
+      {
+        "from": "tesla",
+        "to": "maxwell",
+        "kind": "Technical foundation",
+        "explanation": "Electromagnetic theory supplies the mathematical framework for electric-machine analysis."
+      },
+      {
+        "from": "tesla",
+        "to": "musk",
+        "kind": "Technical lineage",
+        "explanation": "Electric vehicles use motor and power-electronics technologies built from the long history of electrical engineering; not all modern motors are Tesla-type induction motors."
+      },
+      {
+        "from": "musk",
+        "to": "faraday",
+        "kind": "Technical foundation",
+        "explanation": "Induction and energy conversion remain central to electrical machinery."
+      }
+    ]
+  },
+  {
+    "id": "life",
+    "title": "Life, evidence & medicine",
+    "outcome": "Public health, treatment and resistance research",
+    "nodes": [
+      [
+        "darwin",
+        "Explain natural selection",
+        "Biological mechanisms"
+      ],
+      [
+        "pasteur",
+        "Investigate microorganisms",
+        "Parallel scientific revolution"
+      ],
+      [
+        "fleming",
+        "Observe bacterial inhibition",
+        "Microbiological lineage"
+      ],
+      [
+        "curie",
+        "Translate radiation science into medicine",
+        "Parallel medical innovation"
+      ]
+    ],
+    "hub": "Medical progress",
+    "graphNodes": [
+      {
+        "id": "darwin",
+        "label": "Darwin",
+        "idea": "Natural selection",
+        "x": 18,
+        "y": 19
+      },
+      {
+        "id": "pasteur",
+        "label": "Pasteur",
+        "idea": "Germ theory",
+        "x": 82,
+        "y": 19
+      },
+      {
+        "id": "fleming",
+        "label": "Fleming",
+        "idea": "Antibiotics",
+        "x": 18,
+        "y": 81
+      },
+      {
+        "id": "curie",
+        "label": "Marie Curie",
+        "idea": "Radiation research",
+        "x": 82,
+        "y": 81
+      }
+    ],
+    "graphEdges": [
+      {
+        "from": "darwin",
+        "to": "pasteur",
+        "kind": "Shared scientific context",
+        "explanation": "Both transformed nineteenth-century understanding of living systems through evidence, but their central theories addressed different questions."
+      },
+      {
+        "from": "darwin",
+        "to": "fleming",
+        "kind": "Technical connection",
+        "explanation": "Evolutionary selection helps explain why bacterial populations can become resistant to antibiotics."
+      },
+      {
+        "from": "pasteur",
+        "to": "fleming",
+        "kind": "Technical lineage",
+        "explanation": "The development of microbiology provided the context for later research into substances that inhibit bacterial growth."
+      },
+      {
+        "from": "pasteur",
+        "to": "curie",
+        "kind": "Shared translational approach",
+        "explanation": "Both connected laboratory science to medical applications, while working with different physical and biological mechanisms."
+      },
+      {
+        "from": "fleming",
+        "to": "curie",
+        "kind": "Shared translational approach",
+        "explanation": "Both discoveries needed further research, safety controls and clinical systems before broad medical benefit."
+      }
+    ]
+  },
+  {
+    "id": "culture",
+    "title": "Education, art & shared knowledge",
+    "outcome": "Learning, communication and new ideas",
+    "nodes": [
+      [
+        "confucius",
+        "Cultivate ethical judgment",
+        "Independent philosophical tradition"
+      ],
+      [
+        "gutenberg",
+        "Reproduce knowledge at scale",
+        "Thematic connection across centuries"
+      ],
+      [
+        "leonardo",
+        "Model nature through drawing",
+        "Renaissance context"
+      ],
+      [
+        "ramanujan",
+        "Discover and verify numerical patterns",
+        "Shared intellectual method"
+      ],
+      [
+        "einstein",
+        "Revise physical assumptions",
+        "Shared intellectual method"
+      ]
+    ],
+    "hub": "Human knowledge",
+    "graphNodes": [
+      {
+        "id": "confucius",
+        "label": "Confucius",
+        "idea": "Ethical education",
+        "x": 18,
+        "y": 18
+      },
+      {
+        "id": "gutenberg",
+        "label": "Gutenberg",
+        "idea": "Movable type",
+        "x": 50,
+        "y": 18
+      },
+      {
+        "id": "leonardo",
+        "label": "Leonardo da Vinci",
+        "idea": "Visual models",
+        "x": 82,
+        "y": 18
+      },
+      {
+        "id": "ramanujan",
+        "label": "Ramanujan",
+        "idea": "Number theory",
+        "x": 18,
+        "y": 82
+      },
+      {
+        "id": "einstein",
+        "label": "Einstein",
+        "idea": "Relativity",
+        "x": 82,
+        "y": 82
+      }
+    ],
+    "graphEdges": [
+      {
+        "from": "gutenberg",
+        "to": "leonardo",
+        "kind": "Historical context",
+        "explanation": "Renaissance engineering and the circulation of illustrated knowledge belonged to overlapping cultural developments; Leonardo's unpublished notebooks also show the limits of access."
+      }
+    ]
+  }
+];
