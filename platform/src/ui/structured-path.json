@@ -394,6 +394,54 @@
     }
   },
   {
+    "id": "trail-0-deep-sort-objects",
+    "level": 0,
+    "domain": "Compare",
+    "title": "Make two little families",
+    "teach": "Objects can belong to different families. Look at each object and decide where it belongs. Fruits and animals are different families.",
+    "adult": "Place large safe toy animals and pretend fruits in separate bowls. Ask the child to sort fresh objects by kind.",
+    "guided": {
+      "kind": "sort",
+      "prompt": "Put each object with its family.",
+      "items": [
+        "🍎",
+        "🐶",
+        "🍌",
+        "🐱"
+      ],
+      "labels": [
+        "🍎 Fruit",
+        "🐶 Animal"
+      ],
+      "groups": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "transfer": {
+      "kind": "sort",
+      "prompt": "Find the family for each new object.",
+      "items": [
+        "🐰",
+        "🍐",
+        "🐦",
+        "🍓"
+      ],
+      "labels": [
+        "🍎 Fruit",
+        "🐶 Animal"
+      ],
+      "groups": [
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
     "id": "trail-0-10",
     "level": 0,
     "domain": "Quantity",
@@ -634,6 +682,37 @@
     }
   },
   {
+    "id": "trail-0-deep-give-quantity",
+    "level": 0,
+    "domain": "Quantity",
+    "title": "Give me just enough",
+    "teach": "When someone asks for a spoken quantity, choose that many objects and stop. Touch each object just once.",
+    "adult": "Ask for two or three large objects from a larger group. Do not show written numerals.",
+    "guided": {
+      "kind": "collect",
+      "prompt": "Give me two apples. Stop when you have enough.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "target": 2
+    },
+    "transfer": {
+      "kind": "collect",
+      "prompt": "Give me three balls.",
+      "items": [
+        "⚽",
+        "⚽",
+        "⚽",
+        "⚽",
+        "⚽"
+      ],
+      "target": 3
+    }
+  },
+  {
     "id": "trail-0-18",
     "level": 0,
     "domain": "Quantity",
@@ -691,6 +770,54 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-0-deep-shape-families",
+    "level": 0,
+    "domain": "Space",
+    "title": "Sort round and corner shapes",
+    "teach": "A round outline curves all the way around. A corner is a place where straight sides meet.",
+    "adult": "Sort large paper shapes into round and corner groups. Turn the shapes before sorting again.",
+    "guided": {
+      "kind": "sort",
+      "prompt": "Put each shape in its family.",
+      "items": [
+        "○",
+        "△",
+        "□",
+        "◯"
+      ],
+      "labels": [
+        "○ Round",
+        "△ Corners"
+      ],
+      "groups": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    "transfer": {
+      "kind": "sort",
+      "prompt": "Sort these shapes.",
+      "items": [
+        "◇",
+        "◯",
+        "▽",
+        "○"
+      ],
+      "labels": [
+        "○ Round",
+        "△ Corners"
+      ],
+      "groups": [
+        1,
+        0,
+        1,
+        0
+      ]
     }
   },
   {
@@ -1148,6 +1275,39 @@
       ],
       "answer": 1,
       "model": "🐚 🐚 🐚 🐚 🐚"
+    }
+  },
+  {
+    "id": "trail-1-deep-match-numeral",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Make the amount the numeral asks for",
+    "teach": "A numeral represents a quantity. Read the numeral, choose one object for each count word, then stop.",
+    "adult": "Show a handwritten numeral between one and five. Ask the child to collect that many large objects.",
+    "guided": {
+      "kind": "collect",
+      "prompt": "Make a group of 4 apples.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎",
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "target": 4
+    },
+    "transfer": {
+      "kind": "collect",
+      "prompt": "Make a group of 3 balls.",
+      "items": [
+        "⚽",
+        "⚽",
+        "⚽",
+        "⚽",
+        "⚽"
+      ],
+      "target": 3
     }
   },
   {
@@ -1997,6 +2157,54 @@
     }
   },
   {
+    "id": "trail-1-deep-uppercase",
+    "level": 1,
+    "domain": "Reading",
+    "title": "Match capital and lowercase letters",
+    "teach": "A letter can have a capital and a lowercase form. The forms may look different but represent the same letter. Capital A and lowercase a are a pair.",
+    "adult": "Match paper letter cards A/a, M/m, S/s and T/t. Ask the child to name the matching letter and say its taught sound.",
+    "guided": {
+      "kind": "sort",
+      "prompt": "Put each letter with its partner.",
+      "items": [
+        "A",
+        "s",
+        "a",
+        "S"
+      ],
+      "labels": [
+        "A / a",
+        "S / s"
+      ],
+      "groups": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "transfer": {
+      "kind": "sort",
+      "prompt": "Match the new letter forms.",
+      "items": [
+        "M",
+        "t",
+        "m",
+        "T"
+      ],
+      "labels": [
+        "M / m",
+        "T / t"
+      ],
+      "groups": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  {
     "id": "trail-1-6",
     "level": 1,
     "domain": "Numbers",
@@ -2023,6 +2231,38 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-1-deep-make-five",
+    "level": 1,
+    "domain": "Numbers",
+    "title": "Build five from two groups",
+    "teach": "The same total can be made from different groups. Three and two make five; four and one also make five.",
+    "adult": "Use five large blocks. Split them into two groups in several ways and put them together again.",
+    "guided": {
+      "kind": "build",
+      "prompt": "Start with 3 counters. Add enough single counters to make 5.",
+      "units": [
+        "Single counter"
+      ],
+      "weights": [
+        1
+      ],
+      "target": 2,
+      "max": 5
+    },
+    "transfer": {
+      "kind": "build",
+      "prompt": "Start with 1 counter. Add enough single counters to make 5.",
+      "units": [
+        "Single counter"
+      ],
+      "weights": [
+        1
+      ],
+      "target": 4,
+      "max": 5
     }
   },
   {
@@ -2300,6 +2540,42 @@
     }
   },
   {
+    "id": "trail-2-deep-build-teen",
+    "level": 2,
+    "domain": "Numbers",
+    "title": "Make a ten and extra ones",
+    "teach": "Teen numbers contain one ten and some ones. Build the full number using a ten block and single counters.",
+    "adult": "Draw a ten-frame and loose circles to represent seventeen, then fourteen.",
+    "guided": {
+      "kind": "build",
+      "prompt": "Build 16 using ten blocks and ones.",
+      "units": [
+        "Ten block",
+        "One counter"
+      ],
+      "weights": [
+        10,
+        1
+      ],
+      "target": 16,
+      "max": 20
+    },
+    "transfer": {
+      "kind": "build",
+      "prompt": "Build 13 using ten blocks and ones.",
+      "units": [
+        "Ten block",
+        "One counter"
+      ],
+      "weights": [
+        10,
+        1
+      ],
+      "target": 13,
+      "max": 20
+    }
+  },
+  {
     "id": "trail-2-deep-compare-teen",
     "level": 2,
     "domain": "Numbers",
@@ -2385,6 +2661,38 @@
       ],
       "answer": 0,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-2-deep-number-complements",
+    "level": 2,
+    "domain": "Numbers",
+    "title": "Fill the missing part",
+    "teach": "A missing addend is how much more is needed to reach a total. Build the missing part rather than guessing.",
+    "adult": "Use a row of ten counters. Cover some and ask how many are hidden.",
+    "guided": {
+      "kind": "build",
+      "prompt": "There are 7 counters. Add enough to make 10.",
+      "units": [
+        "One counter"
+      ],
+      "weights": [
+        1
+      ],
+      "target": 3,
+      "max": 10
+    },
+    "transfer": {
+      "kind": "build",
+      "prompt": "There are 4 counters. Add enough to make 10.",
+      "units": [
+        "One counter"
+      ],
+      "weights": [
+        1
+      ],
+      "target": 6,
+      "max": 10
     }
   },
   {
@@ -2508,6 +2816,52 @@
         "left",
         "down"
       ]
+    }
+  },
+  {
+    "id": "trail-2-deep-route",
+    "level": 2,
+    "domain": "Reasoning",
+    "title": "Move through a picture grid",
+    "teach": "Follow directions from the current square. Find a short path to a destination without visiting a blocked square.",
+    "adult": "Draw a three-by-three grid. Use a large toy to follow two or three directions.",
+    "guided": {
+      "kind": "grid",
+      "prompt": "Move from the start to the star. Avoid the blocked square.",
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "blocks": [
+        [
+          1,
+          1
+        ]
+      ],
+      "max": 6
+    },
+    "transfer": {
+      "kind": "grid",
+      "prompt": "Find the star using a different route.",
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "blocks": [
+        [
+          1,
+          2
+        ]
+      ],
+      "max": 6
     }
   },
   {
@@ -2751,6 +3105,46 @@
     }
   },
   {
+    "id": "trail-3-deep-place-exchange",
+    "level": 3,
+    "domain": "Numbers",
+    "title": "Build and exchange place-value blocks",
+    "teach": "A hundred contains ten tens. Tens contain ten ones. Use the largest useful blocks first to represent a number.",
+    "adult": "Draw hundreds, tens and ones for two hundred thirty-four, then one hundred twelve.",
+    "guided": {
+      "kind": "build",
+      "prompt": "Build 124.",
+      "units": [
+        "Hundred block",
+        "Ten block",
+        "One counter"
+      ],
+      "weights": [
+        100,
+        10,
+        1
+      ],
+      "target": 124,
+      "max": 150
+    },
+    "transfer": {
+      "kind": "build",
+      "prompt": "Build 213.",
+      "units": [
+        "Hundred block",
+        "Ten block",
+        "One counter"
+      ],
+      "weights": [
+        100,
+        10,
+        1
+      ],
+      "target": 213,
+      "max": 250
+    }
+  },
+  {
     "id": "trail-3-deep-regroup",
     "level": 3,
     "domain": "Numbers",
@@ -2808,6 +3202,38 @@
       ],
       "answer": 2,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-3-deep-equal-groups",
+    "level": 3,
+    "domain": "Numbers",
+    "title": "Build equal groups",
+    "teach": "Multiplication describes equal groups. A group of four has four objects; three equal groups contain twelve.",
+    "adult": "Make three groups of four safe objects and then five groups of two.",
+    "guided": {
+      "kind": "build",
+      "prompt": "Make 12 using groups of 4.",
+      "units": [
+        "Group of four"
+      ],
+      "weights": [
+        4
+      ],
+      "target": 12,
+      "max": 20
+    },
+    "transfer": {
+      "kind": "build",
+      "prompt": "Make 20 using groups of 5.",
+      "units": [
+        "Group of five"
+      ],
+      "weights": [
+        5
+      ],
+      "target": 20,
+      "max": 25
     }
   },
   {
@@ -2958,6 +3384,60 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-3-deep-navigate",
+    "level": 3,
+    "domain": "Reasoning",
+    "title": "Debug a route around obstacles",
+    "teach": "A route is a sequence of moves. If a move is blocked, choose a different route. Test the result on the grid.",
+    "adult": "Draw a grid with blocked cells. Ask the child to plan a route, then test and improve it.",
+    "guided": {
+      "kind": "grid",
+      "prompt": "Reach the star in at most 6 moves.",
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "max": 6
+    },
+    "transfer": {
+      "kind": "grid",
+      "prompt": "Reach the star using at most 6 moves.",
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "blocks": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "max": 6
     }
   },
   {
@@ -3217,6 +3697,26 @@
     }
   },
   {
+    "id": "trail-4-deep-fraction-shade",
+    "level": 4,
+    "domain": "Numbers",
+    "title": "Represent fractions on a whole",
+    "teach": "The denominator specifies equal parts of the same whole. The numerator tells how many parts are selected.",
+    "adult": "Fold a paper rectangle into eight equal parts and shade five. Compare with a different example.",
+    "guided": {
+      "kind": "shade",
+      "prompt": "Shade 3/8 of the whole.",
+      "parts": 8,
+      "target": 3
+    },
+    "transfer": {
+      "kind": "shade",
+      "prompt": "Shade 5/6 of the whole.",
+      "parts": 6,
+      "target": 5
+    }
+  },
+  {
     "id": "trail-4-4",
     "level": 4,
     "domain": "Numbers",
@@ -3244,6 +3744,26 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-4-deep-fraction-equivalence",
+    "level": 4,
+    "domain": "Numbers",
+    "title": "Build equivalent fractions",
+    "teach": "Equivalent fractions represent the same portion of the same-sized whole even when divided into different numbers of equal parts.",
+    "adult": "Draw equal-size rectangles divided into four and eight parts; shade matching fractions.",
+    "guided": {
+      "kind": "shade",
+      "prompt": "Shade the same amount as 1/2 using eight parts.",
+      "parts": 8,
+      "target": 4
+    },
+    "transfer": {
+      "kind": "shade",
+      "prompt": "Shade the same amount as 2/3 using six parts.",
+      "parts": 6,
+      "target": 4
     }
   },
   {
@@ -3394,6 +3914,60 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-4-deep-efficient-route",
+    "level": 4,
+    "domain": "Engineering",
+    "title": "Find a route under a strict limit",
+    "teach": "Engineering designs must meet a goal and a constraint. Plan before moving. A route that reaches the goal but exceeds the move limit fails.",
+    "adult": "Use a paper grid with blocked squares. Compare two routes by counting their moves.",
+    "guided": {
+      "kind": "grid",
+      "prompt": "Reach the star in at most 6 moves. Plan before moving.",
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "blocks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max": 6
+    },
+    "transfer": {
+      "kind": "grid",
+      "prompt": "Reach the star in at most 6 moves using a new route.",
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        3,
+        3
+      ],
+      "blocks": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max": 6
     }
   },
   {

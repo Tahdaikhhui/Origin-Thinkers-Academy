@@ -32,10 +32,12 @@ with TemporaryDirectory() as temp:
             page.get_by_role("button",name="Enter Origin Junior →").click()
             expect(page.get_by_role("heading",name="Choose your learning adventure")).to_be_visible()
             expect(page.locator(".trail-worldcard")).to_have_count(5)
+            expect(page.locator(".trail-card-art svg")).to_have_count(5)
+            assert page.locator(".trail-worldcard").evaluate_all("(es)=>new Set(es.map(e=>getComputedStyle(e).getPropertyValue('--trail-accent').trim())).size")==5
             expect(page.locator(".trail-worldcard").nth(1).get_by_role("button")).to_be_disabled()
             page.locator(".trail-worldcard").first.get_by_role("button").click()
             expect(page.get_by_role("heading",name="First Steps",exact=True)).to_be_visible()
-            expect(page.locator(".trail-steps button")).to_have_count(24)
+            expect(page.locator(".trail-steps button")).to_have_count(27)
             expect(page.locator(".trail-steps button").nth(1)).to_be_disabled()
             page.locator(".trail-steps button").first.click()
             expect(page.get_by_role("button",name="Try with me →")).to_be_disabled()
@@ -70,7 +72,7 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".world-tile")).to_have_count(0)
             page.reload()
             expect(page.locator(".trail-steps button").nth(1)).to_be_enabled()
-            expect(page.get_by_text("1 of 24 lessons complete",exact=True)).to_be_visible()
+            expect(page.get_by_text("1 of 27 lessons complete",exact=True)).to_be_visible()
             # Solve the rest of the real pre-symbol trail, including pairing and counting.
             trail=json.loads((Path(__file__).resolve().parents[1]/"src/ui/structured-path.json").read_text())
             def solve_trail_round(r):
@@ -87,6 +89,40 @@ with TemporaryDirectory() as temp:
                     for i in range(len(r["left"])):
                         page.locator(".trail-paircolumn").nth(0).get_by_role("button").nth(i).click()
                         page.locator(".trail-paircolumn").nth(1).get_by_role("button").nth(i).click()
+                elif r["kind"]=="collect":
+                    for i in range(r["target"]): page.locator(".manip-pool button").nth(i).click()
+                    page.get_by_role("button",name="Check my group").click()
+                elif r["kind"]=="sort":
+                    for i,g in enumerate(r["groups"]):
+                        page.locator(".manip-pool button").nth(i).click()
+                        page.locator(".manip-bins button").nth(g).click()
+                    page.get_by_role("button",name="Check my families").click()
+                elif r["kind"]=="build":
+                    remain=r["target"]
+                    for i in sorted(range(len(r["weights"])),key=lambda i:-r["weights"][i]):
+                        n,remain=divmod(remain,r["weights"][i])
+                        for _ in range(n): page.get_by_role("button",name="Add "+r["units"][i],exact=True).click()
+                    assert remain==0
+                    page.get_by_role("button",name="Check my construction").click()
+                elif r["kind"]=="shade":
+                    for i in range(r["target"]): page.locator(".manip-fractions button").nth(i).click()
+                    page.get_by_role("button",name="Check my fraction").click()
+                elif r["kind"]=="grid":
+                    from collections import deque
+                    size=max(3,1+max(r["start"]+r["goal"]+[v for b in r["blocks"] for v in b]))
+                    expect(page.locator(".manip-grid > span")).to_have_count(size*size)
+                    q=deque([(tuple(r["start"]),[])])
+                    seen=set()
+                    while q:
+                        pos,steps=q.popleft()
+                        if pos in seen or len(steps)>r["max"]: continue
+                        seen.add(pos)
+                        if pos==tuple(r["goal"]):
+                            for name in steps: page.locator(".manip-directions button").filter(has_text=name).click()
+                            break
+                        for name,dx,dy in [("Right",1,0),("Left",-1,0),("Up",0,-1),("Down",0,1)]:
+                            dest=(pos[0]+dx,pos[1]+dy)
+                            if 0<=dest[0]<size and 0<=dest[1]<size and list(dest) not in r["blocks"]: q.append((dest,steps+[name]))
                 expect(page.locator(".trail-feedback")).to_contain_text("You did it!")
             def finish_trail_task(i,t):
                 page.locator(".trail-steps button").nth(i).click()
@@ -123,7 +159,7 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".trail-worldcard").nth(2).get_by_role("button")).to_be_disabled()
             page.locator(".trail-worldcard").nth(1).get_by_role("button").click()
             expect(page.get_by_role("heading",name="Genesis",exact=True)).to_be_visible()
-            expect(page.locator(".trail-steps button")).to_have_count(44)
+            expect(page.locator(".trail-steps button")).to_have_count(47)
             for i,t in enumerate([t for t in trail if t["level"]==1]): finish_trail_task(i,t)
             page.get_by_role("button",name="Open guided subjects →",exact=True).click()
             expect(page.get_by_role("heading",name="My first learning journey")).to_be_visible()
@@ -135,6 +171,22 @@ with TemporaryDirectory() as temp:
             page.set_viewport_size({"width":1360,"height":900})
             page.get_by_role("button",name="My adventures",exact=True).click()
             expect(page.locator(".trail-worldcard").nth(2).get_by_role("button")).to_be_disabled()
+            # A separate synthetic local fixture checks interaction mechanics in later adventures.
+            # This is test-only data and does not affect any real learner or the natural unlock test.
+            baseline=page.evaluate("localStorage.getItem('origin-junior-structured-v1')")
+            for level in (2,3,4):
+                current=[t for t in trail if t["level"]==level]
+                newids={t["id"] for t in current if t["guided"]["kind"] in ["grid","shade","build"]}
+                for activity in [t for t in current if t["id"] in newids]:
+                    payload={"started":list(range(level+1)),"approved":list(range(level)),"finished":[t["id"] for t in trail if t["level"]<level]+[t["id"] for t in current if t["id"]!=activity["id"]],"active":level}
+                    page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',JSON.stringify(s))",payload)
+                    page.reload()
+                    expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
+                    finish_trail_task(current.index(activity),activity)
+                    expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
+                    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',s)",baseline)
+            page.reload()
             page.get_by_text("For grown-ups",exact=True).click()
             page.get_by_role("button",name="Open grown-up resource archive").click()
             expect(page.get_by_role("heading",name="Small steps. Infinite discoveries.")).to_be_visible()
