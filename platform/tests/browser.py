@@ -392,14 +392,14 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".advanced-domain")).to_have_count(12)
             page.locator(".advanced-domain").filter(has_text="Computer Science & AI").click()
             page.locator(".advanced-domain").filter(has_text="Representation & algorithms").click()
-            expect(page.locator(".advanced-ordered li")).to_have_count(2)
+            expect(page.locator(".advanced-ordered li")).to_have_count(4)
             page.locator(".advanced-ordered button").first.click()
             expect(page.get_by_role("heading",name="Bits, encoding and information",exact=True)).to_be_visible(timeout=15000)
             page.get_by_role("button",name="Next step →",exact=True).click()
             expect(page.get_by_role("heading",name="Search algorithms and invariants",exact=True)).to_be_visible(timeout=15000)
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==108 and len({l["id"] for l in lessons})==108
+            assert len(lessons)==120 and len({l["id"] for l in lessons})==120
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
