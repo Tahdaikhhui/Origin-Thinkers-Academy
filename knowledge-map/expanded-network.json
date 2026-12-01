@@ -1,6 +1,6 @@
 {
   "title": "The Genesis of Human Intelligence",
-  "status": "Historical atlas with source-checked editorial biographies, existing detailed portraits, and concise contributions; review provenance is recorded per node.",
+  "status": "All person nodes include an original or expanded biography; editorial reference provenance is recorded per node. Independent review is not claimed.",
   "counts": {
     "people": 189,
     "concepts": 15,
@@ -3353,7 +3353,20 @@
       "era": "c. 460–370 BCE",
       "contribution": "Naturalistic medical explanations and the Hippocratic medical tradition.",
       "sourceNumber": 110,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hippocrates is associated with a Greek medical tradition that sought natural explanations for illness in classical antiquity."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The diverse Hippocratic Corpus examines clinical observation, prognosis and regimen. Its authorship cannot be assigned to one person, and many ancient medical explanations have been superseded."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "abu-ali-ibn-sina-avicenna",
@@ -3363,7 +3376,20 @@
       "era": "980–1037",
       "contribution": "Systematization of medical knowledge, diagnosis and clinical practice.",
       "sourceNumber": 111,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ibn Sina worked as a physician and philosopher across the medieval Persianate world, combining medicine with wide-ranging scholarship."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Canon of Medicine organized earlier knowledge alongside clinical observations and became widely studied. Its historical importance does not make its humoral explanations or treatments appropriate for modern medicine."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "abu-al-qasim-al-zahrawi",
@@ -3373,7 +3399,20 @@
       "era": "936–1013",
       "contribution": "Surgical methods, instruments and systematic surgical education.",
       "sourceNumber": 112,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Al-Zahrawi practiced medicine in medieval Córdoba, a major center of learning in the Islamic world."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His encyclopedic Al-Tasrif includes detailed descriptions of surgical instruments and procedures. Its illustrations supported surgical teaching, while contemporary surgery requires modern evidence and safety standards."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "william-harvey",
@@ -3383,7 +3422,20 @@
       "era": "1578–1657",
       "contribution": "Demonstrated systemic blood circulation.",
       "sourceNumber": 113,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Harvey studied medicine at Padua and investigated the movement of blood through observation and quantitative reasoning."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "De Motu Cordis (1628) argues that the heart drives blood around a circulating system. Later microscopic research identified capillaries that helped complete the explanation."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "edward-jenner",
@@ -3393,7 +3445,20 @@
       "era": "1749–1823",
       "contribution": "Pioneered smallpox vaccination.",
       "sourceNumber": 114,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Jenner practiced medicine in rural England when smallpox caused recurrent epidemics and severe mortality."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1796 investigation and subsequent publication helped establish vaccination using cowpox-related material. Earlier inoculation traditions and later public health programs were also essential to smallpox eradication."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "ignaz-philipp-semmelweis",
@@ -3403,7 +3468,20 @@
       "era": "1818–1865",
       "contribution": "Demonstrated the importance of hand hygiene in preventing maternal deaths.",
       "sourceNumber": 115,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Semmelweis investigated unusually high maternal mortality in Vienna's maternity clinics during the nineteenth century."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His introduction of hand cleansing with chlorinated lime was followed by sharply reduced mortality from childbed fever. The causal explanation was refined through later research on infection."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-snow",
@@ -3413,7 +3491,20 @@
       "era": "1813–1858",
       "contribution": "Epidemiological investigation of disease transmission.",
       "sourceNumber": 116,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Snow practiced medicine in London and investigated cholera during debates over its mode of transmission."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1854 investigations combined case locations and comparisons of water supplies to support waterborne transmission. His work exemplifies epidemiological reasoning beyond the familiar Broad Street pump story."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "pasteur",
@@ -3495,7 +3586,20 @@
       "era": "1843–1910",
       "contribution": "Methods linking specific microorganisms to infectious diseases.",
       "sourceNumber": 118,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Koch developed laboratory methods for investigating infectious disease during the growth of nineteenth-century bacteriology in Germany."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His work on anthrax, tuberculosis and cholera helped identify disease-associated microorganisms. The criteria associated with his name require modification for infections that cannot be studied through classical culture methods."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "joseph-lister",
@@ -3505,7 +3609,20 @@
       "era": "1827–1912",
       "contribution": "Antiseptic surgical techniques.",
       "sourceNumber": 119,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Lister worked as a surgeon in Britain when postoperative infection frequently undermined otherwise successful surgical procedures."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Influenced by research on microorganisms, he developed antiseptic surgical practices involving carbolic acid. Later aseptic methods transformed surgery further, building on rather than simply reproducing his procedures."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "fleming",
@@ -3587,7 +3704,20 @@
       "era": "1898–1968",
       "contribution": "Helped transform penicillin into a clinically usable treatment alongside Ernst Chain and their team.",
       "sourceNumber": 121,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Florey directed pathology research at Oxford, bringing laboratory scientists together to investigate the therapeutic potential of penicillin."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "With Ernst Chain, Norman Heatley and a wider team, he helped develop methods for purification, testing and production. The transition from discovery to treatment illustrates collaborative biomedical engineering."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "ismail-al-jazari",
@@ -3597,7 +3727,20 @@
       "era": "1136–1206",
       "contribution": "Mechanical automation, water-powered machines and engineering mechanisms.",
       "sourceNumber": 122,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Al-Jazari worked as an engineer in the Artuqid court in the medieval region of Upper Mesopotamia."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1206 Book of Knowledge of Ingenious Mechanical Devices describes clocks, water-raising mechanisms and automata. The illustrated designs reveal an engineering tradition combining mechanical knowledge, craftsmanship and practical problem-solving."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "thomas-newcomen",
@@ -3607,7 +3750,20 @@
       "era": "1664–1729",
       "contribution": "Early practical atmospheric steam engine.",
       "sourceNumber": 123,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Newcomen developed practical machinery for pumping water from mines during early eighteenth-century British industrial development."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His atmospheric engine used steam condensation to create a pressure difference driving a piston. Its fuel consumption motivated later improvements rather than diminishing the importance of the original pumping application."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "james-watt",
@@ -3617,7 +3773,20 @@
       "era": "1736–1819",
       "contribution": "Major improvements in steam-engine efficiency and industrial power.",
       "sourceNumber": 124,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Watt worked as an instrument maker and engineer in Scotland before improving steam machinery for industrial use."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His separate condenser reduced repeated heating and cooling of the main cylinder. Commercial development with Matthew Boulton and other engineers helped extend steam power to manufacturing."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "nicolas-leonard-sadi-carnot",
@@ -3627,7 +3796,20 @@
       "era": "1796–1832",
       "contribution": "Theoretical foundations of thermodynamics and heat-engine efficiency.",
       "sourceNumber": 125,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Carnot investigated heat engines in post-Napoleonic France, drawing on mathematical and engineering questions about their performance."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Reflections on the Motive Power of Fire analyzes ideal engine cycles and efficiency limits. Although based on an obsolete caloric theory, its reasoning helped establish thermodynamics."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "alessandro-volta",
@@ -3637,7 +3819,20 @@
       "era": "1745–1827",
       "contribution": "First practical electrochemical battery.",
       "sourceNumber": 126,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Volta studied electrical phenomena in Italy, including debates about the origin of electrical effects in animal experiments."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His voltaic pile produced a sustained electrical current from electrochemical reactions. It enabled new investigations into electricity and chemistry, although later batteries improved its practical limitations."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "faraday",
@@ -3719,7 +3914,20 @@
       "era": "1847–1931",
       "contribution": "Practical electric lighting systems, phonography and industrial research.",
       "sourceNumber": 128,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Edison organized invention and industrial research through laboratories, workshops and commercial partnerships in the United States."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His projects included the phonograph, practical incandescent lighting and integrated electricity distribution. These achievements depended on teams, prior inventions, manufacturing and business systems rather than isolated genius."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "tesla",
@@ -3798,7 +4006,20 @@
       "era": "1813–1898",
       "contribution": "Industrial mass production of steel.",
       "sourceNumber": 130,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bessemer developed industrial processes in nineteenth-century Britain as railways and engineering increased demand for affordable steel."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His converter process used air to oxidize impurities in molten iron, accelerating steel production. Its limitations with certain ores required later metallurgical developments and careful process control."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "charles-algernon-parsons",
@@ -3808,7 +4029,20 @@
       "era": "1854–1931",
       "contribution": "Practical steam turbines for electricity generation and marine propulsion.",
       "sourceNumber": 131,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Parsons pursued mechanical engineering in Britain during the expansion of electrical power generation and steam propulsion."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His practical steam turbine used multiple stages to convert steam energy into rotation. Turbines became important in power stations and marine engineering, although their suitability depends on operating conditions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "carl-friedrich-benz",
@@ -3818,7 +4052,20 @@
       "era": "1844–1929",
       "contribution": "Pioneering practical gasoline-powered automobile.",
       "sourceNumber": 132,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Benz worked on engine design and mechanical vehicles during the emergence of the German automobile industry."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Patent-Motorwagen integrated a gasoline engine with a purpose-designed vehicle chassis. Bertha Benz's long-distance journey demonstrated practical possibilities, and subsequent developments involved many engineers and manufacturers."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "wilbur-wright",
@@ -3828,7 +4075,20 @@
       "era": "1867–1912",
       "contribution": "Co-developed controlled, powered airplane flight.",
       "sourceNumber": 133,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Wilbur Wright collaborated with his brother Orville in a bicycle business and increasingly systematic investigations of flight."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Their glider trials, wind-tunnel measurements and three-axis control research culminated in powered controlled flight in 1903. Wilbur later helped demonstrate and commercialize their aircraft design."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "orville-wright",
@@ -3838,7 +4098,20 @@
       "era": "1871–1948",
       "contribution": "Co-developed controlled, powered airplane flight.",
       "sourceNumber": 134,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Orville Wright combined mechanical craftsmanship with his brother Wilbur's sustained investigation of aerodynamic control and propulsion."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He piloted the first successful powered flight of their 1903 Flyer and contributed to later aircraft development. Their achievement arose from experimentation and iterative design, not propulsion alone."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "cai-lun",
@@ -3848,7 +4121,20 @@
       "era": "c. 50–121",
       "contribution": "Traditionally credited with important improvements to Chinese papermaking.",
       "sourceNumber": 135,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Cai Lun served at the Eastern Han court, where documentary traditions connect him with improvements in paper production."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Accounts associate his 105 CE presentation with techniques using fibrous materials to make writing surfaces. Archaeological evidence shows that paper existed earlier, so the contribution is best understood as refinement and promotion."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "bi-sheng",
@@ -3858,7 +4144,20 @@
       "era": "c. 972–1051",
       "contribution": "Early movable-type printing technology in China.",
       "sourceNumber": 136,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bi Sheng lived during the Northern Song dynasty, when printing and administrative literacy were expanding in China."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Shen Kuo's Dream Pool Essays describes his movable ceramic type, assembled and reused for printing. The technology's practical economics varied with scripts, materials and the scale of publication."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "gutenberg",
@@ -3940,7 +4239,20 @@
       "era": "1791–1872",
       "contribution": "Co-developed practical electrical telegraphy and Morse coding.",
       "sourceNumber": 138,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Morse moved from painting into electrical communication research in nineteenth-century America, working with technical collaborators."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His telegraph system and coding work with Alfred Vail enabled messages to travel through electrical signals. Earlier and contemporary telegraph systems elsewhere contributed to the wider technology."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "alexander-graham-bell",
@@ -3950,7 +4262,20 @@
       "era": "1847–1922",
       "contribution": "Pioneered practical telephone technology.",
       "sourceNumber": 139,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bell investigated speech and hearing before pursuing electrical transmission of sound in Britain and North America."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His telephone research and patents helped establish practical voice communication across wires. The history involves competing inventors and legal disputes, not a single uncontested origin."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "heinrich-rudolf-hertz",
@@ -3960,7 +4285,20 @@
       "era": "1857–1894",
       "contribution": "Experimental demonstration of electromagnetic waves.",
       "sourceNumber": 140,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hertz investigated electromagnetism experimentally in Germany, testing predictions arising from Maxwell's mathematical account of fields."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His experiments generated and detected electromagnetic waves and demonstrated properties including reflection and interference. They supplied empirical foundations for later wireless communication technologies."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "guglielmo-marconi",
@@ -3970,7 +4308,20 @@
       "era": "1874–1937",
       "contribution": "Practical long-distance wireless telegraphy.",
       "sourceNumber": 141,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Marconi developed practical wireless communication systems during the late nineteenth and early twentieth centuries in Europe."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His engineering and business work extended wireless telegraphy across increasing distances, including maritime applications. Radio emerged from the combined contributions of many scientists, engineers and institutions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "charles-babbage",
@@ -3980,7 +4331,20 @@
       "era": "1791–1871",
       "contribution": "Designed the programmable, general-purpose Analytical Engine.",
       "sourceNumber": 142,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Babbage was a British mathematician concerned with errors in numerical tables and the automation of calculation."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Difference Engine addressed polynomial tabulation, while the Analytical Engine design envisaged general programmable operations. Neither complete analytical machine nor a modern electronic computer was built in his lifetime."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "lovelace",
@@ -4196,7 +4560,20 @@
       "era": "1903–1957",
       "contribution": "Major contributions to stored-program computing, mathematics and game theory.",
       "sourceNumber": 146,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Von Neumann worked across mathematics, economics, physics and computing, moving from European institutions to the United States."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His work on game theory, numerical computation and stored-program computer design helped shape several research fields. The architecture associated with his name emerged through collaborative wartime and postwar projects."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-bardeen",
@@ -4206,7 +4583,25 @@
       "era": "1908–1991",
       "contribution": "Co-invention of the transistor and theory of superconductivity.",
       "sourceNumber": 147,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-reference-consulted",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bardeen was a theoretical physicist who investigated semiconductor behavior at Bell Laboratories and later superconductivity at Illinois."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His collaboration with Brattain produced the point-contact transistor in 1947; later work with Cooper and Schrieffer explained conventional superconductivity. Both achievements depended on coordinated theoretical and experimental research."
+          }
+        ],
+        "references": [
+          {
+            "label": "Nobel Prize — historical award and research record",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/transistor/function/firsttransistor.html"
+          }
+        ]
+      }
     },
     {
       "id": "walter-houser-brattain",
@@ -4216,7 +4611,25 @@
       "era": "1902–1987",
       "contribution": "Co-invention of the point-contact transistor.",
       "sourceNumber": 148,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-reference-consulted",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Brattain developed experimental expertise in semiconductor surfaces and electrical measurement at Bell Laboratories in the United States."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Working with Bardeen, he demonstrated transistor action using a point-contact device in 1947. The demonstration initiated a wider engineering effort toward reliable semiconductor components."
+          }
+        ],
+        "references": [
+          {
+            "label": "Nobel Prize — historical award and research record",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/transistor/function/firsttransistor.html"
+          }
+        ]
+      }
     },
     {
       "id": "william-bradford-shockley",
@@ -4226,7 +4639,25 @@
       "era": "1910–1989",
       "contribution": "Junction-transistor development and semiconductor theory.",
       "sourceNumber": 149,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-reference-consulted",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Shockley led semiconductor research at Bell Laboratories and later established a semiconductor enterprise in California."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He developed the theory and design of junction transistors after the point-contact breakthrough. His role in semiconductor history should be separated from his scientifically unsupported racist views."
+          }
+        ],
+        "references": [
+          {
+            "label": "Nobel Prize — historical award and research record",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/transistor/function/firsttransistor.html"
+          }
+        ]
+      }
     },
     {
       "id": "jack-st-clair-kilby",
@@ -4236,7 +4667,20 @@
       "era": "1923–2005",
       "contribution": "Pioneered the integrated circuit.",
       "sourceNumber": 150,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kilby worked as an electrical engineer at Texas Instruments as electronic systems faced increasing component and wiring complexity."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "In 1958 he demonstrated an integrated circuit in which multiple electronic elements shared a semiconductor substrate. Further manufacturing improvements made dense integrated systems commercially practical."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "robert-norton-noyce",
@@ -4246,7 +4690,20 @@
       "era": "1927–1990",
       "contribution": "Independently developed a practical monolithic integrated circuit design.",
       "sourceNumber": 151,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Noyce helped establish semiconductor companies in California during the transition from individual transistors to integrated circuits."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His planar integrated circuit design used manufacturing methods suited to connecting components on a chip. Independent work by Kilby and contributions from fabrication specialists were also fundamental."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "hopper",
@@ -4324,7 +4781,20 @@
       "era": "1941–2011",
       "contribution": "Created the C programming language and co-developed Unix.",
       "sourceNumber": 153,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ritchie worked at Bell Laboratories during the development of interactive and portable computer operating systems."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He developed C and collaborated on Unix with Ken Thompson and others. Their work influenced systems programming, although modern languages and operating systems have evolved considerably."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "mohamed-mohamed-atalla",
@@ -4334,7 +4804,20 @@
       "era": "1924–2009",
       "contribution": "Silicon surface passivation and co-invention of the MOSFET.",
       "sourceNumber": 154,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Atalla investigated semiconductor surfaces at Bell Laboratories, addressing technical difficulties caused by surface states in silicon devices."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His silicon dioxide passivation research supported the MOS field-effect transistor developed with Dawon Kahng. Surface control became a crucial enabling technique in semiconductor fabrication."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "dawon-kahng",
@@ -4344,7 +4827,20 @@
       "era": "1931–1992",
       "contribution": "Co-invention of the MOSFET, a fundamental component of modern microchips.",
       "sourceNumber": 155,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kahng trained in electrical engineering and joined Bell Laboratories, where semiconductor materials and device structures were rapidly advancing."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "With Mohamed Atalla he developed a working MOSFET, demonstrating field-controlled conduction in a silicon device. The resulting technology became central to large-scale integrated circuits."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "vinton-gray-cerf",
@@ -4354,7 +4850,20 @@
       "era": "20th–21st century",
       "contribution": "Co-designed the TCP/IP networking architecture.",
       "sourceNumber": 156,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Cerf worked in computer networking research as different packet-switched networks needed a common method for exchanging data."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "With Robert Kahn he developed protocols that became TCP/IP, separating end-to-end communication from underlying networks. Internet growth subsequently depended on standards, infrastructure and many participating organizations."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "robert-elliot-kahn",
@@ -4364,7 +4873,20 @@
       "era": "20th–21st century",
       "contribution": "Co-designed TCP/IP and foundational Internet architecture.",
       "sourceNumber": 157,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kahn contributed to early packet networking research and worked on interconnecting heterogeneous networks through common protocols."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His collaboration with Vinton Cerf produced the foundations of TCP/IP. The internet's distributed architecture supports interoperability, but security and reliability require additional mechanisms."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "timothy-john-berners-lee",
@@ -4374,7 +4896,20 @@
       "era": "20th–21st century",
       "contribution": "Invented the World Wide Web.",
       "sourceNumber": 158,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Berners-Lee worked at CERN where researchers needed convenient access to documents across different computer systems."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His web proposal combined hypertext with internet networking through URLs, HTTP and HTML. The World Wide Web is an application of the internet, not the invention of the internet itself."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-mccarthy",
@@ -4384,7 +4919,20 @@
       "era": "1927–2011",
       "contribution": "Established artificial intelligence as a named research discipline and created Lisp.",
       "sourceNumber": 159,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "McCarthy helped organize early research in artificial intelligence and worked on programming languages and computer time-sharing."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He coined the term artificial intelligence in the context of the Dartmouth research proposal and developed Lisp. Symbolic methods influenced AI research alongside later statistical and neural approaches."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "geoffrey-everest-hinton",
@@ -4394,7 +4942,20 @@
       "era": "20th–21st century",
       "contribution": "Foundational contributions to neural networks and deep learning.",
       "sourceNumber": 160,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hinton pursued computational models of learning and representation at research institutions in Britain and North America."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His work advanced neural-network training and distributed representations, contributing to deep learning's revival. Modern AI systems reflect extensive collaborative research, and their performance does not establish humanlike understanding."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "yann-andre-lecun",
@@ -4404,7 +4965,20 @@
       "era": "20th–21st century",
       "contribution": "Convolutional neural networks and machine perception.",
       "sourceNumber": 161,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "LeCun investigated neural-network learning and computer vision as researchers developed practical methods for recognizing visual patterns."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His convolutional architectures and gradient-based learning work supported applications including document recognition. Convolutional neural networks became widely useful but remain sensitive to training data and evaluation conditions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "yoshua-bengio",
@@ -4414,7 +4988,20 @@
       "era": "20th–21st century",
       "contribution": "Neural representation learning and deep learning architectures.",
       "sourceNumber": 162,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bengio developed research on statistical learning and neural representations, notably through academic work in Montreal."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His studies of neural language models and deep architectures helped improve representation learning. Their success depends on data, training objectives and generalization rather than model depth alone."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "james-hutton",
@@ -4424,7 +5011,20 @@
       "era": "1726–1797",
       "contribution": "Geological deep time and understanding of Earth's long-term processes.",
       "sourceNumber": 163,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hutton investigated rocks, erosion and geological formations during the Scottish Enlightenment, combining field observations with theoretical reasoning."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Theory of the Earth proposed recurring geological processes operating over immense periods. Later geology refined the mechanisms and timescales with new observations and radiometric dating."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "alexander-von-humboldt",
@@ -4434,7 +5034,20 @@
       "era": "1769–1859",
       "contribution": "Biogeography and interconnected approaches to the natural environment.",
       "sourceNumber": 164,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Humboldt conducted extensive scientific travel in the Americas and synthesized observations across geography, climate and biological distribution."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His field measurements and writings, including Cosmos, examined nature as an interconnected system. His work anticipated important ecological perspectives while reflecting the historical conditions of scientific exploration."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "alfred-lothar-wegener",
@@ -4444,7 +5057,20 @@
       "era": "1880–1930",
       "contribution": "Continental drift theory, a precursor to modern plate tectonics.",
       "sourceNumber": 165,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Wegener worked in meteorology and polar research while investigating geological and paleontological similarities across separated continents."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Origin of Continents and Oceans proposed continental displacement using multiple lines of evidence. Later plate tectonics supplied mechanisms and observations unavailable to Wegener."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "norman-ernest-borlaug",
@@ -4454,7 +5080,20 @@
       "era": "1914–2009",
       "contribution": "High-yield, disease-resistant wheat and the Green Revolution.",
       "sourceNumber": 166,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Borlaug pursued agricultural research focused on wheat diseases and productivity, particularly through international crop improvement programs."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His breeding work contributed to high-yielding wheat varieties and the Green Revolution. Benefits to food production must be considered alongside irrigation, fertilizer, access and environmental costs."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "yuan-longping",
@@ -4464,7 +5103,20 @@
       "era": "1930–2021",
       "contribution": "Pioneering development of high-yield hybrid rice.",
       "sourceNumber": 167,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Yuan worked in agricultural science in China, investigating how hybrid vigor could improve rice production."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His research helped develop practical hybrid rice breeding systems, later adopted widely through collaborative agricultural programs. Yield improvements depend on local growing conditions and broader agricultural management."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "panini",
@@ -4474,7 +5126,20 @@
       "era": "Approximately 5th–4th century BCE",
       "contribution": "Formal, rule-based Sanskrit grammar and systematic linguistic analysis.",
       "sourceNumber": 168,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Pāṇini is associated with the ancient Indian grammatical tradition; his precise dates and biographical details remain uncertain."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Ashtadhyayi describes Sanskrit through a compact system of rules and metarules. Its formal organization is intellectually significant without requiring claims of direct influence on modern computing."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-amos-comenius",
@@ -4484,7 +5149,20 @@
       "era": "1592–1670",
       "contribution": "Universal education, structured teaching and illustrated learning materials.",
       "sourceNumber": 169,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Comenius worked as an educator and writer amid religious conflict and displacement in seventeenth-century Europe."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Didactica Magna and Orbis Sensualium Pictus advocate organized learning and the use of illustrated teaching materials. His educational proposals belong to their historical context but remain relevant to instructional design."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "maria-montessori",
@@ -4494,7 +5172,20 @@
       "era": "1870–1952",
       "contribution": "Child-centered education, independent learning and practical developmental methods.",
       "sourceNumber": 170,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Montessori trained as a physician in Italy and developed educational environments through observation of children's learning."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Her method emphasizes prepared environments, practical materials and independent activity within structured limits. Evidence for specific outcomes varies with implementation and comparison conditions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "musk",
@@ -5032,10 +5723,23 @@
       "label": "Donald Hebb",
       "era": "1904–1985",
       "contribution": "Neural cell assemblies and a theory of learning based on neural plasticity.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-draft",
       "references": [
         "https://www.mcgill.ca/neuro/about/donald-hebb-phd"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hebb investigated relations between brain activity, learning and behavior through twentieth-century experimental and theoretical psychology."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Organization of Behavior proposes cell assemblies and activity-dependent changes in connections between neurons. Hebbian learning is a useful framework, but biological plasticity involves additional mechanisms and constraints."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "elizabeth-loftus",
@@ -5076,10 +5780,23 @@
       "label": "Hierocles (Stoic philosopher)",
       "era": "2nd century CE",
       "contribution": "Stoic moral psychology and ethical theory.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-draft",
       "references": [
         "https://plato.stanford.edu/entries/stoicism/"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hierocles was a Stoic philosopher of the Roman imperial period, known chiefly through surviving fragments of philosophical writing."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Elements of Ethics investigates self-perception and affiliation; his discussion of social circles explores expanding moral concern. The fragmentary evidence requires caution in reconstructing his complete philosophy."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-dewey",
@@ -5087,10 +5804,23 @@
       "label": "John Dewey",
       "era": "1859–1952",
       "contribution": "Pragmatism and education through experience and inquiry.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-draft",
       "references": [
         "https://plato.stanford.edu/entries/dewey/index.html"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Dewey developed pragmatist philosophy and educational theory through academic work and experimental schooling in the United States."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Democracy and Education connects inquiry, experience and participation in shared life. Experience becomes educational through reflection and meaningful organization, not simply through unguided activity."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "jennifer-doudna",
@@ -5098,10 +5828,28 @@
       "label": "Jennifer Doudna",
       "era": "20th–21st century",
       "contribution": "Co-development of programmable CRISPR-Cas9 genome editing.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-reference-consulted",
       "references": [
         "https://www.kva.se/en/news/nobelpriset-i-kemi-2020-2/"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Doudna pursued structural and biochemical research on RNA before investigating microbial systems that recognize genetic material."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Her collaboration with Emmanuelle Charpentier and colleagues established programmable CRISPR-Cas9 cutting in 2012. Genome editing remains subject to biological limitations, ethical questions and safety requirements."
+          }
+        ],
+        "references": [
+          {
+            "label": "Nobel Prize — historical award and research record",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
+          }
+        ]
+      }
     },
     {
       "id": "emmanuelle-charpentier",
@@ -5109,10 +5857,28 @@
       "label": "Emmanuelle Charpentier",
       "era": "20th–21st century",
       "contribution": "Co-development of programmable CRISPR-Cas9 genome editing.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-reference-consulted",
       "references": [
         "https://www.kva.se/en/news/nobelpriset-i-kemi-2020-2/"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Charpentier investigated bacterial genetics and RNA regulation in international research environments before collaborating on CRISPR-Cas9 technology."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Her work on bacterial CRISPR systems helped establish a programmable method for cutting DNA with Doudna and colleagues. Translating this method into therapies requires careful validation and oversight."
+          }
+        ],
+        "references": [
+          {
+            "label": "Nobel Prize — historical award and research record",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
+          }
+        ]
+      }
     },
     {
       "id": "ken-thompson",
@@ -5120,10 +5886,23 @@
       "label": "Ken Thompson",
       "era": "20th–21st century",
       "contribution": "Co-development of Unix and foundational systems software.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-draft",
       "references": [
         "https://www.computerhistory.org/timeline/software-languages/"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Thompson worked in computer science at Bell Laboratories during the emergence of interactive multiuser computing systems."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He developed early Unix with colleagues, contributed to B and later programming and computing projects. Unix's influence reflects collaborative design, portability and the development of shared tools."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "douglas-engelbart",
@@ -5131,10 +5910,23 @@
       "label": "Douglas Engelbart",
       "era": "1925–2013",
       "contribution": "Interactive computing and tools for augmenting human intellect.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-draft",
       "references": [
         "https://invention.si.edu/invention-stories/mother-all-demos"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Engelbart pursued interactive computing as a means of augmenting human intellectual work at Stanford Research Institute."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His team's 1968 demonstration presented integrated editing, hypertext, pointing and collaborative capabilities. The mouse was one element of a broader vision for improving collective problem-solving."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "bill-english",
@@ -5142,10 +5934,28 @@
       "label": "Bill English",
       "era": "1929–2020",
       "contribution": "Co-developed the computer mouse prototype with Engelbart.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-reference-consulted",
       "references": [
         "https://invention.si.edu/invention-stories/mother-all-demos"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "English was an engineer in Engelbart's research group at Stanford Research Institute, developing interactive computing hardware."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He built an early mouse prototype and contributed to the engineering of the 1968 demonstration. His work illustrates how implementation and testing turn conceptual inventions into usable devices."
+          }
+        ],
+        "references": [
+          {
+            "label": "Computer History Museum — Bill English",
+            "url": "https://computerhistory.org/profile/bill-english/"
+          }
+        ]
+      }
     },
     {
       "id": "john-backus",
@@ -5153,10 +5963,23 @@
       "label": "John Backus",
       "era": "1924–2007",
       "contribution": "Led the development of FORTRAN, advancing high-level programming.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "editorial-draft",
       "references": [
         "https://www.computerhistory.org/timeline/software-languages/"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Backus led programming-language research at IBM as early computers were difficult to program directly in machine code."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His team developed FORTRAN, demonstrating that high-level programs could be translated into efficient machine instructions. Later work on language notation also influenced the formal description of programming syntax."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "collective-spoken-language",
