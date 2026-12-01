@@ -2,9 +2,9 @@
 
 The discovery library reads the same expanded-network.json as the interactive Atlas. All 189 individuals belong to at least one of the 15 fields, with membership derived from real person–concept graph edges. The full library is searchable and does not duplicate people in the all-minds view. Fields are browsing aids, not changes to historical relationships.
 
-Portrait inventory: 134 of 189 people have image records, including 11 new in the Advanced reliability release. Each new record links to a consulted Commons description and rights statement. Euclid's Raphael detail is an uncertain retrospective identification; Fibonacci is a retrospective depiction; Carl Benz's rights assessment follows the Commons catalog and is not an independent legal determination. John Backus has a low-resolution archival photograph. Remote delivery and earlier metadata have not been comprehensively re-audited. 55 people retain labeled name emblems. Existing biographies and graph are retained.
+Portrait inventory: 142 of 189 people have image records. Eight additional records have consulted Commons descriptions and explicit license terms, including the LANL notice for von Neumann and AIP attribution for Bardeen. Portrait delivery and all earlier records have not been comprehensively audited. 47 people retain labeled name emblems. Existing biographies and graph are retained. Do not count emblems as portraits or infer an authenticated likeness from a retrospective artwork.
 
-## Remaining portrait sourcing inventory (55 people)
+## Remaining portrait sourcing inventory (47 people)
 
 - Mozi (`mozi`)
 - Abu Nasr al-Farabi (`abu-nasr-al-farabi`)
@@ -29,11 +29,7 @@ Portrait inventory: 134 of 189 people have image records, including 11 new in th
 - Carl Bosch (`carl-bosch`)
 - Robert Hooke (`robert-hooke`)
 - Friedrich Miescher (`friedrich-miescher`)
-- Rosalind Elsie Franklin (`rosalind-elsie-franklin`)
-- James Dewey Watson (`james-dewey-watson`)
-- Francis Harry Compton Crick (`francis-harry-compton-crick`)
 - Maurice Hugh Frederick Wilkins (`maurice-hugh-frederick-wilkins`)
-- Frederick Sanger (`frederick-sanger`)
 - Abu Ali ibn Sina (Avicenna) (`abu-ali-ibn-sina-avicenna`)
 - Abu al-Qasim al-Zahrawi (`abu-al-qasim-al-zahrawi`)
 - Howard Walter Florey (`howard-walter-florey`)
@@ -42,16 +38,12 @@ Portrait inventory: 134 of 189 people have image records, including 11 new in th
 - Charles Algernon Parsons (`charles-algernon-parsons`)
 - Cai Lun (`cai-lun`)
 - Bi Sheng (`bi-sheng`)
-- John von Neumann (`john-von-neumann`)
-- John Bardeen (`john-bardeen`)
 - Walter Houser Brattain (`walter-houser-brattain`)
 - William Bradford Shockley (`william-bradford-shockley`)
 - Jack St. Clair Kilby (`jack-st-clair-kilby`)
 - Robert Norton Noyce (`robert-norton-noyce`)
 - Mohamed Mohamed Atalla (`mohamed-mohamed-atalla`)
 - Dawon Kahng (`dawon-kahng`)
-- Robert Elliot Kahn (`robert-elliot-kahn`)
-- John McCarthy (`john-mccarthy`)
 - Yuan Longping (`yuan-longping`)
 - Pāṇini (`panini`)
 - John Bowlby (`john-bowlby`)
