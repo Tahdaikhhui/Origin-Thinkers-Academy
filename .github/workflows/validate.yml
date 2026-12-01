@@ -20,6 +20,7 @@ jobs:
       - name: Curriculum and model tests
         run: |
           node --check app.js
+          node --check institution/institution.js
           node --check curriculum.js
           node --check advanced-content.js
           node --check advanced-progression.js
@@ -53,7 +54,7 @@ jobs:
       - name: Package static deployment
         run: |
           mkdir -p dist
-          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js advanced-progression.js thinking-content.js thinking-studio.js journey.js guided-practice.js inspiration-data.js inspiration-board.js advanced-library.js advanced-depth.js style.css mark.svg orbit.svg .nojekyll junior advanced knowledge-map studio advanced-pathways.js mark-junior.svg mark-advanced.svg
+          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js advanced-progression.js thinking-content.js thinking-studio.js journey.js guided-practice.js inspiration-data.js inspiration-board.js advanced-library.js advanced-depth.js style.css mark.svg orbit.svg .nojekyll junior advanced knowledge-map studio institution advanced-pathways.js mark-junior.svg mark-advanced.svg
       - uses: actions/upload-artifact@v4
         with:
           name: origin-static-release
