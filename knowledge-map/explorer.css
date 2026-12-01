@@ -46,3 +46,5 @@
 @keyframes detail-in{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
 @media(max-width:600px){.atlas-hud small{display:none}.atlas-hud p{font-size:10px}.atlas-collapse{top:57px}.core-glyph{font-size:25px}.atlas-core{width:142px}.legend{font-size:9px;bottom:8px;left:8px;padding:5px 8px}.options{top:10px;right:10px}.node.concept text{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.core-ring,.energy-ray,.detail{animation:none!important}}
+
+.atlas-name-emblem{display:grid;place-items:center;min-height:96px;width:120px;border:1px solid #4d92bb;border-radius:12px;background:radial-gradient(circle,#215476,#0a1a2b);color:#b8ecff;font:700 32px Georgia,serif;margin:12px 0}.detail img{float:none;display:block;width:100%;max-width:260px;max-height:310px;object-fit:contain;background:#071525;margin:12px 0;border:1px solid #355b7b;border-radius:12px}
