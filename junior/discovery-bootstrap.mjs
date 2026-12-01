@@ -1,0 +1,1 @@
+import {mountExpansion} from "../platform/src/ui/junior-expansion-player.mjs";mountExpansion(document.getElementById("discovery"));
