@@ -447,7 +447,12 @@ with TemporaryDirectory() as temp:
             quality.get_by_role("button",name="Financial Foundations",exact=False).click()
             quality.get_by_role("button",name="5",exact=True).click()
             quality.get_by_role("button",name="Check domain answer").click()
-            expect(quality.locator(".ju-player")).to_contain_text("Well done!")
+            expect(quality.locator(".ju-player").filter(has_text="Count tokens")).to_contain_text("Well done!")
+            quality.get_by_role("button",name="Computational Thinking",exact=False).click()
+            for direction in ["Right","Right","Right","Up","Up"]:
+                quality.get_by_role("button",name=direction,exact=True).click()
+            quality.get_by_role("button",name="Run robot program").click()
+            expect(quality.locator(".ju-player").filter(has_text="Program a robot")).to_contain_text("The robot reached the goal.")
             page.set_viewport_size({"width":390,"height":844})
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             page.set_viewport_size({"width":1360,"height":900})
