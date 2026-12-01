@@ -195,3 +195,10 @@
 @media(max-width:850px){.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:clamp(1.12rem,2.9vw,1.5rem)}}
 @media(max-width:480px){.ib-quote-intro>.ib-tribute{--slab-step:9px;--slab-thick:6px;padding:17px 29px 42px 12px}.ib-quote-intro>.ib-tribute>.ib-plaque-stack{transform:perspective(1800px) rotateX(4deg) rotateY(-2deg)}.ib-quote-intro .ib-plaque-stack>.ib-plaque-face{padding:17px;border-radius:15px}.ib-plaque-slab{border-radius:15px}.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:1.08rem}}
 @media(prefers-reduced-motion:reduce){.ib-plaque-stack{transition:none!important}}
+
+/* Keep the projected floor and the complete 3-slab stack inside the actual layout. */
+.ib-quote-intro>.ib-tribute::before{inset:auto 0 0 0;width:100%;height:64%;transform:perspective(480px) rotateX(32deg) scale(.94);transform-origin:50% 100%;background-size:30px 30px;mask-image:linear-gradient(transparent,#000 35%,#000 85%,transparent)}
+.ib-quote-intro>.ib-tribute{padding-right:calc(var(--slab-step)*2 + 24px);padding-bottom:calc(var(--slab-step)*2 + 40px)}
+@media(max-width:480px){.ib-quote-intro>.ib-tribute{padding-right:35px;padding-bottom:45px}}
+/* One approved mark on all divisions; retain level-specific palettes for learning surfaces. */
+.origin-brand-lockup .origin-emblem{object-fit:contain;filter:drop-shadow(0 3px 3px #182c6935)}
