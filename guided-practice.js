@@ -293,3 +293,270 @@ globalThis.ORIGIN_GUIDES=(()=>{const rows={
     ]
   ]
 };const out={};for(const [academy,list] of Object.entries(rows))for(const [id,goal,steps,transfer,criteria,hint] of list)out[academy+':'+id]={goal,steps,transfer,criteria,hint};for(const [letter,activity,transfer] of [["A","Draw a large circle to represent an object. Draw many tiny dots inside as a simple model of its particles.","Which part of your drawing is a model rather than something you can see?"],["B","Draw a seesaw. Put one equal circle on each side at equal distances from the center.","What could happen if one circle moves farther from the center?"],["C","Draw a small grid and write two arrow instructions. Follow them with a pencil.","Could someone else follow exactly the same instructions?"],["D","Draw two ways to keep a pencil from rolling.","Which design would meet that need better?"],["E","Draw sunlight reaching a leaf. Add an arrow to show energy transfer.","Where does the energy in this example come from?"],["F","Draw a paper ball and an arrow showing a push.","How might a push change the ball's movement?"],["G","Draw a paper ball above the floor, then draw its position after release.","Which direction does it fall?"],["H","Draw a warm cup and cooler air. Add an arrow from warm to cool.","What might happen to the cup's temperature over time?"],["I","Draw an idea for making a book easier to carry.","How could you show your idea to someone else?"],["J","Draw two different shapes joined to make a new object.","What new shape can you make by joining them differently?"],["K","Draw a simple map with a triangle symbol. Add a key that explains it.","How does the key help a reader?"],["L","Draw a lamp, a book and a shadow.","What changes when the book blocks the light?"],["M","Draw two lines and count equal-sized grid squares along each.","Which line is longer, and how do you know?"],["N","Draw three dots and two more. Write the total.","How can a number describe your drawing?"],["O","Look at a safe object. Draw it and write two things you can see.","Which of your statements is an observation?"],["P","Draw circle, square, circle, square. Continue the pattern.","What rule explains your next shape?"],["Q","Draw something you are curious about and write a question beside it.","What could help you find an answer?"],["R","Draw two ways to arrange books on a shelf. Choose one and explain why.","What is your reason for that choice?"],["S","Draw a bicycle with wheels, frame and pedals.","How do two parts work together?"],["T","Draw two paper bridges and predict which might bend less.","How could a grown-up help you compare them fairly?"],["U","Draw a line divided into equal segments. Use each segment as one unit.","How many units long is your line?"],["V","Draw two groups of objects and label their numerical values.","Which group has the larger value?"],["W","Draw a series of ripples spreading outward from one point.","How does the shape repeat as the ripples spread?"],["X","Draw a circle with a line through its center. Label the line axis in your simple rotation model.","How might the circle turn around that line?"],["Y","Draw a circle representing Earth's path around the Sun and mark one full trip.","What does one full trip represent?"],["Z","Draw three counters, then cross all three out.","What number describes how many remain?"]]){out["junior:letter-"+letter.toLowerCase()]={goal:"Recognize the letter "+letter+" and explore its idea.",steps:["Look at the capital and lowercase shapes. Listen to the letter name and example words.","Trace the letter on the writing board, then type both shapes.",activity],transfer,criteria:"I can recognize the letter, try writing it and explain my drawing in my own words.",hint:"Use the example word and picture to help you remember the idea."}}return out})();
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:formal-quantifiers": {
+    "goal": "Translate quantified statements and their negations.",
+    "steps": [
+      "Specify a finite domain of four trials and mark each outcome.",
+      "Construct truth values for universal and existential statements.",
+      "Negate both statements and verify the result against the table."
+    ],
+    "transfer": "Change the domain to six trials and compare the logical results.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "A single counterexample disproves a universal claim, not necessarily a statistical tendency."
+  },
+  "advanced:bayesian-updating": {
+    "goal": "Compute posterior probability from priors and likelihoods.",
+    "steps": [
+      "Write the two prior probabilities and corresponding likelihoods.",
+      "Multiply each prior by its likelihood, then normalize.",
+      "Compare the result against a frequency table of 1000 cases."
+    ],
+    "transfer": "Repeat with prior 0.05 and explain why the same evidence yields a different posterior.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Likelihood is not the same as posterior probability."
+  },
+  "advanced:discrete-stability": {
+    "goal": "Analyze local stability using discrete recurrence.",
+    "steps": [
+      "Start each recurrence with deviation 10.",
+      "Calculate eight subsequent values for the three multipliers.",
+      "Plot deviations against step and identify convergence or divergence."
+    ],
+    "transfer": "Compare a=−1 with a=−0.95 over twenty steps.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Negative feedback does not automatically guarantee a stable system."
+  },
+  "advanced:network-flow-cut": {
+    "goal": "Use conservation and cuts to bound feasible throughput.",
+    "steps": [
+      "Draw source, two intermediate nodes and sink.",
+      "Assign each edge capacity and construct a feasible flow.",
+      "Identify a cut with capacity equal to the proposed flow."
+    ],
+    "transfer": "Increase the first bottleneck from 4 to 7 and recalculate the limiting cut.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Adding capacity away from a limiting cut may not increase total flow."
+  },
+  "advanced:integral-accumulation": {
+    "goal": "Connect rate, units and definite integration.",
+    "steps": [
+      "Draw the line v=2t and mark three equal intervals.",
+      "Calculate left and right rectangle sums.",
+      "Compare with the triangular area and explain the approximation error."
+    ],
+    "transfer": "Integrate v(t)=3−t over 0 to 5 and distinguish displacement from distance.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "The integral of signed velocity is displacement, not always total distance."
+  },
+  "advanced:regression-residuals": {
+    "goal": "Calculate residuals and interpret regression fit.",
+    "steps": [
+      "Compute predictions for each candidate line.",
+      "Subtract predictions from observed values and square residuals.",
+      "Sum squared residuals and explain which candidate fits better."
+    ],
+    "transfer": "Add point (3,4), compare residual patterns, and discuss possible nonlinearity.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "A perfect fit to a tiny sample does not guarantee future predictive accuracy."
+  },
+  "advanced:chemical-equilibrium": {
+    "goal": "Explain equilibrium using rates, mass balance and equilibrium ratios.",
+    "steps": [
+      "Write the mass balance and equilibrium ratio for A and B.",
+      "Solve simultaneously for each concentration.",
+      "Check that concentrations are nonnegative and obey conservation."
+    ],
+    "transfer": "Repeat the calculation for K=0.5 and discuss how composition changes.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Chemical equilibrium is dynamic, not a halt in molecular reaction."
+  },
+  "advanced:diffusion-length": {
+    "goal": "Interpret diffusion scaling and its assumptions.",
+    "steps": [
+      "Compute 2Dt for four time values.",
+      "Take square roots and record distance with units.",
+      "Plot distance versus time and compare with a linear trend."
+    ],
+    "transfer": "Double D while keeping time fixed; explain the change in distance.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Individual particles do not all travel the characteristic distance."
+  },
+  "advanced:requirements-traceability": {
+    "goal": "Construct and interpret a requirements traceability matrix.",
+    "steps": [
+      "Write three measurable requirements for a study timer.",
+      "Map each to one design feature and one test.",
+      "Record expected results and identify one missing test."
+    ],
+    "transfer": "Add a requirement for reduced-motion users and revise the matrix.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Passing a test does not automatically validate the entire product."
+  },
+  "advanced:reliability-series-parallel": {
+    "goal": "Calculate reliability under explicit independence assumptions.",
+    "steps": [
+      "List functioning and failed states of two independent components.",
+      "Calculate the probability of each state.",
+      "Sum successful states for series and parallel configurations."
+    ],
+    "transfer": "Explain how a shared power failure changes the redundancy calculation.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Redundant components are not necessarily independent."
+  },
+  "advanced:moral-reasoning": {
+    "goal": "Compare ethical frameworks in a concrete decision.",
+    "steps": [
+      "Describe a fictional library budget decision and stakeholders.",
+      "Write outcome-based and duty-based reasons for two alternatives.",
+      "Explain one unresolved conflict and what additional facts matter."
+    ],
+    "transfer": "Consider a different budget constraint and revisit the ethical judgment.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Ethical frameworks are not interchangeable slogans."
+  },
+  "advanced:cognitive-bias-design": {
+    "goal": "Design a controlled hypothetical study of judgment.",
+    "steps": [
+      "Write two equivalent gain/loss descriptions with identical probabilities.",
+      "Specify random assignment and one outcome measure.",
+      "Describe how you would analyze fictional proportions and report limits."
+    ],
+    "transfer": "Propose a follow-up that tests whether the effect changes with numerical presentation.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "A bias label does not explain every individual decision."
+  },
+  "advanced:graph-shortest-path": {
+    "goal": "Trace graph relaxation and identify valid algorithm assumptions.",
+    "steps": [
+      "Draw the three weighted edges.",
+      "Initialize A to zero and other distances to infinity; relax edges.",
+      "Finalize nodes in tentative-distance order and reconstruct the path."
+    ],
+    "transfer": "Add B–D=1 and D–C=1; recompute the shortest route.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Dijkstra's algorithm is not generally correct for negative edge weights."
+  },
+  "advanced:evaluation-distribution-shift": {
+    "goal": "Evaluate model performance across conditions and uncertainty.",
+    "steps": [
+      "Define a baseline and shifted fictional dataset with separate test records.",
+      "Calculate accuracy for each from supplied counts of 95/100 and 65/100.",
+      "Describe alternative explanations and the evidence needed to distinguish them."
+    ],
+    "transfer": "Consider a rare subgroup of ten examples and explain why its estimate is uncertain.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Training accuracy does not establish robustness under distribution shift."
+  },
+  "advanced:harmonic-motion": {
+    "goal": "Relate restoring force, frequency and energy.",
+    "steps": [
+      "Compute angular frequency and period for each mass.",
+      "Compare ratios against the square-root relationship.",
+      "At turning points identify kinetic and potential energy qualitatively."
+    ],
+    "transfer": "Keep mass fixed and quadruple stiffness; predict and verify the period.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "An undamped ideal oscillator does not lose energy each cycle."
+  },
+  "advanced:blackbody-radiation": {
+    "goal": "Use blackbody scaling while distinguishing flux, temperature and area.",
+    "steps": [
+      "Express both temperatures in kelvin.",
+      "Calculate the fourth-power ratio and inverse peak-wavelength ratio.",
+      "Explain how surface area changes total luminosity without changing the ideal spectrum."
+    ],
+    "transfer": "Compare temperatures 400 K and 500 K using both scaling relationships.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Celsius temperature cannot be substituted directly in absolute-temperature laws."
+  },
+  "advanced:genetic-drift": {
+    "goal": "Explain drift as finite sampling and compare population scales.",
+    "steps": [
+      "Compute frequencies from hypothetical counts 4/10 and 40/100.",
+      "Change each count by one and calculate frequency differences.",
+      "Discuss why a finite sample alone does not identify selection."
+    ],
+    "transfer": "Explain how a bottleneck might alter diversity without invoking adaptive advantage.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Allele frequency changes do not automatically establish natural selection."
+  },
+  "advanced:biological-experimental-controls": {
+    "goal": "Interpret controls and distinguish kinds of replication.",
+    "steps": [
+      "Identify the negative and positive controls in the fictional dataset.",
+      "Compute blank-corrected positive and test signals.",
+      "Explain what would make the assay uninterpretable."
+    ],
+    "transfer": "Suppose the positive control reads 0.12; decide what conclusions are justified.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "A signal alone does not prove an assay is specific."
+  },
+  "advanced:carbon-mass-balance": {
+    "goal": "Construct consistent carbon stock-flow accounts.",
+    "steps": [
+      "Set initial stock to 100 fictional carbon units.",
+      "Apply emissions 10 and uptake 6 for five years.",
+      "Repeat with uptake declining one unit per year and compare."
+    ],
+    "transfer": "Find the uptake needed for zero net stock change under emissions of eight units.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "A declining emission rate can still increase cumulative atmospheric carbon."
+  },
+  "advanced:water-mass-transport": {
+    "goal": "Distinguish concentration, discharge and transported mass.",
+    "steps": [
+      "Multiply concentration by discharge in compatible units.",
+      "Convert mg/s to g/h by multiplying by 3.6.",
+      "Explain why concentration alone is insufficient for load comparisons."
+    ],
+    "transfer": "Calculate the mixed concentration of two conservative streams with the given flows.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Dilution does not necessarily reduce pollutant mass transport."
+  },
+  "advanced:elasticity-incidence": {
+    "goal": "Explain economic versus legal tax incidence.",
+    "steps": [
+      "Record positive magnitudes for demand and supply elasticity.",
+      "Compute consumer share Es/(Es+Ed) and producer share.",
+      "Check that the shares sum to one and interpret the limitations."
+    ],
+    "transfer": "Swap the elasticities and compare the change in incidence.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Who sends payment to the government need not bear the full economic burden."
+  },
+  "advanced:discounted-value": {
+    "goal": "Compute discounted values and compare rate sensitivity.",
+    "steps": [
+      "Write a timeline for fictional token flows.",
+      "Discount each future amount using its time and the same rate.",
+      "Sum the values and compare results at different rates."
+    ],
+    "transfer": "Compare a 110-token receipt next year with 121 tokens in two years at 10%.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "A larger future amount is not always larger in present-value terms."
+  },
+  "advanced:preregister-analysis": {
+    "goal": "Distinguish planned inference from exploration.",
+    "steps": [
+      "Write a question, primary outcome and comparison before generating data.",
+      "Specify exclusion, missing-data and uncertainty rules.",
+      "Describe how departures will be logged and reported."
+    ],
+    "transfer": "Add an unexpected secondary outcome and explain how to report it transparently.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Preregistration is not a guarantee of validity or replication."
+  },
+  "advanced:reproducible-computational-work": {
+    "goal": "Document a reproducible computation and its limits.",
+    "steps": [
+      "Record the dataset, calculation steps and expected mean.",
+      "Recompute the result independently and compare.",
+      "Write a short run manifest including assumptions and tolerances."
+    ],
+    "transfer": "Replace one value and specify the updated expected result before computing it.",
+    "criteria": "Document the calculation or comparison, justify the result, and state its scope and limitations.",
+    "hint": "Reproducibility is not equivalent to independent replication."
+  }
+});

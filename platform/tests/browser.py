@@ -607,7 +607,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="Search algorithms and invariants",exact=True)).to_be_visible(timeout=15000)
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==120 and len({l["id"] for l in lessons})==120
+            assert len(lessons)==144 and len({l["id"] for l in lessons})==144
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
