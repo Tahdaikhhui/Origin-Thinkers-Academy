@@ -118,3 +118,6 @@ The tribute sits beside an interactive coded infographic with five curated pathw
 
 ## Coded knowledge network
 The linear chain was replaced by a spatial SVG network with clickable HTML nodes, colored geometric jewels, curved evidence-linked connections and a central thematic hub. Five filters use shared data across React and legacy; every thinker appears. Solid links indicate documented/technical relationships; dotted links represent conceptual or thematic connections. No arrows assert chronological or direct influence. Evidence explanations are readable below the graph. Responsive CSS, keyboard navigation, focus highlights and reduced-motion support are included. No raster infographic or new image assets. Dual-target build policy remains in force.
+
+## Unified dimensional tribute
+The entire original reflection uses one continuous blockquote, a consistent warm gold font size, weight, color and line-height; the opening sentence is no longer a separately enlarged headline. A six-layer CSS perspective architecture with teal and violet light, readable contrast, and static geometric relief replaces the earlier corner ornament. Both site implementations share the same typography and styling. No image assets, content changes or graph changes. Both host builds remain required.
