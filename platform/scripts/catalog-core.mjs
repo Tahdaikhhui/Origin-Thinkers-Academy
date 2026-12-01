@@ -10,10 +10,11 @@ export function validate(entries){
   for(const key of ["title","domain","stage","summary","body","example","task","question","explanation"])if(typeof e[key]!=="string"||!e[key].trim())throw Error("Missing "+key+" for "+e.id);
   if(!["original-review-pending","reviewed"].includes(e.reviewStatus)||!Array.isArray(e.options)||e.options.length<2||e.options.some(x=>typeof x!=="string"||!x.trim())||new Set(e.options).size!==e.options.length||!Number.isInteger(e.answer)||e.answer<0||e.answer>=e.options.length)throw Error("Invalid assessment "+e.id);
   if(e.guide!==undefined){const g=e.guide;if(!g||!Array.isArray(g.steps)||g.steps.length!==3||g.steps.some(s=>typeof s!=="string"||!s.trim())||["goal","transfer","criteria","hint"].some(k=>typeof g[k]!=="string"||!g[k].trim()))throw Error("Invalid practice guide "+e.id)}
+  if(e.story!==undefined&&(e.academy!=="advanced"||!e.story||["scene","prompt","reveal"].some(k=>typeof e.story[k]!=="string"||!e.story[k].trim())))throw Error("Invalid narrative case "+e.id);
   if(e.legacyHref!==(e.academy==="junior"?"legacy/junior/":"legacy/")+"#"+(e.kind==="alphabet"?"alphabet/":"lesson/")+e.legacyId)throw Error("Invalid legacy link "+e.id);
  }
 }
-function metadata(e){const {body,example,task,question,options,answer,explanation,objective,misconception,reference,discoveryPrompt,soundExample,guide,...rest}=e;return rest}
+function metadata(e){const {body,example,task,question,options,answer,explanation,objective,misconception,reference,discoveryPrompt,soundExample,guide,story,...rest}=e;return rest}
 export function partition(entries){validate(entries);const files=new Map(),chunks=[],counts={junior:0,advanced:0},kinds={lesson:0,alphabet:0};for(const e of entries){counts[e.academy]++;kinds[e.kind]++}
  for(const academy of ["junior","advanced"]){
   const subset=entries.filter(e=>e.academy===academy).sort((a,b)=>a.id.localeCompare(b.id,"en"));let batch=[],bytes=2,seq=0;

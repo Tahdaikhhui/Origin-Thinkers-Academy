@@ -1,22 +1,75 @@
+<div align="center">
+  <img src="mark.svg" width="116" alt="Origin Thinkers Academy blue ribbon emblem">
+
 # Origin Thinkers Academy
-An independent, English-language, first-principles learning laboratory. The academy develops its own curriculum around observation, first-principles reasoning, creative practice and responsible collaboration.
 
-## Deploy to GitHub Pages
-The production application is the validated Next.js static export in `platform/out`, not the root legacy workspace. In repository Settings → Pages → Build and deployment → Source, select **GitHub Actions** (not Deploy from a branch). The custom workflow `.github/workflows/deploy-pages.yml` validates both hosting targets, retains the Cloudflare root artifact, uploads the GitHub subpath export, deploys it and checks the publicly served release marker, navigation and full Atlas. If both the automatic "pages build and deployment" workflow and the custom workflow are publishing, the legacy branch deployment may race or replace the intended export; verify the Pages source setting. Do not disable validation or publish untested output. The canonical URL is https://tahdaikhhui.github.io/Origin-Thinkers-Academy/. Existing browser storage is preserved on the same origin. Do not include credentials or private information in the repository.
+### THE ART OF WISDOM
 
-## Scope
-Two learning environments: Junior (26 alphabet activities plus 50 original subject lessons; six subjects; two play-lab activities) and Advanced (60 original lessons across six domains; nine mathematical models; six open dilemmas; innovation notebook; six curated concept paths and three structured Thinking Engine investigations). Original 24 advanced lesson identifiers and local storage key are unchanged. Junior uses a separate local storage key. No accounts, tracking, advertising, public profiles or messaging. The entrance is a navigation choice, not parental access control.
+*Wonder is the beginning of discovery.*  
+*Reason is its instrument.*  
+*Wisdom is its purpose.*
 
-## Validation
-Run `node --test tests/content.test.cjs` and `python tests/browser.py` after installing Playwright and Chromium. The workflow packages a static ZIP after successful validation. Inspect actual workflow logs before reporting results. All original curriculum awaits independent subject-matter review. No claim of WCAG compliance, school accreditation or financial valuation is made.
+**An independent educational initiative for the lifelong cultivation of understanding.**
 
-## Expansion roadmap
-The 65 advanced domains and thousands of content targets in the product directive are future milestones, not published inventory. Phase I does not yet include all reading, secondary, university and research subjects, selective offline packs, formal readiness testing, parental account controls or full accessibility certification. See ACADEMY-AUDIT.md.
+[Enter the academy](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/)
 
-Educational philosophy: independent inquiry, evidence, practical application and reflective revision.
+</div>
 
-## Junior sound and writing atelier
-Every alphabet activity has three explicit speech actions: letter name, example word and two example words demonstrating the target letter. Speech is device-generated, local English voices are preferred, and no isolated phoneme recordings are claimed. Every Junior lesson has a freehand drawing board and an adjacent typing workspace. Alphabet boards provide both/uppercase/lowercase/blank guide options, undo, clear and PNG export. Drawings use bounded coordinate data stored with existing local records and included in JSON export; handwriting is not automatically graded. On narrow screens the board and typing area stack. Browser tests mock the speech API to validate requests, not acoustic quality.
+---
 
-## Guided learning
-Junior now has four populated stages (Genesis, Discovery, Explorer, Architect), 50 subject lessons and 26 alphabet activities. Advanced has 60 lessons across six disciplines. Both provide local latest-answer progress, review-first recommendations and curriculum status filters. No page visits count as mastery. Existing local storage keys remain unchanged. Independent editorial review and public deployment verification remain outstanding.
+## The purpose of Origin
+
+Human knowledge is not a finished inheritance. It is a continuing conversation between generations who have observed the world, questioned its mysteries, challenged established explanations and imagined possibilities that did not exist before.
+
+Origin Thinkers Academy exists to make that conversation accessible. It connects the earliest foundations of learning with the pursuit of independent thought, scientific discovery, philosophical inquiry and creative invention.
+
+The purpose of education is not simply to remember what humanity has discovered, but to understand how knowledge is formed, recognize the limits of our understanding and develop the capacity to contribute something new.
+
+## One academy, a lifelong journey
+
+### Origin Junior
+
+Where curiosity becomes understanding. Children discover language, mathematics, nature, creativity and the foundations of reasoning through stories, play, guided exploration and practical activities.
+
+### Origin Advanced
+
+Where understanding becomes intellectual independence. Learners explore mathematics, science, philosophy, engineering, computing, economics and research through conceptual study, worked examples, investigation and reflection.
+
+### Knowledge & Inspiration
+
+A journey through the minds and discoveries that have shaped human civilization. An interconnected atlas of ideas reveals relationships between thinkers, disciplines and intellectual traditions across generations.
+
+### Origin Frontier
+
+A space for inquiry beyond the structured curriculum. Learners explore challenging questions, experiment with models, develop arguments, investigate possibilities and pursue original projects.
+
+### Origin Network
+
+A developing vision for connecting learners, educators and institutions around thoughtful educational practice, meaningful assessment and a shared commitment to understanding.
+
+## The philosophy of learning
+
+**Discover · Understand · Investigate · Create**
+
+Origin brings together curiosity, rigorous reasoning, imagination and responsible inquiry. Learning means engaging with evidence, questioning assumptions, testing explanations, recognizing uncertainty and refining ideas.
+
+Its ambition is to cultivate minds capable of learning independently, thinking critically and approaching unfamiliar problems with creativity and intellectual humility.
+
+## A vision for the future
+
+Origin envisions an education in which the joy of discovery remains alive throughout life, knowledge crosses disciplinary boundaries, and learning becomes a means of participating thoughtfully in the world.
+
+Origin is an independent educational initiative, not an accredited degree-granting institution.
+
+---
+
+<div align="center">
+
+**ORIGIN THINKERS ACADEMY**  
+*Knowledge is an inheritance. Understanding is an achievement.*
+
+[Explore the academy](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/)
+
+Project-owned material: all rights reserved. [Rights and permissions](LICENSE) · [Attributions](NOTICE.md)
+
+</div>
