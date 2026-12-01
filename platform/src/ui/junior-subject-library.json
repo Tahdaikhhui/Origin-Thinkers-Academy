@@ -227,7 +227,7 @@
       "teach": "Things can be above or below other things. Their position changes when they move.",
       "example": "Hold a toy above a table, then place it below the table.",
       "guided": {
-        "prompt": "Where is the bird? 🐦 above 🌳",
+        "prompt": "A bird flies over a tree. Where is the bird compared with the tree?",
         "options": [
           "Above",
           "Below",
@@ -3755,13 +3755,13 @@
       "teach": "Artists can use different mark sizes to show differences or make something stand out.",
       "example": "Draw a large round mark and several smaller round marks.",
       "guided": {
-        "prompt": "Which mark is larger?",
+        "prompt": "Which is the largest mark?",
         "options": [
+          "●",
           "·",
-          "∙",
-          "●"
+          "∙"
         ],
-        "answer": 2
+        "answer": 0
       },
       "transfer": {
         "prompt": "Which arrangement uses different mark sizes?",
@@ -3822,7 +3822,7 @@
       "transfer": {
         "prompt": "What can you say when you need help?",
         "options": [
-          "Nothing matters",
+          "Point at an unrelated object",
           "Please help me",
           "Go away forever"
         ],
@@ -4399,7 +4399,7 @@
       "teach": "A tally records one mark for each item counted. Grouping marks can help us compare results.",
       "example": "Four marks represent four votes. Two marks represent two votes.",
       "guided": {
-        "prompt": "What does four tally marks represent?",
+        "prompt": "How many items do four tally marks represent?",
         "options": [
           "3",
           "5",
@@ -5601,7 +5601,7 @@
       "prereq": "trail-4-3",
       "title": "Compare decisions using opportunity cost",
       "teach": "Choosing one use of a limited resource means giving up another possible use. The next best alternative is the opportunity cost.",
-      "example": "A class spends its only ten tokens on paper rather than borrowing a model kit; the forgone kit is the alternative.",
+      "example": "A class has ten tokens and can buy either a paper pack or a model kit. If it chooses paper, the value of the forgone kit is its opportunity cost.",
       "guided": {
         "prompt": "If the tokens can buy either paper or a kit, and paper is chosen, what is forgone?",
         "options": [

@@ -35,8 +35,10 @@ with TemporaryDirectory() as temp:
             expect(junior_mark).to_be_visible()
             assert main_mark.get_attribute("src").endswith("/mark.svg")
             assert junior_mark.get_attribute("src").endswith("/mark-junior.svg")
-            assert main_mark.evaluate("(e)=>e.complete && e.naturalWidth>0")
-            assert junior_mark.evaluate("(e)=>e.complete && e.naturalWidth>0")
+            expect(main_mark).to_have_js_property("complete",True)
+            assert main_mark.evaluate("(e)=>e.naturalWidth>0")
+            expect(junior_mark).to_have_js_property("complete",True)
+            assert junior_mark.evaluate("(e)=>e.naturalWidth>0")
             expect(page.locator(".entrance-header .origin-brand-type")).to_be_visible()
             expect(page.locator(".inspiration-tile")).to_have_count(24)
             assert page.locator(".entrance-board").evaluate("(e)=>!!(e.compareDocumentPosition(document.querySelector(\"#divisions\")) & Node.DOCUMENT_POSITION_FOLLOWING)")
@@ -164,7 +166,7 @@ with TemporaryDirectory() as temp:
                 page.get_by_role("button",name="See my learning trail").click()
             for i,t in enumerate([t for t in trail if t["level"]==0]):
                 if i>0: finish_trail_task(i,t)
-            # After real First Steps progression, complete all three language-library lessons.
+            # After real First Steps progression, complete all five language-library lessons.
             library=json.loads((Path(__file__).resolve().parents[1]/"src/ui/junior-subject-library.json").read_text())
             page.get_by_role("button",name="My subject library",exact=True).click()
             page.get_by_role("button",name="Explore Language & reading →").click()
