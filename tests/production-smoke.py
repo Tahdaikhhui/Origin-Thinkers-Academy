@@ -94,7 +94,7 @@ with sync_playwright() as p:
     expect(page.locator(".seminar-reading section")).to_have_count(4)
     model=page.locator("#seminar-model")
     expect(model.locator(".seminar-results strong").last).to_have_text("0.6")
-    model.get_by_label("Equilibrium ratio K",exact=False).fill("1")
+    model.get_by_role("slider",name="Equilibrium ratio K",exact=True).fill("1")
     expect(model.locator(".seminar-results strong").last).to_have_text("0.4")
     page.goto(url+"institution/index.html#projects")
     expect(page.locator("h1")).to_have_text("Origin Projects")

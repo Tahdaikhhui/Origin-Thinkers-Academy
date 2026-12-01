@@ -712,7 +712,7 @@ with TemporaryDirectory() as temp:
             isolated.get_by_role("button",name="Interactive model ↓").click()
             lab=isolated.locator("#seminar-model")
             expect(lab.locator(".seminar-results")).to_contain_text("0.6")
-            lab.get_by_label("Equilibrium ratio K",exact=False).fill("1")
+            lab.get_by_role("slider",name="Equilibrium ratio K",exact=True).fill("1")
             expect(lab.locator(".seminar-results strong").first).to_have_text("0.4")
             expect(lab.locator(".seminar-results strong").last).to_have_text("0.4")
             lab.get_by_role("button",name="Open mathematical derivation").click()
