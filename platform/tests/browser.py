@@ -109,6 +109,8 @@ with TemporaryDirectory() as temp:
                     page.get_by_role("button",name="Check my fraction").click()
                 elif r["kind"]=="grid":
                     from collections import deque
+                    size=max(3,1+max(r["start"]+r["goal"]+[v for b in r["blocks"] for v in b]))
+                    expect(page.locator(".manip-grid > span")).to_have_count(size*size)
                     q=deque([(tuple(r["start"]),[])])
                     seen=set()
                     while q:
@@ -120,7 +122,7 @@ with TemporaryDirectory() as temp:
                             break
                         for name,dx,dy in [("Right",1,0),("Left",-1,0),("Up",0,-1),("Down",0,1)]:
                             dest=(pos[0]+dx,pos[1]+dy)
-                            if 0<=dest[0]<4 and 0<=dest[1]<4 and list(dest) not in r["blocks"]: q.append((dest,steps+[name]))
+                            if 0<=dest[0]<size and 0<=dest[1]<size and list(dest) not in r["blocks"]: q.append((dest,steps+[name]))
                 expect(page.locator(".trail-feedback")).to_contain_text("You did it!")
             def finish_trail_task(i,t):
                 page.locator(".trail-steps button").nth(i).click()
@@ -175,12 +177,12 @@ with TemporaryDirectory() as temp:
             for level in (2,3,4):
                 current=[t for t in trail if t["level"]==level]
                 newids={t["id"] for t in current if t["guided"]["kind"] in ["grid","shade","build"]}
-                for target in [t for t in current if t["id"] in newids]:
-                    payload={"started":list(range(level+1)),"approved":list(range(level)),"finished":[t["id"] for t in trail if t["level"]<level]+[t["id"] for t in current if t["id"]!=target["id"]],"active":level}
+                for activity in [t for t in current if t["id"] in newids]:
+                    payload={"started":list(range(level+1)),"approved":list(range(level)),"finished":[t["id"] for t in trail if t["level"]<level]+[t["id"] for t in current if t["id"]!=activity["id"]],"active":level}
                     page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',JSON.stringify(s))",payload)
                     page.reload()
                     expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
-                    finish_trail_task(current.index(target),target)
+                    finish_trail_task(current.index(activity),activity)
                     expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
                     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
             page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',s)",baseline)
