@@ -103,3 +103,6 @@ The approved traced, editable SVG replaces the prior abstract marks; the Junior 
 
 ## Inspirational Board discovery rooms
 The entrance board starts collapsed. Visitors open five subject rooms, choose a named thinker, and only then mount a single portrait and its contribution. No search field, no automatic image grid and no eager remote portrait requests. Breadcrumbs, back/previous/next controls, focus management, responsive dimensional cards and reduced-motion support are included in both React and original static workspaces. Existing 24 curated profiles and source/license information remain unchanged; portrait delivery depends on the external source.
+
+## Civilization tribute
+A responsive two-column entrance places an original academy reflection alongside the opt-in Inspirational Board. The tribute thanks generations of thinkers, inventors, innovators and contributors, with separate readable color accents and CSS dimensional depth. It stacks below the board introduction on narrow screens; no portrait, search, external asset or learner-data changes. Both the React and standalone entrance use the same text and styling.
