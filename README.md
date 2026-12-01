@@ -1,22 +1,90 @@
+<div align="center">
+  <img src="mark.svg" width="116" alt="Origin Thinkers Academy blue ribbon emblem">
+
 # Origin Thinkers Academy
-An independent, English-language, first-principles learning laboratory. The academy develops its own curriculum around observation, first-principles reasoning, creative practice and responsible collaboration.
 
-## Deploy to GitHub Pages
-The production application is the validated Next.js static export in `platform/out`, not the root legacy workspace. In repository Settings → Pages → Build and deployment → Source, select **GitHub Actions** (not Deploy from a branch). The custom workflow `.github/workflows/deploy-pages.yml` validates both hosting targets, retains the Cloudflare root artifact, uploads the GitHub subpath export, deploys it and checks the publicly served release marker, navigation and full Atlas. If both the automatic "pages build and deployment" workflow and the custom workflow are publishing, the legacy branch deployment may race or replace the intended export; verify the Pages source setting. Do not disable validation or publish untested output. The canonical URL is https://tahdaikhhui.github.io/Origin-Thinkers-Academy/. Existing browser storage is preserved on the same origin. Do not include credentials or private information in the repository.
+### THE ART OF WISDOM
 
-## Scope
-Two learning environments: Junior (26 alphabet activities plus 50 original subject lessons; six subjects; two play-lab activities) and Advanced (60 original lessons across six domains; nine mathematical models; six open dilemmas; innovation notebook; six curated concept paths and three structured Thinking Engine investigations). Original 24 advanced lesson identifiers and local storage key are unchanged. Junior uses a separate local storage key. No accounts, tracking, advertising, public profiles or messaging. The entrance is a navigation choice, not parental access control.
+*Wonder is the beginning of discovery.*  
+*Reason is its instrument.*  
+*Wisdom is its purpose.*
 
-## Validation
-Run `node --test tests/content.test.cjs` and `python tests/browser.py` after installing Playwright and Chromium. The workflow packages a static ZIP after successful validation. Inspect actual workflow logs before reporting results. All original curriculum awaits independent subject-matter review. No claim of WCAG compliance, school accreditation or financial valuation is made.
+**An independent educational initiative for the lifelong cultivation of understanding.**
 
-## Expansion roadmap
-The 65 advanced domains and thousands of content targets in the product directive are future milestones, not published inventory. Phase I does not yet include all reading, secondary, university and research subjects, selective offline packs, formal readiness testing, parental account controls or full accessibility certification. See ACADEMY-AUDIT.md.
+[Enter the academy](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/) · [Educational philosophy](#the-purpose-of-origin) · [Rights and permissions](#rights-and-permissions)
 
-Educational philosophy: independent inquiry, evidence, practical application and reflective revision.
+</div>
 
-## Junior sound and writing atelier
-Every alphabet activity has three explicit speech actions: letter name, example word and two example words demonstrating the target letter. Speech is device-generated, local English voices are preferred, and no isolated phoneme recordings are claimed. Every Junior lesson has a freehand drawing board and an adjacent typing workspace. Alphabet boards provide both/uppercase/lowercase/blank guide options, undo, clear and PNG export. Drawings use bounded coordinate data stored with existing local records and included in JSON export; handwriting is not automatically graded. On narrow screens the board and typing area stack. Browser tests mock the speech API to validate requests, not acoustic quality.
+---
 
-## Guided learning
-Junior now has four populated stages (Genesis, Discovery, Explorer, Architect), 50 subject lessons and 26 alphabet activities. Advanced has 60 lessons across six disciplines. Both provide local latest-answer progress, review-first recommendations and curriculum status filters. No page visits count as mastery. Existing local storage keys remain unchanged. Independent editorial review and public deployment verification remain outstanding.
+## The purpose of Origin
+
+Human knowledge is not a finished inheritance. It is a continuing conversation between generations of people who have observed the world, challenged explanations, tested ideas and created possibilities that did not exist before.
+
+Origin exists to make that conversation accessible. Its ambition is to connect the earliest foundations of learning with increasingly independent inquiry: from recognizing a letter or counting an object to explaining a scientific mechanism, building a model, examining evidence and developing an original argument.
+
+Education should enlarge the capacity to understand, not merely the quantity of information remembered. Origin brings together structured learning, historical discovery, practical investigation and reflective judgment in one coherent environment.
+
+## Explore the academy
+
+| Environment | Purpose |
+| --- | --- |
+| **[Origin Junior](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/#junior/home)** | A progressive journey from first steps to literacy, numeracy, discovery, practical reasoning and creative expression. |
+| **[Origin Advanced](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/#advanced/home)** | Structured academic pathways, conceptual explanations, worked examples, applied laboratories and research apprenticeship. |
+| **[Knowledge & Inspiration](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/#knowledge)** | A connected atlas of thinkers, discoveries and intellectual relationships, with an accompanying discovery library. |
+| **[Origin Frontier](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/#frontier)** | Independent intellectual challenges, exploratory models, research notebooks and project foundations. |
+| **[Origin Network](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/#network)** | Foundations for educators, institutions and assessment. These are developing frameworks, not accredited institutional services. |
+
+## Learning through understanding
+
+**Encounter → Understand → Investigate → Explain → Revise → Create**
+
+The curriculum connects principles to examples, practice and evidence. Learners are encouraged to question assumptions, distinguish observations from interpretations, examine the limits of models and improve their own explanations. Knowledge checks are feedback, not professional qualifications or proof of mastery.
+
+## Current main-branch inventory
+
+The following reflects the academic-depth release; proposed and pending pull requests are not counted as published features.
+
+| Origin Junior | Origin Advanced and shared discovery |
+| --- | --- |
+| 125 structured trail tasks | 144 academic lessons |
+| 2,700 supplemental practice instances | 12 academic disciplines · 42 pathways |
+| 100 miniature readers · 824 page texts | 10 scoped applied model labs · 10 research notebooks |
+| 50 model investigations · 30 mathematics experiences | 189 thinker profiles · 214 knowledge nodes |
+| 31 construction challenges · 62 print-symbol stroke guides | 269 recorded knowledge relationships |
+| 8 additional domains · 32 introductory lessons | Independent Frontier workspaces |
+
+Supplemental practice instances include generated variations; models and activities reuse interaction engines. Reading illustrations reuse thematic vector scenes. The Atlas assigns visual records to every thinker, including contribution illustrations where a likeness is not available. Independent educational and subject-specialist review, complete image-rights verification and real-device audio/accessibility review remain outstanding.
+
+## An academy in development
+
+Origin is an independent educational project, not a degree-granting university, accredited school or professional certification body. The site offers educational material and simplified models, not professional advice or laboratory safety certification. Speech uses supported device voices rather than a professionally recorded narration corpus. Progress is stored on the learner's device; clearing browser storage or moving to a different hosting origin may affect availability of those records. Keep backups of important learning work.
+
+The goal is intellectual independence, supported by rigor, creativity and responsible inquiry.
+
+## Technical architecture and official hosting
+
+The production application is the Next.js static export in `platform/out`, not the legacy root workspace. Historical activity routes and local storage are retained. The same source is built for both hosting targets.
+
+- **Primary:** [GitHub Pages](https://tahdaikhhui.github.io/Origin-Thinkers-Academy/).
+- **Cloudflare:** a root-compatible artifact is retained by the production workflow. A retained artifact does not establish a live Cloudflare deployment.
+- **Validation:** [GitHub Actions](https://github.com/Tahdaikhhui/Origin-Thinkers-Academy/actions). Check both required workflows and the actual hosted release marker before declaring a deployment complete.
+
+For authorized maintainers, set repository Settings → Pages → Build and deployment → Source to **GitHub Actions**. The custom workflow validates the Cloudflare root export and GitHub repository-subpath export, retains a Cloudflare artifact, publishes Pages and checks the hosted release. Avoid competing branch-based Pages deployments. Build details are in [platform/README.md](platform/README.md); see [AGENTS.md](AGENTS.md) for current repository rules. Historical development notes may describe superseded stages.
+
+Authorized maintenance checks: Node 22+, `node --test tests/content.test.cjs` at repository root, and `npm install`, `npm test`, `npm run typecheck`, `npm run build` inside `platform/`. Browser validation requires Playwright and Chromium. No credentials belong in the source tree.
+
+## Rights and permissions
+
+**Project-owned copyrightable material: all rights reserved.** Public visibility is not an open-source license. Learners are welcome to use the official academy and retain their own learning notes. Republication, cloning for separate deployment, commercial redistribution and unauthorized use of protected project branding require separate permission, subject to applicable law, GitHub's Terms of Service and third-party licenses.
+
+Read [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [BRAND-AND-PERMISSIONS.md](BRAND-AND-PERMISSIONS.md) before reusing material. Rights in third-party material, public-domain works, facts and ideas are not claimed. GitHub's permitted viewing and forking remain unaffected. For permission, contact the project maintainer through the [repository owner's GitHub profile](https://github.com/Tahdaikhhui). Do not post personal learner information in a public issue.
+
+---
+
+<div align="center">
+
+**ORIGIN THINKERS ACADEMY**  
+*The art of becoming a thinker.*
+
+</div>
