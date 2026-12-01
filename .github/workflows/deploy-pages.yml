@@ -44,6 +44,9 @@ jobs:
         with:
           name: origin-cloudflare-production-${{ github.sha }}
           path: platform/out/
+          retention-days: 90
+          include-hidden-files: true
+          if-no-files-found: error
       - name: Build and verify repository-subpath website
         working-directory: platform
         env:
