@@ -9,4 +9,4 @@
 
 - Keep the Knowledge Map as one connected, dark network of all thinkers, without discipline filters. Preserve evidence-linked relationships, keyboard access and contained mobile scrolling. Institutional entrance uses editorial messaging, not release notes.
 
-- Public navigation has four distinct destinations: Home (#home), Origin Gateway (#academy), Knowledge Map (#knowledge), Inspiration (#inspiration). The two division cards only appear in the academy gateway; never embed them beneath the network or the biography gallery. Preserve existing division and lesson routes, and use the shared gateway to return from each division.
+- Public navigation has three distinct destinations: Home (#home), Origin Gateway (#academy), and Knowledge & Inspiration (#knowledge). The discovery destination has two linked views, Knowledge Map (#knowledge) and Inspiration (#inspiration); preserve both existing hash routes. The two division cards only appear in the academy gateway; never embed them beneath the network or the biography gallery. Preserve existing division and lesson routes, and use the shared gateway to return from each division.
