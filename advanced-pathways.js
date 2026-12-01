@@ -506,7 +506,7 @@ LESSONS.push(...[
       "Correct answers on a defined test after 48 hours"
     ],
     "answer": 2,
-    "why": "The first is a measurable procedure tied to the concept.",
+    "why": "Correct answers on a defined test after 48 hours provide a measurable procedure tied to the concept.",
     "objective": "Specify a testable question, observable outcome and comparison design.",
     "misconception": "A precise numerical measure is not necessarily a valid representation of the intended concept.",
     "review": "original; independent review pending"
@@ -529,6 +529,248 @@ LESSONS.push(...[
     "why": "Comparability must be established before synthesis.",
     "objective": "Design reproducible work and distinguish repetition of code from independent replication.",
     "misconception": "A reproducible analysis can still rely on biased data or an invalid model.",
+    "review": "original; independent review pending"
+  }
+]);
+LESSONS.push(...[
+  {
+    "track": "reason",
+    "id": "counterexample-test",
+    "title": "Testing universal claims with counterexamples",
+    "level": "Applied",
+    "body": "A universal claim asserts that every member of a defined class satisfies a condition. One valid counterexample defeats that claim, provided the example satisfies the stated assumptions. A counterexample does not by itself prove a competing universal claim. Distinguish a genuine contradiction from an example outside the domain of the original statement. In empirical inquiry, a surprising observation may also reveal measurement error or an overlooked assumption, so verify the observation before drawing a conclusion.",
+    "example": "The claim that all prime numbers are odd is false because 2 is prime and even.",
+    "task": "Write three universal claims about integers. Find a counterexample to each false claim, or explain why the claim holds under its assumptions.",
+    "question": "Which defeats the claim that every rectangle has equal side lengths?",
+    "options": [
+      "A rectangle with sides 2 and 5",
+      "A circle",
+      "A square"
+    ],
+    "answer": 0,
+    "why": "The rectangle satisfies the premise but not the proposed conclusion.",
+    "objective": "Evaluate universal claims by checking their assumptions and searching for counterexamples.",
+    "misconception": "An example consistent with a universal claim does not prove it.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "stock-flow-accounting",
+    "title": "Stock-flow accounting and conservation",
+    "level": "Applied",
+    "body": "A stock measures an accumulated quantity at a moment, while a flow measures a rate of change per unit time. Over a finite time interval the ending stock equals the starting stock plus accumulated inflows minus accumulated outflows. This accounting identity works for money, inventory and many physical quantities if the system boundary is clearly defined. Rates may vary over time, so multiplying a rate by duration is appropriate only for a constant rate or a suitable interval average. Keeping units explicit prevents confusing accumulated quantities with rates.",
+    "example": "A tank starts with 40 L. It receives 8 L/min and loses 3 L/min for six minutes, ending with 70 L.",
+    "task": "Create a six-step inventory table with changing arrivals and withdrawals. Verify the balance and identify which changes alter the final stock.",
+    "question": "A tank receives 5 L/min and loses 2 L/min for 4 minutes. How much does its volume increase?",
+    "options": [
+      "12 L",
+      "28 L",
+      "3 L"
+    ],
+    "answer": 0,
+    "why": "Net inflow is 3 L/min, multiplied by 4 minutes.",
+    "objective": "Construct and check a stock-flow balance with consistent units.",
+    "misconception": "A high inflow rate does not imply that a stock is growing if outflows are larger.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "matrix-transformations",
+    "title": "Matrices as linear transformations",
+    "level": "Applied",
+    "body": "A matrix represents a linear mapping between finite-dimensional vector spaces once bases are chosen. Multiplying a matrix by a column vector combines its columns using the vector's coordinates as weights. This makes rotations, scalings, reflections and combinations of coordinates expressible through the same operation. Matrix multiplication represents composition, so reversing the order can change the result. Not every transformation is linear: translating a point by a fixed nonzero vector fails to preserve the origin in ordinary Cartesian coordinates.",
+    "example": "The matrix with rows (2,0) and (0,3) maps the vector (4,5) to (8,15).",
+    "task": "Draw a triangle on graph paper. Apply the scaling matrix and then a reflection across the vertical axis; compare coordinates and areas.",
+    "question": "What does the matrix with rows (1,0) and (0,-1) do to (3,4)?",
+    "options": [
+      "(3,-4)",
+      "(-3,4)",
+      "(4,3)"
+    ],
+    "answer": 0,
+    "why": "The first coordinate stays fixed and the second changes sign.",
+    "objective": "Interpret a two-dimensional matrix through its action on coordinates.",
+    "misconception": "Matrix multiplication is not generally commutative.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "reaction-rate-model",
+    "title": "Chemical reaction rates and measurement",
+    "level": "Applied",
+    "body": "A reaction rate measures how rapidly reactant or product concentrations change. Collision frequency, energy barriers and molecular orientation can influence the rate, but the mathematical rate law is determined experimentally rather than simply read from the balanced equation. In a simple first-order model the rate of disappearance is proportional to the remaining concentration. A catalyst may increase reaction rate by providing an alternative mechanism without changing the equilibrium constant at a fixed temperature. Temperature, concentration and measurement timing must be controlled when comparing experiments.",
+    "example": "If a first-order process halves the concentration every ten minutes, 80 units become 40 after ten minutes and 20 after twenty.",
+    "task": "Use a spreadsheet to simulate three different half-lives. Plot concentration against time and describe which model changes fastest.",
+    "question": "For a first-order process with a half-life of 5 minutes, what fraction remains after 10 minutes?",
+    "options": [
+      "One quarter",
+      "One half",
+      "Zero"
+    ],
+    "answer": 0,
+    "why": "Two successive halvings leave one quarter.",
+    "objective": "Distinguish kinetic rate from equilibrium and interpret first-order models.",
+    "misconception": "A catalyst does not necessarily increase the equilibrium yield.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "engineering-test-matrix",
+    "title": "Engineering test matrices and failure modes",
+    "level": "Applied",
+    "body": "A test matrix connects a requirement to a measurable condition, input, expected result and evidence. Normal cases show intended behavior, boundary cases examine limits, and failure cases reveal how a system responds when assumptions fail. A failure-mode analysis considers what can go wrong, how serious the consequences would be, and how the problem can be detected or reduced. Testing cannot demonstrate the absence of every possible defect; its value depends on the quality and coverage of the selected cases.",
+    "example": "A rain sensor controller should activate at a threshold, remain off below it, and enter a safe state when the sensor is disconnected.",
+    "task": "Design a six-case test matrix for a fictional temperature alarm, including exact threshold, invalid input and recovery.",
+    "question": "Which is a boundary test for an alarm that activates at 40 degrees?",
+    "options": [
+      "Try exactly 40 degrees",
+      "Only test 100 degrees",
+      "Inspect the logo"
+    ],
+    "answer": 0,
+    "why": "The exact threshold checks the transition between states.",
+    "objective": "Design measurable acceptance tests including failure cases.",
+    "misconception": "Passing normal cases alone does not demonstrate reliability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "behavioral-evidence",
+    "title": "Psychological evidence and cognitive biases",
+    "level": "Applied",
+    "body": "A cognitive bias is a systematic pattern of judgment relative to a specified comparison or normative standard. Evidence for a bias depends on the task, the sample and the interpretation of the response. Confirmation bias can involve selective exposure, selective interpretation or selective recall; these are distinct mechanisms that require different measurements. An individual mistake is not sufficient to infer a stable psychological trait. Better decisions can be supported by recording predictions in advance, considering alternatives and checking contradictory evidence.",
+    "example": "A researcher records a prediction before looking at results, then lists evidence both supporting and challenging it.",
+    "task": "Compare two fictional explanations for a failed project. Make a table of supporting and disconfirming observations for each.",
+    "question": "Which procedure best reduces selective interpretation?",
+    "options": [
+      "Specify evaluation criteria before observing the outcome",
+      "Ignore contradictory data",
+      "Choose the most confident speaker"
+    ],
+    "answer": 0,
+    "why": "Predefined criteria reduce opportunities to reinterpret results selectively.",
+    "objective": "Evaluate psychological evidence without diagnosing individuals.",
+    "misconception": "Bias labels are not proof of someone's motives or personality.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "relational-data-model",
+    "title": "Relational databases and query reasoning",
+    "level": "Foundation",
+    "body": "A relational database organizes data into tables whose rows represent records and whose columns represent attributes. A primary key identifies a row uniquely; a foreign key expresses a relationship to a record in another table. Queries select, filter and combine data according to conditions. Joins can increase the number of output rows when multiple records match, so counts must be interpreted carefully. Normalization can reduce redundant information and update anomalies, although schema design must also consider actual application requirements.",
+    "example": "A Courses table has one row per course, while Enrollments stores learner and course identifiers. Joining them connects each enrollment with a course title.",
+    "task": "Draw a schema for a small library and write plain-language queries for borrowed books and borrowers with more than one loan.",
+    "question": "What is the primary purpose of a foreign key?",
+    "options": [
+      "Represent a reference to a related record",
+      "Encrypt every row",
+      "Sort records alphabetically"
+    ],
+    "answer": 0,
+    "why": "Foreign keys represent referential relationships.",
+    "objective": "Design a small relational schema and reason about joins.",
+    "misconception": "A join does not automatically produce one row per original record.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "electric-field-potential",
+    "title": "Electric fields and potential differences",
+    "level": "Applied",
+    "body": "An electric field describes force per unit positive test charge at a location. Electric potential describes potential energy per unit charge relative to a reference. A potential difference tells how much electric potential energy changes per unit charge moved between two points. In a uniform electrostatic field, the potential decreases in the direction of the field, with the magnitude of the potential difference equal to field strength times displacement along that direction. The field is a vector, whereas potential is a scalar. Real fields may vary spatially.",
+    "example": "A uniform field of 100 V/m acting along a displacement of 0.02 m produces a potential drop of 2 V.",
+    "task": "Sketch field lines and equipotential lines for a simplified parallel-plate arrangement and compare three distances.",
+    "question": "Which quantity is a vector?",
+    "options": [
+      "Electric field",
+      "Electric potential",
+      "Electric charge magnitude"
+    ],
+    "answer": 0,
+    "why": "Electric field has both magnitude and direction.",
+    "objective": "Relate uniform electric fields to potential differences.",
+    "misconception": "Voltage is not the same quantity as electric current.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "enzyme-activity",
+    "title": "Enzymes and biological reaction rates",
+    "level": "Foundation",
+    "body": "Enzymes are biological catalysts that speed reactions by reducing the activation energy of a reaction pathway. Many enzymes bind particular substrates in an active site, but binding and catalytic efficiency depend on conditions. Increasing substrate concentration often increases reaction rate until the available enzyme becomes saturated. Temperature and pH can affect activity and stability, and a high temperature may disrupt the protein's structure. Enzymes accelerate approach to equilibrium without altering the equilibrium constant for the same reaction conditions.",
+    "example": "In an idealized saturation experiment, doubling substrate concentration at low concentration can increase rate substantially, while doubling it near saturation produces a smaller change.",
+    "task": "Plot a fictional rate curve from substrate values 1, 2, 4, 8 and rates 2, 3, 4, 4.5. Explain the pattern without assuming exact kinetics.",
+    "question": "Why can increasing substrate yield little extra rate at high concentration?",
+    "options": [
+      "Most enzyme active sites are occupied",
+      "All substrates become enzymes",
+      "Equilibrium ceases to exist"
+    ],
+    "answer": 0,
+    "why": "The amount of available catalytic enzyme limits further increases.",
+    "objective": "Interpret enzyme saturation and explain the role of catalysts.",
+    "misconception": "Enzymes do not change the reaction's equilibrium constant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "ecosystem-energy-budget",
+    "title": "Ecosystem energy budgets and trophic transfer",
+    "level": "Applied",
+    "body": "Energy enters most ecosystems through photosynthesis, although some communities rely on chemosynthesis. Producers convert energy into organic matter; consumers obtain part of that energy by eating organisms or organic material. Respiration transfers energy to heat, and uneaten material and waste can enter detrital pathways. The fraction transferred between trophic levels varies considerably among ecosystems and organisms. A simple energy pyramid is useful for comparing orders of magnitude but should not be mistaken for a universal fixed transfer rate.",
+    "example": "If producer production is 1000 energy units and the transfer efficiency to primary consumers is 15%, their production is 150 units.",
+    "task": "Calculate a three-level energy budget using transfer efficiencies of 10%, 20% and 15%. Explain how the assumptions affect the result.",
+    "question": "Why is less energy generally available at higher trophic levels?",
+    "options": [
+      "Organisms use energy in metabolism and not all biomass is consumed",
+      "Energy is destroyed",
+      "Producers do not respire"
+    ],
+    "answer": 0,
+    "why": "Energy is transferred to heat and other pathways, limiting consumer production.",
+    "objective": "Model energy transfer using explicit efficiencies.",
+    "misconception": "The familiar ten-percent rule is not an exact biological constant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "real-nominal-values",
+    "title": "Nominal values, purchasing power and inflation",
+    "level": "Foundation",
+    "body": "A nominal price or income is measured in the currency units of its own period. A real value adjusts for changes in the price level using an appropriate price index. The index describes the cost of a specified basket relative to a base period, so different baskets may experience different inflation rates. To compare nominal incomes across periods, divide each by the corresponding index expressed as a ratio relative to the base. Changes in purchasing power depend on both nominal income and price changes.",
+    "example": "Income rises from 100 to 110 while a price index rises from 100 to 120. Real income in base-period units becomes 110/1.2, about 91.67.",
+    "task": "Build a three-year table with income and prices, calculate real income and compare nominal versus real growth.",
+    "question": "If nominal income rises 5% and the relevant price index rises 10%, what happens to real income?",
+    "options": [
+      "It decreases",
+      "It rises by exactly 5%",
+      "It stays unchanged"
+    ],
+    "answer": 0,
+    "why": "The ratio 1.05/1.10 is below one.",
+    "objective": "Calculate purchasing-power changes from nominal values and price indices.",
+    "misconception": "A higher nominal income does not necessarily imply greater purchasing power.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "uncertainty-communication",
+    "title": "Communicating uncertainty and research limitations",
+    "level": "Applied",
+    "body": "Research conclusions depend on measurement quality, sampling, model assumptions and the scope of the design. Uncertainty can be quantitative, such as an interval around an estimate, or qualitative, such as missing evidence about a mechanism. A limitation explains how a specific feature of the study constrains interpretation; it is not a generic disclaimer. A claim should distinguish what was observed, what is inferred and what remains unknown. Transparent reporting helps other investigators decide whether an apparent finding is worth replicating or extending.",
+    "example": "A simulated experiment estimates a 4% improvement on one dataset. The result supports a claim about that dataset under the model assumptions, not a universal improvement.",
+    "task": "Write an observation, inference and limitation for a fictional comparison of two algorithms. Identify one independent follow-up test.",
+    "question": "Which conclusion is best supported by one successful simulation?",
+    "options": [
+      "The model produced the reported result under stated assumptions",
+      "The method works in every real-world context",
+      "The result proves the theory conclusively"
+    ],
+    "answer": 0,
+    "why": "The evidence is conditional on the simulated setting.",
+    "objective": "Communicate findings with scope, assumptions and limitations.",
+    "misconception": "A narrow limitation does not automatically invalidate a useful finding.",
     "review": "original; independent review pending"
   }
 ]);
@@ -870,5 +1112,6 @@ const plans=[
     ]
   }
 ];
+for(const lesson of [{"track":"reason","id":"counterexample-test"},{"track":"systems","id":"stock-flow-accounting"},{"track":"quant","id":"matrix-transformations"},{"track":"science","id":"reaction-rate-model"},{"track":"build","id":"engineering-test-matrix"},{"track":"human","id":"behavioral-evidence"},{"track":"compute","id":"relational-data-model"},{"track":"physical","id":"electric-field-potential"},{"track":"bio","id":"enzyme-activity"},{"track":"earth","id":"ecosystem-energy-budget"},{"track":"economics","id":"real-nominal-values"},{"track":"research","id":"uncertainty-communication"}]){const plan=plans.find(d=>d.track===lesson.track);plan.paths[plan.paths.length-1].lessons.push(lesson.id)}
 globalThis.ORIGIN_ADVANCED_PATHS=plans.map(d=>({track:d.track,title:TRACKS.find(t=>t.id===d.track).name,description:TRACKS.find(t=>t.id===d.track).desc,paths:d.paths.map(p=>({...p,lessons:p.lessons.map(id=>{const l=LESSONS.find(x=>x.id===id&&x.track===d.track);if(!l)throw Error('Missing pathway lesson '+id);return {id,title:l.title,level:l.level}})}))}));
 })();
