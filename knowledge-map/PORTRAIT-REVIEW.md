@@ -2,11 +2,9 @@
 
 The discovery library reads the same expanded-network.json as the interactive Atlas. All 189 individuals belong to at least one of the 15 fields, with membership derived from real person–concept graph edges. The full library is searchable and does not duplicate people in the all-minds view. Fields are browsing aids, not changes to historical relationships.
 
-Portrait inventory: 123 of 189 people have image records (24 original, nine in PR #41, 90 new in this PR, including 13 with Commons descriptions and rights statements consulted on 2026-12-01). Historical photographs, sculptures and later artistic depictions are separately labeled. Archimedes is an idealized medieval image, not an authenticated likeness. The Heisenberg archival photo uses the AIP attribution permission stated on its file page. Public-domain claims follow the cited catalog, not an independent legal determination. Remote image delivery and earlier metadata are not comprehensively re-audited. 66 people retain labeled name emblems. No new historical edges or biographical claims are added.
+Portrait inventory: 134 of 189 people have image records, including 11 new in the Advanced reliability release. Each new record links to a consulted Commons description and rights statement. Euclid's Raphael detail is an uncertain retrospective identification; Fibonacci is a retrospective depiction; Carl Benz's rights assessment follows the Commons catalog and is not an independent legal determination. John Backus has a low-resolution archival photograph. Remote delivery and earlier metadata have not been comprehensively re-audited. 55 people retain labeled name emblems. Existing biographies and graph are retained.
 
-The discovery board organizes all 15 existing concept IDs into four editorial reading pathways. Field and pathway counts derive from actual person–concept edges; the latter deduplicate people within each pathway. These groupings do not partition or modify the connected Knowledge Map. Profiles provide navigation to their actual fields and related minds or collective innovations. All-minds search remains unrestricted.
-
-## Remaining portrait sourcing inventory (66 people)
+## Remaining portrait sourcing inventory (55 people)
 
 - Mozi (`mozi`)
 - Abu Nasr al-Farabi (`abu-nasr-al-farabi`)
@@ -23,15 +21,12 @@ The discovery board organizes all 15 existing concept IDs into four editorial re
 - Albert Ellis (`albert-ellis`)
 - Aaron Temkin Beck (`aaron-temkin-beck`)
 - Amos Tversky (`amos-tversky`)
-- Euclid of Alexandria (`euclid-of-alexandria`)
 - Aryabhata (`aryabhata`)
 - Brahmagupta (`brahmagupta`)
-- Leonardo Fibonacci (`leonardo-fibonacci`)
 - Madhava of Sangamagrama (`madhava-of-sangamagrama`)
 - Thomas Bayes (`thomas-bayes`)
 - Hasan Ibn al-Haytham (`hasan-ibn-al-haytham`)
 - Carl Bosch (`carl-bosch`)
-- Linus Carl Pauling (`linus-carl-pauling`)
 - Robert Hooke (`robert-hooke`)
 - Friedrich Miescher (`friedrich-miescher`)
 - Rosalind Elsie Franklin (`rosalind-elsie-franklin`)
@@ -45,7 +40,6 @@ The discovery board organizes all 15 existing concept IDs into four editorial re
 - Ismail al-Jazari (`ismail-al-jazari`)
 - Thomas Newcomen (`thomas-newcomen`)
 - Charles Algernon Parsons (`charles-algernon-parsons`)
-- Carl Friedrich Benz (`carl-friedrich-benz`)
 - Cai Lun (`cai-lun`)
 - Bi Sheng (`bi-sheng`)
 - John von Neumann (`john-von-neumann`)
@@ -54,14 +48,10 @@ The discovery board organizes all 15 existing concept IDs into four editorial re
 - William Bradford Shockley (`william-bradford-shockley`)
 - Jack St. Clair Kilby (`jack-st-clair-kilby`)
 - Robert Norton Noyce (`robert-norton-noyce`)
-- Dennis MacAlistair Ritchie (`dennis-macalistair-ritchie`)
 - Mohamed Mohamed Atalla (`mohamed-mohamed-atalla`)
 - Dawon Kahng (`dawon-kahng`)
 - Robert Elliot Kahn (`robert-elliot-kahn`)
 - John McCarthy (`john-mccarthy`)
-- Geoffrey Everest Hinton (`geoffrey-everest-hinton`)
-- Yann André LeCun (`yann-andre-lecun`)
-- Norman Ernest Borlaug (`norman-ernest-borlaug`)
 - Yuan Longping (`yuan-longping`)
 - Pāṇini (`panini`)
 - John Bowlby (`john-bowlby`)
@@ -70,7 +60,4 @@ The discovery board organizes all 15 existing concept IDs into four editorial re
 - Donald Hebb (`donald-hebb`)
 - Elizabeth Loftus (`elizabeth-loftus`)
 - Hierocles (Stoic philosopher) (`hierocles`)
-- Ken Thompson (`ken-thompson`)
-- Douglas Engelbart (`douglas-engelbart`)
 - Bill English (`bill-english`)
-- John Backus (`john-backus`)
