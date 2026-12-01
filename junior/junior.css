@@ -19,3 +19,5 @@
 :root{--bg:#fff5ef;--ink:#302641;--muted:#594a65;--panel:#fff;--line:#e8d6da;--accent:#a43d4d;--accent-ink:#fff;--warm:#ffd1be}.intro{background:linear-gradient(135deg,#fff,#ffd1be);border-color:var(--line)}.panel{box-shadow:0 4px 0 var(--line)}nav a[aria-current]{background:#ffe4da;color:var(--accent)}.brand img{background:transparent;border-radius:0}.primary{background:var(--accent);color:white}.hero-letter{color:#a43d4d}
 
 .origin-brand-lockup .origin-emblem{object-fit:contain;filter:drop-shadow(0 3px 3px #182c6935)}
+
+.ib-discovery-frame{display:block;width:100%;height:clamp(520px,78dvh,1050px);border:1px solid #3d7499;border-radius:16px;background:#071323;margin:0 0 12px;box-shadow:0 8px 35px #07152245}
