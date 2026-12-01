@@ -146,6 +146,15 @@ with TemporaryDirectory() as temp:
             directory=page.frame_locator(".ib-discovery-frame")
             expect(directory.locator(".room")).to_have_count(16)
             expect(directory.locator(".pathway")).to_have_count(4)
+            institution=b.new_page(viewport={"width":390,"height":844})
+            for area,title in [("projects","Origin Projects"),("assessment","Origin Assessment"),("educators","Origin Educators"),("institutions","Origin Institutions")]:
+                institution.goto(url+"institution/index.html#"+area)
+                expect(institution.locator("h1")).to_have_text(title)
+                expect(institution.locator(".modules article")).to_have_count(4)
+                expect(institution.locator(".actions a")).to_have_count(2)
+                assert institution.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            institution.close()
+
             expect(directory.locator("[data-field]")).to_have_count(15)
             expect(directory.locator("#inventory")).to_have_text("189 minds · 15 discovery fields")
             expect(directory.locator("img")).to_have_count(0)
