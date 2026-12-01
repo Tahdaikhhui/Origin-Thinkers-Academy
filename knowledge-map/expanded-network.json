@@ -1078,7 +1078,7 @@
       "portrait": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone_de_Beauvoir2.png?width=640",
         "source": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir2.png",
-        "credit": "Photographer credited in original source; Wikimedia VRTS ticket 2012112010011362",
+        "credit": "Moshe Milner, Government Press Office; existing cropped version",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "kind": "Photograph, 1967, cropped",
@@ -4788,7 +4788,7 @@
       "portrait": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Howard_Florey.jpg?width=640",
         "source": "https://commons.wikimedia.org/wiki/File:Howard_Florey.jpg",
-        "credit": "Wellcome Images; adjustments by Materialscientist",
+        "credit": "Brigadier Sidney Smith, Wellcome Images; adjustments by Materialscientist",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "kind": "Archival photograph; existing adjusted version",
@@ -6545,11 +6545,12 @@
       "portrait": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuan_Longping_at_news_conference_(headshot).png?width=640",
         "source": "https://commons.wikimedia.org/wiki/File:Yuan_Longping_at_news_conference_(headshot).png",
-        "credit": "China News Service",
+        "credit": "China News Service; existing crop from video still",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "kind": "Video still, 5 September 2019; existing crop",
-        "provenance": "Commons file catalog consulted; image delivery and independent rights audit pending"
+        "provenance": "Commons file catalog consulted; image delivery and independent rights audit pending",
+        "originalSource": "https://www.youtube.com/watch?v=qsY6qWxCtV4"
       }
     },
     {
