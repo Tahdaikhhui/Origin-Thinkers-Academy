@@ -1,6 +1,6 @@
 {
   "title": "The Genesis of Human Intelligence",
-  "status": "Expansion draft; source-list profiles require individual review; existing essays preserved",
+  "status": "Historical atlas with source-checked editorial biographies, existing detailed portraits, and concise contributions; review provenance is recorded per node.",
   "counts": {
     "people": 189,
     "concepts": 15,
@@ -179,7 +179,29 @@
       "era": "c. 428–348 BCE",
       "contribution": "Systematic philosophy, epistemology, political thought and education.",
       "sourceNumber": 2,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Plato wrote philosophical dialogues in classical Athens, where political upheaval and the example of Socrates helped shape his questions about justice and education."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Republic, Meno and Theaetetus investigate political order, learning and knowledge. His dialogue form asks readers to examine arguments rather than merely accept conclusions. The theory of Forms distinguishes general intelligible objects from particular sensible things."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His method remains valuable for examining definitions and assumptions. The Forms and his political proposals are philosophical positions, not established scientific findings."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Plato",
+            "url": "https://plato.stanford.edu/entries/plato/"
+          }
+        ]
+      }
     },
     {
       "id": "aristotle",
@@ -288,7 +310,29 @@
       "era": "1561–1626",
       "contribution": "Systematic empirical inquiry and inductive scientific reasoning.",
       "sourceNumber": 7,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bacon was an English philosopher and statesman concerned with reforming natural inquiry and overcoming unreliable intellectual habits."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Novum Organum proposed structured observation and inquiry into causes, warning against recurring sources of error in human reasoning. His broader programme emphasized organized investigation and practical knowledge."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His significance is methodological: observations should be gathered and interpreted critically. Modern scientific practice developed through many traditions and cannot be credited exclusively to Bacon's programme."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Francis Bacon",
+            "url": "https://plato.stanford.edu/entries/francis-bacon/"
+          }
+        ]
+      }
     },
     {
       "id": "rene-descartes",
@@ -298,7 +342,29 @@
       "era": "1596–1650",
       "contribution": "Methodical doubt, rationalism and analytical geometry.",
       "sourceNumber": 8,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Descartes worked across mathematics, natural philosophy and metaphysics in seventeenth-century Europe, spending much of his productive career in the Netherlands."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Discourse on Method and Meditations pursue reliable foundations for knowledge through systematic doubt. His mathematical work connected geometrical problems with algebraic methods."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His separation of questions about certainty from questions about physical mechanisms remains influential. Cartesian metaphysics and historical physics must be distinguished from current scientific accounts."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Descartes’ Life and Works",
+            "url": "https://plato.stanford.edu/archives/sum2026/entries/descartes-works/"
+          }
+        ]
+      }
     },
     {
       "id": "david-hume",
@@ -308,7 +374,29 @@
       "era": "1711–1776",
       "contribution": "Empiricism, causality, skepticism and human nature.",
       "sourceNumber": 9,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hume was a Scottish Enlightenment philosopher, historian and essayist who sought to bring careful observation into inquiries about human nature."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "A Treatise of Human Nature and An Enquiry concerning Human Understanding explore the relation between experience, belief and inference. His discussion of causation asks what warrants moving from observed regularities to expectations about future events."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His arguments remain central to debates about induction and evidence. He does not show that practical reasoning is impossible; he asks how it is grounded and what its limits are."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — David Hume",
+            "url": "https://plato.stanford.edu/entries/hume/"
+          }
+        ]
+      }
     },
     {
       "id": "immanuel-kant",
@@ -318,7 +406,29 @@
       "era": "1724–1804",
       "contribution": "Critical philosophy, moral autonomy and the structures of human knowledge.",
       "sourceNumber": 10,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kant lived and taught in Königsberg during the Enlightenment, responding to debates over rationalism, empiricism and the foundations of knowledge."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Critique of Pure Reason investigates the conditions under which experience and knowledge are possible. His moral philosophy examines autonomous practical reasoning and the principles by which actions can be justified."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His critical method asks not only what we know but what makes a claim to knowledge legitimate. His philosophical account of cognition is distinct from modern neuroscience, and its metaphysical conclusions remain debated."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Immanuel Kant",
+            "url": "https://plato.stanford.edu/entries/kant/"
+          }
+        ]
+      }
     },
     {
       "id": "karl-popper",
@@ -348,7 +458,29 @@
       "era": "341–270 BCE",
       "contribution": "Rational pursuit of happiness, freedom from fear and understanding desire.",
       "sourceNumber": 13,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Epicurus developed a philosophical community in the Hellenistic world in which inquiry into nature was connected with the pursuit of a good life."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His surviving letters and Principal Doctrines connect happiness with freedom from distress, careful consideration of desires and friendship. He offered natural explanations as an alternative to fears arising from uncertain beliefs about the world."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "Epicurean pleasure is not simply unlimited indulgence: deliberation about consequences is essential. His ancient physical theories are historical philosophy, not a substitute for modern scientific explanations."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Epicurus",
+            "url": "https://plato.stanford.edu/entries/epicurus/"
+          }
+        ]
+      }
     },
     {
       "id": "zeno-of-citium",
@@ -358,7 +490,29 @@
       "era": "c. 334–262 BCE",
       "contribution": "Founded Stoicism and its philosophy of reason and virtue.",
       "sourceNumber": 14,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Zeno established the Stoic school in Hellenistic Athens. His teaching emerged from an intellectual culture in which competing schools asked how human beings should live."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "He made rational consistency and virtue central to a unified philosophy that encompassed ethics, logic and nature. His original works survive only indirectly through later writers and fragments."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His tradition invites a distinction between good judgment and external success. The surviving evidence does not justify attributing every later Stoic doctrine or popular quotation to Zeno."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Stoicism",
+            "url": "https://plato.stanford.edu/archives/sum2025/entries/stoicism/"
+          }
+        ]
+      }
     },
     {
       "id": "chrysippus-of-soli",
@@ -368,7 +522,29 @@
       "era": "c. 279–206 BCE",
       "contribution": "Stoic logic, judgment and cognitive accounts of emotion.",
       "sourceNumber": 15,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Chrysippus became the third head of the Stoic school after Cleanthes, developing its ideas into a systematic body of philosophy."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "He elaborated Stoic accounts of reasoning and ethics, including the logical connections between propositions and the role of judgment in action. Later testimony is crucial because his extensive writings do not survive intact."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work illustrates the importance of coherent theories that link reasoning with conduct. Ancient accounts cannot be treated as modern experimental psychological evidence."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Stoicism",
+            "url": "https://plato.stanford.edu/archives/sum2025/entries/stoicism/"
+          }
+        ]
+      }
     },
     {
       "id": "lucius-annaeus-seneca",
@@ -378,7 +554,29 @@
       "era": "c. 4 BCE–65 CE",
       "contribution": "Philosophical analysis of anger, grief, mortality and emotional discipline.",
       "sourceNumber": 16,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Seneca was a Roman writer, statesman and Stoic philosopher who served in Nero's political circle. His public responsibilities and retirement supplied contexts for his ethical reflections."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His Moral Letters to Lucilius, consolations and writings on mercy examine the exercise of judgment, the use of time and the demands of moral conduct. He developed philosophical argument through literary forms accessible to readers beyond a specialist school."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His letters offer material for reflection on character and responsibility. They are philosophical exercises, not clinical treatments, and should be read alongside the tensions of his political career."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Seneca",
+            "url": "https://plato.stanford.edu/entries/seneca/"
+          }
+        ]
+      }
     },
     {
       "id": "epictetus",
@@ -388,7 +586,29 @@
       "era": "c. 50–135 CE",
       "contribution": "Personal agency, rational judgment and the limits of human control.",
       "sourceNumber": 17,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Born in Hierapolis, Epictetus experienced enslavement in Rome and later taught philosophy as a free man. He established a school at Nicopolis after leaving Italy."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Discourses and shorter Handbook transmit his teaching through Arrian. His central concern was how a person uses impressions, makes choices and distinguishes ethical agency from external circumstances."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His approach encourages examination of the judgments that precede action. It does not imply that injustice, illness or material conditions are unreal or that every hardship is within individual control."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Epictetus",
+            "url": "https://plato.stanford.edu/entries/epictetus/"
+          }
+        ]
+      }
     },
     {
       "id": "marcus-aurelius",
@@ -398,7 +618,29 @@
       "era": "121–180",
       "contribution": "Applied Stoic philosophy to adversity, leadership and moral responsibility.",
       "sourceNumber": 18,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Marcus received an extensive education in rhetoric and philosophy before becoming Roman emperor in 161 CE. His reign involved military campaigns, political difficulties and epidemic disease."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Meditations consists of personal philosophical reflections written in Greek. Drawing on Stoic teachers and Epictetus, Marcus examined justice, mortality, irritation and the obligation to act responsibly even under pressure."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His writing is a rare example of philosophy practiced through self-examination while exercising political power. Its ethical ideals should not be confused with an uncritical endorsement of Roman imperial institutions."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Marcus Aurelius",
+            "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+          }
+        ]
+      }
     },
     {
       "id": "baruch-spinoza",
@@ -408,7 +650,29 @@
       "era": "1632–1677",
       "contribution": "Naturalistic understanding of emotions, freedom and human motivation.",
       "sourceNumber": 19,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Spinoza worked in the Dutch Republic amid debates about religion, political liberty and the new mechanistic philosophy."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Ethics builds a systematic account of nature, human affects and freedom using a geometrical style of exposition. He understands human conduct as part of nature rather than exempt from causal explanation."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His approach encourages inquiry into causes rather than purely moral condemnation of emotion. The philosophical connection between understanding and freedom should not be presented as an experimentally validated psychotherapy."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Baruch Spinoza",
+            "url": "https://plato.stanford.edu/entries/spinoza/"
+          }
+        ]
+      }
     },
     {
       "id": "arthur-schopenhauer",
@@ -438,7 +702,29 @@
       "era": "1844–1900",
       "contribution": "Critique of morality, nihilism, values and self-overcoming.",
       "sourceNumber": 22,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Nietzsche trained in classical philology and taught at Basel before concentrating on philosophical writing. His works challenged influential moral and cultural assumptions of nineteenth-century Europe."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Gay Science, Beyond Good and Evil and On the Genealogy of Morality investigate how values arise, what they conceal and how people come to interpret their own motives. He used aphorism, genealogy and literary experimentation rather than a single deductive system."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work provides tools for questioning inherited values and examining the psychology of evaluation. Interpretations of his ethical and political thought are contested; striking aphorisms should be read in their textual context."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Friedrich Nietzsche",
+            "url": "https://plato.stanford.edu/entries/nietzsche/"
+          }
+        ]
+      }
     },
     {
       "id": "jean-paul-sartre",
@@ -518,7 +804,29 @@
       "era": "1469–1527",
       "contribution": "Political realism, strategic leadership, republicanism and the dynamics of power.",
       "sourceNumber": 30,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Machiavelli served the Florentine republic in diplomatic and administrative roles, observing political instability and the conduct of governments in Renaissance Europe."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Prince examines the maintenance of political rule under uncertain conditions, while the Discourses explores republican institutions, conflict and civic liberty. His Florentine Histories extends his inquiry into historical political change."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His importance lies in examining politics as it operates rather than assuming it follows ideal prescriptions. The relationship between effectiveness, morality and republican freedom remains debated; his thought is not reducible to endorsing manipulation."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Niccolò Machiavelli",
+            "url": "https://plato.stanford.edu/entries/machiavelli/"
+          }
+        ]
+      }
     },
     {
       "id": "thomas-hobbes",
@@ -648,7 +956,29 @@
       "era": "1801–1887",
       "contribution": "Quantitative study of sensation and perception.",
       "sourceNumber": 43,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Fechner was a nineteenth-century German thinker who combined physical science, mathematical reasoning and questions about mental experience."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Building on earlier work on perception, his psychophysical research examined relationships between measurable stimuli and subjective sensation. Elements of Psychophysics (1860) established a systematic programme for mental measurement."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work supports the idea that perceptual questions can be studied quantitatively. Specific mathematical laws of sensation apply under particular conditions and should not be treated as universal descriptions of experience."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Gustav Theodor Fechner",
+            "url": "https://plato.stanford.edu/entries/fechner/"
+          }
+        ]
+      }
     },
     {
       "id": "wilhelm-wundt",
@@ -658,7 +988,29 @@
       "era": "1832–1920",
       "contribution": "Established experimental psychology as an independent discipline.",
       "sourceNumber": 44,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Wundt helped establish experimental psychology as a university discipline. In 1879 he founded an experimental psychology institute in Leipzig."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His institution made the systematic investigation of psychological phenomena a sustained research activity, training researchers and developing laboratory practice. Psychology increasingly became a discipline with its own experimental methods."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His legacy illustrates how research institutions, procedures and training help a field develop. Early laboratory psychology had methodological constraints and does not exhaust contemporary psychology."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of Leipzig — History of Experimental Psychology",
+            "url": "https://www.lw.uni-leipzig.de/en/wilhelm-wundt-institute-for-psychology/working-groups-1/cognitive-and-biological-psychology/history-of-experimental-psychology-in-leipzig"
+          }
+        ]
+      }
     },
     {
       "id": "william-james",
@@ -668,7 +1020,29 @@
       "era": "1842–1910",
       "contribution": "Consciousness, attention, habits and psychological functionalism.",
       "sourceNumber": 45,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "James worked across philosophy and psychology at Harvard, helping establish the institution's psychological tradition."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His two-volume Principles of Psychology (1890) synthesized inquiry into mental life. His functionalist perspective emphasized how psychological processes and behavior operate in relation to the environment."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work encourages the study of what mental processes do, rather than simply listing their parts. Historical theoretical proposals should be evaluated separately from later empirical findings."
+          }
+        ],
+        "references": [
+          {
+            "label": "Harvard University — William James",
+            "url": "https://psychology.fas.harvard.edu/people/william-james"
+          }
+        ]
+      }
     },
     {
       "id": "ivan-petrovich-pavlov",
@@ -688,7 +1062,29 @@
       "era": "1850–1909",
       "contribution": "Experimental investigation of memory and forgetting.",
       "sourceNumber": 47,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ebbinghaus investigated memory through systematic experiments during the nineteenth century, when experimental psychology was emerging."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His 1885 study of memory used constructed syllables to reduce prior associations. By measuring learning and relearning, he made retention and forgetting subjects of quantitative investigation."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His experiments helped establish the value of controlled practice and measurement. Forgetting depends on material, person and context, so a single universal forgetting curve should not be assumed."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of York — Hermann Ebbinghaus",
+            "url": "https://www.york.ac.uk/depts/maths/histstat/ebbinghaus_biog.htm"
+          }
+        ]
+      }
     },
     {
       "id": "sigmund-freud",
@@ -3321,10 +3717,32 @@
       "label": "John Bowlby",
       "era": "1907–1990",
       "contribution": "Attachment theory: early relationships and emotional development.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "source-checked-editorial",
       "references": [
         "https://dictionary.apa.org/attachment-theory"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bowlby developed a framework for understanding the significance of early close relationships in development."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Attachment theory treats the relationship with a caregiver as an important part of a child's social and emotional development. Subsequent empirical work, notably by Mary Ainsworth, extended this framework."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "The theory offers questions about caregiving and developmental context. Attachment classifications should not be used as fixed personality diagnoses or predictions of an individual's future."
+          }
+        ],
+        "references": [
+          {
+            "label": "American Psychological Association — Attachment Theory",
+            "url": "https://dictionary.apa.org/attachment-theory"
+          }
+        ]
+      }
     },
     {
       "id": "mary-ainsworth",
@@ -3332,10 +3750,32 @@
       "label": "Mary Ainsworth",
       "era": "1913–1999",
       "contribution": "Empirical investigation of infant attachment patterns.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "source-checked-editorial",
       "references": [
         "https://dictionary.apa.org/attachment-theory"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ainsworth extended Bowlby's framework through empirical study of child-caregiver relationships."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Her work developed observational approaches to attachment, including the Strange Situation procedure, which examines infants' responses to separations and reunions in a structured setting."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "Her research demonstrates the value of observing behavior under defined conditions. Classification depends on context and must not be used to label children or caregivers as permanently deficient."
+          }
+        ],
+        "references": [
+          {
+            "label": "American Psychological Association — Attachment Theory",
+            "url": "https://dictionary.apa.org/attachment-theory"
+          }
+        ]
+      }
     },
     {
       "id": "albert-bandura",
@@ -3343,10 +3783,32 @@
       "label": "Albert Bandura",
       "era": "1925–2021",
       "contribution": "Social learning, observational learning and self-efficacy.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "source-checked-editorial",
       "references": [
         "https://news.stanford.edu/stories/2021/07/psychology-professor-albert-bandura-dead-95"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bandura spent much of his career at Stanford developing explanations of how people learn and regulate behavior."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His research emphasized learning through observation and the role of beliefs about one's capability to perform a task. Social learning and self-efficacy broadened accounts of behavior beyond immediate reinforcement."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His ideas inform education by highlighting modeling, practice and achievable experiences. Confidence alone is not competence; instructional claims require evidence of actual performance."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford University — Albert Bandura",
+            "url": "https://news.stanford.edu/stories/2021/07/psychology-professor-albert-bandura-dead-95"
+          }
+        ]
+      }
     },
     {
       "id": "donald-hebb",
@@ -3365,10 +3827,32 @@
       "label": "Elizabeth Loftus",
       "era": "20th–21st century",
       "contribution": "Memory distortion, misinformation and eyewitness reliability.",
-      "reviewStatus": "reference-added",
+      "reviewStatus": "source-checked-editorial",
       "references": [
         "https://www.apa.org/research/action/speaking-of-psychology/memory-manipulated"
-      ]
+      ],
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Loftus is a psychologist whose research examines the reliability and malleability of memory, with significant relevance to eyewitness testimony."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Her misinformation research investigates how information encountered after an event can change later reports of that event. This provides experimental grounds for examining the distinction between remembered experience and objective evidence."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "The work encourages neutral questioning and corroboration of testimony. It does not imply that all memories are false or that an individual memory can be judged inaccurate without evidence."
+          }
+        ],
+        "references": [
+          {
+            "label": "Elizabeth Loftus — Learning & Memory review, 2005",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/16027179/"
+          }
+        ]
+      }
     },
     {
       "id": "hierocles",
