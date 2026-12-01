@@ -14,7 +14,7 @@ export const models:SeminarModel[]=[
  {id:"discounted-value",title:"Discount-rate decision laboratory",x:control("Annual discount rate (%)",0,30,1,10),y:control("Initial cost (tokens)",80,140,5,100),series:["Project A NPV","Project B NPV"],unit:"tokens",formula:"NPVₐ = 65/(1+r)+65/(1+r)²−C; NPVᵦ = 140/(1+r)²−C",derivation:["Discount future receipts to the present by dividing year-t amounts by (1+r)^t; r is the input percentage divided by 100.","Subtract the same initial cost C from both schedules.","For equal NPV, multiply the equality by (1+r)²; common cost cancels, leaving 65(1+r)+65=140.","The crossover r=10/65≈0.153846. A higher NPV need not be positive, nor does it prove a better educational outcome."],predict:"Move the rate from 10% to 25%. Which project leads? Does changing their common cost affect that ordering?",limit:"Fictional fixed receipts and rates, no investment advice or actual school financial forecast.",evaluate:(rate,c)=>{const d=1+rate/100;return [65/d+65/d**2-c,140/d**2-c]}}
 ];
 export function sampleBinomial(n:number,p:number,seed:number,repetitions=200){
- if(!Number.isInteger(n)||n<1||n>400||p<0||p>1||!Number.isInteger(repetitions)||repetitions<1||repetitions>500)throw Error("Sampling parameters outside teaching-model bounds");
+ if(!Number.isInteger(n)||n<1||n>400||!Number.isFinite(p)||p<0||p>1||!Number.isInteger(repetitions)||repetitions<1||repetitions>500)throw Error("Sampling parameters outside teaching-model bounds");
  let state=seed>>>0;
  const next=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return state/4294967296};
  const frequencies=Array.from({length:repetitions},()=>{let successes=0;for(let i=0;i<n;i++)if(next()<p)successes++;return successes/n});
