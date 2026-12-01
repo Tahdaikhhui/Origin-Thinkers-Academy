@@ -1,0 +1,723 @@
+/* Original fictional learning cases. Independent academic review pending. */
+globalThis.ORIGIN_ADVANCED_STORIES={
+  "decompose": {
+    "scene": "A library's return queue grows. A donor offers computers, but the librarian notices that misplaced books take minutes to find.",
+    "prompt": "What should be measured first?",
+    "reveal": "Separate retrieval, registration and shelving times. Improve the slowest stage before buying equipment."
+  },
+  "assumptions": {
+    "scene": "A bus operator claims every full bus earns money, overlooking discounted fares and repair costs.",
+    "prompt": "What premise is hidden?",
+    "reveal": "Revenue must exceed costs. A full bus with high costs can lose money."
+  },
+  "evidence": {
+    "scene": "A classroom improves after receiving books and extra tutoring at the same time.",
+    "prompt": "Can the books alone receive credit?",
+    "reveal": "No. Compare equivalent groups with book access and tutoring varied separately."
+  },
+  "revision": {
+    "scene": "A paper-plane designer predicts heavier planes always fly farther. Three trials contradict the prediction.",
+    "prompt": "What should the designer do?",
+    "reveal": "Keep all trials, check controls and narrow the claim to the tested conditions."
+  },
+  "boundaries": {
+    "scene": "A gardener counts rainfall entering a tank but overlooks water spilling from its top.",
+    "prompt": "What is missing from the model?",
+    "reveal": "Track initial storage, inflow, withdrawals and overflow within the same boundary."
+  },
+  "feedback": {
+    "scene": "A greenhouse fan responds to temperature readings ten minutes old, repeatedly overshooting the target.",
+    "prompt": "Why might correction oscillate?",
+    "reveal": "Delayed information can cause excessive corrections. Compare response strength and delay."
+  },
+  "bottlenecks": {
+    "scene": "A workshop cuts 12 covers, binds 8 books and inspects 10 each hour. Its manager buys a faster cutter.",
+    "prompt": "Will output increase?",
+    "reveal": "Under stable conditions, binding limits throughput to 8 per hour."
+  },
+  "resilience": {
+    "scene": "Two backup pumps share one electrical supply. A storm disables both.",
+    "prompt": "Why did redundancy fail?",
+    "reveal": "A shared dependency creates common-mode failure. Independent supply could address that specific risk."
+  },
+  "units": {
+    "scene": "A student enters a lamp's 20 watts into a spreadsheet labeled watt-hours.",
+    "prompt": "What conversion is missing?",
+    "reveal": "Multiply power by duration: four hours at 20 W uses 80 Wh."
+  },
+  "rates": {
+    "scene": "Two clinics report 40 and 60 missed appointments; the larger serves three times as many scheduled visits.",
+    "prompt": "What would make comparison fair?",
+    "reveal": "Divide missed visits by total scheduled visits over comparable periods."
+  },
+  "expected": {
+    "scene": "A virtual delivery plan earns 100 points with chance 0.6, otherwise zero; another earns 55 certainly.",
+    "prompt": "Compare the two.",
+    "reveal": "The first expectation is 60 points but has a 40% chance of zero. Expected value is not certainty."
+  },
+  "optimization": {
+    "scene": "A designer fits as many tables as possible into a classroom but blocks its exit.",
+    "prompt": "Is the maximum acceptable?",
+    "reveal": "No. Optimize within every stated constraint, including access and safety."
+  },
+  "hypothesis": {
+    "scene": "A gardener suspects shade slows seedlings but records only whether they look healthy.",
+    "prompt": "How can the claim be tested?",
+    "reveal": "Specify height change over a fixed interval, vary light and control other relevant conditions."
+  },
+  "measurement": {
+    "scene": "Two students measure the same board as 19.9 and 20.1 centimeters.",
+    "prompt": "What might explain the disagreement?",
+    "reveal": "Instrument resolution, alignment or technique. Record repeated measurements and uncertainty."
+  },
+  "comparison": {
+    "scene": "One class uses a new study method and studies longer than another class.",
+    "prompt": "What is confounded?",
+    "reveal": "Study time and method vary together. Equalize time or design separate comparisons."
+  },
+  "replication": {
+    "scene": "An exciting first experiment is followed by three smaller effects. A teammate proposes publishing only the first.",
+    "prompt": "What belongs in the report?",
+    "reveal": "All relevant trials, methods and uncertainty. Selecting favorable results distorts evidence."
+  },
+  "requirements": {
+    "scene": "A study timer must help a learner who needs silence and another who needs large digits.",
+    "prompt": "How can needs become tests?",
+    "reveal": "Specify silent operation and readable display under stated conditions, then verify them."
+  },
+  "prototype": {
+    "scene": "A team decorates a model bridge for weeks before discovering it cannot span the gap.",
+    "prompt": "What should the first prototype test?",
+    "reveal": "The critical span and load goals. Early inexpensive failure informs revision."
+  },
+  "failure": {
+    "scene": "A lamp works until its connector is moved. The test report only checks initial power-on.",
+    "prompt": "What evidence is missing?",
+    "reveal": "A safe controlled connector test with an explicit continuity criterion."
+  },
+  "portfolio": {
+    "scene": "A classroom application succeeds in one connected school and is proposed for schools with unreliable internet.",
+    "prompt": "What should be examined before scaling?",
+    "reveal": "Offline function, support, costs and accessibility in representative environments."
+  },
+  "values": {
+    "scene": "A library can fund either an accessible entrance or additional books. Both proposals have benefits.",
+    "prompt": "How should a decision be justified?",
+    "reveal": "Identify affected parties, duties, consequences and constraints; explain competing reasons."
+  },
+  "incentives": {
+    "scene": "A support desk rewards ticket closures. Staff begin closing difficult cases without solving them.",
+    "prompt": "What changed?",
+    "reveal": "The incentive rewards the proxy, not resolution. Include quality and durable outcomes."
+  },
+  "debate": {
+    "scene": "Two students dispute transport policy, each describing the other's view in a way the other rejects.",
+    "prompt": "What should happen first?",
+    "reveal": "Restate both views fairly, then identify genuine disagreements about facts and values."
+  },
+  "future": {
+    "scene": "A cheap device cannot be repaired, shifting replacement costs to future school budgets.",
+    "prompt": "What is missing from the decision?",
+    "reveal": "Lifetime cost, maintainability, waste and effects on future users."
+  },
+  "base-rate": {
+    "scene": "A detector flags rare damaged records but also flags many of the much more numerous intact records.",
+    "prompt": "Why are flags not proof of damage?",
+    "reveal": "Posterior probability depends on prevalence and both true- and false-positive rates."
+  },
+  "causal-graph": {
+    "scene": "Students carrying umbrellas have wetter shoes. A classmate concludes umbrellas cause wet shoes.",
+    "prompt": "What is a competing explanation?",
+    "reveal": "Rain causes both. Examine rainfall as a common cause before attributing the effect to umbrellas."
+  },
+  "feedback-delay": {
+    "scene": "A store orders whenever shelves look empty; deliveries take a week, and extra orders pile up.",
+    "prompt": "What information is ignored?",
+    "reveal": "Pending deliveries and delay. Delayed feedback can lead to overcorrection."
+  },
+  "redundancy": {
+    "scene": "Two servers share cooling and both stop when the cooling fails.",
+    "prompt": "Can their failures be treated as independent?",
+    "reveal": "Not without evidence. Model shared cooling failures separately."
+  },
+  "derivative": {
+    "scene": "A cyclist's average speed hides a brief acceleration near a hill.",
+    "prompt": "What measures local position change?",
+    "reveal": "The derivative of position with respect to time, approximated with nearby observations."
+  },
+  "vectors": {
+    "scene": "A boat moves east while a current carries it north. A trainee adds only the speeds.",
+    "prompt": "What is missing?",
+    "reveal": "Direction. Add vector components to find the resultant motion."
+  },
+  "energy-balance": {
+    "scene": "A battery runs a study lamp for less time than its ideal budget predicts.",
+    "prompt": "Where might the difference arise?",
+    "reveal": "Conversion losses, other loads, actual capacity and cutoff conditions."
+  },
+  "measurement-uncertainty": {
+    "scene": "A thermometer displays 21.30°C but differs systematically from a reference.",
+    "prompt": "Do decimals prove accuracy?",
+    "reveal": "No. Resolution differs from bias; calibration and repeated observations characterize uncertainty."
+  },
+  "acceptance-tests": {
+    "scene": "A file organizer promises to preserve originals. Its test verifies only new folder names.",
+    "prompt": "Which test would address preservation?",
+    "reveal": "Compare file identities, counts and content hashes before and after, including error conditions."
+  },
+  "gradient": {
+    "scene": "A model's loss decreases until a larger learning rate makes the next step overshoot.",
+    "prompt": "Why can a downhill direction fail?",
+    "reveal": "A finite step may go beyond the locally favorable region. Compare step sizes and loss histories."
+  },
+  "opportunity": {
+    "scene": "A student can either attend a workshop or complete a project in one afternoon.",
+    "prompt": "What is the opportunity cost?",
+    "reveal": "The value of the best feasible alternative forgone, not all alternatives added together."
+  },
+  "steelman": {
+    "scene": "One learner favors open research data; another emphasizes privacy. Each thinks the other ignores an important value.",
+    "prompt": "How can the debate improve?",
+    "reveal": "State the strongest genuine concern on both sides and examine compatible safeguards."
+  },
+  "falsifiability": {
+    "scene": "A tutor says a method always works when used correctly and labels every failure incorrect use.",
+    "prompt": "How can the claim be made testable?",
+    "reveal": "Define correct use and success before observing outcomes, including what would count against the claim."
+  },
+  "calibration": {
+    "scene": "A forecaster assigns 80% confidence to ten predictions and five occur.",
+    "prompt": "What should a calibration audit examine?",
+    "reveal": "Across many comparable predictions, do about 80% occur? Ten observations are noisy."
+  },
+  "stocks-flows": {
+    "scene": "A library begins with 100 books, receives 15 and lends 25 with no returns.",
+    "prompt": "What remains?",
+    "reveal": "90 books: initial stock plus inflows minus outflows."
+  },
+  "network-resilience": {
+    "scene": "A network has many internal connections, but every internet route passes through one router.",
+    "prompt": "What does removing it reveal?",
+    "reveal": "A single point of failure for internet access, despite multiple internal paths."
+  },
+  "linear-equation": {
+    "scene": "A club pays 20 tokens plus 3 per workbook; its bill is 41.",
+    "prompt": "How many workbooks?",
+    "reveal": "Subtract 20 and divide by 3: x=7. Substitute into the original equation to check."
+  },
+  "sampling": {
+    "scene": "A survey of reading habits reaches only visitors arriving before eight in the morning.",
+    "prompt": "Can more responses remove the bias?",
+    "reveal": "Not necessarily. The sampling frame excludes other users; improve coverage."
+  },
+  "momentum": {
+    "scene": "Two carts collide on an ideal track and one reverses direction.",
+    "prompt": "Did momentum disappear?",
+    "reveal": "Consider both carts' signed momenta. With negligible external impulse, total momentum is conserved."
+  },
+  "natural-selection": {
+    "scene": "A fictional insect population has inherited variation in dry-weather tolerance. A dry season changes reproductive success.",
+    "prompt": "What could establish selection?",
+    "reveal": "Evidence of inherited variation and differential reproductive contribution over generations, not purposeful change by individuals."
+  },
+  "algorithm": {
+    "scene": "A librarian wants to halve the search space of an unsorted list at each step.",
+    "prompt": "What prerequisite is absent?",
+    "reveal": "A suitable ordering or monotone predicate. Binary search cannot discard arbitrary halves safely."
+  },
+  "prototype-test": {
+    "scene": "A model passes its easiest trial and a team announces it works everywhere.",
+    "prompt": "What would improve the test?",
+    "reveal": "Predefine representative conditions and failure criteria, then record successes and failures."
+  },
+  "public-goods": {
+    "scene": "A flood-warning signal benefits residents even when some do not contribute to maintenance.",
+    "prompt": "Why might contributions be insufficient?",
+    "reveal": "People can benefit without paying. Collective rules can coordinate funding and access."
+  },
+  "scientific-institutions": {
+    "scene": "A journal corrects an influential result. A reader treats the correction as proof that inquiry is useless.",
+    "prompt": "What process is demonstrated?",
+    "reveal": "Scrutiny and transparent correction can improve reliability, without guaranteeing every claim."
+  },
+  "necessary-sufficient": {
+    "scene": "A room requires a valid keycard, but only authorized cards open that particular room.",
+    "prompt": "Is validity sufficient?",
+    "reveal": "No. It is necessary in this system, but room-specific authorization is also required."
+  },
+  "decision-tree": {
+    "scene": "A simulated repair checks power before testing a display.",
+    "prompt": "Why order the checks?",
+    "reveal": "A failed prerequisite can explain downstream symptoms. Conditional branches guide interpretation."
+  },
+  "queue": {
+    "scene": "A help desk receives 11 requests per hour and resolves 10 sustainably.",
+    "prompt": "What happens over time?",
+    "reveal": "Backlog tends to grow if the excess persists. Initial queue size can hide the imbalance."
+  },
+  "threshold": {
+    "scene": "An extra liter enters a tank below capacity, then another enters when it is already full.",
+    "prompt": "Why do outcomes differ?",
+    "reveal": "Storage and overflow obey different rules at the capacity boundary."
+  },
+  "exponential": {
+    "scene": "A virtual colony grows by 10% each period. A learner expects a constant numerical increment.",
+    "prompt": "Is the increment constant?",
+    "reveal": "No. Repeated multiplication by 1.1 makes the increment increase with population."
+  },
+  "variance": {
+    "scene": "Two classes have identical mean scores but one has much wider variation.",
+    "prompt": "What measure distinguishes them?",
+    "reveal": "Variance or standard deviation describes spread; the means alone do not."
+  },
+  "heat-transfer": {
+    "scene": "Two identical mugs contain water at different temperatures in the same room.",
+    "prompt": "Which initially cools faster in a simple model?",
+    "reveal": "The hotter mug, if conditions and heat-transfer coefficients match; rate depends on temperature difference."
+  },
+  "conservation-mass": {
+    "scene": "A closed virtual reaction vessel starts with 50 g of material and forms visually different products.",
+    "prompt": "What is its final total mass?",
+    "reveal": "50 g under ordinary closed-system chemical accounting."
+  },
+  "complexity": {
+    "scene": "Doubling input size doubles one program's operation count but quadruples another's.",
+    "prompt": "What patterns are suggested?",
+    "reveal": "Linear versus quadratic growth; collect more sizes before establishing a scaling relationship."
+  },
+  "accessibility-test": {
+    "scene": "A mouse user reaches every menu item, but a keyboard user cannot reach the last link.",
+    "prompt": "Is the demo sufficient?",
+    "reveal": "No. Test keyboard operation, focus order, focus visibility and other accessibility needs."
+  },
+  "externalities": {
+    "scene": "A factory saves money by releasing waste into a river, increasing downstream treatment costs.",
+    "prompt": "What does its private calculation omit?",
+    "reveal": "External costs borne by others. Private and social costs can differ."
+  },
+  "uncertainty-policy": {
+    "scene": "A town considers an expensive flood barrier whose effectiveness is uncertain.",
+    "prompt": "How can it compare choices?",
+    "reveal": "Use plausible scenarios, sensitivity analysis and consequences of failure, rather than one prediction."
+  },
+  "argument-validity": {
+    "scene": "A valid argument form is used with a false premise. A student calls the argument sound.",
+    "prompt": "What is the distinction?",
+    "reveal": "Validity concerns logical consequence; soundness also requires true premises."
+  },
+  "value-information": {
+    "scene": "A measurement costs more than the maximum possible benefit of changing a fictional route.",
+    "prompt": "Is it worth buying solely for this choice?",
+    "reveal": "No under the stated payoff assumptions. Compare expected improvement in decisions to measurement cost."
+  },
+  "capacity-utilization": {
+    "scene": "A repair service operates near full capacity. A small arrival surge produces a long queue.",
+    "prompt": "Why does headroom matter?",
+    "reveal": "Spare capacity absorbs variability. Waiting depends on arrival and service patterns, not only averages."
+  },
+  "sensitivity-analysis": {
+    "scene": "A storage recommendation depends on uncertain demand estimates.",
+    "prompt": "How can robustness be examined?",
+    "reveal": "Vary demand over a plausible range with other assumptions fixed and inspect changes in the recommendation."
+  },
+  "linear-inequality": {
+    "scene": "A project has 12 tokens, needs 4 in reserve, and pays 2 per supply.",
+    "prompt": "What is the maximum number?",
+    "reveal": "2x+4≤12 implies x≤4. For whole supplies, four is feasible and five is not."
+  },
+  "confidence-interval": {
+    "scene": "A survey team repeats a sampling procedure and computes a 95% confidence interval each time.",
+    "prompt": "What does 95% refer to?",
+    "reveal": "Long-run coverage of the procedure under its assumptions, not a posterior probability for one fixed parameter."
+  },
+  "electric-energy": {
+    "scene": "Two rooms use identical 40 W lights but for different durations.",
+    "prompt": "Which uses more energy?",
+    "reveal": "The one running longer: energy equals power times duration."
+  },
+  "work-potential": {
+    "scene": "A virtual crane raises 2 kg by 3 m at constant speed near Earth.",
+    "prompt": "What energy change occurs?",
+    "reveal": "mgh≈58.86 J. Actual input energy may be higher due to losses."
+  },
+  "invariant": {
+    "scene": "A sorting routine rearranges items; the tester wants to know whether duplicates survive.",
+    "prompt": "What should remain invariant?",
+    "reveal": "The multiset of inputs, including multiplicities; ordering and termination must also be checked."
+  },
+  "fault-isolation": {
+    "scene": "A blank display prompts a team to replace cables and change settings simultaneously.",
+    "prompt": "Why does this obstruct diagnosis?",
+    "reveal": "It hides which intervention changed the result. Use controlled safe checks one at a time."
+  },
+  "price-elasticity": {
+    "scene": "Two analysts calculate price changes using different starting points in a fictional market.",
+    "prompt": "How can they compare symmetrically?",
+    "reveal": "Use midpoint percentage changes for both quantity and price, with stated assumptions."
+  },
+  "measurement-incentives": {
+    "scene": "A school rewards exercise submissions. Learners repeatedly choose the easiest questions.",
+    "prompt": "What did the metric encourage?",
+    "reveal": "Volume instead of understanding. Include difficulty, reasoning, revision and transfer evidence."
+  },
+  "bit-representation": {
+    "scene": "A museum digitizes a four-color image; a designer proposes one bit per pixel.",
+    "prompt": "How many bits are needed?",
+    "reveal": "Two bits provide four codes; a codebook assigns meanings to patterns."
+  },
+  "search-invariants": {
+    "scene": "A binary search discards half of a sorted archive after comparing the middle item.",
+    "prompt": "What must remain true?",
+    "reveal": "If the target exists, it remains in the candidate range. Ordering and shrinking range support correctness."
+  },
+  "train-test-generalization": {
+    "scene": "A handwriting classifier fits its training examples perfectly but struggles with new writers.",
+    "prompt": "What evaluation is needed?",
+    "reveal": "Independent held-out writers representative of intended use, without leakage."
+  },
+  "classification-evaluation": {
+    "scene": "A detector catches most faulty products but rejects many good ones. The manager reports accuracy only.",
+    "prompt": "What reveals the trade-off?",
+    "reveal": "A confusion matrix, sensitivity, specificity and relevant error costs across thresholds."
+  },
+  "forces-free-body": {
+    "scene": "A crate remains stationary despite a horizontal push.",
+    "prompt": "Does zero acceleration mean no forces?",
+    "reveal": "No. Gravity, normal force, push and static friction can balance."
+  },
+  "orbital-period": {
+    "scene": "A virtual satellite moves to a larger circular orbit around the same planet.",
+    "prompt": "How does its period change?",
+    "reveal": "It increases as radius to the three-halves power in the ideal model."
+  },
+  "wave-model": {
+    "scene": "Two linear wave pulses overlap with opposite displacements and briefly cancel at one point.",
+    "prompt": "Have they permanently vanished?",
+    "reveal": "No. Their displacements superpose locally; they can continue after overlap."
+  },
+  "spectral-evidence": {
+    "scene": "An astronomer notices dark lines in a virtual spectrum and wants to identify elements by color alone.",
+    "prompt": "What is stronger evidence?",
+    "reveal": "Compare line patterns with known transitions, accounting for shifts and conditions."
+  },
+  "cell-boundaries": {
+    "scene": "A virtual cell sits in a higher external concentration of a permeable solute.",
+    "prompt": "Will every particle move inward?",
+    "reveal": "No. Random motion can yield net movement along a gradient under suitable conditions."
+  },
+  "genetic-probability": {
+    "scene": "In a simple independent Mendelian model, two heterozygous parents have one recessive-trait offspring.",
+    "prompt": "Must their next offspring differ?",
+    "reveal": "No. The modeled probabilities remain the same for the next independent outcome."
+  },
+  "population-growth": {
+    "scene": "A virtual colony doubles while resources are plentiful and later slows as food becomes scarce.",
+    "prompt": "Why change the model?",
+    "reveal": "Resource constraints undermine indefinite exponential growth; bounded models may approximate slowing."
+  },
+  "health-evidence": {
+    "scene": "A hypothetical intervention lowers risk from two in 100 to one in 100.",
+    "prompt": "What does a 50% relative reduction omit?",
+    "reveal": "The absolute reduction is one percentage point over the stated period; baseline and uncertainty matter."
+  },
+  "carbon-reservoirs": {
+    "scene": "An atmospheric model gains carbon from emissions while land and oceans remove some.",
+    "prompt": "What explains stock change?",
+    "reveal": "Consistent inflow and outflow accounting across the defined reservoir boundary."
+  },
+  "radiative-balance": {
+    "scene": "A modeled planet absorbs more radiation than it emits.",
+    "prompt": "What happens to stored energy?",
+    "reveal": "It increases while imbalance persists; equilibrium requires balanced energy flows."
+  },
+  "watershed-budget": {
+    "scene": "Rainfall exceeds measured immediate runoff in a watershed. A learner calls the remainder lost.",
+    "prompt": "Which terms might account for it?",
+    "reveal": "Evapotranspiration, infiltration, storage change and other flows over the defined period."
+  },
+  "resource-lifecycle": {
+    "scene": "Two packages differ in manufacturing impact and reuse rate. A comparison includes production only.",
+    "prompt": "What could change the ranking?",
+    "reveal": "Use a common functional unit and include relevant use, transport and end-of-life stages."
+  },
+  "marginal-choice": {
+    "scene": "A workshop gains less from each successive extra machine hour.",
+    "prompt": "Which benefit matters now?",
+    "reveal": "The benefit of the next hour compared with its incremental cost."
+  },
+  "market-equilibrium": {
+    "scene": "A fictional market offers 80 units while buyers want 120 at the current price.",
+    "prompt": "What is the imbalance?",
+    "reveal": "Excess demand of 40 units; actual adjustment depends on assumptions and institutions."
+  },
+  "risk-diversification": {
+    "scene": "Two revenue streams depend on the same seasonal demand shock.",
+    "prompt": "Why may diversification disappoint?",
+    "reveal": "The streams can be correlated. Risk reduction depends on dependence, weights and variability."
+  },
+  "collective-choice": {
+    "scene": "Every member benefits from a shared resource but prefers others to fund upkeep.",
+    "prompt": "Why might the group underprovide it?",
+    "reveal": "Individual incentives may conflict with collective outcomes; compare coordination rules."
+  },
+  "primary-secondary-evidence": {
+    "scene": "A historian finds a dated letter and a later textbook interpreting the same event.",
+    "prompt": "Which is primary for the writer's account?",
+    "reveal": "The letter, although its claims still require context and corroboration."
+  },
+  "innovation-lineage": {
+    "scene": "Two inventions resemble each other and appeared decades apart.",
+    "prompt": "What supports direct influence?",
+    "reveal": "Evidence of transmission or access, such as citations or correspondence; similarity is insufficient."
+  },
+  "study-design": {
+    "scene": "A study measures creativity using the number of words written in five minutes.",
+    "prompt": "What should be investigated?",
+    "reveal": "Whether the measure supports the intended interpretation rather than mostly measuring writing speed."
+  },
+  "reproducible-synthesis": {
+    "scene": "Two analysts obtain different estimates from the same dataset because their exclusions differ.",
+    "prompt": "What makes the synthesis inspectable?",
+    "reveal": "Record inputs, inclusion rules, code, assumptions and sensitivity to choices."
+  },
+  "counterexample-test": {
+    "scene": "A learner claims every rectangle has more area than every triangle, then draws a tiny rectangle beside a large triangle.",
+    "prompt": "What does this demonstrate?",
+    "reveal": "A counterexample disproves the universal comparison, not its opposite."
+  },
+  "stock-flow-accounting": {
+    "scene": "A warehouse begins with 200 usable units, receives 40, ships 30 and loses 5 to damage.",
+    "prompt": "How much usable stock remains?",
+    "reveal": "205 units if those are the only flows. Define usable stock consistently."
+  },
+  "matrix-transformations": {
+    "scene": "A drawing program doubles horizontal coordinates and preserves vertical coordinates.",
+    "prompt": "Where does (3,2) move?",
+    "reveal": "To (6,2). Apply the transformation to basis vectors to understand the geometry."
+  },
+  "reaction-rate-model": {
+    "scene": "A virtual product concentration rises rapidly at first, then slowly.",
+    "prompt": "How is reaction rate estimated?",
+    "reveal": "Compare concentration slopes over specified intervals, with units; concentration is not itself rate."
+  },
+  "engineering-test-matrix": {
+    "scene": "A virtual device passes normal-input tests but fails on missing input.",
+    "prompt": "How should its test matrix change?",
+    "reveal": "Link missing-input behavior to a requirement, test and expected outcome, then record the result."
+  },
+  "behavioral-evidence": {
+    "scene": "Two groups respond differently to differently worded choices. The investigator names a cognitive bias immediately.",
+    "prompt": "What evidence is missing?",
+    "reveal": "Control wording and assignment, inspect uncertainty and test alternative explanations before identifying a cause."
+  },
+  "relational-data-model": {
+    "scene": "A school duplicates book titles across loan records, then updates only some copies.",
+    "prompt": "How could database design help?",
+    "reveal": "Use separate book and loan tables linked by stable keys and appropriate constraints."
+  },
+  "electric-field-potential": {
+    "scene": "A virtual test charge moves through an electric field. A learner treats field and potential as identical.",
+    "prompt": "How do they differ?",
+    "reveal": "Field is force per charge; potential is energy per charge. Spatial potential change relates to field."
+  },
+  "enzyme-activity": {
+    "scene": "A modeled enzyme rate rises with substrate concentration and approaches a plateau.",
+    "prompt": "Why is doubling substrate not always doubling rate?",
+    "reveal": "Active sites may approach saturation in the ideal kinetic model; real conditions matter."
+  },
+  "ecosystem-energy-budget": {
+    "scene": "A toy food chain transfers 10% of 1000 energy units at each step.",
+    "prompt": "What remains after two steps?",
+    "reveal": "10 units under the illustrative rule. Actual ecological efficiencies vary."
+  },
+  "real-nominal-values": {
+    "scene": "A fictional salary rises 5% while the relevant price index rises 10%.",
+    "prompt": "How changes purchasing power?",
+    "reveal": "1.05/1.10≈0.955, about a 4.5% decline under the stated assumptions."
+  },
+  "uncertainty-communication": {
+    "scene": "A press release gives only the central estimate of a study with a wide interval.",
+    "prompt": "What context is missing?",
+    "reveal": "Uncertainty, methods, population scope, assumptions and meaningful limitations."
+  },
+  "data-structures": {
+    "scene": "A program inserts items at the front frequently but also looks up positions.",
+    "prompt": "How should a structure be chosen?",
+    "reveal": "Compare access, insertion and memory costs for the actual workload; no structure wins universally."
+  },
+  "model-overfitting": {
+    "scene": "A curve matches noisy training points but performs worse on held-out observations.",
+    "prompt": "What does this suggest?",
+    "reveal": "Overfitting is plausible; compare complexity and independent evaluation while investigating alternatives."
+  },
+  "mechanical-energy": {
+    "scene": "A virtual cart descends a frictionless hill as potential energy falls and speed rises.",
+    "prompt": "What is conserved?",
+    "reveal": "Kinetic plus potential energy in the ideal model with no nonconservative work."
+  },
+  "stellar-spectra": {
+    "scene": "Two ideal stellar spectra have different peak wavelengths. The shorter peak suggests greater temperature.",
+    "prompt": "Can total luminosity be inferred from this alone?",
+    "reveal": "No. Area and actual spectral behavior also matter."
+  },
+  "gene-expression": {
+    "scene": "Two cells share a genome but make different amounts of proteins.",
+    "prompt": "Why can behavior differ?",
+    "reveal": "Expression and regulation depend on cell type, history and conditions; genome alone is insufficient."
+  },
+  "epidemiological-rates": {
+    "scene": "A hypothetical town records 20 new cases this month and 100 existing cases at month end.",
+    "prompt": "Why are counts not interchangeable?",
+    "reveal": "Incidence concerns new cases over time; prevalence concerns existing cases in a defined population and period."
+  },
+  "climate-feedback": {
+    "scene": "A virtual warming reduces reflective ice and raises absorbed energy.",
+    "prompt": "Is this an initiating forcing?",
+    "reveal": "The ice response is a feedback in the described model: it changes the response to an initial perturbation."
+  },
+  "water-quality-evidence": {
+    "scene": "One river sample after a storm is proposed as representative of the whole year.",
+    "prompt": "What additional evidence is needed?",
+    "reveal": "Sampling across relevant times and locations, quality controls and uncertainty."
+  },
+  "comparative-advantage": {
+    "scene": "One fictional producer is faster at bread and cloth, but sacrifices more bread per extra cloth than another.",
+    "prompt": "Who has comparative advantage in cloth?",
+    "reveal": "The producer with lower opportunity cost of cloth, not necessarily higher absolute output."
+  },
+  "strategic-payoffs": {
+    "scene": "Two teams decide whether to contribute; each outcome depends on both choices.",
+    "prompt": "What does a payoff matrix clarify?",
+    "reveal": "Outcomes for each strategy combination, making incentives and possible equilibria inspectable."
+  },
+  "historical-source-triangulation": {
+    "scene": "A diary, official report and later newspaper disagree about an event.",
+    "prompt": "Should a historian count votes?",
+    "reveal": "No. Assess independence, provenance, perspective and context; copied sources are not independent."
+  },
+  "measurement-validity": {
+    "scene": "A questionnaire produces stable scores but may measure confidence rather than reasoning.",
+    "prompt": "What distinction matters?",
+    "reveal": "Reliability is consistency; validity concerns support for the intended interpretation."
+  },
+  "formal-quantifiers": {
+    "scene": "Every trial has a successful procedure, but a reader infers one procedure succeeds in all trials.",
+    "prompt": "Why is the inference invalid?",
+    "reveal": "Each trial may have a different successful procedure. Reversing quantifier order strengthens the claim."
+  },
+  "bayesian-updating": {
+    "scene": "A fictional archive detector flags damaged records with likelihood 0.8 and intact ones with likelihood 0.2. Prior damage probability is 0.2.",
+    "prompt": "What fraction of positive flags are damaged?",
+    "reveal": "In 1000 records expect 160 damaged flags and 160 intact flags: posterior 160/320=0.5."
+  },
+  "discrete-stability": {
+    "scene": "A controller begins 10 units away from target and multiplies deviation by −0.5 each step.",
+    "prompt": "What happens after three updates?",
+    "reveal": "10→−5→2.5→−1.25. Magnitude shrinks while sign alternates in this recurrence."
+  },
+  "network-flow-cut": {
+    "scene": "Two disjoint routes have capacities (8,4) and (6,9) units per hour.",
+    "prompt": "What is maximum flow?",
+    "reveal": "Each route is limited by its bottleneck, so 4+6=10; a cut of capacity 10 proves the bound."
+  },
+  "integral-accumulation": {
+    "scene": "A virtual vehicle moves with velocity 2t m/s. A student multiplies the final speed at three seconds by three.",
+    "prompt": "Why is that too large?",
+    "reveal": "The velocity graph forms a triangle with area 0.5×3×6=9 m, not a rectangle."
+  },
+  "regression-residuals": {
+    "scene": "An analyst fits points (0,1),(1,3),(2,5) with lines y=1+2x and y=2+x.",
+    "prompt": "Which line has smaller squared residual sum?",
+    "reveal": "y=1+2x has zero residuals. Perfect training fit does not establish causation or predictive validity."
+  },
+  "chemical-equilibrium": {
+    "scene": "A virtual A⇌B reaction has total concentration 1 mol/L and equilibrium ratio B/A=4.",
+    "prompt": "Which composition satisfies both?",
+    "reveal": "A=0.2 and B=0.8 mol/L. Equal reaction rates need not mean equal concentrations."
+  },
+  "diffusion-length": {
+    "scene": "A virtual tracer has characteristic displacement 3 mm after nine seconds with fixed diffusivity.",
+    "prompt": "When does that displacement double?",
+    "reveal": "36 seconds in the ideal free-diffusion model, since distance scales as square root of time."
+  },
+  "requirements-traceability": {
+    "scene": "A study timer must work offline, yet every verification test uses an internet connection.",
+    "prompt": "What is the gap?",
+    "reveal": "The offline requirement lacks verification evidence. Add a defined offline test and record actual results."
+  },
+  "reliability-series-parallel": {
+    "scene": "Two independent fictional components each have reliability 0.9, and either can sustain operation.",
+    "prompt": "What is ideal parallel reliability?",
+    "reveal": "1−(0.1×0.1)=0.99. A shared failure would violate independence."
+  },
+  "moral-reasoning": {
+    "scene": "A library must choose accessibility repairs or collection expansion. Two proposals invoke justice differently.",
+    "prompt": "What should a serious ethical argument address?",
+    "reveal": "Affected parties, duties, outcomes, constraints and uncertainty, rather than simply naming a theory."
+  },
+  "cognitive-bias-design": {
+    "scene": "Participants choose a gain-framed or loss-framed fictional questionnaire before answering.",
+    "prompt": "What threatens the causal interpretation?",
+    "reveal": "Self-selection can confound framing. Random assignment to equivalent descriptions helps isolate it."
+  },
+  "graph-shortest-path": {
+    "scene": "A route A–C costs 8, while A–B costs 2 and B–C costs 3.",
+    "prompt": "Which route is shorter?",
+    "reveal": "A–B–C costs 5. Relax edges and track tentative distances for nonnegative weighted graphs."
+  },
+  "evaluation-distribution-shift": {
+    "scene": "A fictional classifier scores 95% on clean test images and 65% on blurred test images.",
+    "prompt": "What can be concluded?",
+    "reveal": "Performance differs under those conditions; inspect samples and error causes before generalizing."
+  },
+  "harmonic-motion": {
+    "scene": "A virtual spring with stiffness 4 N/m holds a mass of 1 kg, then 4 kg.",
+    "prompt": "How does period change?",
+    "reveal": "T=2π√(m/k), so period doubles from π to 2π seconds in the ideal model."
+  },
+  "blackbody-radiation": {
+    "scene": "Equal-area ideal surfaces have temperatures 300 K and 600 K.",
+    "prompt": "What is the emitted-power ratio?",
+    "reveal": "(600/300)^4=16, under the Stefan–Boltzmann law with absolute temperature."
+  },
+  "genetic-drift": {
+    "scene": "One sampled gene copy changes category in each of two fictional populations of 10 and 100 copies.",
+    "prompt": "Compare frequency changes.",
+    "reveal": "0.1 versus 0.01. Finite sampling can cause larger fluctuations in smaller effective populations."
+  },
+  "biological-experimental-controls": {
+    "scene": "A virtual assay has blank 0.1, positive control 0.9 and test 0.6.",
+    "prompt": "What is blank-corrected test signal?",
+    "reveal": "0.5 in the stated units; positive control supports detection, not complete specificity."
+  },
+  "carbon-mass-balance": {
+    "scene": "A toy atmospheric stock starts at 100 units, with annual emissions 10 and uptake 6.",
+    "prompt": "What is stock after five years?",
+    "reveal": "120 units if flows remain constant. The net annual increase is four."
+  },
+  "water-mass-transport": {
+    "scene": "Two virtual streams carry 10 L/s at 2 mg/L and 30 L/s at 1 mg/L.",
+    "prompt": "Which transports more pollutant per second?",
+    "reveal": "The second: 30 mg/s versus 20 mg/s. Dilution does not necessarily reduce mass load."
+  },
+  "elasticity-incidence": {
+    "scene": "A toy competitive market has demand elasticity magnitude 0.5 and supply elasticity 1.5.",
+    "prompt": "What share of a small tax falls on consumers in the local model?",
+    "reveal": "1.5/(1.5+0.5)=75%. The conclusion depends on the market assumptions."
+  },
+  "discounted-value": {
+    "scene": "Two fictional projects pay 121 tokens after two years or 110 after one year, discounted at 10% annually.",
+    "prompt": "Which present value is higher?",
+    "reveal": "Both equal 100 tokens. The timing comparison alone does not address risks or other constraints."
+  },
+  "preregister-analysis": {
+    "scene": "A team declares task time as its main outcome, then notices an error-count pattern after seeing data.",
+    "prompt": "How should it report that new analysis?",
+    "reveal": "As exploratory, with the departure disclosed; consider an independent confirmatory test."
+  },
+  "reproducible-computational-work": {
+    "scene": "A researcher reports mean 4 for [2,4,6] but omits the calculation procedure.",
+    "prompt": "What would make rerunning possible?",
+    "reveal": "Provide input, exact algorithm or code, environment and expected output; reproducibility is not scientific correctness."
+  }
+};
