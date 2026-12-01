@@ -284,3 +284,114 @@ body:has(.junior-vivid){background:#fff5ef}body:has(.junior-vivid.trail-theme-1)
 .ib-network-legend{display:flex;flex-wrap:wrap;gap:.35rem .8rem;margin:.7rem 0;font-size:.66rem;color:#465d69}.ib-network-legend span{display:inline-flex;align-items:center;gap:.3rem}.ib-network-legend i{width:20px;border-top:2px solid #337b86}.ib-network-legend .ib-key-dashed{border-top-style:dashed}.ib-network-evidence{margin:.7rem 0;font-size:.75rem;color:#344c59}.ib-network-evidence summary{cursor:pointer;font-weight:750}.ib-network-evidence p{display:grid;gap:.15rem;font-size:.75rem;line-height:1.5;color:#344c59}.ib-network-evidence small{color:#5e527d;font-weight:700}
 @media(max-width:850px){.ib-network{height:clamp(310px,55vw,400px)}.ib-network-node strong{font-size:.82rem}.ib-network-node>span:last-child{font-size:.67rem}}@media(max-width:400px){.ib-network{height:330px}.ib-knowledge button.ib-network-node{min-height:82px;padding:.4rem .12rem}.ib-network-node strong{font-size:.68rem}.ib-network-node>span:last-child{font-size:.59rem}}
 @media(prefers-reduced-motion:reduce){.ib-network-wires path{transition:none}.ib-knowledge button.ib-network-node{transform:translate(-50%,-50%)!important}}
+
+/* One continuous quotation with luminous typography and coded dimensional architecture. */
+.ib-quote-intro>.ib-tribute{isolation:isolate;overflow:hidden;position:relative;border:1px solid #758eae;border-radius:24px;padding:clamp(22px,3.5vw,42px);gap:1rem;background:radial-gradient(ellipse at 95% 12%,#52528280,transparent 48%),radial-gradient(ellipse at 6% 96%,#17796c65,transparent 55%),linear-gradient(150deg,#23344c 0%,#17273c 38%,#142e35 100%);box-shadow:inset 0 2px 0 #cbe7ff42,inset 0 -1px 0 #b0dbde24,0 6px 0 #0d1d2c,0 12px 0 #101d2b90,0 24px 40px #07101e44}
+.ib-quote-intro>.ib-tribute::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background:linear-gradient(122deg,transparent 12%,#d8deff0a 12.2%,transparent 36%),linear-gradient(33deg,transparent 65%,#bcfff30b 65.2%,transparent 92%);border-radius:inherit}
+.ib-tribute .ib-tribute-ornament{perspective:800px;opacity:.82}
+.ib-tribute-ornament i{position:absolute;top:auto;right:auto;width:clamp(150px,21vw,310px);height:clamp(150px,21vw,310px);border-radius:24px;transform:rotateX(54deg) rotateZ(42deg);border:1px solid #a9c9e745;background:linear-gradient(140deg,#758cbd2b,#29495e16 60%,#a5dcdb20);box-shadow:inset 0 2px 0 #dcf7ff36,8px 10px 0 #081b2b3b,12px 14px 22px #0003}
+.ib-tribute-ornament i:nth-child(1){top:-18%;right:-24%}.ib-tribute-ornament i:nth-child(2){top:-11%;right:-17%;border-color:#b7b0ed52}.ib-tribute-ornament i:nth-child(3){top:-4%;right:-10%;border-color:#a6d7ee50}.ib-tribute-ornament i:nth-child(4){bottom:-24%;left:-28%;background:linear-gradient(145deg,#44c8ab30,#18384920)}.ib-tribute-ornament i:nth-child(5){bottom:-17%;left:-20%;border-color:#88e1cd4b}.ib-tribute-ornament i:nth-child(6){bottom:-10%;left:-12%;border-color:#add9b740}
+.ib-quote-intro .ib-tribute .ib-tribute-kicker{color:#a8f1dc;font-weight:800;font-size:.72rem;line-height:1.5;letter-spacing:.16em}
+.ib-quote-intro .ib-quote-mark{font-size:4.7rem;line-height:.62;color:#ffda91;text-shadow:0 3px 0 #846344,0 0 18px #ffc86c30;margin:.4rem 0 .1rem}
+.ib-quote-intro .ib-tribute blockquote.ib-unified-quote{display:block;margin:0;padding:0;max-width:44ch;font-family:inherit;font-size:clamp(1.16rem,1.85vw,1.65rem);font-weight:680;line-height:1.62;letter-spacing:-.012em;color:#ffe5ae;text-shadow:0 2px 1px #0a162c,0 0 15px #ffdb8b16;text-wrap:pretty}
+.ib-unified-quote .ib-quote-end{font:inherit;color:inherit}
+.ib-quote-intro .ib-tribute-credit{color:#bde9e2;border-color:#bdd9d333;font-size:.91rem;font-weight:500;line-height:1.6;padding-top:1rem}
+.ib-quote-intro .ib-tribute-signature{color:#bed0e8;font-size:.65rem;line-height:1.6;letter-spacing:.13em}
+@media(max-width:850px){.ib-quote-intro .ib-tribute blockquote.ib-unified-quote{font-size:clamp(1.2rem,3.1vw,1.65rem);max-width:60ch}}
+@media(max-width:400px){.ib-quote-intro>.ib-tribute{padding:20px}.ib-quote-intro .ib-tribute blockquote.ib-unified-quote{font-size:1.14rem;line-height:1.65}}
+
+/* Whole-board extrusion: a sculpted, solid plaque, not a flat card with ornaments. */
+.ib-quote-intro>.ib-tribute{
+  --plaque-bevel:clamp(8px,1.3vw,15px);--plaque-depth:clamp(14px,2vw,24px);
+  display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;justify-content:stretch;
+  position:relative;isolation:isolate;box-sizing:border-box;min-width:0;overflow:hidden;
+  padding:var(--plaque-bevel) var(--plaque-depth) var(--plaque-depth) var(--plaque-bevel);
+  border-radius:27px;border:1px solid #6f98a0;gap:0;
+  background:linear-gradient(145deg,#b1dfd0 0%,#5d9297 5%,#2c5969 19%,#355c79 39%,#223c55 65%,#142337 100%);
+  box-shadow:inset 0 2px 0 #e3fff0c0,inset 2px 0 0 #c2eee05c,inset -2px -2px 0 #060e1a,0 6px 0 #0a1926,0 12px 0 #0a192655,0 24px 34px #06132266;
+}
+.ib-quote-intro>.ib-tribute::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(180deg,#e1fff269 0%,transparent 12%),linear-gradient(90deg,#94e0d53b,transparent 9%);
+}
+.ib-quote-intro>.ib-tribute::after{
+  content:"";position:absolute;z-index:0;right:0;bottom:0;top:var(--plaque-bevel);width:var(--plaque-depth);
+  background:linear-gradient(90deg,#597c8d,#263c57 24%,#162638 74%,#0c1828);
+  border-radius:0 20px 26px 0;pointer-events:none;
+}
+.ib-quote-intro>.ib-tribute>.ib-plaque-face{
+  z-index:1;position:relative;isolation:isolate;min-width:0;box-sizing:border-box;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:center;gap:clamp(.7rem,1.5vw,1.2rem);
+  padding:clamp(21px,3.3vw,39px);border-radius:19px;border:1px solid #739baf;
+  background:radial-gradient(ellipse at 13% 10%,#34576c 0%,transparent 43%),radial-gradient(ellipse at 96% 18%,#49446580 0%,transparent 51%),radial-gradient(ellipse at 16% 105%,#205b53 0%,transparent 58%),linear-gradient(145deg,#1d354a,#15263a 55%,#15383a);
+  box-shadow:inset 0 2px 0 #d8fff246,inset 2px 0 0 #c0e9f12c,inset -2px -2px 0 #071724b0,inset 0 -24px 40px #081a2944,3px 4px 0 #0c2234,6px 7px 0 #0a1728;
+}
+.ib-plaque-face::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(146deg,#e5faff0f 0%,transparent 30%,#9cdbef08 30.3%,transparent 61%),linear-gradient(0deg,#071c2b35,transparent 16%);
+}
+.ib-plaque-face::after{content:"";position:absolute;inset:6px;border:1px solid #b8dfe31e;border-radius:14px;z-index:-1;pointer-events:none;}
+.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:clamp(1.12rem,1.65vw,1.55rem);line-height:1.65;font-weight:680;color:#ffe5ae;text-shadow:0 2px 1px #0a162c,0 0 14px #ffdb8b16}
+.ib-quote-intro .ib-plaque-face .ib-quote-mark{font-size:clamp(3.8rem,5vw,5rem);margin:.25rem 0 0}
+.ib-quote-intro .ib-plaque-face .ib-tribute-credit{margin:0;padding-top:.9rem}
+@media(max-width:850px){.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:clamp(1.12rem,3vw,1.5rem)}}
+@media(max-width:400px){.ib-quote-intro>.ib-tribute{--plaque-bevel:7px;--plaque-depth:12px;padding:7px 12px 12px 7px;border-radius:21px}.ib-quote-intro>.ib-tribute>.ib-plaque-face{padding:17px;border-radius:14px}.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:1.1rem}}
+
+/* Grounded three-board sculpture: the complete quote is the upper slab. */
+.ib-quote-intro>.ib-tribute{
+ --slab-step:clamp(10px,1.6vw,18px);--slab-thick:clamp(7px,.95vw,11px);
+ position:relative;isolation:isolate;overflow:hidden;display:grid;align-content:center;
+ padding:clamp(15px,2.5vw,30px) calc(var(--slab-step)*2 + 12px) calc(var(--slab-step)*2 + 35px) clamp(13px,2vw,26px);
+ border-radius:24px;border:1px solid #557681;
+ background:radial-gradient(ellipse at 50% 82%,#376567 0%,#1d3845 35%,#102331 76%);
+ box-shadow:inset 0 1px 0 #c0e7e22b,inset 0 -12px 25px #08162280,0 4px 0 #142935,0 14px 25px #07152244;
+}
+.ib-quote-intro>.ib-tribute::before{
+ content:"";position:absolute;inset:auto -35% -26% -35%;height:73%;z-index:0;pointer-events:none;
+ transform-origin:center bottom;transform:perspective(360px) rotateX(48deg);
+ background-image:linear-gradient(#94dfd525 1px,transparent 1px),linear-gradient(90deg,#94dfd525 1px,transparent 1px);
+ background-size:34px 34px;mask-image:linear-gradient(transparent,#000 35%,#000 85%,transparent);
+ border-radius:0;
+}
+.ib-quote-intro>.ib-tribute::after{
+ content:"";position:absolute;top:auto;bottom:10px;left:9%;right:4%;width:auto;height:20%;z-index:0;pointer-events:none;border-radius:50%;
+ background:radial-gradient(ellipse,#030e1bdd 0%,#07162280 43%,transparent 74%);filter:blur(8px);
+}
+.ib-quote-intro>.ib-tribute>.ib-plaque-stack{
+ position:relative;z-index:1;display:grid;min-width:0;isolation:isolate;
+ transform:perspective(1600px) rotateX(8deg) rotateY(-4deg) rotateZ(-1deg);
+ transform-origin:50% 78%;transform-style:preserve-3d;
+}
+.ib-plaque-slab{
+ position:absolute;inset:0;border-radius:20px;pointer-events:none;
+ border:1px solid #9cbccc;box-sizing:border-box;
+}
+.ib-plaque-slab-base{
+ z-index:0;transform:translate(calc(var(--slab-step)*1.8),calc(var(--slab-step)*1.8));
+ background:linear-gradient(148deg,#6d7fba,#344468 40%,#283a55);
+ box-shadow:inset 0 2px 0 #c8d5f375,var(--slab-thick) var(--slab-thick) 0 #15263c,calc(var(--slab-thick)*1.2) calc(var(--slab-thick)*1.8) 0 #0b1b2c,12px 24px 26px #020913b0;
+}
+.ib-plaque-slab-middle{
+ z-index:1;transform:translate(var(--slab-step),var(--slab-step));
+ background:linear-gradient(140deg,#79c4bc,#367b79 36%,#24505a);
+ border-color:#8fc7c2;
+ box-shadow:inset 0 2px 0 #d1fff0a0,var(--slab-thick) var(--slab-thick) 0 #17444e,calc(var(--slab-thick)*1.1) calc(var(--slab-thick)*1.4) 0 #102d3a;
+}
+.ib-quote-intro .ib-plaque-stack>.ib-plaque-face{
+ position:relative;isolation:isolate;z-index:2;min-width:0;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:clamp(.75rem,1.5vw,1.15rem);
+ padding:clamp(20px,3vw,36px);border-radius:20px;border:2px solid #87b4bc;
+ background:radial-gradient(ellipse at 8% 6%,#3e6476,transparent 43%),radial-gradient(ellipse at 94% 15%,#62537a65,transparent 52%),radial-gradient(ellipse at 12% 100%,#24645b,transparent 62%),linear-gradient(140deg,#263f56,#172a3d 50%,#193d40);
+ box-shadow:inset 0 2px 0 #daf7f4a0,inset 2px 0 0 #b5e3e24a,inset -2px -2px 0 #0a1f2b,inset 0 -18px 30px #081a2938,var(--slab-thick) var(--slab-thick) 0 #1b4052,calc(var(--slab-thick)*1.1) calc(var(--slab-thick)*1.3) 0 #102a38;
+}
+.ib-plaque-stack>.ib-plaque-face::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;background:linear-gradient(150deg,#e1faff12,transparent 38%,#a5dcf308 38.3%,transparent 73%)}
+.ib-plaque-stack>.ib-plaque-face::after{content:"";position:absolute;inset:7px;border:1px solid #c0e3e32a;border-radius:13px;z-index:-1;pointer-events:none}
+.ib-quote-intro .ib-plaque-face .ib-unified-quote{color:#ffe5ae;font-size:clamp(1.11rem,1.55vw,1.5rem);font-weight:680;line-height:1.65;letter-spacing:-.01em}
+@media(max-width:850px){.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:clamp(1.12rem,2.9vw,1.5rem)}}
+@media(max-width:480px){.ib-quote-intro>.ib-tribute{--slab-step:9px;--slab-thick:6px;padding:17px 29px 42px 12px}.ib-quote-intro>.ib-tribute>.ib-plaque-stack{transform:perspective(1800px) rotateX(4deg) rotateY(-2deg)}.ib-quote-intro .ib-plaque-stack>.ib-plaque-face{padding:17px;border-radius:15px}.ib-plaque-slab{border-radius:15px}.ib-quote-intro .ib-plaque-face .ib-unified-quote{font-size:1.08rem}}
+@media(prefers-reduced-motion:reduce){.ib-plaque-stack{transition:none!important}}
+
+/* Keep the projected floor and the complete 3-slab stack inside the actual layout. */
+.ib-quote-intro>.ib-tribute::before{inset:auto 0 0 0;width:100%;height:64%;transform:perspective(480px) rotateX(32deg) scale(.94);transform-origin:50% 100%;background-size:30px 30px;mask-image:linear-gradient(transparent,#000 35%,#000 85%,transparent)}
+.ib-quote-intro>.ib-tribute{padding-right:calc(var(--slab-step)*2 + 24px);padding-bottom:calc(var(--slab-step)*2 + 40px)}
+@media(max-width:480px){.ib-quote-intro>.ib-tribute{padding-right:35px;padding-bottom:45px}}
+/* One approved mark on all divisions; retain level-specific palettes for learning surfaces. */
+.origin-brand-lockup .origin-emblem{object-fit:contain;filter:drop-shadow(0 3px 3px #182c6935)}
