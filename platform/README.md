@@ -97,3 +97,6 @@ A shared inline SVG React emblem drawn as a sculptural O/Q: a solid open-counter
 
 ## Rooted Mind identity and workspace continuity
 The approved traced, editable SVG replaces the prior abstract marks; the Junior variant uses the same 68 paths with recolored surfaces. The React entrance, division cards, structured trail, sidebar and original static workspaces share the symbol and live wordmark. Legacy tools remain available because they contain distinct saved work and writing activities; their colors, typography and entrance return links are harmonized rather than removed. SVG files are included in the offline shell. No learner storage keys changed.
+
+## Subject depth increment
+80 additional authored lessons: two per domain in each of the five Junior adventures, bringing the subject library to 200 (40 per adventure, five per subject), with 400 guided and transfer questions plus 200 practical activities. The 125 mandatory steps remain intact: 325 combined authored lesson/step records, excluding legacy catalog/workshops. New lessons follow existing IDs in each domain and require named foundation prerequisites. Error feedback now repeats the concept explanation and offers spoken hints. No changes to approval criteria, learner storage or the Advanced curriculum. Content remains original and pending independent educator review.
