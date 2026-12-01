@@ -1833,5 +1833,287 @@
         ]
       }
     ]
+  },
+  "trail-0-deep-sort-objects": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "An apple belongs with other fruits.",
+        "groups": [
+          "🍎",
+          "🍌"
+        ]
+      },
+      {
+        "text": "A dog belongs with other animals.",
+        "groups": [
+          "🐶",
+          "🐱"
+        ]
+      }
+    ]
+  },
+  "trail-0-deep-give-quantity": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A grown-up asks for two apples. Pick one and then another.",
+        "groups": [
+          "🍎",
+          "🍎"
+        ]
+      },
+      {
+        "text": "Stop. There are enough apples now; the remaining apples stay where they are.",
+        "groups": [
+          "🍎 🍎",
+          "🍎 🍎"
+        ]
+      }
+    ]
+  },
+  "trail-0-deep-shape-families": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A round shape has no corners.",
+        "groups": [
+          "○",
+          "◯"
+        ]
+      },
+      {
+        "text": "A triangle and a square have corners.",
+        "groups": [
+          "△",
+          "□"
+        ]
+      }
+    ]
+  },
+  "trail-1-deep-match-numeral": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "The numeral 2 means two objects. Choose two apples.",
+        "groups": [
+          "2",
+          "🍎 🍎"
+        ]
+      },
+      {
+        "text": "The other apples do not belong to the requested group.",
+        "groups": [
+          "🍎 🍎",
+          "🍎 🍎 🍎"
+        ]
+      }
+    ]
+  },
+  "trail-1-deep-uppercase": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Capital A and lowercase a are two forms of the same letter.",
+        "groups": [
+          "A",
+          "a"
+        ]
+      },
+      {
+        "text": "Capital S and lowercase s belong together.",
+        "groups": [
+          "S",
+          "s"
+        ]
+      }
+    ]
+  },
+  "trail-1-deep-make-five": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Here are three counters and two counters.",
+        "groups": [
+          "● ● ●",
+          "● ●"
+        ]
+      },
+      {
+        "text": "Put them together. There are five counters altogether.",
+        "groups": [
+          "● ● ● ● ●"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-build-teen": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A ten block represents ten ones.",
+        "groups": [
+          "10",
+          "● ● ● ● ● ● ● ● ● ●"
+        ]
+      },
+      {
+        "text": "One ten and five ones represent fifteen.",
+        "groups": [
+          "10",
+          "● ● ● ● ●",
+          "15"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-number-complements": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Seven counters are already here. The whole must be ten.",
+        "groups": [
+          "● ● ● ● ● ● ●",
+          "□ □ □"
+        ]
+      },
+      {
+        "text": "Fill three empty places. Seven and three make ten.",
+        "groups": [
+          "● ● ● ● ● ● ● ● ● ●"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-route": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Start at the bottom-left square. Move right to the next square.",
+        "groups": [
+          "● → ○"
+        ]
+      },
+      {
+        "text": "Move up from that new square. Avoid blocked places.",
+        "groups": [
+          "↑",
+          "★"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-place-exchange": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A hundred block represents one hundred. A ten block represents ten.",
+        "groups": [
+          "100",
+          "10"
+        ]
+      },
+      {
+        "text": "One hundred, three tens and two ones give 132.",
+        "groups": [
+          "100",
+          "30",
+          "2",
+          "132"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-equal-groups": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Each group has four counters.",
+        "groups": [
+          "● ● ● ●",
+          "● ● ● ●"
+        ]
+      },
+      {
+        "text": "Two equal groups of four make eight.",
+        "groups": [
+          "4 + 4",
+          "8"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-navigate": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Plan a route from the start. A blocked square cannot be crossed.",
+        "groups": [
+          "● →",
+          "■"
+        ]
+      },
+      {
+        "text": "Change the route, not the goal. Test each move.",
+        "groups": [
+          "↑",
+          "→",
+          "★"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-fraction-shade": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Divide the whole into four equal parts.",
+        "groups": [
+          "□ □ □ □"
+        ]
+      },
+      {
+        "text": "Shade three parts. That represents three quarters.",
+        "groups": [
+          "■ ■ ■ □"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-fraction-equivalence": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Two of four equal parts are shaded.",
+        "groups": [
+          "■ ■ □ □"
+        ]
+      },
+      {
+        "text": "Four of eight equal parts cover the same fraction of the whole.",
+        "groups": [
+          "■ ■ ■ ■ □ □ □ □"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-efficient-route": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A valid route must reach the star without crossing obstacles.",
+        "groups": [
+          "●",
+          "■",
+          "★"
+        ]
+      },
+      {
+        "text": "Count the moves. The design must also meet its move limit.",
+        "groups": [
+          "6 moves maximum"
+        ]
+      }
+    ]
   }
 }
