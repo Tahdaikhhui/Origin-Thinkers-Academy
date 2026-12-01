@@ -1,0 +1,1 @@
+import {mountPlayground} from "../platform/src/ui/junior-playground.mjs";mountPlayground(document.getElementById("playground"));
