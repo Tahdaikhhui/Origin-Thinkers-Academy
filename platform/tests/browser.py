@@ -369,7 +369,54 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".subject-card")).to_have_count(8)
             expect(page.get_by_role("button",name="Guided subjects",exact=True)).to_have_count(0)
             page.get_by_role("button",name="Practice & projects",exact=True).click()
-            expect(page.locator(".junior-studio-card")).to_have_count(6)
+            expect(page.locator(".junior-studio-card")).to_have_count(7)
+            page.locator(".junior-studio-card").filter(has_text="Living learning studio").click()
+            quality=page.locator(".junior-quality")
+            expect(quality.get_by_label("Studio practice level")).to_be_disabled()
+            expect(quality.get_by_label("Studio practice level")).to_have_value("1")
+            expect(quality.locator(".jq-tools button")).to_have_count(8)
+            expect(quality.get_by_role("heading",name="A Little Seed")).to_be_visible()
+            expect(quality.locator(".jq-illustration")).to_be_visible()
+            quality.get_by_role("button",name="Listen to page",exact=True).click()
+            assert page.evaluate("window.__spoken.some(x=>x[0]==='Mina has a seed.')")
+            quality.get_by_role("button",name="Next page",exact=True).click()
+            quality.get_by_role("button",name="Next page",exact=True).click()
+            quality.get_by_role("button",name="A seed",exact=True).click()
+            quality.get_by_role("button",name="Check story answer").click()
+            expect(quality.locator(".jq-inset")).to_contain_text("Well done!")
+            quality.get_by_role("button",name="Math manipulatives",exact=False).click()
+            for n in range(1,5):
+                quality.get_by_role("button",name="Tile "+str(n),exact=True).click()
+            quality.get_by_label("Total counters").fill("4")
+            quality.get_by_role("button",name="Check my model").click()
+            expect(quality.locator(".jq-stage")).to_contain_text("Your model and answer agree.")
+            quality.get_by_role("button",name="Animated science",exact=False).click()
+            quality.get_by_label("My prediction").fill("A longer pendulum takes more time.")
+            quality.get_by_role("button",name="Record model observation").click()
+            quality.get_by_label("Length (m)").fill("2")
+            quality.get_by_role("button",name="Record model observation").click()
+            quality.get_by_label("What did you notice?").fill("Period increased in the model.")
+            quality.get_by_role("button",name="Save investigation evidence").click()
+            expect(quality.locator("tbody tr")).to_have_count(2)
+            quality.get_by_role("button",name="Writing studio",exact=False).click()
+            quality.get_by_label("Keyboard alternative: copy the symbol").fill("A")
+            quality.get_by_label("What did you practise?").fill("I copied A.")
+            quality.get_by_role("button",name="Record writing practice").click()
+            quality.get_by_role("button",name="Engineering builder",exact=False).click()
+            for n in range(1,4):
+                quality.get_by_role("button",name="Bridge segment "+str(n),exact=True).click()
+            quality.get_by_role("button",name="Test bridge").click()
+            expect(quality.locator(".jq-stage")).to_contain_text("Passed the model load test.")
+            quality.get_by_label("Explain your design or revision").fill("The three segments connect.")
+            quality.get_by_role("button",name="Save construction evidence").click()
+            quality.get_by_role("button",name="Competency portfolio",exact=False).click()
+            expect(quality.locator(".jq-stage")).to_contain_text("5 recorded studio evidence entries.")
+            with page.expect_download() as evidence:
+                quality.get_by_role("button",name="Export evidence JSON").click()
+            assert evidence.value.suggested_filename=="origin-junior-portfolio.json"
+            quality.get_by_role("button",name="Parent & educator reports",exact=False).click()
+            expect(quality.locator(".jq-stage")).to_contain_text("First Steps:")
+            page.get_by_role("button",name="← Choose an activity").click()
             page.locator(".junior-studio-card").filter(has_text="Discovery activity library").click()
             expansion=page.locator(".origin-expansion-library")
             expect(expansion.get_by_label("Discovery practice level")).to_be_disabled()
@@ -411,19 +458,28 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".trail-worldcard").nth(2).get_by_role("button")).to_be_disabled()
             # A separate synthetic local fixture checks interaction mechanics in later adventures.
             # This is test-only data and does not affect any real learner or the natural unlock test.
-            baseline=page.evaluate("localStorage.getItem('origin-junior-structured-v1')")
+            original_page=page
             for level in (2,3,4):
                 current=[t for t in trail if t["level"]==level]
-                newids={t["id"] for t in current if t["guided"]["kind"] in ["grid","shade","build"]}
-                for activity in [t for t in current if t["id"] in newids]:
+                for activity in [t for t in current if t["guided"]["kind"] in ["grid","shade","build"]]:
                     payload={"started":list(range(level+1)),"approved":list(range(level)),"finished":[t["id"] for t in trail if t["level"]<level]+[t["id"] for t in current if t["id"]!=activity["id"]],"active":level}
-                    page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',JSON.stringify(s))",payload)
-                    page.reload()
-                    expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
-                    finish_trail_task(current.index(activity),activity)
-                    expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
-                    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
-            page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',s)",baseline)
+                    # Isolate fixture storage and hydration from the preceding learner interaction.
+                    page=b.new_page(viewport={"width":1360,"height":900})
+                    page.on("pageerror",lambda e:errors.append(str(e)))
+                    try:
+                        page.add_init_script("localStorage.setItem('origin-junior-structured-v1',"+json.dumps(json.dumps(payload))+")")
+                        page.goto(url+"#junior/home")
+                        expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
+                        lesson_button=page.locator(".trail-steps button").nth(current.index(activity))
+                        expect(lesson_button).to_contain_text(activity["title"])
+                        expect(lesson_button).to_be_enabled()
+                        assert page.evaluate("JSON.parse(localStorage.getItem('origin-junior-structured-v1')).finished.length")==len(payload["finished"])
+                        finish_trail_task(current.index(activity),activity)
+                        expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
+                        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+                    finally:
+                        page.close()
+                        page=original_page
             page.reload()
             page.get_by_text("For grown-ups",exact=True).click()
             page.get_by_role("button",name="Explore all learning resources").click()

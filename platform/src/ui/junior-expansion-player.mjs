@@ -4,14 +4,14 @@ const ids=new Set(activities.map(x=>x.id));
 const el=(tag,text="",cls="")=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
 const btn=(text,fn,cls="")=>{const n=el("button",text,cls);n.type="button";n.onclick=fn;return n};
 function read(){try{const raw=JSON.parse(localStorage.getItem(KEY)||"{}"),clean={};for(const [id,v] of Object.entries(raw)){if(ids.has(id)&&v&&["correct","review","recorded"].includes(v.status)){clean[id]={status:v.status,attempts:Math.max(1,Math.min(999,Number(v.attempts)||1)),notes:Array.isArray(v.notes)?v.notes.slice(0,8).map(t=>String(t).slice(0,2000)):[]}}}return clean}catch{return {}}}
-export function mountExpansion(root,{lockedLevel,initialArea}={}){
+export function mountExpansion(root,{lockedLevel,initialArea,speak,stop}={}){
 root.classList.add("origin-intel-library","origin-expansion-library");let records=read(),area=areas.some(a=>a.id===initialArea)?initialArea:"science",level=lockedLevel||1,index=0,response="",ordered=[],notes=[],feedback=null,message="",disposed=false;
 const heading=el("div","","intel-header");heading.append(el("p","EXPLORE · READ · BUILD · EXPLAIN","intel-eyebrow"),el("h3","Junior discovery library"),el("p","Optional graded practice. The 1,100 activities use authored scenario banks and structured variants. Adult help may be needed; nothing here unlocks required lessons."));
 const metrics=el("div","","intel-metrics"),chooser=el("div","","intel-chooser"),menu=el("div","","intel-domains"),stage=el("section","","intel-stage"),status=el("p","","intel-status");stage.setAttribute("aria-label","Current discovery activity");status.setAttribute("role","status");
 const select=el("select");select.setAttribute("aria-label","Discovery practice level");levels.forEach((name,i)=>{const o=el("option",(i+1)+" · "+name);o.value=String(i+1);select.append(o)});select.value=String(level);select.disabled=Boolean(lockedLevel);select.onchange=()=>{level=Number(select.value);resume();render()};const ll=el("label","Practice level");ll.append(select);chooser.append(ll,el("p","Choose a studio and a level. Record evidence, revisit a challenge and check your own understanding."));
 const jump=el("select");jump.setAttribute("aria-label","Discovery activity number");jump.onchange=()=>{index=Number(jump.value);reset();renderStage(true)};
 const list=()=>listActivities(area,level),current=()=>list()[index];
-function reset(){response="";ordered=[];notes=current()?.kind==="journal"?current().fields.map((_,i)=>records[current().id]?.notes?.[i]||""):[];feedback=null;message=""}
+function reset(){stop?.();response="";ordered=[];notes=current()?.kind==="journal"?current().fields.map((_,i)=>records[current().id]?.notes?.[i]||""):[];feedback=null;message=""}
 function resume(){const first=list().findIndex(x=>!records[x.id]||records[x.id].status==="review");index=first<0?0:first;reset()}
 function persist(q,state){records={...records,[q.id]:{status:state,attempts:Math.min(999,(records[q.id]?.attempts||0)+1),notes:q.kind==="journal"?notes.map(x=>x.slice(0,2000)):[]}};try{localStorage.setItem(KEY,JSON.stringify(records));message="Saved on this device."}catch{message="Browser storage unavailable; recorded for this visit only."}}
 function stat(v,t){const n=el("div");n.append(el("strong",String(v)),el("span",t));return n}
@@ -21,7 +21,7 @@ function renderStage(focus=false){const q=current();stage.replaceChildren();jump
 if(q.safety){const warning=el("p",q.safety,"exp-safety");stage.append(warning)}
 if(q.materials)stage.append(el("p","Materials: "+q.materials));
 if(q.conditionA){const conditions=el("div","","exp-conditions");for(const [label,value] of [["Condition A",q.conditionA],["Condition B",q.conditionB]]){const card=el("div");card.append(el("strong",label),el("p",value));conditions.append(card)}stage.append(conditions,el("p","Keep constant: "+q.control))}
-if(q.passage){const article=el("article",q.passage,"exp-passage");article.setAttribute("aria-label","Reading passage");stage.append(article)}
+if(q.passage){const article=el("article",q.passage,"exp-passage");article.setAttribute("aria-label","Reading passage");stage.append(article);if(speak){const audio=el("div","","intel-options"),audioStatus=el("span");audioStatus.setAttribute("role","status");audio.append(btn("Listen to passage",()=>speak(q.passage,s=>audioStatus.textContent=s)),btn("Listen slowly",()=>speak(q.passage,s=>audioStatus.textContent=s,undefined,true)),btn("Stop reading",()=>{stop?.();audioStatus.textContent="Stopped."}),audioStatus);stage.append(audio)}}
 if(q.prompt)stage.append(el("p",q.prompt,"intel-question"));
 if(q.visual?.length){const visual=el("div","","intel-symbols exp-quantities");visual.setAttribute("role","img");visual.setAttribute("aria-label",q.visual.map(s=>s.length+" dots").join("; "));for(const v of q.visual){const n=el("span",v);n.setAttribute("aria-hidden","true");visual.append(n)}stage.append(visual)}
 if(q.kind==="journal"){
@@ -33,5 +33,5 @@ else{const choices=el("div","","intel-options");for(const o of q.options){const 
 if(feedback!==null){const f=el("div","","intel-feedback "+(feedback==="review"?"intel-review":""));f.setAttribute("role","status");f.append(el("strong",feedback==="correct"?"Well done!":feedback==="recorded"?"Journal recorded — discuss your evidence.":"Revisit the idea."),el("p",q.feedback));if(feedback==="review")f.append(el("p","Answer: "+(Array.isArray(q.answer)?q.answer.join(" → "):q.answer)));stage.append(f,btn("Practise again",()=>{reset();renderStage(true)}))}
 const nav=el("div","","intel-nav"),prev=btn("← Previous activity",()=>move(-1)),next=btn("Next activity →",()=>move(1));prev.disabled=index===0;next.disabled=index===list().length-1;nav.append(prev,next);stage.append(nav);status.textContent=message;if(focus)h.focus({preventScroll:true})}
 function render(){if(disposed)return;renderMenu();renderStage()}
-root.replaceChildren(heading,metrics,chooser,menu,stage,status);resume();render();return()=>{disposed=true;root.replaceChildren();root.classList.remove("origin-intel-library","origin-expansion-library")}
+root.replaceChildren(heading,metrics,chooser,menu,stage,status);resume();render();return()=>{disposed=true;stop?.();root.replaceChildren();root.classList.remove("origin-intel-library","origin-expansion-library")}
 }
