@@ -27,10 +27,15 @@ with TemporaryDirectory() as temp:
             page.add_init_script("""window.__spoken=[];Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{getVoices:()=>[{name:'Microsoft David',voiceURI:'david',lang:'en-US',localService:true},{name:'eSpeak Female',voiceURI:'robot',lang:'en-US',localService:true},{name:'Microsoft Aria Online Natural',voiceURI:'aria',lang:'en-US',localService:false},{name:'Microsoft Jenny Natural',voiceURI:'jenny',lang:'en-US',localService:true}],cancel:()=>{},speak:u=>window.__spoken.push([u.text,u.voice.voiceURI])}});window.SpeechSynthesisUtterance=function(text){this.text=text};""")
             page.goto(url)
             expect(page.get_by_role("heading",name="Origin Thinkers Academy",exact=True)).to_be_visible()
+            expect(page.locator(".entrance-header [data-origin-brand=academy] svg")).to_be_visible()
+            expect(page.locator(".junior-division svg[data-origin-variant=junior]")).to_be_visible()
             expect(page.locator(".inspiration-tile")).to_have_count(24)
             assert page.locator(".entrance-board").evaluate("(e)=>!!(e.compareDocumentPosition(document.querySelector(\"#divisions\")) & Node.DOCUMENT_POSITION_FOLLOWING)")
             page.get_by_role("button",name="Enter Origin Junior →").click()
             expect(page.get_by_role("heading",name="Choose your learning adventure")).to_be_visible()
+            expect(page.locator(".trail-top [data-origin-brand=junior] svg")).to_be_visible()
+            assert page.locator(".trail-top .origin-brand-lockup img").count()==0
+            assert page.locator(".trail-top svg linearGradient").count()>=6
             expect(page.locator(".trail-worldcard")).to_have_count(5)
             expect(page.locator(".trail-card-art svg")).to_have_count(5)
             assert page.locator(".trail-worldcard").evaluate_all("(es)=>new Set(es.map(e=>getComputedStyle(e).getPropertyValue('--trail-accent').trim())).size")==5
