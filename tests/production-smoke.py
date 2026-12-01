@@ -59,5 +59,8 @@ with sync_playwright() as p:
     page.goto(url+"#advanced/lesson/advanced%3Aenzyme-activity")
     expect(page.locator("main h1")).to_have_text("Enzymes and biological reaction rates")
     expect(page.get_by_role("button",name="Check answer",exact=True)).to_be_visible()
+    page.goto(url+"institution/index.html#projects")
+    expect(page.locator("h1")).to_have_text("Origin Projects")
+    expect(page.locator(".modules article")).to_have_count(4)
     browser.close()
 print("Verified public release",sha,url,flush=True)
