@@ -22,7 +22,7 @@ for(const [path,content] of files){const target=resolve(catalog,path);mkdirSync(
 const audit=reviewAudit(entries,manifest.revision);writeFileSync(resolve(catalog,"review-audit.json"),JSON.stringify(audit,null,2)+"\n");console.log("Curriculum audit:",JSON.stringify({total:audit.total,withPracticeGuides:audit.withPracticeGuides,flaggedForDepth:audit.flaggedForDepth,withObjectives:audit.withObjectives,withMisconceptions:audit.withMisconceptions,withFurtherReading:audit.withFurtherReading,independentlyReviewed:audit.independentlyReviewed}));
 writeFileSync(resolve(generated,"advanced-pathways.json"),JSON.stringify(ctx.ORIGIN_ADVANCED_PATHS,null,2));
 writeFileSync(resolve(generated,"inspiration.json"),JSON.stringify(ctx.ORIGIN_INSPIRATION,null,2));
-writeFileSync(resolve(generated,"knowledge-chains.json"),JSON.stringify(ctx.ORIGIN_KNOWLEDGE_CHAINS,null,2));
+writeFileSync(resolve(generated,"knowledge-network.json"),JSON.stringify(ctx.ORIGIN_KNOWLEDGE_NETWORK,null,2));
 const json=JSON.stringify(manifest,null,2)+"\n";writeFileSync(resolve(catalog,"manifest.json"),json);writeFileSync(resolve(generated,"manifest.json"),json);
 const assets=["index.html","app.js","style.css","mark.svg","mark-junior.svg","mark-advanced.svg","orbit.svg",...advanced,"thinking-content.js","thinking-studio.js","guided-practice.js","inspiration-data.js","inspiration-board.js","journey.js","junior/index.html","junior/app.js","junior/junior.css","junior/writing.js",...junior];
 for(const name of new Set(assets)){if(!existsSync(resolve(repo,name))){if(name==="journey.js")continue;throw Error("Missing legacy asset "+name)}const dest=resolve(legacy,name);mkdirSync(dirname(dest),{recursive:true});copyFileSync(resolve(repo,name),dest)}
