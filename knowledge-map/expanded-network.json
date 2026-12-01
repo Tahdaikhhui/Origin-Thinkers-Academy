@@ -785,7 +785,7 @@
       "era": "1813–1855",
       "contribution": "Anxiety, individuality, choice and existential responsibility.",
       "sourceNumber": 21,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -797,7 +797,12 @@
             "text": "Either/Or and The Concept of Anxiety examine choice, possibility and responsibility. His religious commitments matter historically even when readers explore the secular implications of his arguments."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Existentialism",
+            "url": "https://plato.stanford.edu/archives/spr2023/entries/existentialism/index.html"
+          }
+        ]
       }
     },
     {
@@ -840,7 +845,7 @@
       "era": "1905–1980",
       "contribution": "Existential freedom, responsibility and self-deception.",
       "sourceNumber": 23,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -852,7 +857,12 @@
             "text": "Being and Nothingness analyzes freedom, consciousness and bad faith. His accounts of responsibility confront the tension between human agency and concrete historical constraints."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Jean-Paul Sartre",
+            "url": "https://plato.stanford.edu/entries/sartre/"
+          }
+        ]
       }
     },
     {
@@ -863,7 +873,7 @@
       "era": "1908–1986",
       "contribution": "Identity, freedom, gender and social oppression.",
       "sourceNumber": 24,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -875,7 +885,12 @@
             "text": "The Second Sex studies how social institutions and expectations shape women's lives. Her analysis of situated freedom challenges explanations that treat historically contingent roles as inevitable."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Existentialism",
+            "url": "https://plato.stanford.edu/archives/spr2023/entries/existentialism/index.html"
+          }
+        ]
       }
     },
     {
@@ -1405,7 +1420,7 @@
       "era": "1849–1936",
       "contribution": "Classical conditioning and associative learning.",
       "sourceNumber": 46,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -1417,7 +1432,12 @@
             "text": "His conditioned-reflex experiments showed that learned cues can elicit responses through association. Classical conditioning explains particular forms of learning, not the entirety of human thought or behavior."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -1529,7 +1549,7 @@
       "era": "1852–1934",
       "contribution": "Neuron doctrine and the cellular organization of the nervous system.",
       "sourceNumber": 51,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -1541,7 +1561,12 @@
             "text": "Applying and refining staining methods, he provided evidence that neurons are distinct cells. The neuron doctrine became foundational, although modern neuroscience also investigates electrical coupling and glial functions."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -2609,7 +2634,7 @@
       "era": "1858–1947",
       "contribution": "Energy quantization and the origins of quantum theory.",
       "sourceNumber": 84,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -2621,7 +2646,12 @@
             "text": "His treatment of blackbody radiation introduced discrete energy elements in 1900. The interpretation of quantization evolved through later work and was not a complete quantum theory at its inception."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — the quantised world",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
+          }
+        ]
       }
     },
     {
@@ -2778,7 +2808,7 @@
       "era": "1885–1962",
       "contribution": "Quantum models of atomic structure.",
       "sourceNumber": 87,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -2790,7 +2820,12 @@
             "text": "His 1913 atomic model explained important hydrogen spectral features through discrete states. Later quantum mechanics replaced its literal electron orbits while retaining the importance of quantized energies."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — the quantised world",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
+          }
+        ]
       }
     },
     {
@@ -2801,7 +2836,7 @@
       "era": "1887–1961",
       "contribution": "Wave mechanics and the mathematical description of quantum systems.",
       "sourceNumber": 88,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -2813,7 +2848,12 @@
             "text": "His 1926 wave equation describes the evolution of quantum states in nonrelativistic settings. The famous cat thought experiment highlights interpretive problems rather than a laboratory claim about cats."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — the quantised world",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
+          }
+        ]
       }
     },
     {
@@ -2824,7 +2864,7 @@
       "era": "1901–1976",
       "contribution": "Matrix mechanics and the uncertainty principle.",
       "sourceNumber": 89,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -2836,7 +2876,12 @@
             "text": "Matrix mechanics emphasizes observable quantities, and his uncertainty relation constrains simultaneous precision for certain observables. Uncertainty is not simply a consequence of imperfect measuring instruments."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — the quantised world",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
+          }
+        ]
       }
     },
     {
@@ -2847,7 +2892,7 @@
       "era": "1902–1984",
       "contribution": "Relativistic quantum mechanics and prediction of antimatter.",
       "sourceNumber": 90,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -2859,7 +2904,12 @@
             "text": "His relativistic electron equation connected quantum mechanics and special relativity and contributed to the prediction of antimatter. Its historical interpretation developed alongside experiments and quantum field theory."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — the quantised world",
+            "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
+          }
+        ]
       }
     },
     {
@@ -2985,7 +3035,7 @@
       "era": "1868–1934",
       "contribution": "Chemical synthesis of ammonia from atmospheric nitrogen.",
       "sourceNumber": 96,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -2997,7 +3047,12 @@
             "text": "His ammonia synthesis research supplied a route for nitrogen fixation, later scaled industrially with Bosch. His role in chemical warfare illustrates the moral responsibility attached to scientific capability."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — chemistry prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
+          }
+        ]
       }
     },
     {
@@ -3008,7 +3063,7 @@
       "era": "1874–1940",
       "contribution": "Industrial-scale ammonia production and high-pressure chemical engineering.",
       "sourceNumber": 97,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3020,7 +3075,12 @@
             "text": "His high-pressure equipment and process development enabled large-scale ammonia synthesis. Its benefits for agriculture coexist with environmental consequences of intensive nitrogen use and broader industrial applications."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — chemistry prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
+          }
+        ]
       }
     },
     {
@@ -3031,7 +3091,7 @@
       "era": "1901–1994",
       "contribution": "Chemical bonding and molecular structure.",
       "sourceNumber": 98,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3043,7 +3103,12 @@
             "text": "The Nature of the Chemical Bond systematizes relationships among electronic structure, bonding and molecular geometry. His later claims about vitamin C require separate evaluation from his established chemical research."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — chemistry prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
+          }
+        ]
       }
     },
     {
@@ -3261,7 +3326,7 @@
       "era": "1928–2025",
       "contribution": "Co-developed the double-helix model of DNA.",
       "sourceNumber": 106,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3273,7 +3338,12 @@
             "text": "With Francis Crick he proposed the double-helix DNA model in 1953, drawing on evidence from multiple researchers. His later racist statements are not supported by his scientific achievement."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -3284,7 +3354,7 @@
       "era": "1916–2004",
       "contribution": "DNA structure and molecular mechanisms of genetic information.",
       "sourceNumber": 107,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3296,7 +3366,12 @@
             "text": "The double-helix model suggested a mechanism for copying genetic information; later work addressed information flow and the genetic code. Many researchers contributed to testing and extending these ideas."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -3307,7 +3382,7 @@
       "era": "1916–2004",
       "contribution": "X-ray diffraction research contributing to the discovery of DNA structure.",
       "sourceNumber": 108,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3319,7 +3394,12 @@
             "text": "His X-ray studies contributed evidence about DNA fibers during the development of the double-helix model. The history of discovery requires recognition of Franklin, Gosling and other participants."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -3330,7 +3410,7 @@
       "era": "1918–2013",
       "contribution": "Protein and DNA sequencing methods.",
       "sourceNumber": 109,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3342,7 +3422,12 @@
             "text": "His work established the amino-acid sequence of insulin and later a widely used DNA sequencing method. Sequencing enables genetic analysis, but sequence alone does not explain every biological function."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — chemistry prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/all/"
+          }
+        ]
       }
     },
     {
@@ -3586,7 +3671,7 @@
       "era": "1843–1910",
       "contribution": "Methods linking specific microorganisms to infectious diseases.",
       "sourceNumber": 118,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3598,7 +3683,12 @@
             "text": "His work on anthrax, tuberculosis and cholera helped identify disease-associated microorganisms. The criteria associated with his name require modification for infections that cannot be studied through classical culture methods."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -3704,7 +3794,7 @@
       "era": "1898–1968",
       "contribution": "Helped transform penicillin into a clinically usable treatment alongside Ernst Chain and their team.",
       "sourceNumber": 121,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -3716,7 +3806,12 @@
             "text": "With Ernst Chain, Norman Heatley and a wider team, he helped develop methods for purification, testing and production. The transition from discovery to treatment illustrates collaborative biomedical engineering."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physiology or medicine prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-laureates-in-physiology-or-medicine/all/"
+          }
+        ]
       }
     },
     {
@@ -4308,7 +4403,7 @@
       "era": "1874–1937",
       "contribution": "Practical long-distance wireless telegraphy.",
       "sourceNumber": 141,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -4320,7 +4415,12 @@
             "text": "His engineering and business work extended wireless telegraphy across increasing distances, including maritime applications. Radio emerged from the combined contributions of many scientists, engineers and institutions."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physics prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/all/"
+          }
+        ]
       }
     },
     {
@@ -4667,7 +4767,7 @@
       "era": "1923–2005",
       "contribution": "Pioneered the integrated circuit.",
       "sourceNumber": 150,
-      "reviewStatus": "editorial-draft",
+      "reviewStatus": "editorial-reference-consulted",
       "biography": {
         "sections": [
           {
@@ -4679,7 +4779,12 @@
             "text": "In 1958 he demonstrated an integrated circuit in which multiple electronic elements shared a semiconductor substrate. Further manufacturing improvements made dense integrated systems commercially practical."
           }
         ],
-        "references": []
+        "references": [
+          {
+            "label": "Nobel Prize — physics prize archive",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/all/"
+          }
+        ]
       }
     },
     {
