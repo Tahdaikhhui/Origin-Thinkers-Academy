@@ -1,3 +1,4 @@
+import re
 """Smoke-check the actual Pages deployment, not a local preview."""
 import os
 import time
@@ -38,6 +39,16 @@ with sync_playwright() as p:
     expect(atlas.locator(".node.person")).to_have_count(189,timeout=30000)
     expect(atlas.locator(".node")).to_have_count(214)
     expect(atlas.locator(".edge")).to_have_count(269)
+    expect(atlas.locator("#activate")).to_be_visible()
+    expect(atlas.locator("#activate")).to_be_enabled()
+    expect(atlas.locator("#energy .energy-ray")).to_have_count(15)
+    atlas.locator("#activate").click()
+    expect(atlas.locator("body")).to_have_class(re.compile(r"atlas-active"))
+    expect(atlas.locator("#collapse")).to_be_visible()
+    expect(atlas.locator("#activate")).to_be_hidden()
+    atlas.locator("#collapse").click()
+    expect(atlas.locator("#activate")).to_be_visible()
+    expect(atlas.locator("#activate")).to_have_attribute("aria-expanded","false")
     atlas.locator("#options summary").click()
     atlas.locator("#search").fill("Marcus Aurelius")
     atlas.locator("#matches button").filter(has_text="Marcus Aurelius").click()
