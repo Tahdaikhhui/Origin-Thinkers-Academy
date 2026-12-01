@@ -1,6 +1,8 @@
 # Origin Thinkers Academy — repository working rules
 
 - Maintain GitHub Pages and Cloudflare Pages from the same main-branch source. Every production update must build and test both the root Cloudflare export and the GitHub repository-subpath export; retain the Cloudflare production artifact. Verify real hosting deployment status independently. Do not claim a Cloudflare build is published when only an artifact exists.
-- Preserve learner storage keys and existing approved progress. Junior structured curriculum remains separate from the optional resource archive; no automatic cross-level or archive jumps.
-- Keep the approved blue-ribbon emblem (same geometry and palette across both divisions), consistent branding, and responsive dimensional design. Inspirational portraits and biographies only mount after a deliberate selection. Historical connections must not invent direct influences.
+- Preserve learner storage keys and existing approved progress. Junior structured curriculum integrates supplementary level-specific guided activities, books and workshops within each adventure after its foundation trail; no automatic cross-level jumps. Keep optional practice from becoming a competing mandatory progression gate.
+- Keep the approved institutional blue-ribbon emblem unchanged, with distinct Junior seed-of-knowledge and Advanced prism-of-inquiry division emblems, consistent branding, and responsive dimensional design. Inspirational portraits and biographies only mount after a deliberate selection. Historical connections must not invent direct influences.
 - Do not introduce credentials, paid infrastructure, or new payment systems without authorization.
+
+- Treat a release as complete only after production publication is verified; merge validated upgrades, preserve a full Cloudflare root artifact, and distinguish any remaining deployment blocker. Never bypass failed checks.
