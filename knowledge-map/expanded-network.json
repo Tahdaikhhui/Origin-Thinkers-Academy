@@ -1234,7 +1234,29 @@
       "era": "c. 300 BCE",
       "contribution": "Axiomatic geometry and systematic mathematical proof.",
       "sourceNumber": 62,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Little is securely known about Euclid's life. His mathematical activity is associated with Alexandria around 300 BCE, a major centre of Hellenistic scholarship."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Elements organizes geometry and number theory through definitions, assumptions and propositions demonstrated from earlier results. It synthesizes mathematical knowledge developed by earlier Greek thinkers."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "The lasting achievement is the systematic presentation of proof. Modern axiomatizations refine its assumptions, and non-Euclidean geometry shows that alternative geometrical systems are possible."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Euclid of Alexandria",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+          }
+        ]
+      }
     },
     {
       "id": "archimedes-of-syracuse",
@@ -1244,7 +1266,29 @@
       "era": "c. 287–212 BCE",
       "contribution": "Mechanics, hydrostatics and advanced geometrical methods.",
       "sourceNumber": 63,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Archimedes lived in Syracuse during the Hellenistic period and combined mathematical investigations with problems in mechanics and practical engineering."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His geometrical works established methods for determining areas and volumes, while his mechanics investigated levers, equilibrium and floating bodies. His approximation of pi used systematic geometrical bounds."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His methods anticipate aspects of integration without being identical to modern calculus. The connection between mathematical argument and physical modeling remains central to engineering."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Archimedes of Syracuse",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/"
+          }
+        ]
+      }
     },
     {
       "id": "aryabhata",
@@ -1254,7 +1298,29 @@
       "era": "476–c. 550",
       "contribution": "Mathematical astronomy, trigonometry and numerical methods.",
       "sourceNumber": 64,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Aryabhata the Elder was an Indian mathematician and astronomer active around the turn of the sixth century. Details of his life remain limited."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Aryabhatiya presents arithmetic, algebra, trigonometric methods and astronomical calculations in compact verse. His mathematical procedures addressed practical problems in timekeeping and celestial motion."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work demonstrates the depth of India's mathematical astronomy. Its astronomical models belong to their historical context, while its computational methods illustrate enduring mathematical ingenuity."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Aryabhata",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+          }
+        ]
+      }
     },
     {
       "id": "brahmagupta",
@@ -1264,7 +1330,29 @@
       "era": "598–c. 670",
       "contribution": "Arithmetic rules involving zero and negative numbers.",
       "sourceNumber": 65,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Brahmagupta composed mathematical and astronomical works in seventh-century India, including a major treatise written in 628 at Bhillamala."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "The Brahmasphutasiddhanta discusses arithmetic involving zero and negative quantities, quadratic equations and numerical algorithms. It combines computational techniques with astronomical inquiry."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His treatment of signed numbers and zero was an important step in arithmetic. Some historical rules, especially those involving division by zero, differ from modern mathematics."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Brahmagupta",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+          }
+        ]
+      }
     },
     {
       "id": "khwarizmi",
@@ -1342,17 +1430,61 @@
       "era": "c. 1170–1240s",
       "contribution": "Popularized Hindu-Arabic arithmetic in medieval Europe.",
       "sourceNumber": 67,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Leonardo of Pisa encountered mathematical traditions around the Mediterranean and brought knowledge of practical calculation into his writing for European readers."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Liber abaci, first published in 1202, explained the usefulness of decimal place-value notation and Hindu-Arabic numerals for commerce and mathematical problems. His famous sequence appears in a particular counting problem."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His contribution was transmission and mathematical development rather than invention of the numeral system. The history illustrates how knowledge travels between cultures and becomes useful in new settings."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Leonardo Fibonacci",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+          }
+        ]
+      }
     },
     {
       "id": "madhava-of-sangamagrama",
       "type": "person",
       "label": "Madhava of Sangamagrama",
       "sourceName": "Madhava of Sangamagrama",
-      "era": "c. 1340–1425",
+      "era": "c. 1350–1425",
       "contribution": "Infinite series and early mathematical analysis in India.",
       "sourceNumber": 68,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Madhava worked in Kerala in southern India around the fourteenth and early fifteenth centuries, and is associated with a school of mathematical astronomy."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Later Kerala mathematical writings attribute to him series expansions for trigonometric functions and methods for approximating numerical constants. Such results explore infinite processes through finite calculations."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His achievements show that sophisticated analysis developed outside early modern Europe. Much of the evidence is transmitted by later authors, and direct historical transmission to European calculus should not be asserted without evidence."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Madhava of Sangamagrama",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+          }
+        ]
+      }
     },
     {
       "id": "blaise-pascal",
@@ -1362,7 +1494,29 @@
       "era": "1623–1662",
       "contribution": "Probability theory, mechanical calculation and fluid mechanics.",
       "sourceNumber": 69,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Pascal pursued mathematics and natural philosophy in seventeenth-century France, contributing to geometry, calculation and investigations of physical phenomena."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His correspondence with Fermat addressed the mathematics of chance, while his work on conic sections advanced geometry. His investigations also included mechanical calculation and the pressure exerted by fluids."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His research connects abstract mathematical reasoning to practical uncertainty and measurement. Probability theory emerged through the contributions of several researchers rather than one isolated discovery."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Blaise Pascal",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
+          }
+        ]
+      }
     },
     {
       "id": "gottfried-wilhelm-leibniz",
@@ -1372,7 +1526,29 @@
       "era": "1646–1716",
       "contribution": "Independently developed calculus; advanced binary arithmetic.",
       "sourceNumber": 70,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Leibniz worked across philosophy, law, mathematics and mechanical calculation in early modern Europe."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His independently developed calculus introduced powerful notation for differentials and integrals. His investigations of symbolic reasoning and calculation also explored arithmetic representation and mechanical procedures."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His notation remains central to mathematical analysis. The development of calculus involved independent work by Newton and Leibniz, and their historical formulations differ from later rigorous treatments of limits."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Gottfried Wilhelm Leibniz",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
+          }
+        ]
+      }
     },
     {
       "id": "thomas-bayes",
@@ -1382,7 +1558,29 @@
       "era": "c. 1701–1761",
       "contribution": "Foundational mathematical framework for probabilistic inference.",
       "sourceNumber": 71,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bayes was an English nonconformist minister and mathematician whose probability research became widely known after his death."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His posthumously published essay investigated how observations can support inference about an unknown probability. The work became part of the history of inverse probability and what is now called Bayesian inference."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "Bayesian methods combine assumptions with evidence to update uncertainty. The modern framework owes much to subsequent mathematical developments; the quality of conclusions depends on the model and prior assumptions."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Thomas Bayes",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/"
+          }
+        ]
+      }
     },
     {
       "id": "leonhard-euler",
@@ -1392,7 +1590,29 @@
       "era": "1707–1783",
       "contribution": "Mathematical analysis, graph theory and mathematical notation.",
       "sourceNumber": 72,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Born in Basel, Euler developed a prolific career in mathematics and scientific calculation, working in European centres of scholarship including Saint Petersburg and Berlin."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "He contributed to analysis, number theory, geometry and mechanics, and helped establish mathematical notation used today. His treatment of the Königsberg bridge problem became a landmark in the history of graph theory."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work shows the power of representing diverse problems with common mathematical structures. It provides tools for modern modeling, though individual results must be applied within their stated assumptions."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Leonhard Euler",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
+          }
+        ]
+      }
     },
     {
       "id": "carl-friedrich-gauss",
@@ -1402,7 +1622,29 @@
       "era": "1777–1855",
       "contribution": "Number theory, statistics, geometry and mathematical physics.",
       "sourceNumber": 73,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Gauss worked in Göttingen across mathematics, astronomy and physical measurement, bringing exact calculation to problems of both theory and observation."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "Disquisitiones Arithmeticae systematized important results in number theory. His later investigations addressed geometry, geodesy, astronomy and magnetism, alongside methods for analyzing observations."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "His work connects abstract mathematics with the interpretation of measurements. Techniques bearing his name have broader histories and should not all be attributed solely to him."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Carl Friedrich Gauss",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+          }
+        ]
+      }
     },
     {
       "id": "george-boole",
@@ -1412,7 +1654,29 @@
       "era": "1815–1864",
       "contribution": "Boolean algebra, underlying modern digital logic.",
       "sourceNumber": 74,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Boole was an English mathematician who developed an academic career despite limited formal mathematical schooling in his early life."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His writings on mathematical logic express logical relations using algebraic operations. The Laws of Thought (1854) became an important part of the development of symbolic logic."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "Later work connected Boolean algebra with switching circuits and digital computing. Boole did not invent the electronic computer; his mathematics supplied a key conceptual tool used by subsequent engineers."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: George Boole",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/"
+          }
+        ]
+      }
     },
     {
       "id": "bernhard-riemann",
@@ -1422,7 +1686,29 @@
       "era": "1826–1866",
       "contribution": "Geometry of curved spaces and advanced mathematical analysis.",
       "sourceNumber": 75,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Riemann studied and worked in nineteenth-century German mathematics, exploring questions about analysis and the foundations of geometry."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His account of integration clarified how areas can be defined mathematically, while his work on geometry explored spaces with more general curvature. His research in complex analysis also raised enduring questions in number theory."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "Riemannian geometry supplied mathematical tools later used in relativity. The historical connection illustrates how an abstract mathematical theory can become essential to physical modeling."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Bernhard Riemann",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
+          }
+        ]
+      }
     },
     {
       "id": "emmy-noether",
@@ -1432,7 +1718,29 @@
       "era": "1882–1935",
       "contribution": "Abstract algebra and the relationship between symmetry and conservation laws.",
       "sourceNumber": 76,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Noether developed her mathematical career in Germany and later the United States, overcoming institutional barriers to women's participation in academic mathematics."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "She transformed abstract algebra through structural approaches to rings and ideals. Her theorem connecting continuous symmetries with conservation laws is fundamental to mathematical physics."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "Her methods encourage the search for invariant structures rather than isolated calculations. The conservation-law result has precise mathematical conditions and should not be generalized without checking them."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Emmy Noether",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+          }
+        ]
+      }
     },
     {
       "id": "kurt-godel",
@@ -1442,7 +1750,29 @@
       "era": "1906–1978",
       "contribution": "Incompleteness theorems and fundamental limits of formal mathematical systems.",
       "sourceNumber": 77,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "source-checked-editorial",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Gödel developed mathematical logic in the intellectual environment of Vienna and later continued research at Princeton."
+          },
+          {
+            "heading": "Ideas, discoveries and major works",
+            "text": "His incompleteness results show limitations of consistent, effectively axiomatized formal systems sufficiently expressive to represent arithmetic. Such systems cannot settle every statement within their own formal framework."
+          },
+          {
+            "heading": "Enduring significance and limitations",
+            "text": "The results identify precise limits of formal proof. They do not demonstrate that all reasoning is impossible or settle broad claims about human consciousness or artificial intelligence."
+          }
+        ],
+        "references": [
+          {
+            "label": "University of St Andrews — MacTutor: Kurt Gödel",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/"
+          }
+        ]
+      }
     },
     {
       "id": "hasan-ibn-al-haytham",
