@@ -100,3 +100,6 @@ The approved traced, editable SVG replaces the prior abstract marks; the Junior 
 
 ## Subject depth increment
 80 additional authored lessons: two per domain in each of the five Junior adventures, bringing the subject library to 200 (40 per adventure, five per subject), with 400 guided and transfer questions plus 200 practical activities. The 125 mandatory steps remain intact: 325 combined authored lesson/step records, excluding legacy catalog/workshops. New lessons follow existing IDs in each domain and require named foundation prerequisites. Error feedback now repeats the concept explanation and offers spoken hints. No changes to approval criteria, learner storage or the Advanced curriculum. Content remains original and pending independent educator review.
+
+## Inspirational Board discovery rooms
+The entrance board starts collapsed. Visitors open five subject rooms, choose a named thinker, and only then mount a single portrait and its contribution. No search field, no automatic image grid and no eager remote portrait requests. Breadcrumbs, back/previous/next controls, focus management, responsive dimensional cards and reduced-motion support are included in both React and original static workspaces. Existing 24 curated profiles and source/license information remain unchanged; portrait delivery depends on the external source.
