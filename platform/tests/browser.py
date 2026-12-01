@@ -38,6 +38,13 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".trail-steps button")).to_have_count(20)
             expect(page.locator(".trail-steps button").nth(1)).to_be_disabled()
             page.locator(".trail-steps button").first.click()
+            expect(page.get_by_role("button",name="Try with me →")).to_be_disabled()
+            def watch_demo():
+                for _ in range(15):
+                    if page.get_by_role("button",name="Try with me →").is_enabled(): break
+                    page.locator(".concrete-studio .primary").click()
+                expect(page.get_by_role("button",name="Try with me →")).to_be_enabled()
+            watch_demo()
             page.get_by_role("button",name="Try with me →").click()
             page.locator(".trail-objects button").nth(0).click()
             expect(page.get_by_role("button",name="Try by myself →")).to_be_disabled()
@@ -71,6 +78,7 @@ with TemporaryDirectory() as temp:
                 expect(page.locator(".trail-feedback")).to_contain_text("You did it!")
             def finish_trail_task(i,t):
                 page.locator(".trail-steps button").nth(i).click()
+                watch_demo()
                 page.get_by_role("button",name="Try with me →").click()
                 solve_trail_round(t["guided"])
                 page.get_by_role("button",name="Try by myself →").click()
@@ -80,7 +88,11 @@ with TemporaryDirectory() as temp:
                 if i>0: finish_trail_task(i,t)
             page.get_by_role("button",name="Show what I can do →",exact=True).click()
             expect(page.get_by_role("button",name="Finish this adventure",exact=True)).to_be_disabled()
-            page.get_by_role("checkbox",name="Grown-up:",exact=False).check()
+            checks=page.get_by_role("checkbox",name="Grown-up:",exact=False)
+            expect(checks).to_have_count(4)
+            checks.first.check()
+            expect(page.get_by_role("button",name="Finish this adventure",exact=True)).to_be_disabled()
+            for box in checks.all(): box.check()
             page.get_by_role("button",name="Finish this adventure",exact=True).click()
             expect(page.get_by_role("heading",name="Choose your learning adventure")).to_be_visible()
             expect(page.locator(".trail-worldcard").nth(1).get_by_role("button")).to_be_enabled()

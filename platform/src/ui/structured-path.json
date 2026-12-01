@@ -336,7 +336,7 @@
     "level": 0,
     "domain": "Quantity",
     "title": "Same amount",
-    "teach": "When each thing has a partner and nothing is left over, the groups have the same amount.",
+    "teach": "Give every object a partner. If nothing remains in either group, both groups contain the same amount. You do not need written numbers to see this.",
     "adult": "Pair large blocks with cups. Check whether there are leftovers.",
     "guided": {
       "kind": "pairs",
@@ -762,9 +762,9 @@
       "kind": "choose",
       "prompt": "Find the same written letter.",
       "options": [
-        "n",
+        "m",
         "i",
-        "m"
+        "s"
       ],
       "answer": 1,
       "model": "i"
@@ -773,8 +773,8 @@
       "kind": "choose",
       "prompt": "Which letter represents the first sound in ink?",
       "options": [
+        "s",
         "m",
-        "n",
         "i"
       ],
       "answer": 2,
@@ -1968,6 +1968,36 @@
     }
   },
   {
+    "id": "trail-2-deep-vowels",
+    "level": 2,
+    "domain": "Reading",
+    "title": "Hear and read the short vowels",
+    "teach": "In these regular words, the middle vowel changes the sound and the meaning. Listen to cap, cup and cop. Blend from left to right.",
+    "adult": "Model cap, cup and cop in your accent; ask the child to read a different regular word with each vowel.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which word matches a cup?",
+      "options": [
+        "cap",
+        "cup",
+        "cop"
+      ],
+      "answer": 1,
+      "model": "☕"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which word matches a hat with a peak?",
+      "options": [
+        "cup",
+        "cop",
+        "cap"
+      ],
+      "answer": 2,
+      "model": "🧢"
+    }
+  },
+  {
     "id": "trail-2-1",
     "level": 2,
     "domain": "Reading",
@@ -2002,6 +2032,44 @@
         "d",
         "o",
         "g"
+      ]
+    }
+  },
+  {
+    "id": "trail-2-deep-sound-change",
+    "level": 2,
+    "domain": "Reading",
+    "title": "Change one sound at a time",
+    "teach": "Change the beginning sound while keeping the other sounds. Sat becomes pat; the new word has a new meaning.",
+    "adult": "Ask the child to change mat into sat using paper letter cards, then read both aloud.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "Change pin into tin.",
+      "options": [
+        "p",
+        "t",
+        "i",
+        "n"
+      ],
+      "answer": [
+        "t",
+        "i",
+        "n"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "Change cat into mat.",
+      "options": [
+        "c",
+        "m",
+        "a",
+        "t"
+      ],
+      "answer": [
+        "m",
+        "a",
+        "t"
       ]
     }
   },
@@ -2072,6 +2140,64 @@
         "The cat sits"
       ],
       "answer": 0,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-2-deep-ten-and-ones",
+    "level": 2,
+    "domain": "Numbers",
+    "title": "Build numbers beyond ten",
+    "teach": "A group of ten and extra ones make a teen number. Count the full group of ten first, then count on.",
+    "adult": "Make a bundle of ten large safe items and three single items. Ask the child to make fourteen independently.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Ten and three more make how many?",
+      "options": [
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 1,
+      "model": "10 + ● ● ●"
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Ten and six more make how many?",
+      "options": [
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": 1,
+      "model": "10 + ● ● ● ● ● ●"
+    }
+  },
+  {
+    "id": "trail-2-deep-compare-teen",
+    "level": 2,
+    "domain": "Numbers",
+    "title": "Compare teen numbers",
+    "teach": "Compare tens first. When both numbers have one ten, compare the extra ones.",
+    "adult": "Make fourteen and sixteen with a bundle of ten and loose objects. Ask which is greater and why.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which is greater?",
+      "options": [
+        "13",
+        "17"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which is smaller?",
+      "options": [
+        "18",
+        "15"
+      ],
+      "answer": 1,
       "model": ""
     }
   },
@@ -2166,6 +2292,36 @@
     }
   },
   {
+    "id": "trail-2-deep-turns",
+    "level": 2,
+    "domain": "Geometry",
+    "title": "Turn a shape without changing it",
+    "teach": "A shape remains the same kind when turned. Count its sides and corners rather than judging its direction.",
+    "adult": "Turn a paper triangle and rectangle. Ask the child to identify them after each turn.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which shape is still a triangle after turning?",
+      "options": [
+        "○",
+        "▽",
+        "□"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which shape has four equal sides after a turn?",
+      "options": [
+        "◇",
+        "△",
+        "○"
+      ],
+      "answer": 0,
+      "model": ""
+    }
+  },
+  {
     "id": "trail-2-7",
     "level": 2,
     "domain": "Geometry",
@@ -2192,6 +2348,40 @@
       ],
       "answer": 1,
       "model": ""
+    }
+  },
+  {
+    "id": "trail-2-deep-grid",
+    "level": 2,
+    "domain": "Reasoning",
+    "title": "Follow directions on a small grid",
+    "teach": "A grid has rows and columns. Follow one instruction at a time and remember where you stopped.",
+    "adult": "Use a paper grid and a large toy. Give a direction, then let the child give directions.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "From the lower left, move right then up.",
+      "options": [
+        "up",
+        "right",
+        "left"
+      ],
+      "answer": [
+        "right",
+        "up"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "From the upper right, move left then down.",
+      "options": [
+        "down",
+        "right",
+        "left"
+      ],
+      "answer": [
+        "left",
+        "down"
+      ]
     }
   },
   {
@@ -2227,6 +2417,84 @@
       "answer": [
         "9",
         "11"
+      ]
+    }
+  },
+  {
+    "id": "trail-3-deep-digraph",
+    "level": 3,
+    "domain": "Reading",
+    "title": "Two letters can represent one sound",
+    "teach": "In ship, sh represents one sound. In chip, ch represents a different sound. Blend the sound groups, not every letter separately.",
+    "adult": "Model ship and chip, then ask the child to read shop and chop aloud.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "Build ship using sound groups.",
+      "options": [
+        "ch",
+        "p",
+        "sh",
+        "i"
+      ],
+      "answer": [
+        "sh",
+        "i",
+        "p"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "Build chop.",
+      "options": [
+        "sh",
+        "o",
+        "ch",
+        "p"
+      ],
+      "answer": [
+        "ch",
+        "o",
+        "p"
+      ]
+    }
+  },
+  {
+    "id": "trail-3-deep-blends",
+    "level": 3,
+    "domain": "Reading",
+    "title": "Keep both sounds in a blend",
+    "teach": "In stop, s and t are two separate sounds. In frog, f and r remain separate sounds. Blend without adding an extra vowel.",
+    "adult": "Ask the child to blend stop, frog, then a new word such as clap.",
+    "guided": {
+      "kind": "tiles",
+      "prompt": "Build stop.",
+      "options": [
+        "o",
+        "s",
+        "p",
+        "t"
+      ],
+      "answer": [
+        "s",
+        "t",
+        "o",
+        "p"
+      ]
+    },
+    "transfer": {
+      "kind": "tiles",
+      "prompt": "Build frog.",
+      "options": [
+        "r",
+        "g",
+        "f",
+        "o"
+      ],
+      "answer": [
+        "f",
+        "r",
+        "o",
+        "g"
       ]
     }
   },
@@ -2327,6 +2595,66 @@
     }
   },
   {
+    "id": "trail-3-deep-place-value",
+    "level": 3,
+    "domain": "Numbers",
+    "title": "Group tens and ones",
+    "teach": "Ten ones can be exchanged for one ten. A two-digit numeral tells how many tens and ones are present.",
+    "adult": "Use bundled large sticks or drawings to represent forty-two and twenty-seven.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Four tens and two ones make?",
+      "options": [
+        "24",
+        "42",
+        "40"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Seven tens and three ones make?",
+      "options": [
+        "37",
+        "70",
+        "73"
+      ],
+      "answer": 2,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-3-deep-regroup",
+    "level": 3,
+    "domain": "Numbers",
+    "title": "Add across ten",
+    "teach": "Use enough ones to make ten, then add what remains. Eight plus five is eight plus two plus three.",
+    "adult": "Use large counters to model nine plus four, then solve eight plus six.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "8 + 5 = ?",
+      "options": [
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "9 + 6 = ?",
+      "options": [
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": 1,
+      "model": ""
+    }
+  },
+  {
     "id": "trail-3-4",
     "level": 3,
     "domain": "Numbers",
@@ -2387,6 +2715,36 @@
     }
   },
   {
+    "id": "trail-3-deep-measure",
+    "level": 3,
+    "domain": "Geometry",
+    "title": "Measure with equal units",
+    "teach": "A length measurement uses equal units placed end to end without gaps. Starting away from zero requires subtracting the start mark.",
+    "adult": "Measure a paper strip with identical tiles, then a different strip.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "A strip starts at ruler mark 2 and ends at 7. How long?",
+      "options": [
+        "7",
+        "5",
+        "9"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "A strip starts at 3 and ends at 9. How long?",
+      "options": [
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "model": ""
+    }
+  },
+  {
     "id": "trail-3-6",
     "level": 3,
     "domain": "Geometry",
@@ -2411,6 +2769,36 @@
         "14",
         "7",
         "10"
+      ],
+      "answer": 2,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-3-deep-observe",
+    "level": 3,
+    "domain": "Science",
+    "title": "Observe before explaining",
+    "teach": "An observation describes what was seen or measured. An explanation proposes why it happened. Separate them before testing an idea.",
+    "adult": "Watch an ice cube melt safely. Ask the child to state an observation and then an explanation.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which is an observation?",
+      "options": [
+        "The plant was 8 cm tall.",
+        "It grew because it liked the pot.",
+        "It wanted more light."
+      ],
+      "answer": 0,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which is an observation?",
+      "options": [
+        "The water wanted to move.",
+        "The cup was jealous.",
+        "The ice became liquid."
       ],
       "answer": 2,
       "model": ""
@@ -2478,6 +2866,66 @@
         "left",
         "down"
       ]
+    }
+  },
+  {
+    "id": "trail-4-deep-long-vowels",
+    "level": 4,
+    "domain": "Reading",
+    "title": "Compare short and long vowel patterns",
+    "teach": "In many regular words, final silent e changes the preceding vowel sound: cap becomes cape. English has exceptions.",
+    "adult": "Model hop and hope, then ask the child to read kit and kite.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which word has the long vowel pattern?",
+      "options": [
+        "hop",
+        "hope",
+        "hot"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which word has the long vowel pattern?",
+      "options": [
+        "kit",
+        "kitten",
+        "kite"
+      ],
+      "answer": 2,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-4-deep-facts",
+    "level": 4,
+    "domain": "Reading",
+    "title": "Separate a fact from an interpretation",
+    "teach": "A fact can be checked against evidence. An interpretation explains or judges something and may need support.",
+    "adult": "Read a short factual description and distinguish one measurement from one opinion.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which statement can be directly checked?",
+      "options": [
+        "The tower is beautiful.",
+        "The tower has six floors.",
+        "The tower is the best."
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which is an interpretation rather than a measurement?",
+      "options": [
+        "The plant is 12 cm tall.",
+        "The pot is 8 cm wide.",
+        "The plant looks happier."
+      ],
+      "answer": 2,
+      "model": ""
     }
   },
   {
@@ -2583,6 +3031,66 @@
     }
   },
   {
+    "id": "trail-4-deep-two-digit",
+    "level": 4,
+    "domain": "Numbers",
+    "title": "Regroup tens and ones",
+    "teach": "Add ones to ones and tens to tens. Exchange ten ones for one ten. For subtraction, exchange a ten for ten ones when needed.",
+    "adult": "Use drawings of tens and ones to solve twenty-eight plus fourteen, then thirty-two minus fifteen.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "28 + 14 = ?",
+      "options": [
+        "32",
+        "42",
+        "43"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "32 − 15 = ?",
+      "options": [
+        "17",
+        "23",
+        "27"
+      ],
+      "answer": 0,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-4-deep-equal-parts",
+    "level": 4,
+    "domain": "Numbers",
+    "title": "Make equal fraction parts",
+    "teach": "A fraction describes equal parts of the same whole. Unequal sections do not represent equal fractional parts.",
+    "adult": "Fold a paper rectangle into four equal parts. Compare one half with two quarters.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Which equals one half of the same whole?",
+      "options": [
+        "1/4",
+        "2/4",
+        "3/4"
+      ],
+      "answer": 1,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Which equals three quarters of the same whole?",
+      "options": [
+        "3/8",
+        "4/8",
+        "6/8"
+      ],
+      "answer": 2,
+      "model": ""
+    }
+  },
+  {
     "id": "trail-4-4",
     "level": 4,
     "domain": "Numbers",
@@ -2609,6 +3117,36 @@
         "9"
       ],
       "answer": 1,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-4-deep-two-step",
+    "level": 4,
+    "domain": "Numbers",
+    "title": "Plan a two-step calculation",
+    "teach": "Choose the first operation from the situation, then use its result in the next operation. Check the meaning of the final answer.",
+    "adult": "Create a pretend shop problem with two purchases and a remaining balance.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "You have 25 tokens. Spend 6 and 9. How many remain?",
+      "options": [
+        "10",
+        "15",
+        "19"
+      ],
+      "answer": 0,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "Three boxes hold 4 pens each. Give away 5. How many remain?",
+      "options": [
+        "7",
+        "12",
+        "17"
+      ],
+      "answer": 0,
       "model": ""
     }
   },
@@ -2697,6 +3235,36 @@
         "The object's identity.",
         "The shadow edges may be less sharp.",
         "The ground becomes a triangle."
+      ],
+      "answer": 1,
+      "model": ""
+    }
+  },
+  {
+    "id": "trail-4-deep-fair-design",
+    "level": 4,
+    "domain": "Engineering",
+    "title": "Test a design against evidence",
+    "teach": "A design is judged by explicit criteria. Test alternatives under comparable conditions, record results, and revise the weaker design.",
+    "adult": "Build two safe paper bridges with the same paper allowance; compare how many light paper pieces each supports.",
+    "guided": {
+      "kind": "choose",
+      "prompt": "Compare two paper bridges fairly. What should match?",
+      "options": [
+        "Paper allowance and test load method.",
+        "Only their color.",
+        "Nothing; change everything."
+      ],
+      "answer": 0,
+      "model": ""
+    },
+    "transfer": {
+      "kind": "choose",
+      "prompt": "A revised bridge meets the cost limit and carries more test pieces. What should be recorded?",
+      "options": [
+        "Only its color.",
+        "The actual cost, test conditions and supported load.",
+        "Only a favorite design."
       ],
       "answer": 1,
       "model": ""

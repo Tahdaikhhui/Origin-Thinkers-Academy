@@ -1,0 +1,1754 @@
+{
+  "trail-0-1": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "This is a red apple. Look at its shape and color.",
+        "groups": [
+          "🍎"
+        ]
+      },
+      {
+        "text": "This is a ball. A ball is round and can roll. Point to the ball with your grown-up.",
+        "groups": [
+          "⚽"
+        ]
+      }
+    ]
+  },
+  "trail-0-2": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at this apple.",
+        "groups": [
+          "🍎"
+        ]
+      },
+      {
+        "text": "Another apple looks the same. These pictures match.",
+        "groups": [
+          "🍎",
+          "🍎"
+        ]
+      }
+    ]
+  },
+  "trail-0-3": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "These two balls look the same.",
+        "groups": [
+          "⚽",
+          "⚽"
+        ]
+      },
+      {
+        "text": "This leaf looks different from the balls.",
+        "groups": [
+          "⚽ ⚽",
+          "🍃"
+        ]
+      }
+    ]
+  },
+  "trail-0-4": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at the round edge of this plate.",
+        "groups": [
+          "○"
+        ]
+      },
+      {
+        "text": "This outline is also round. The triangle has a different outline.",
+        "groups": [
+          "●",
+          "▲"
+        ]
+      }
+    ]
+  },
+  "trail-0-5": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Listen: shoe. Look at a shoe.",
+        "groups": [
+          "👟"
+        ]
+      },
+      {
+        "text": "Listen: bird. This picture shows a bird.",
+        "groups": [
+          "🐦"
+        ]
+      }
+    ]
+  },
+  "trail-0-6": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Here is a foot.",
+        "groups": [
+          "🦶"
+        ]
+      },
+      {
+        "text": "A shoe goes on a foot. These things belong together.",
+        "groups": [
+          "🦶",
+          "👟"
+        ]
+      }
+    ]
+  },
+  "trail-0-7": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at the hand pointing up.",
+        "groups": [
+          "👆"
+        ]
+      },
+      {
+        "text": "The other hand points down. Move your hand down with a grown-up.",
+        "groups": [
+          "👇"
+        ]
+      }
+    ]
+  },
+  "trail-0-8": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Here is a small ball.",
+        "groups": [
+          "⚽"
+        ]
+      },
+      {
+        "text": "This is a bigger ball. It takes up more space.",
+        "groups": [
+          "⚽",
+          "⚽"
+        ]
+      }
+    ]
+  },
+  "trail-0-9": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "An apple and a pear are fruits.",
+        "groups": [
+          "🍎",
+          "🍐"
+        ]
+      },
+      {
+        "text": "A dog is an animal, so it belongs with other animals.",
+        "groups": [
+          "🐶",
+          "🐱"
+        ]
+      }
+    ]
+  },
+  "trail-0-10": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "The basket has an apple in it.",
+        "groups": [
+          "🧺 🍎"
+        ]
+      },
+      {
+        "text": "Take the apple away. The basket is empty; nothing is inside.",
+        "groups": [
+          "🧺"
+        ]
+      }
+    ]
+  },
+  "trail-0-11": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at the rabbits and their carrots.",
+        "groups": [
+          "🐰 🐰",
+          "🥕 🥕"
+        ]
+      },
+      {
+        "text": "Give each rabbit a carrot. No rabbit gets left out.",
+        "groups": [
+          "🐰 + 🥕",
+          "🐰 + 🥕"
+        ]
+      }
+    ]
+  },
+  "trail-0-12": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Match each apple to a basket.",
+        "groups": [
+          "🍎 🍎",
+          "🧺 🧺"
+        ]
+      },
+      {
+        "text": "Nothing is left over. The groups have the same amount.",
+        "groups": [
+          "🍎 + 🧺",
+          "🍎 + 🧺"
+        ]
+      }
+    ]
+  },
+  "trail-0-13": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Give each dog a bowl.",
+        "groups": [
+          "🐶 🐶",
+          "🥣 🥣 🥣"
+        ]
+      },
+      {
+        "text": "Every dog has a bowl, but a bowl is left over. There are more bowls than dogs.",
+        "groups": [
+          "🐶 + 🥣",
+          "🐶 + 🥣",
+          "🥣"
+        ]
+      }
+    ]
+  },
+  "trail-0-18": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at a group of apples close together.",
+        "groups": [
+          "🍎 🍎 🍎"
+        ]
+      },
+      {
+        "text": "Move the same apples apart. None was added or removed, so the amount stays the same.",
+        "groups": [
+          "🍎       🍎       🍎"
+        ]
+      }
+    ]
+  },
+  "trail-0-19": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Trace this round outline. It has no sharp corners.",
+        "groups": [
+          "○"
+        ]
+      },
+      {
+        "text": "Trace this triangle. Stop at each corner.",
+        "groups": [
+          "△"
+        ]
+      }
+    ]
+  },
+  "trail-0-20": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at the little pattern: ball, apple.",
+        "groups": [
+          "⚽",
+          "🍎"
+        ]
+      },
+      {
+        "text": "Repeat the same little pattern: ball, apple, ball, apple.",
+        "groups": [
+          "⚽ 🍎",
+          "⚽ 🍎"
+        ]
+      }
+    ]
+  },
+  "trail-0-14": {
+    "kind": "count",
+    "items": [
+      "🍎"
+    ],
+    "symbol": false
+  },
+  "trail-0-15": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎"
+    ],
+    "symbol": false
+  },
+  "trail-0-16": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": false
+  },
+  "trail-0-17": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": false
+  },
+  "trail-1-numeral-0": {
+    "kind": "count",
+    "items": [],
+    "symbol": true
+  },
+  "trail-1-numeral-1": {
+    "kind": "count",
+    "items": [
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-2": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-3": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-4": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-5": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-6": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-7": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-8": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-9": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-numeral-10": {
+    "kind": "count",
+    "items": [
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎",
+      "🍎"
+    ],
+    "symbol": true
+  },
+  "trail-1-letter-s": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter s. Trace its shape with a finger.",
+        "groups": [
+          "s"
+        ]
+      },
+      {
+        "text": "Look at lowercase s. Curve down, then curve back; trace the shape. Listen to sun. A grown-up models /s/. Listen for the first sound.",
+        "groups": [
+          "s",
+          "🧦"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-a": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter a. Trace its shape with a finger.",
+        "groups": [
+          "a"
+        ]
+      },
+      {
+        "text": "Look at lowercase a. Start with a small circle and add a short downstroke. Listen to apple. A grown-up models the short a in cat. Listen for the first sound.",
+        "groups": [
+          "a",
+          "🐜"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-t": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter t. Trace its shape with a finger.",
+        "groups": [
+          "t"
+        ]
+      },
+      {
+        "text": "Look at lowercase t. Make a short upright stroke and a small cross stroke. Listen to top. A grown-up models /t/. Listen for the first sound.",
+        "groups": [
+          "t",
+          "🚰"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-p": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter p. Trace its shape with a finger.",
+        "groups": [
+          "p"
+        ]
+      },
+      {
+        "text": "Look at lowercase p. Draw a downstroke and a rounded loop on its right. Listen to pen. A grown-up models /p/. Listen for the first sound.",
+        "groups": [
+          "p",
+          "🐷"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-i": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter i. Trace its shape with a finger.",
+        "groups": [
+          "i"
+        ]
+      },
+      {
+        "text": "Look at lowercase i. Draw a short stroke with a dot above it. Listen to insect. A grown-up models the short i in sit. Listen for the first sound.",
+        "groups": [
+          "i",
+          "🖋"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-n": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter n. Trace its shape with a finger.",
+        "groups": [
+          "n"
+        ]
+      },
+      {
+        "text": "Look at lowercase n. Draw a short stroke and an arch. Listen to nest. A grown-up models /n/. Listen for the first sound.",
+        "groups": [
+          "n",
+          "👃"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-m": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter m. Trace its shape with a finger.",
+        "groups": [
+          "m"
+        ]
+      },
+      {
+        "text": "Look at lowercase m. Draw a short upright stroke and two humps. Listen to moon. A grown-up models /m/. Listen for the first sound.",
+        "groups": [
+          "m",
+          "🗺️"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-d": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter d. Trace its shape with a finger.",
+        "groups": [
+          "d"
+        ]
+      },
+      {
+        "text": "Look at lowercase d. Draw a small circle and a tall upright stroke on its right. Listen to dog. A grown-up models /d/. Listen for the first sound.",
+        "groups": [
+          "d",
+          "🦆"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-g": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter g. Trace its shape with a finger.",
+        "groups": [
+          "g"
+        ]
+      },
+      {
+        "text": "Look at lowercase g. Make a small rounded loop with a stroke that extends below the line; some printed forms differ. Listen to goat. A grown-up models the hard g in goat. Listen for the first sound.",
+        "groups": [
+          "g",
+          "🚪"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-o": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter o. Trace its shape with a finger.",
+        "groups": [
+          "o"
+        ]
+      },
+      {
+        "text": "Look at lowercase o. Draw a closed round shape. Listen to octopus. A grown-up models the short o in hot. Listen for the first sound.",
+        "groups": [
+          "o",
+          "🔛"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-c": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter c. Trace its shape with a finger.",
+        "groups": [
+          "c"
+        ]
+      },
+      {
+        "text": "Look at lowercase c. Draw a rounded shape that stays open on the right. Listen to cat. A grown-up models /k/ in cat. Listen for the first sound.",
+        "groups": [
+          "c",
+          "☕"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-k": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter k. Trace its shape with a finger.",
+        "groups": [
+          "k"
+        ]
+      },
+      {
+        "text": "Look at lowercase k. Draw a tall line, then two slanting strokes that meet it. Listen to kite. A grown-up models /k/. Listen for the first sound.",
+        "groups": [
+          "k",
+          "🔑"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-e": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter e. Trace its shape with a finger.",
+        "groups": [
+          "e"
+        ]
+      },
+      {
+        "text": "Look at lowercase e. Make a small horizontal stroke and a curved open loop. Listen to egg. A grown-up models the short e in bed. Listen for the first sound.",
+        "groups": [
+          "e",
+          "📐"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-u": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter u. Trace its shape with a finger.",
+        "groups": [
+          "u"
+        ]
+      },
+      {
+        "text": "Look at lowercase u. Draw a curved bottom with upright sides. Listen to umbrella. A grown-up models the short u in cup. Listen for the first sound.",
+        "groups": [
+          "u",
+          "⬆️"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-r": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter r. Trace its shape with a finger.",
+        "groups": [
+          "r"
+        ]
+      },
+      {
+        "text": "Look at lowercase r. Draw a short upright stroke and a small curved shoulder. Listen to rabbit. A grown-up models /r/ at the start of rabbit. Listen for the first sound.",
+        "groups": [
+          "r",
+          "🌧️"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-h": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter h. Trace its shape with a finger.",
+        "groups": [
+          "h"
+        ]
+      },
+      {
+        "text": "Look at lowercase h. Draw a tall stroke and a rounded hump. Listen to hat. A grown-up models /h/. Listen for the first sound.",
+        "groups": [
+          "h",
+          "🏠"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-b": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter b. Trace its shape with a finger.",
+        "groups": [
+          "b"
+        ]
+      },
+      {
+        "text": "Look at lowercase b. Draw a tall stroke and a rounded loop on its right. Listen to ball. A grown-up models /b/. Listen for the first sound.",
+        "groups": [
+          "b",
+          "⛵"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-f": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter f. Trace its shape with a finger.",
+        "groups": [
+          "f"
+        ]
+      },
+      {
+        "text": "Look at lowercase f. Draw a curved tall stroke and a small cross stroke. Listen to fish. A grown-up models /f/. Listen for the first sound.",
+        "groups": [
+          "f",
+          "🪭"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-l": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter l. Trace its shape with a finger.",
+        "groups": [
+          "l"
+        ]
+      },
+      {
+        "text": "Look at lowercase l. Draw a tall straight stroke. Listen to leaf. A grown-up models /l/. Listen for the first sound.",
+        "groups": [
+          "l",
+          "💡"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-j": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter j. Trace its shape with a finger.",
+        "groups": [
+          "j"
+        ]
+      },
+      {
+        "text": "Look at lowercase j. Draw a stroke that curves below the line, then add a dot. Listen to jam. A grown-up models /dʒ/. Listen for the first sound.",
+        "groups": [
+          "j",
+          "🧃"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-v": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter v. Trace its shape with a finger.",
+        "groups": [
+          "v"
+        ]
+      },
+      {
+        "text": "Look at lowercase v. Draw two sloping strokes that meet at the bottom. Listen to van. A grown-up models /v/. Listen for the first sound.",
+        "groups": [
+          "v",
+          "🎻"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-w": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter w. Trace its shape with a finger.",
+        "groups": [
+          "w"
+        ]
+      },
+      {
+        "text": "Look at lowercase w. Draw two connected pointed valleys. Listen to web. A grown-up models /w/. Listen for the first sound.",
+        "groups": [
+          "w",
+          "💧"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-x": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter x. Trace its shape with a finger.",
+        "groups": [
+          "x"
+        ]
+      },
+      {
+        "text": "Look at lowercase x. Cross two diagonal strokes. Listen to box. A grown-up models /ks/ at the end of box. Listen for it at the end of the word.",
+        "groups": [
+          "x",
+          "🦊"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-y": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter y. Trace its shape with a finger.",
+        "groups": [
+          "y"
+        ]
+      },
+      {
+        "text": "Look at lowercase y. Draw two sloping strokes, with the right stroke extending below the line. Listen to yellow. A grown-up models /j/ at the start of yellow. Listen for the first sound.",
+        "groups": [
+          "y",
+          "🧶"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-z": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter z. Trace its shape with a finger.",
+        "groups": [
+          "z"
+        ]
+      },
+      {
+        "text": "Look at lowercase z. Draw a top line, a diagonal and a bottom line. Listen to zebra. A grown-up models /z/. Listen for the first sound.",
+        "groups": [
+          "z",
+          "🤐"
+        ]
+      }
+    ]
+  },
+  "trail-1-letter-q": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look carefully at the lowercase letter q. Trace its shape with a finger.",
+        "groups": [
+          "q"
+        ]
+      },
+      {
+        "text": "Look at lowercase q. Draw a round loop with a downward stroke on its right. Listen to queen. A grown-up models the qu sound /kw/. In these words q and u work together.",
+        "groups": [
+          "q",
+          "🛏️"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-vowels": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Listen to cap. The middle sound is the vowel in cat.",
+        "groups": [
+          "c · a · p",
+          "🧢"
+        ]
+      },
+      {
+        "text": "Change a to u. Blend the new sounds to read cup.",
+        "groups": [
+          "c · u · p",
+          "☕"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-sound-change": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Blend m-a-t to read mat.",
+        "groups": [
+          "m",
+          "a",
+          "t"
+        ]
+      },
+      {
+        "text": "Replace m with s. Blend s-a-t to read sat.",
+        "groups": [
+          "s",
+          "a",
+          "t"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-ten-and-ones": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Arrange ten counters together. Count them with a grown-up.",
+        "groups": [
+          "● ● ● ● ●",
+          "● ● ● ● ●"
+        ]
+      },
+      {
+        "text": "Keep the ten together and add two single counters. Ten and two make twelve.",
+        "groups": [
+          "10",
+          "● ●"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-compare-teen": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "These both have a ten. Eleven has one extra, thirteen has three extras.",
+        "groups": [
+          "10 + ●",
+          "10 + ● ● ●"
+        ]
+      },
+      {
+        "text": "Three extra ones are more than one extra one, so thirteen is greater.",
+        "groups": [
+          "11",
+          "13"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-turns": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A triangle has three straight sides.",
+        "groups": [
+          "△"
+        ]
+      },
+      {
+        "text": "Turn it upside down. It still has three sides.",
+        "groups": [
+          "▽"
+        ]
+      }
+    ]
+  },
+  "trail-2-deep-grid": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Start at the left side. Move right by one place.",
+        "groups": [
+          "● → ○"
+        ]
+      },
+      {
+        "text": "Now move up from the new place. Each instruction starts where the previous one ended.",
+        "groups": [
+          "↑",
+          "●"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-digraph": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at sh in shop. Read sh as one sound.",
+        "groups": [
+          "sh",
+          "o",
+          "p"
+        ]
+      },
+      {
+        "text": "Change sh to ch. Blend ch-o-p to read chop.",
+        "groups": [
+          "ch",
+          "o",
+          "p"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-blends": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Say the first two sounds of clap: c and l. Both are heard.",
+        "groups": [
+          "c",
+          "l",
+          "a",
+          "p"
+        ]
+      },
+      {
+        "text": "Join them smoothly to read clap.",
+        "groups": [
+          "clap"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-place-value": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "One full group of ten represents a ten.",
+        "groups": [
+          "● ● ● ● ●",
+          "● ● ● ● ●"
+        ]
+      },
+      {
+        "text": "Three tens and two ones give thirty-two.",
+        "groups": [
+          "10",
+          "10",
+          "10",
+          "● ●"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-regroup": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Start with eight and four. Move two from the group of four to complete ten.",
+        "groups": [
+          "● ● ● ● ● ● ● ●",
+          "● ● ● ●"
+        ]
+      },
+      {
+        "text": "Ten and two remain: twelve.",
+        "groups": [
+          "10",
+          "● ●"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-measure": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Place equal units in a row with no gaps.",
+        "groups": [
+          "■ ■ ■ ■"
+        ]
+      },
+      {
+        "text": "From mark two to mark six there are four equal intervals.",
+        "groups": [
+          "2 — 3 — 4 — 5 — 6"
+        ]
+      }
+    ]
+  },
+  "trail-3-deep-observe": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Look at the ice. It is smaller than before.",
+        "groups": [
+          "🧊"
+        ]
+      },
+      {
+        "text": "That is an observation. Warm surroundings supplying energy is an explanation.",
+        "groups": [
+          "🧊",
+          "💧"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-long-vowels": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Blend cap. The middle vowel is short.",
+        "groups": [
+          "c",
+          "a",
+          "p"
+        ]
+      },
+      {
+        "text": "Add final e: cape. In this word the vowel sound changes.",
+        "groups": [
+          "c",
+          "a",
+          "p",
+          "e"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-facts": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "The ruler shows a leaf is six centimeters long. This is a checkable measurement.",
+        "groups": [
+          "🍃",
+          "6 cm"
+        ]
+      },
+      {
+        "text": "The leaf is the prettiest. This is a judgment, not a measurement.",
+        "groups": [
+          "🍃",
+          "★"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-two-digit": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Twenty-seven plus fifteen: two tens and seven ones, one ten and five ones.",
+        "groups": [
+          "20 + 7",
+          "10 + 5"
+        ]
+      },
+      {
+        "text": "Twelve ones become one ten and two ones. Four tens and two ones make forty-two.",
+        "groups": [
+          "40 + 2"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-equal-parts": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A whole rectangle is split into four equal parts.",
+        "groups": [
+          "□ □ □ □"
+        ]
+      },
+      {
+        "text": "Shade two of four equal parts. This is also one half.",
+        "groups": [
+          "■ ■ □ □"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-two-step": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Start with twenty tokens. Spending six and four costs ten in total.",
+        "groups": [
+          "6 + 4 = 10"
+        ]
+      },
+      {
+        "text": "Subtract the total cost from twenty. Ten remain.",
+        "groups": [
+          "20 − 10 = 10"
+        ]
+      }
+    ]
+  },
+  "trail-4-deep-fair-design": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Set the goal: use the same amount of paper and test each design in the same way.",
+        "groups": [
+          "▤",
+          "▤"
+        ]
+      },
+      {
+        "text": "Record the observed result, then change a feature and test again.",
+        "groups": [
+          "✓",
+          "↻"
+        ]
+      }
+    ]
+  },
+  "trail-1-1": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Words are made of speech sounds. A grown-up says sun slowly and models its first sound without adding an extra vowel.",
+        "groups": [
+          "☀"
+        ]
+      },
+      {
+        "text": "Here is a worked example. Which picture begins like sun? 🧦",
+        "groups": [
+          "☀",
+          "🧦"
+        ]
+      }
+    ]
+  },
+  "trail-1-3": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "The letters s, a, t, p, i and n are familiar now. A grown-up says the sounds in sat slowly, then joins them without a pause. Listen to sat, pat and pin. The letter names are not the sounds.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Build sat. s a t",
+        "groups": [
+          "s",
+          "a",
+          "t"
+        ]
+      }
+    ]
+  },
+  "trail-1-blend-more": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Now m, d, g, o, c and k are familiar. Blend m-a-p to read map; blend d-o-g to read dog. Read the whole word and connect it to its meaning.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Build map. m a p",
+        "groups": [
+          "m",
+          "a",
+          "p"
+        ]
+      }
+    ]
+  },
+  "trail-1-blend-vowels": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "The middle vowel can change a word. Listen to bed and bud. Blend each sound, and check that the word means something.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Build bed. b e d",
+        "groups": [
+          "b",
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "trail-1-6": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Zero means no objects. A larger number represents a greater quantity when counting whole objects.",
+        "groups": [
+          "▱"
+        ]
+      },
+      {
+        "text": "Here is a worked example. Which numeral means no objects? 0",
+        "groups": [
+          "▱",
+          "0"
+        ]
+      }
+    ]
+  },
+  "trail-1-7": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A circle is round, a triangle has three sides, and a square has four equal sides and four right angles.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Find a triangle. △",
+        "groups": [
+          "△"
+        ]
+      }
+    ]
+  },
+  "trail-1-8": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A sequence puts actions in the order they happen. Notice what comes before and after.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Put the steps of washing hands in order. Wet hands Use soap Rinse Dry hands",
+        "groups": [
+          "Wet hands",
+          "Use soap",
+          "Rinse",
+          "Dry hands"
+        ]
+      }
+    ]
+  },
+  "trail-2-1": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "The letters in a short word tell us its sounds. Blend the sounds smoothly, then connect the word to its meaning.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Build the word for this animal: cat. c a t",
+        "groups": [
+          "c",
+          "a",
+          "t"
+        ]
+      }
+    ]
+  },
+  "trail-2-2": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Words together make a thought. Read each word and check that the sentence makes sense.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Build: A cat can sit. A cat can sit.",
+        "groups": [
+          "A",
+          "cat",
+          "can",
+          "sit."
+        ]
+      }
+    ]
+  },
+  "trail-2-3": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Begin a sentence with a capital and end a statement with a full stop.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Which is a complete written sentence? A dog runs.",
+        "groups": [
+          "A dog runs."
+        ]
+      }
+    ]
+  },
+  "trail-2-4": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Addition combines groups. Count all the objects or count on from the first group.",
+        "groups": [
+          "● ● ●   ● ●"
+        ]
+      },
+      {
+        "text": "Here is a worked example. Join these groups: 3 + 2. 5",
+        "groups": [
+          "● ● ●   ● ●",
+          "5"
+        ]
+      }
+    ]
+  },
+  "trail-2-5": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Subtraction can mean taking objects away and counting what remains.",
+        "groups": [
+          "🍎 🍎 🍎 🍎 🍎"
+        ]
+      },
+      {
+        "text": "Here is a worked example. Start with 5 apples. Take away 2. How many remain? 3",
+        "groups": [
+          "🍎 🍎 🍎 🍎 🍎",
+          "3"
+        ]
+      }
+    ]
+  },
+  "trail-2-6": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Ten can be made from different pairs. If one part is known, find the missing part.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. 6 + ? = 10 4",
+        "groups": [
+          "4"
+        ]
+      }
+    ]
+  },
+  "trail-2-7": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Area is the space a flat shape covers. Equal-sized tiles can compare areas without gaps.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Which arrangement covers more equal squares? ■ ■ ■ ■ ■",
+        "groups": [
+          "■ ■ ■ ■ ■"
+        ]
+      }
+    ]
+  },
+  "trail-2-8": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A rule describes how a sequence changes. Use it to predict what comes next.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Continue 2, 4, 6 with two numbers. 8 10",
+        "groups": [
+          "8",
+          "10"
+        ]
+      }
+    ]
+  },
+  "trail-3-1": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Read a short passage and identify the event that matters most. Details support it.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Mia planted a seed. She watered it. A shoot grew. What was the result? A shoot grew.",
+        "groups": [
+          "A shoot grew."
+        ]
+      }
+    ]
+  },
+  "trail-3-2": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A text may not state everything. Use its details to make a reasonable inference.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Ali put on a coat and shivered outside. What is a likely clue? The weather is cold.",
+        "groups": [
+          "The weather is cold."
+        ]
+      }
+    ]
+  },
+  "trail-3-3": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Retell a story with a beginning, an event and a result, using your own words.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Arrange the events. A seed was planted. Water was added. The plant grew.",
+        "groups": [
+          "A seed was planted.",
+          "Water was added.",
+          "The plant grew."
+        ]
+      }
+    ]
+  },
+  "trail-3-4": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Multiplication combines equal groups. Three groups of four have twelve in all.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. 3 groups of 4 contain how many? 12",
+        "groups": [
+          "12"
+        ]
+      }
+    ]
+  },
+  "trail-3-5": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Division can distribute a total into equal groups. Check whether anything remains.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Share 12 among 3 equally. 4",
+        "groups": [
+          "4"
+        ]
+      }
+    ]
+  },
+  "trail-3-6": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Area counts square units inside a rectangle. Perimeter adds lengths around it.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. A rectangle is 4 by 3. Its perimeter is? 14",
+        "groups": [
+          "14"
+        ]
+      }
+    ]
+  },
+  "trail-3-7": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Change one variable at a time and keep other relevant conditions the same.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Test how distance affects a shadow. What should stay fixed? Lamp height and object height.",
+        "groups": [
+          "Lamp height and object height."
+        ]
+      }
+    ]
+  },
+  "trail-3-8": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A program follows the instructions exactly. Find the first instruction that does not reach the intended place.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Start at bottom left of a square. Go right then up to the top right. right up",
+        "groups": [
+          "right",
+          "up"
+        ]
+      }
+    ]
+  },
+  "trail-4-1": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "An explanation connects an event, its cause and its result. Use evidence and keep the order clear.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Arrange the explanation. The room was warm. The ice absorbed energy. The ice melted.",
+        "groups": [
+          "The room was warm.",
+          "The ice absorbed energy.",
+          "The ice melted."
+        ]
+      }
+    ]
+  },
+  "trail-4-2": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A claim is supported when relevant evidence backs it up. A preference is not proof.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Which supports a claim that a plant grew? Its height changed from 5 cm to 8 cm.",
+        "groups": [
+          "Its height changed from 5 cm to 8 cm."
+        ]
+      }
+    ]
+  },
+  "trail-4-3": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A clear paragraph has a topic, relevant details and a concluding idea.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Arrange a paragraph about a library. A library offers books. Readers can explore new ideas. It helps people learn.",
+        "groups": [
+          "A library offers books.",
+          "Readers can explore new ideas.",
+          "It helps people learn."
+        ]
+      }
+    ]
+  },
+  "trail-4-4": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Divide the whole into equal parts. The denominator tells the number of parts; the numerator tells how many are taken.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. What is 3/4 of 16? 12",
+        "groups": [
+          "12"
+        ]
+      }
+    ]
+  },
+  "trail-4-5": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A budget limits what can be spent. Add costs before subtracting them from the available amount.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. You have 20 tokens. Items cost 7 and 8. What remains? 5",
+        "groups": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "trail-4-6": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "A design may need to meet several requirements at once. Check area and perimeter separately.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. Which rectangle has area 12 and perimeter 14? 3 by 4",
+        "groups": [
+          "3 by 4"
+        ]
+      }
+    ]
+  },
+  "trail-4-7": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Models simplify reality. A prediction depends on its assumptions; real observations can differ.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. An ideal lever ignores friction. What may change in a real lever? The amount of effort needed.",
+        "groups": [
+          "The amount of effort needed."
+        ]
+      }
+    ]
+  },
+  "trail-4-8": {
+    "kind": "frames",
+    "frames": [
+      {
+        "text": "Evaluate alternatives against the same goal and constraints, not against personal preference.",
+        "groups": []
+      },
+      {
+        "text": "Here is a worked example. A bridge game allows 6 tokens and requires score 8. Which design fits? Cost 5, score 8",
+        "groups": [
+          "Cost 5, score 8"
+        ]
+      }
+    ]
+  }
+}
