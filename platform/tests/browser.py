@@ -48,6 +48,16 @@ with TemporaryDirectory() as temp:
             nav.get_by_role("link",name="02 Origin Gateway").click()
             expect(page.get_by_role("heading",name="Origin Gateway",exact=True)).to_be_visible()
             expect(page.locator(".division-card")).to_have_count(2)
+            expect(page.get_by_role("region",name="Institutional foundations").get_by_role("link")).to_have_count(4)
+            institution=b.new_page(viewport={"width":390,"height":844})
+            for area,title in [("projects","Origin Projects"),("assessment","Origin Assessment"),("educators","Origin Educators"),("institutions","Origin Institutions")]:
+                institution.goto(url+"institution/index.html#"+area)
+                expect(institution.locator("h1")).to_have_text(title)
+                expect(institution.locator(".modules article")).to_have_count(4)
+                expect(institution.locator(".actions a")).to_have_count(2)
+                assert institution.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            institution.close()
+
             expect(page.locator("#knowledge-network")).to_have_count(0)
             main_mark=page.locator(".entrance-header img[data-origin-concept=blue-ribbon]")
             junior_mark=page.locator(".junior-division img[data-origin-concept=seed-of-knowledge]")
