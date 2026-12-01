@@ -774,6 +774,248 @@ LESSONS.push(...[
     "review": "original; independent review pending"
   }
 ]);
+LESSONS.push(...[
+  {
+    "track": "compute",
+    "id": "data-structures",
+    "title": "Data structures and access costs",
+    "level": "Foundation",
+    "body": "A data structure organizes information so that specified operations can be performed efficiently. An array provides indexed access and often stores elements contiguously, while a linked structure represents relationships through references. Hash tables use a hash function to locate candidate positions and must handle collisions. The best structure depends on the frequency of operations, memory constraints and required ordering. Complexity describes growth with input size rather than guaranteeing a particular running time on every machine.",
+    "example": "An array gives direct access to its fifth element; searching an unsorted array may require examining every element.",
+    "task": "Compare arrays, linked lists and hash tables for a contact directory. Specify lookup, insertion and ordering requirements.",
+    "question": "Which property is essential for a useful hash table?",
+    "options": [
+      "A collision-handling strategy",
+      "All keys must be consecutive integers",
+      "Every lookup must scan all entries"
+    ],
+    "answer": 0,
+    "why": "Distinct keys can map to the same location, so collisions must be resolved.",
+    "objective": "Choose a data structure based on operations and constraints.",
+    "misconception": "Constant expected lookup time is not a guarantee for every possible input.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "model-overfitting",
+    "title": "Overfitting and independent model evaluation",
+    "level": "Applied",
+    "body": "A model overfits when it captures patterns specific to training observations that do not generalize adequately to new cases. A validation set supports model selection, while a held-out test set estimates performance after choices are finalized. Repeatedly inspecting the test set can turn it into another validation set. Evaluation must also reflect the intended deployment population, because changes in data distribution can invalidate a strong historical score. Simpler models and regularization may help but require empirical comparison.",
+    "example": "A classifier scores 98% on training data and 65% on unseen observations; this gap warrants investigation.",
+    "task": "Create a fictional comparison of three models using training, validation and test scores. Select using validation results and explain test limitations.",
+    "question": "Which data should remain untouched during model selection?",
+    "options": [
+      "Training set",
+      "Validation set",
+      "Final held-out test set"
+    ],
+    "answer": 2,
+    "why": "Keeping final test data independent reduces selection bias.",
+    "objective": "Distinguish training performance from generalization evidence.",
+    "misconception": "A high training score is not evidence of reliable deployment.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "mechanical-energy",
+    "title": "Mechanical energy and conservation",
+    "level": "Foundation",
+    "body": "Mechanical energy combines kinetic energy with potential energy associated with conservative interactions. In a closed model with only conservative forces, total mechanical energy remains constant while its components change. Friction converts mechanical energy into other forms such as internal energy, so mechanical energy can decrease without violating total energy conservation. Gravitational potential energy near Earth's surface is approximated by mgh relative to a chosen reference height. The approximation assumes gravity remains essentially constant over the distance studied.",
+    "example": "A 2 kg object raised 3 m gains approximately 58.9 J of gravitational potential energy when g is 9.81 m/s².",
+    "task": "Compare energy at three positions on an idealized frictionless ramp, then add a specified energy loss.",
+    "question": "Which quantity remains conserved in a closed system including frictional heating?",
+    "options": [
+      "Mechanical energy alone",
+      "Total energy",
+      "Kinetic energy alone"
+    ],
+    "answer": 1,
+    "why": "Friction redistributes energy rather than destroying it.",
+    "objective": "Construct mechanical and total energy balances.",
+    "misconception": "Energy conservation does not mean mechanical energy stays constant in every system.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "stellar-spectra",
+    "title": "Stellar spectra and temperature",
+    "level": "Applied",
+    "body": "A star's continuous spectrum can often be approximated by thermal radiation, with its peak wavelength related to temperature. Absorption lines arise when atoms or ions absorb particular wavelengths in cooler material along the light path. Line patterns help identify elements, while their strengths also depend on temperature, density and ionization state. A measured spectrum can be affected by instrumentation, interstellar material and motion. Reliable interpretation uses multiple features and calibrated observations rather than assigning temperature or composition from one line alone.",
+    "example": "A hotter ideal blackbody has a shorter peak wavelength than a cooler one, according to Wien's displacement law.",
+    "task": "Compare three fictional stellar spectra with different peak wavelengths and absorption lines; distinguish temperature evidence from composition evidence.",
+    "question": "For an ideal blackbody, increasing temperature shifts the wavelength peak toward what?",
+    "options": [
+      "Shorter wavelengths",
+      "Longer wavelengths",
+      "No change"
+    ],
+    "answer": 0,
+    "why": "Wien's law gives an inverse relationship between peak wavelength and temperature.",
+    "objective": "Interpret thermal continua and spectral lines separately.",
+    "misconception": "Line strength alone does not directly measure elemental abundance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "gene-expression",
+    "title": "Gene expression and regulation",
+    "level": "Foundation",
+    "body": "Genes contain sequences that can contribute to functional RNA or protein products. In protein-coding gene expression, transcription produces RNA from DNA, and translation uses messenger RNA to assemble amino acids. Regulation can occur at multiple stages, including transcription, RNA processing, translation and protein degradation. Cells with similar genomic DNA can therefore exhibit very different structures and functions. Environmental signals may influence regulatory processes, but expression patterns must be measured rather than assumed from the presence of a gene alone.",
+    "example": "A muscle cell and a nerve cell may contain similar DNA but produce different sets and amounts of proteins.",
+    "task": "Draw a flow diagram from DNA to RNA to protein and mark three points at which expression can change.",
+    "question": "Which process produces RNA using DNA as a template?",
+    "options": [
+      "Translation",
+      "Protein degradation",
+      "Transcription"
+    ],
+    "answer": 2,
+    "why": "Transcription synthesizes RNA from a DNA template.",
+    "objective": "Explain how regulatory processes affect cell function.",
+    "misconception": "Having a gene does not imply that it is expressed in every cell.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "epidemiological-rates",
+    "title": "Incidence, prevalence and epidemiological comparison",
+    "level": "Applied",
+    "body": "Incidence describes new cases arising within a population over a specified interval or amount of person-time. Prevalence measures existing cases at a time or during a period. A condition can have high prevalence even if few new cases arise when affected people live with it for a long time. Meaningful comparisons require consistent definitions, denominators and observation periods. Differences in age distribution, testing or reporting may distort raw comparisons, so epidemiological interpretation often requires adjustment and careful study design.",
+    "example": "A population of 1,000 has 50 existing cases at the start of a year; prevalence at that moment is 5%.",
+    "task": "Use a fictional population table to calculate point prevalence and new-case risk among initially unaffected people.",
+    "question": "Which measure describes existing cases at one particular moment?",
+    "options": [
+      "Case fatality rate",
+      "Point prevalence",
+      "Incidence rate"
+    ],
+    "answer": 1,
+    "why": "Point prevalence describes existing cases divided by the population at that time.",
+    "objective": "Distinguish common epidemiological measures and denominators.",
+    "misconception": "Prevalence and incidence are not interchangeable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "climate-feedback",
+    "title": "Climate feedback and response times",
+    "level": "Applied",
+    "body": "A feedback occurs when a change in a system alters processes that influence the original change. In climate systems, warming can reduce reflective snow and ice, increasing absorbed solar energy and reinforcing warming. Other feedbacks and heat storage processes operate on different timescales. A positive feedback amplifies a perturbation but does not necessarily cause unlimited growth, because competing processes and physical limits matter. Distinguish external forcing from the responses that follow it when interpreting simplified climate models.",
+    "example": "Reducing surface reflectivity in an idealized model increases absorbed solar radiation if incoming radiation stays fixed.",
+    "task": "Draw causal arrows linking temperature, ice cover, reflectivity and absorbed sunlight; label the sign of each relationship.",
+    "question": "What distinguishes a feedback from an external forcing?",
+    "options": [
+      "A feedback responds to and influences a system change",
+      "A feedback cannot affect temperature",
+      "A feedback is always negative"
+    ],
+    "answer": 0,
+    "why": "Feedback depends on a response within the system that influences the original perturbation.",
+    "objective": "Represent climate feedbacks without confusing them with external drivers.",
+    "misconception": "Positive feedback is not synonymous with unlimited runaway change.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "water-quality-evidence",
+    "title": "Water quality and sampling design",
+    "level": "Applied",
+    "body": "Water quality depends on the substances, organisms and physical characteristics relevant to a particular use. A sampling plan specifies locations, collection times, handling and the indicators to measure. One sample may miss changes caused by rainfall, discharge cycles or seasonal conditions. Measurements must be compared with suitable standards and uncertainty, not merely a single visually appealing result. A clear sample is not necessarily safe to drink because dissolved contaminants and pathogens may be invisible. Field investigations should avoid contact with potentially contaminated water.",
+    "example": "Two simulated streams have similar appearance but different dissolved oxygen and conductivity readings.",
+    "task": "Design a safe observation and hypothetical sampling plan for comparing upstream and downstream water quality; identify timing and confounders.",
+    "question": "Why is visual clarity insufficient evidence of safe drinking water?",
+    "options": [
+      "Clear water always has no minerals",
+      "Clarity measures every pathogen",
+      "Some hazards cannot be seen"
+    ],
+    "answer": 2,
+    "why": "Invisible dissolved substances and microorganisms may still be present.",
+    "objective": "Design a representative environmental sampling plan.",
+    "misconception": "A single indicator cannot establish water safety.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "comparative-advantage",
+    "title": "Comparative advantage and opportunity costs",
+    "level": "Foundation",
+    "body": "Comparative advantage concerns the opportunity cost of producing one good in terms of another, not simply the absolute output of a producer. Under a simplified model with fixed resources and transferable goods, specialization according to lower opportunity costs can create gains from trade. The distribution of gains depends on trading terms and institutions. Real economies also face adjustment costs, transport costs, market power and changing productivity. A model demonstrating potential aggregate gains does not by itself establish that every participant benefits.",
+    "example": "If A sacrifices two units of cloth to produce one unit of food while B sacrifices four, A has a comparative advantage in food.",
+    "task": "Construct a two-producer production table, calculate opportunity costs and identify a potentially mutually beneficial exchange ratio.",
+    "question": "Comparative advantage is determined by what?",
+    "options": [
+      "Larger population",
+      "Lower opportunity cost",
+      "Higher absolute output in every good"
+    ],
+    "answer": 1,
+    "why": "The concept compares what must be sacrificed to produce a unit.",
+    "objective": "Calculate comparative advantage and distinguish it from absolute productivity.",
+    "misconception": "Potential total gains do not guarantee fair distribution.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "strategic-payoffs",
+    "title": "Strategic interaction and payoff matrices",
+    "level": "Applied",
+    "body": "A payoff matrix represents the outcomes of combinations of choices by two or more decision makers. A best response is a choice that maximizes a player's payoff given the other player's specified action. A Nash equilibrium is a combination in which no player can improve their own payoff by changing action alone. An equilibrium need not maximize total welfare, be unique or be reached in practice. The interpretation depends on whether the payoffs realistically reflect incentives, information and the available strategies.",
+    "example": "In a fictional two-player coordination game, both players receive 3 for choosing the same project and 0 for choosing different projects.",
+    "task": "Build a two-by-two payoff matrix for competing fictional suppliers, identify each best response and look for equilibrium.",
+    "question": "At a Nash equilibrium, which statement holds?",
+    "options": [
+      "No player benefits from a unilateral change",
+      "All players necessarily receive equal payoffs",
+      "Total welfare is always maximal"
+    ],
+    "answer": 0,
+    "why": "Each player's strategy is a best response to the others' strategies.",
+    "objective": "Analyze best responses and equilibrium in simple games.",
+    "misconception": "An equilibrium is not necessarily socially desirable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "historical-source-triangulation",
+    "title": "Historical source triangulation",
+    "level": "Applied",
+    "body": "Historical research compares records produced under different circumstances and by authors with different purposes. A source can be valuable without being impartial, and several later accounts may depend on the same earlier document. Triangulation examines whether independently produced evidence supports a claim, while checking chronological context, provenance and inconsistencies. Absence of evidence has different significance depending on what records could reasonably have survived. A responsible historical argument distinguishes firmly documented facts, plausible interpretations and unresolved questions.",
+    "example": "Three biographies repeat an invention story from one memoir; they are not three independent eyewitness accounts.",
+    "task": "Construct a source table for a fictional historical discovery, marking date, author, purpose, dependence and the claims each source supports.",
+    "question": "What makes two sources genuinely stronger corroboration?",
+    "options": [
+      "They use identical wording",
+      "They are both recently published",
+      "They provide relevant evidence independently"
+    ],
+    "answer": 2,
+    "why": "Independent evidence reduces the risk that agreement reflects repetition of one source.",
+    "objective": "Evaluate source independence and historical confidence.",
+    "misconception": "Multiple citations do not necessarily imply multiple independent sources.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "measurement-validity",
+    "title": "Measurement validity and reliability",
+    "level": "Applied",
+    "body": "Reliability concerns the consistency of a measurement under specified conditions. Validity concerns whether interpretations and uses of the measured results are justified for the intended construct and context. A measure can be consistent yet systematically capture the wrong feature. Research design should identify the construct, measurement procedure, plausible error sources and comparison evidence. Different forms of validity evidence can come from content coverage, relationships to other measures and observed response processes. No single coefficient proves that a measure is suitable for every application.",
+    "example": "A scale consistently reports two kilograms above a reference mass: it may be repeatable but inaccurate.",
+    "task": "Design a fictional assessment of reasoning skill and identify two reliability checks and two sources of validity evidence.",
+    "question": "Which statement is correct?",
+    "options": [
+      "Validity never depends on context",
+      "A reliable measure can still be invalid for its intended purpose",
+      "Reliability proves validity"
+    ],
+    "answer": 1,
+    "why": "Consistency alone cannot establish that the intended construct is being measured.",
+    "objective": "Distinguish consistency from justified interpretation.",
+    "misconception": "A precise score is not automatically a valid measure.",
+    "review": "original; independent review pending"
+  }
+]);
 const plans=[
   {
     "track": "reason",
@@ -1113,5 +1355,8 @@ const plans=[
   }
 ];
 for(const lesson of [{"track":"reason","id":"counterexample-test"},{"track":"systems","id":"stock-flow-accounting"},{"track":"quant","id":"matrix-transformations"},{"track":"science","id":"reaction-rate-model"},{"track":"build","id":"engineering-test-matrix"},{"track":"human","id":"behavioral-evidence"},{"track":"compute","id":"relational-data-model"},{"track":"physical","id":"electric-field-potential"},{"track":"bio","id":"enzyme-activity"},{"track":"earth","id":"ecosystem-energy-budget"},{"track":"economics","id":"real-nominal-values"},{"track":"research","id":"uncertainty-communication"}]){const plan=plans.find(d=>d.track===lesson.track);plan.paths[plan.paths.length-1].lessons.push(lesson.id)}
+for(const lesson of [{"track":"compute","id":"data-structures","path":0},{"track":"compute","id":"model-overfitting","path":1},{"track":"physical","id":"mechanical-energy","path":0},{"track":"physical","id":"stellar-spectra","path":1},{"track":"bio","id":"gene-expression","path":0},{"track":"bio","id":"epidemiological-rates","path":1},{"track":"earth","id":"climate-feedback","path":0},{"track":"earth","id":"water-quality-evidence","path":1},{"track":"economics","id":"comparative-advantage","path":0},{"track":"economics","id":"strategic-payoffs","path":1},{"track":"research","id":"historical-source-triangulation","path":0},{"track":"research","id":"measurement-validity","path":1}])plans.find(d=>d.track===lesson.track).paths[lesson.path].lessons.push(lesson.id);
+// Place database modeling with representation, not machine learning.
+const computePlan=plans.find(d=>d.track==="compute");computePlan.paths[1].lessons=computePlan.paths[1].lessons.filter(id=>id!=="relational-data-model");computePlan.paths[0].lessons.push("relational-data-model");
 globalThis.ORIGIN_ADVANCED_PATHS=plans.map(d=>({track:d.track,title:TRACKS.find(t=>t.id===d.track).name,description:TRACKS.find(t=>t.id===d.track).desc,paths:d.paths.map(p=>({...p,lessons:p.lessons.map(id=>{const l=LESSONS.find(x=>x.id===id&&x.track===d.track);if(!l)throw Error('Missing pathway lesson '+id);return {id,title:l.title,level:l.level}})}))}));
 })();
