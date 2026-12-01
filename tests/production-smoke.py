@@ -42,6 +42,8 @@ with sync_playwright() as p:
     page.get_by_role("link",name="Discover The Origin Circle →").click()
     expect(page.get_by_role("heading",name="Behind Origin",exact=True)).to_be_visible()
     expect(page.get_by_role("heading",name="Founder & Origin Architect",exact=True)).to_be_visible()
+    expect(page.locator(".founder-subtitle")).to_have_text("Knowledge should transcend the circumstances of birth.")
+    expect(page.locator(".founder-copy section p")).to_have_text("First-generation graduate from a remote village. He walked nearly three hours a day to attend school and supported his education through hardship, day labor, factory work, teaching, and private tuition. After losing both parents during his university years, he continued learning and became the first in his family and village to earn a university degree. Origin grows from that journey: a belief that knowledge should awaken curiosity, strengthen independent thought, and help others transform hardship into wisdom.")
     expect(page.locator(".founder-portrait img")).to_have_js_property("complete",True)
     assert page.locator(".founder-portrait img").evaluate("(e)=>e.naturalWidth===640 && e.naturalHeight===800")
     expect(page.get_by_role("heading",name="The Origin Circle",exact=True)).to_be_visible()
