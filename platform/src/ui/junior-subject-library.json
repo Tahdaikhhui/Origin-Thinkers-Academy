@@ -227,7 +227,7 @@
       "teach": "Things can be above or below other things. Their position changes when they move.",
       "example": "Hold a toy above a table, then place it below the table.",
       "guided": {
-        "prompt": "Where is the bird? 🐦 above 🌳",
+        "prompt": "A bird flies over a tree. Where is the bird compared with the tree?",
         "options": [
           "Above",
           "Below",
@@ -3409,6 +3409,2246 @@
         "answer": 2
       },
       "practical": "Discuss an everyday decision with an adult and explain the reasons and possible consequences."
+    },
+    {
+      "id": "library-0-language-4",
+      "level": 0,
+      "domain": "language",
+      "prereq": "trail-0-deep-story",
+      "title": "Hear words that rhyme",
+      "teach": "Rhyming words have matching ending sounds. Listen to the sounds rather than looking at written letters.",
+      "example": "Say cat, hat, dog slowly. Cat and hat rhyme because their ending sounds match.",
+      "guided": {
+        "prompt": "Which spoken word rhymes with cat?",
+        "options": [
+          "Cup",
+          "Dog",
+          "Hat"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which spoken word rhymes with sun?",
+        "options": [
+          "Leaf",
+          "Run",
+          "Fish"
+        ],
+        "answer": 1
+      },
+      "practical": "Say familiar rhyme pairs aloud and invite the child to supply a matching word."
+    },
+    {
+      "id": "library-0-language-5",
+      "level": 0,
+      "domain": "language",
+      "prereq": "trail-0-deep-story",
+      "title": "Hear the beginning sound",
+      "teach": "Words can begin with the same sound even when they name different things. Listen to the first sound.",
+      "example": "Say moon and map with a gentle beginning m sound, without adding an extra vowel.",
+      "guided": {
+        "prompt": "Which begins like moon?",
+        "options": [
+          "Sun",
+          "Map",
+          "Dog"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which begins like fish?",
+        "options": [
+          "Fan",
+          "Cup",
+          "Tree"
+        ],
+        "answer": 0
+      },
+      "practical": "Say familiar words slowly and let the child group words by their first sound."
+    },
+    {
+      "id": "library-0-math-4",
+      "level": 0,
+      "domain": "math",
+      "prereq": "trail-0-18",
+      "title": "Notice an empty group",
+      "teach": "A group can have nothing in it. Removing every object leaves an empty group.",
+      "example": "Show an empty bowl and a bowl with an apple. The empty bowl contains nothing.",
+      "guided": {
+        "prompt": "Which bowl contains nothing?",
+        "options": [
+          "🥣 🍎",
+          "🥣 🍎 🍎",
+          "🥣"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which basket has no fruit?",
+        "options": [
+          "🧺 🍐 🍐",
+          "🧺",
+          "🧺 🍐"
+        ],
+        "answer": 1
+      },
+      "practical": "Fill and empty a large bowl using safe objects; say nothing remains when all are removed."
+    },
+    {
+      "id": "library-0-math-5",
+      "level": 0,
+      "domain": "math",
+      "prereq": "trail-0-18",
+      "title": "Make the same amount",
+      "teach": "A group has the same amount as another if each object can be paired with a partner and none remain.",
+      "example": "Place a spoon beside each of three cups. Every cup has a spoon.",
+      "guided": {
+        "prompt": "Which matches these cups: ☕ ☕ ☕?",
+        "options": [
+          "🥄 🥄 🥄 🥄",
+          "🥄 🥄 🥄",
+          "🥄 🥄"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which matches these leaves: 🍃 🍃?",
+        "options": [
+          "🌼 🌼",
+          "🌼",
+          "🌼 🌼 🌼"
+        ],
+        "answer": 0
+      },
+      "practical": "Make a pair for each toy using large objects. Rearrange the pairs and check again."
+    },
+    {
+      "id": "library-0-space-4",
+      "level": 0,
+      "domain": "space",
+      "prereq": "trail-0-deep-shape-families",
+      "title": "Near and far",
+      "teach": "Near means close to a chosen place; far means farther away from that place.",
+      "example": "Place a toy beside your chair and another at the other end of the room.",
+      "guided": {
+        "prompt": "Which toy is near the chair?",
+        "options": [
+          "Toy across the room",
+          "Both always equally near",
+          "Toy beside the chair"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which is farther from a door?",
+        "options": [
+          "Toy beside the door",
+          "Toy across the room",
+          "Toy touching the door"
+        ],
+        "answer": 1
+      },
+      "practical": "Walk safely with an adult and describe objects near and far from a fixed spot."
+    },
+    {
+      "id": "library-0-space-5",
+      "level": 0,
+      "domain": "space",
+      "prereq": "trail-0-deep-shape-families",
+      "title": "Find a matching outline",
+      "teach": "A shape can match another outline even when its color or position is different.",
+      "example": "Turn a large square paper cutout and fit it onto the matching square outline.",
+      "guided": {
+        "prompt": "Which matches this round outline: ○?",
+        "options": [
+          "□",
+          "◯",
+          "△"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which matches this square outline: □?",
+        "options": [
+          "■",
+          "●",
+          "▲"
+        ],
+        "answer": 0
+      },
+      "practical": "Use large paper cutouts and trace their outlines; invite the child to match them."
+    },
+    {
+      "id": "library-0-science-4",
+      "level": 0,
+      "domain": "science",
+      "prereq": "trail-0-5",
+      "title": "Notice safe textures",
+      "teach": "Some surfaces feel smooth while others feel rough. Only touch objects a trusted adult confirms are safe.",
+      "example": "A smooth spoon feels different from a clean piece of textured cloth.",
+      "guided": {
+        "prompt": "Which is usually smooth?",
+        "options": [
+          "A rough towel",
+          "A piece of bark",
+          "A smooth spoon"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which is usually rougher?",
+        "options": [
+          "Polished spoon",
+          "Textured cloth",
+          "Smooth glass surface"
+        ],
+        "answer": 1
+      },
+      "practical": "Compare safe household materials such as cloth and a wooden block under supervision."
+    },
+    {
+      "id": "library-0-science-5",
+      "level": 0,
+      "domain": "science",
+      "prereq": "trail-0-5",
+      "title": "Notice day and night",
+      "teach": "Daylight and darkness change through the daily cycle. The sky looks different at different times.",
+      "example": "A familiar outdoor scene can be bright in daytime and dark at night.",
+      "guided": {
+        "prompt": "When is a familiar outdoor scene usually bright?",
+        "options": [
+          "Every moment equally",
+          "Daytime",
+          "Midnight"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "When do we often see a dark sky with stars?",
+        "options": [
+          "Night",
+          "Bright midday",
+          "Every afternoon"
+        ],
+        "answer": 0
+      },
+      "practical": "Observe the sky safely with an adult without looking directly at the Sun."
+    },
+    {
+      "id": "library-0-logic-4",
+      "level": 0,
+      "domain": "logic",
+      "prereq": "trail-0-20",
+      "title": "Sort by a chosen feature",
+      "teach": "A group can be sorted by one feature, such as color or shape. The same objects may be sorted differently later.",
+      "example": "Put round objects together, then sort those same objects by color.",
+      "guided": {
+        "prompt": "Which belongs with round shapes?",
+        "options": [
+          "△",
+          "□",
+          "○"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which belongs with straight-edged shapes?",
+        "options": [
+          "◯",
+          "□",
+          "○"
+        ],
+        "answer": 1
+      },
+      "practical": "Sort large shapes by shape, then sort them by color and talk about what changed."
+    },
+    {
+      "id": "library-0-logic-5",
+      "level": 0,
+      "domain": "logic",
+      "prereq": "trail-0-20",
+      "title": "Remember an action order",
+      "teach": "An instruction can tell us to do one action and then another. Listening to the order matters.",
+      "example": "Say touch your shoulders, then clap. Model the two actions in that order.",
+      "guided": {
+        "prompt": "What happens first: wave, then clap?",
+        "options": [
+          "Sit",
+          "Wave",
+          "Clap"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "What happens last: sit, then wave?",
+        "options": [
+          "Wave",
+          "Sit",
+          "Clap"
+        ],
+        "answer": 0
+      },
+      "practical": "Give short safe movement instructions and ask the child to repeat them in order."
+    },
+    {
+      "id": "library-0-engineering-4",
+      "level": 0,
+      "domain": "engineering",
+      "prereq": "trail-0-9",
+      "title": "Choose a container",
+      "teach": "A container holds something. Its opening must be big enough for the object to fit safely.",
+      "example": "Compare a large toy with the openings of two boxes.",
+      "guided": {
+        "prompt": "Which can hold a large toy?",
+        "options": [
+          "A tiny closed box",
+          "A flat picture of a box",
+          "A box with a wide enough opening"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which would hold several large blocks?",
+        "options": [
+          "A thin sheet of paper",
+          "A roomy open basket",
+          "A narrow spoon"
+        ],
+        "answer": 1
+      },
+      "practical": "Compare large safe objects and open containers. Never force an object through an opening."
+    },
+    {
+      "id": "library-0-engineering-5",
+      "level": 0,
+      "domain": "engineering",
+      "prereq": "trail-0-9",
+      "title": "Make a stable path",
+      "teach": "A path needs a continuous surface so a toy can travel along it without falling into a gap.",
+      "example": "Lay two pieces of cardboard edge to edge on the floor.",
+      "guided": {
+        "prompt": "Which path has no gap?",
+        "options": [
+          "Pieces stacked at one end",
+          "Pieces touching edge to edge",
+          "Pieces far apart"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "What can close a gap in a toy path?",
+        "options": [
+          "A suitable piece of cardboard",
+          "Removing another piece",
+          "A drawing elsewhere"
+        ],
+        "answer": 0
+      },
+      "practical": "Build a floor-level route from paper or cardboard and move a large toy along it."
+    },
+    {
+      "id": "library-0-art-4",
+      "level": 0,
+      "domain": "art",
+      "prereq": "trail-0-19",
+      "title": "Explore big and small marks",
+      "teach": "Artists can use different mark sizes to show differences or make something stand out.",
+      "example": "Draw a large round mark and several smaller round marks.",
+      "guided": {
+        "prompt": "Which is the largest mark?",
+        "options": [
+          "●",
+          "·",
+          "∙"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which arrangement uses different mark sizes?",
+        "options": [
+          "· ·",
+          "● ·",
+          "● ●"
+        ],
+        "answer": 1
+      },
+      "practical": "Make a picture with large and small marks using washable crayons."
+    },
+    {
+      "id": "library-0-art-5",
+      "level": 0,
+      "domain": "art",
+      "prereq": "trail-0-19",
+      "title": "Create a mirror picture",
+      "teach": "A mirror reflects the position of shapes on the opposite side. Begin with simple matching arrangements.",
+      "example": "Place a paper circle on each side of a folded paper line at matching positions.",
+      "guided": {
+        "prompt": "Which pair has matching shapes?",
+        "options": [
+          "□ ○",
+          "○ ○",
+          "○ △"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which pair could match across a mirror line?",
+        "options": [
+          "□ □",
+          "△ ○",
+          "○ □"
+        ],
+        "answer": 0
+      },
+      "practical": "Fold paper and arrange large matching paper shapes on opposite sides."
+    },
+    {
+      "id": "library-0-life-4",
+      "level": 0,
+      "domain": "life",
+      "prereq": "trail-0-7",
+      "title": "Recognize feelings",
+      "teach": "People may show feelings through words, faces or actions. We can ask rather than assume what another person feels.",
+      "example": "A child says they feel sad. Listening and offering help is kind.",
+      "guided": {
+        "prompt": "What can you do when someone says they feel sad?",
+        "options": [
+          "Laugh at them",
+          "Hide their things",
+          "Listen kindly"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "What can you say when you need help?",
+        "options": [
+          "Point at an unrelated object",
+          "Please help me",
+          "Go away forever"
+        ],
+        "answer": 1
+      },
+      "practical": "Use picture books to name feelings and practise asking for help."
+    },
+    {
+      "id": "library-0-life-5",
+      "level": 0,
+      "domain": "life",
+      "prereq": "trail-0-7",
+      "title": "Choose a safe walking habit",
+      "teach": "Walking safely means noticing surroundings and following a trusted adult near roads or unfamiliar places.",
+      "example": "Stop at a road edge and wait with the adult for a safe crossing.",
+      "guided": {
+        "prompt": "What should happen near a road?",
+        "options": [
+          "Follow a rolling toy",
+          "Stay with a trusted adult",
+          "Run into the road"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "If a toy rolls toward traffic, what should you do?",
+        "options": [
+          "Tell an adult and stay safe",
+          "Chase it into traffic",
+          "Close your eyes and run"
+        ],
+        "answer": 0
+      },
+      "practical": "Practise stopping and looking in a safe indoor pretend crossing game."
+    },
+    {
+      "id": "library-1-language-4",
+      "level": 1,
+      "domain": "language",
+      "prereq": "trail-1-letter-l",
+      "title": "Blend a new short-vowel word",
+      "teach": "Blend individual taught sounds smoothly from left to right. Do not guess from the first letter alone.",
+      "example": "Read f-i-t as fit, then change the vowel to make fat.",
+      "guided": {
+        "prompt": "Which word uses the sounds f-i-t?",
+        "options": [
+          "fin",
+          "fit",
+          "fat"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which word uses the sounds l-e-t?",
+        "options": [
+          "let",
+          "lit",
+          "lap"
+        ],
+        "answer": 0
+      },
+      "practical": "Make and read fit, fat, let and lit from letter cards."
+    },
+    {
+      "id": "library-1-language-5",
+      "level": 1,
+      "domain": "language",
+      "prereq": "trail-1-letter-l",
+      "title": "Read a simple decodable phrase",
+      "teach": "A phrase can join two or more familiar words. Read each word, then say the phrase as a whole.",
+      "example": "Read red mat by blending red and mat, then identify the object and its color.",
+      "guided": {
+        "prompt": "Which phrase describes a red mat?",
+        "options": [
+          "red mat",
+          "red pen",
+          "big mat"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which phrase describes a big dog?",
+        "options": [
+          "big log",
+          "red dog",
+          "big dog"
+        ],
+        "answer": 2
+      },
+      "practical": "Draw the meanings of red mat and big dog and read the phrases aloud."
+    },
+    {
+      "id": "library-1-math-4",
+      "level": 1,
+      "domain": "math",
+      "prereq": "trail-1-deep-make-five",
+      "title": "Find the missing part of five",
+      "teach": "A whole can be split into two smaller parts. Counting the missing part completes the whole.",
+      "example": "Five counters can be split into two and three. If two are visible, three are missing.",
+      "guided": {
+        "prompt": "2 and what make 5?",
+        "options": [
+          "4",
+          "3",
+          "2"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "4 and what make 5?",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0
+      },
+      "practical": "Hide part of five large counters under a cloth and find the missing amount."
+    },
+    {
+      "id": "library-1-math-5",
+      "level": 1,
+      "domain": "math",
+      "prereq": "trail-1-deep-make-five",
+      "title": "Use zero in a quantity story",
+      "teach": "Zero is the numeral for no objects. Removing all objects leaves zero.",
+      "example": "Three counters are in a bowl; take all three away and write 0.",
+      "guided": {
+        "prompt": "3 take away 3 leaves?",
+        "options": [
+          "0",
+          "1",
+          "3"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "A bowl holds 0 apples. Add 2. How many?",
+        "options": [
+          "0",
+          "1",
+          "2"
+        ],
+        "answer": 2
+      },
+      "practical": "Use a bowl and counters to model taking all away and adding to an empty group."
+    },
+    {
+      "id": "library-1-space-4",
+      "level": 1,
+      "domain": "space",
+      "prereq": "trail-1-7",
+      "title": "Name flat and solid shapes",
+      "teach": "Flat shapes have length and width; solid shapes also have depth. A sphere is not the same as a circle.",
+      "example": "A drawn circle is flat, but a ball has thickness and can roll.",
+      "guided": {
+        "prompt": "Which is a solid object?",
+        "options": [
+          "Drawn line",
+          "Ball",
+          "Drawn circle"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which is a flat shape?",
+        "options": [
+          "Triangle drawing",
+          "Cube",
+          "Sphere"
+        ],
+        "answer": 0
+      },
+      "practical": "Compare a paper square, a block and a ball; name the flat face of a block."
+    },
+    {
+      "id": "library-1-space-5",
+      "level": 1,
+      "domain": "space",
+      "prereq": "trail-1-7",
+      "title": "Compare positions with turns",
+      "teach": "Turning a shape changes its direction but not its sides or corners.",
+      "example": "Turn a paper triangle upside down; it still has three sides and three corners.",
+      "guided": {
+        "prompt": "What changes when a triangle turns?",
+        "options": [
+          "Its direction",
+          "Its number of sides",
+          "Its number of corners"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "A square turns a quarter turn. What remains?",
+        "options": [
+          "Three sides",
+          "A curved edge",
+          "Four equal sides"
+        ],
+        "answer": 2
+      },
+      "practical": "Turn paper shapes and match their outlines after turning."
+    },
+    {
+      "id": "library-1-science-4",
+      "level": 1,
+      "domain": "science",
+      "prereq": "trail-1-7",
+      "title": "Group familiar materials",
+      "teach": "Objects are made of materials such as wood, paper, cloth or metal. The same material can make different objects.",
+      "example": "A wooden block and a wooden spoon can both be made from wood.",
+      "guided": {
+        "prompt": "Which is commonly made of paper?",
+        "options": [
+          "Glass cup",
+          "Notebook page",
+          "Metal spoon"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which two may be made of cloth?",
+        "options": [
+          "Shirt and towel",
+          "Stone and spoon",
+          "Cup and pencil"
+        ],
+        "answer": 0
+      },
+      "practical": "Identify familiar materials with an adult; avoid broken or unknown objects."
+    },
+    {
+      "id": "library-1-science-5",
+      "level": 1,
+      "domain": "science",
+      "prereq": "trail-1-7",
+      "title": "Observe how water moves",
+      "teach": "Water is a liquid that flows toward lower places when it can. A container holds water when its walls do not leak.",
+      "example": "Tilt a small empty tray in your hands and imagine water flowing toward the lower edge.",
+      "guided": {
+        "prompt": "Where does poured water tend to flow?",
+        "options": [
+          "Toward lower places",
+          "Only upward",
+          "Always toward light"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which container is better for holding water?",
+        "options": [
+          "Cup with a hole in its base",
+          "Open paper frame",
+          "Intact cup"
+        ],
+        "answer": 2
+      },
+      "practical": "Pour a small amount of water into safe containers with an adult, away from electronics."
+    },
+    {
+      "id": "library-1-logic-4",
+      "level": 1,
+      "domain": "logic",
+      "prereq": "trail-1-8",
+      "title": "Classify with two features",
+      "teach": "Some rules use two features at the same time. An object must meet both requirements to belong.",
+      "example": "A red circle meets the rule red and round; a blue circle meets only one part.",
+      "guided": {
+        "prompt": "Which meets red and round?",
+        "options": [
+          "Red square",
+          "Red circle",
+          "Blue circle"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which meets blue and square?",
+        "options": [
+          "Blue square",
+          "Red square",
+          "Blue circle"
+        ],
+        "answer": 0
+      },
+      "practical": "Sort large colored paper shapes using a rule with two features."
+    },
+    {
+      "id": "library-1-logic-5",
+      "level": 1,
+      "domain": "logic",
+      "prereq": "trail-1-8",
+      "title": "Compare two instructions",
+      "teach": "Different instructions can sometimes reach the same goal. Check the result rather than assuming one is the only way.",
+      "example": "Move a toy right then up, or up then right on a clear small grid; both can end in the same square.",
+      "guided": {
+        "prompt": "Which can reach the same goal on a clear grid?",
+        "options": [
+          "Up then right; right then up",
+          "Right twice; stay still",
+          "Up twice; down twice"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What should you check after following an instruction?",
+        "options": [
+          "Only its color",
+          "Only the first move",
+          "The final position"
+        ],
+        "answer": 2
+      },
+      "practical": "Draw a small grid and compare two safe routes to the same square."
+    },
+    {
+      "id": "library-1-engineering-4",
+      "level": 1,
+      "domain": "engineering",
+      "prereq": "trail-1-7",
+      "title": "Fold to make a stronger piece",
+      "teach": "A fold changes the shape of paper and can help it resist bending. The material itself remains paper.",
+      "example": "Compare a flat paper strip with the same strip folded lengthwise.",
+      "guided": {
+        "prompt": "Which may resist bending better?",
+        "options": [
+          "Soaked strip",
+          "Folded strip",
+          "Torn tiny pieces"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "What should stay the same for a fair comparison?",
+        "options": [
+          "Paper type and load",
+          "Change everything",
+          "Use different loads only"
+        ],
+        "answer": 0
+      },
+      "practical": "Fold paper and compare its shape with a flat strip using a very light load."
+    },
+    {
+      "id": "library-1-engineering-5",
+      "level": 1,
+      "domain": "engineering",
+      "prereq": "trail-1-7",
+      "title": "Choose a wide base",
+      "teach": "A wide base can improve stability when a load stays above it.",
+      "example": "A low block tower with a wide base may stand more securely than a narrow leaning tower.",
+      "guided": {
+        "prompt": "Which base is likely more stable?",
+        "options": [
+          "Wide flat base",
+          "Rolling ball",
+          "Thin tilted edge"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What should you do if the tower tilts?",
+        "options": [
+          "Push it harder",
+          "Add weight to the leaning side",
+          "Rebuild it on a stable base"
+        ],
+        "answer": 2
+      },
+      "practical": "Build low towers on the floor with large lightweight blocks and compare."
+    },
+    {
+      "id": "library-1-art-4",
+      "level": 1,
+      "domain": "art",
+      "prereq": "trail-1-7",
+      "title": "Combine shapes by overlapping",
+      "teach": "Overlapping means putting one shape partly over another. It can show which is in front.",
+      "example": "Draw a circle partly covering a rectangle; the circle appears in front.",
+      "guided": {
+        "prompt": "Which appears in front?",
+        "options": [
+          "Both necessarily equally close",
+          "Shape covering part of another",
+          "Shape hidden behind"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "How can a tree appear in front of a house?",
+        "options": [
+          "Draw it partly over the house",
+          "Erase both",
+          "Make all lines invisible"
+        ],
+        "answer": 0
+      },
+      "practical": "Draw a simple scene using overlapping shapes."
+    },
+    {
+      "id": "library-1-art-5",
+      "level": 1,
+      "domain": "art",
+      "prereq": "trail-1-7",
+      "title": "Make a color-and-shape rule",
+      "teach": "An artist can repeat both a color rule and a shape rule in a design.",
+      "example": "Red circle, blue square, red circle, blue square repeats two features.",
+      "guided": {
+        "prompt": "What follows red circle, blue square, red circle?",
+        "options": [
+          "Blue square",
+          "Red square",
+          "Blue circle"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What follows green triangle, yellow circle, green triangle?",
+        "options": [
+          "Green circle",
+          "Yellow triangle",
+          "Yellow circle"
+        ],
+        "answer": 2
+      },
+      "practical": "Create a border with a repeated color-and-shape pattern."
+    },
+    {
+      "id": "library-1-life-4",
+      "level": 1,
+      "domain": "life",
+      "prereq": "trail-1-8",
+      "title": "Share a clear instruction",
+      "teach": "A helpful instruction describes a specific action in a kind and understandable way.",
+      "example": "Please place the book on the shelf tells someone what and where.",
+      "guided": {
+        "prompt": "Which instruction is clearest?",
+        "options": [
+          "Fix everything now",
+          "Put the cup on the table",
+          "Do the thing somewhere"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which instruction is kind and specific?",
+        "options": [
+          "Please pass the red crayon",
+          "Give me stuff",
+          "Go away"
+        ],
+        "answer": 0
+      },
+      "practical": "Practise asking for and following simple instructions politely."
+    },
+    {
+      "id": "library-1-life-5",
+      "level": 1,
+      "domain": "life",
+      "prereq": "trail-1-8",
+      "title": "Choose a balanced daily habit",
+      "teach": "Daily wellbeing includes food, water, sleep, movement and care for the body. Different families have different routines.",
+      "example": "After active play, rest and drink safe water when thirsty.",
+      "guided": {
+        "prompt": "What helps when thirsty?",
+        "options": [
+          "Safe drinking water",
+          "More running without water",
+          "A toy"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What is a helpful bedtime habit?",
+        "options": [
+          "Keeping lights bright all night",
+          "Skipping sleep",
+          "A regular calm routine"
+        ],
+        "answer": 2
+      },
+      "practical": "Plan a simple daily picture routine with a trusted adult."
+    },
+    {
+      "id": "library-2-language-4",
+      "level": 2,
+      "domain": "language",
+      "prereq": "trail-2-3",
+      "title": "Read a question and answer it",
+      "teach": "A question asks for information. A question mark indicates many direct written questions.",
+      "example": "Where is the cat? asks for a place; The cat is on the mat answers it.",
+      "guided": {
+        "prompt": "Which answers Where is the cat?",
+        "options": [
+          "On the mat",
+          "The cat is small",
+          "A question mark"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which answers What is in the bag?",
+        "options": [
+          "Under the table",
+          "At night",
+          "A pen"
+        ],
+        "answer": 2
+      },
+      "practical": "Read two short questions and write or say full answers."
+    },
+    {
+      "id": "library-2-language-5",
+      "level": 2,
+      "domain": "language",
+      "prereq": "trail-2-3",
+      "title": "Connect two ideas with and",
+      "teach": "The word and connects ideas that belong together. Read both parts to understand the whole statement.",
+      "example": "Sam has a pen and a bag tells us Sam has both objects.",
+      "guided": {
+        "prompt": "What does Sam have in Sam has a pen and a bag?",
+        "options": [
+          "Only a pen",
+          "Only a bag",
+          "Both a pen and a bag"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Mia sees a dog and a cat. What does she see?",
+        "options": [
+          "Only the cat",
+          "Both animals",
+          "Only the dog"
+        ],
+        "answer": 1
+      },
+      "practical": "Write and read a sentence that joins two familiar objects or actions."
+    },
+    {
+      "id": "library-2-math-4",
+      "level": 2,
+      "domain": "math",
+      "prereq": "trail-2-6",
+      "title": "Use a number bond to make ten",
+      "teach": "Making ten can make addition easier. Split the smaller addend into the part that fills ten and the rest.",
+      "example": "For 8 + 5, split five into two and three: 8 + 2 + 3 = 13.",
+      "guided": {
+        "prompt": "9 + 4 = ?",
+        "options": [
+          "13",
+          "12",
+          "14"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "7 + 6 = ?",
+        "options": [
+          "12",
+          "15",
+          "13"
+        ],
+        "answer": 2
+      },
+      "practical": "Draw a ten-frame to solve two sums by filling ten first."
+    },
+    {
+      "id": "library-2-math-5",
+      "level": 2,
+      "domain": "math",
+      "prereq": "trail-2-6",
+      "title": "Read a simple tally record",
+      "teach": "A tally records one mark for each item counted. Grouping marks can help us compare results.",
+      "example": "Four marks represent four votes. Two marks represent two votes.",
+      "guided": {
+        "prompt": "How many items do four tally marks represent?",
+        "options": [
+          "3",
+          "5",
+          "4"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which count is greater: 6 or 4?",
+        "options": [
+          "Both equal",
+          "6",
+          "4"
+        ],
+        "answer": 1
+      },
+      "practical": "Count safe familiar objects and make a tally record with an adult."
+    },
+    {
+      "id": "library-2-space-4",
+      "level": 2,
+      "domain": "space",
+      "prereq": "trail-2-deep-route",
+      "title": "Use turns and directions",
+      "teach": "A turn changes the direction you face. A move changes your position. Both can be needed to describe a route.",
+      "example": "Facing up on a grid, turn right, then move one square to the right.",
+      "guided": {
+        "prompt": "What changes after a turn without moving?",
+        "options": [
+          "Facing direction",
+          "Position on the grid",
+          "Grid size"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Facing right, turn left. Which direction now?",
+        "options": [
+          "Down",
+          "Right",
+          "Up"
+        ],
+        "answer": 2
+      },
+      "practical": "Draw a grid with an arrow counter; practise turning before moving."
+    },
+    {
+      "id": "library-2-space-5",
+      "level": 2,
+      "domain": "space",
+      "prereq": "trail-2-deep-route",
+      "title": "Compare equal areas by rearranging",
+      "teach": "A shape can change its outline while covering the same number of equal tiles.",
+      "example": "Six squares in one row and six squares in two rows of three cover the same total area.",
+      "guided": {
+        "prompt": "Which covers the same area as a row of six squares?",
+        "options": [
+          "Two rows of two",
+          "One row of seven",
+          "Two rows of three"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "What must stay equal when comparing tile areas?",
+        "options": [
+          "Outline shape",
+          "Tile size",
+          "Tile color"
+        ],
+        "answer": 1
+      },
+      "practical": "Arrange six same-size paper squares in different connected shapes and count."
+    },
+    {
+      "id": "library-2-science-4",
+      "level": 2,
+      "domain": "science",
+      "prereq": "trail-2-2",
+      "title": "Recognize a habitat",
+      "teach": "A habitat is a place where a living thing can meet its needs. Different organisms have different needs.",
+      "example": "A pond can provide water and food for a fish; a tree may provide shelter for birds.",
+      "guided": {
+        "prompt": "Which is a suitable habitat for many fish?",
+        "options": [
+          "Pond",
+          "Dry desk",
+          "Closed book"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What can a tree provide for a bird?",
+        "options": [
+          "A school notebook",
+          "A metal spoon",
+          "Shelter"
+        ],
+        "answer": 2
+      },
+      "practical": "Observe a nearby habitat safely from a distance and describe living and nonliving features."
+    },
+    {
+      "id": "library-2-science-5",
+      "level": 2,
+      "domain": "science",
+      "prereq": "trail-2-2",
+      "title": "Compare transparent and opaque materials",
+      "teach": "Transparent materials allow visible light through so objects can be seen clearly. Opaque materials block visible light.",
+      "example": "A clear plastic sheet may let you see an object; cardboard blocks the view.",
+      "guided": {
+        "prompt": "Which is usually opaque?",
+        "options": [
+          "Clear plastic sheet",
+          "Clear window",
+          "Cardboard"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which material lets you see an object clearly through it?",
+        "options": [
+          "Thick wood",
+          "Transparent material",
+          "Opaque cardboard"
+        ],
+        "answer": 1
+      },
+      "practical": "Compare safe clear plastic and cardboard with an adult; do not use broken glass."
+    },
+    {
+      "id": "library-2-logic-4",
+      "level": 2,
+      "domain": "logic",
+      "prereq": "trail-2-8",
+      "title": "Use a rule to classify numbers",
+      "teach": "A rule can classify numbers according to a property. Even whole numbers can be paired with no leftover.",
+      "example": "Six counters make three pairs; five counters leave one unpaired.",
+      "guided": {
+        "prompt": "Which number is even?",
+        "options": [
+          "8",
+          "7",
+          "9"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which number is odd?",
+        "options": [
+          "10",
+          "12",
+          "11"
+        ],
+        "answer": 2
+      },
+      "practical": "Make pairs from several groups of counters and explain leftovers."
+    },
+    {
+      "id": "library-2-logic-5",
+      "level": 2,
+      "domain": "logic",
+      "prereq": "trail-2-8",
+      "title": "Test a rule using a new example",
+      "teach": "A rule should work on examples it has not seen. A counterexample shows that a proposed rule does not always work.",
+      "example": "The claim all round objects are red fails when a blue ball is found.",
+      "guided": {
+        "prompt": "Which disproves all round objects are red?",
+        "options": [
+          "Red ball",
+          "Red circle",
+          "Blue ball"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which disproves all squares are large?",
+        "options": [
+          "Large circle",
+          "Small square",
+          "Large square"
+        ],
+        "answer": 1
+      },
+      "practical": "Invent a sorting rule and find an example that would prove it wrong."
+    },
+    {
+      "id": "library-2-engineering-4",
+      "level": 2,
+      "domain": "engineering",
+      "prereq": "trail-2-7",
+      "title": "Design a paper container",
+      "teach": "A useful container needs a base and walls suited to what it must hold. A design can be tested with a small safe load.",
+      "example": "Fold a paper tray with raised sides to hold light paper pieces.",
+      "guided": {
+        "prompt": "What keeps pieces from sliding off the tray?",
+        "options": [
+          "Raised walls",
+          "A flat label",
+          "A hole in the base"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which change helps a tray with a weak base?",
+        "options": [
+          "Remove the base",
+          "Make the walls disappear",
+          "Reinforce the base"
+        ],
+        "answer": 2
+      },
+      "practical": "Fold a simple paper tray with adult help and test using paper pieces."
+    },
+    {
+      "id": "library-2-engineering-5",
+      "level": 2,
+      "domain": "engineering",
+      "prereq": "trail-2-7",
+      "title": "Choose a test before building",
+      "teach": "A test should match the purpose of a design. A bridge test checks whether it spans a gap and supports a defined load.",
+      "example": "Before folding a bridge, agree to test a fixed gap with the same paper pieces.",
+      "guided": {
+        "prompt": "Which result best tests a bridge?",
+        "options": [
+          "Its favorite color",
+          "The builder's name",
+          "Whether it spans the gap and holds the load"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Why use the same load for two designs?",
+        "options": [
+          "To change the goal",
+          "To compare fairly",
+          "To hide differences"
+        ],
+        "answer": 1
+      },
+      "practical": "Plan two paper designs and one safe common test."
+    },
+    {
+      "id": "library-2-art-4",
+      "level": 2,
+      "domain": "art",
+      "prereq": "trail-2-2",
+      "title": "Create a visual sequence with labels",
+      "teach": "A labeled picture sequence shows steps and can communicate a process clearly.",
+      "example": "Draw a seed, a seedling and a plant; place short labels and arrows in order.",
+      "guided": {
+        "prompt": "What helps show the order?",
+        "options": [
+          "Arrows and clear labels",
+          "Random labels",
+          "Unrelated colors"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What belongs after a seed starts growing?",
+        "options": [
+          "An unrelated car",
+          "A blank label",
+          "Seedling"
+        ],
+        "answer": 2
+      },
+      "practical": "Create a labeled sequence showing a familiar safe activity."
+    },
+    {
+      "id": "library-2-art-5",
+      "level": 2,
+      "domain": "art",
+      "prereq": "trail-2-2",
+      "title": "Explore positive and negative space",
+      "teach": "Positive space is the main shape in a picture; negative space is the area around and between shapes.",
+      "example": "A dark leaf on white paper has a leaf shape and surrounding white space.",
+      "guided": {
+        "prompt": "What is the main shape?",
+        "options": [
+          "All blank space",
+          "The table",
+          "The leaf"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "What is negative space around a drawn circle?",
+        "options": [
+          "The pencil",
+          "The surrounding area",
+          "Only the center dot"
+        ],
+        "answer": 1
+      },
+      "practical": "Cut or draw a simple shape and notice the space around it."
+    },
+    {
+      "id": "library-2-life-4",
+      "level": 2,
+      "domain": "life",
+      "prereq": "trail-2-3",
+      "title": "Read simple time sequences",
+      "teach": "A daily sequence can be planned using before, after and later. Time helps organize activities.",
+      "example": "Breakfast happens before lunch in a typical daytime schedule.",
+      "guided": {
+        "prompt": "Which usually comes before lunch?",
+        "options": [
+          "Breakfast",
+          "Dinner",
+          "Bedtime"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What happens after beginning a lesson?",
+        "options": [
+          "Preparing before it",
+          "Never starting",
+          "Working on the lesson"
+        ],
+        "answer": 2
+      },
+      "practical": "Draw your own daily sequence; different families may have different schedules."
+    },
+    {
+      "id": "library-2-life-5",
+      "level": 2,
+      "domain": "life",
+      "prereq": "trail-2-3",
+      "title": "Choose trustworthy help online",
+      "teach": "An unfamiliar message can be misleading. Do not click unknown links or share personal information; ask a trusted adult.",
+      "example": "A message asks for a school password in exchange for a prize. A child should seek adult help.",
+      "guided": {
+        "prompt": "What should you do with the message?",
+        "options": [
+          "Send the password",
+          "Forward it to everyone",
+          "Ask a trusted adult without sharing the password"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which is private information?",
+        "options": [
+          "A fictional story",
+          "Home address",
+          "Favorite shape"
+        ],
+        "answer": 1
+      },
+      "practical": "Role-play a fictional message and practise closing it and asking an adult."
+    },
+    {
+      "id": "library-3-language-4",
+      "level": 3,
+      "domain": "language",
+      "prereq": "trail-3-3",
+      "title": "Use context to understand a word",
+      "teach": "Context includes the words around an unfamiliar word. Clues can suggest its meaning but may need checking.",
+      "example": "The tiny seed was so small it fit on a fingertip. Tiny means very small.",
+      "guided": {
+        "prompt": "What does tiny mean here?",
+        "options": [
+          "Very loud",
+          "Very fast",
+          "Very small"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "The path was narrow, with room for only one person. Narrow means?",
+        "options": [
+          "Very bright",
+          "Not very wide",
+          "Very deep"
+        ],
+        "answer": 1
+      },
+      "practical": "Read a short passage, infer a word meaning and check it with a dictionary or adult."
+    },
+    {
+      "id": "library-3-language-5",
+      "level": 3,
+      "domain": "language",
+      "prereq": "trail-3-3",
+      "title": "Connect reasons and results",
+      "teach": "Because introduces a reason, while so can introduce a result. Both help explain relationships.",
+      "example": "The ground was wet because it rained. It rained, so the ground was wet.",
+      "guided": {
+        "prompt": "What was the reason?",
+        "options": [
+          "A sunny sky",
+          "Rain",
+          "Wet ground"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "The paper tore because it was pulled hard. What was the result?",
+        "options": [
+          "Paper tore",
+          "Pulling stopped before it tore",
+          "Paper became metal"
+        ],
+        "answer": 0
+      },
+      "practical": "Write two sentences linking an observation to a plausible reason."
+    },
+    {
+      "id": "library-3-math-4",
+      "level": 3,
+      "domain": "math",
+      "prereq": "trail-3-deep-equal-groups",
+      "title": "Use arrays to multiply",
+      "teach": "An array arranges objects in equal rows and columns. Multiplication counts the total efficiently.",
+      "example": "Three rows of four counters make 3 × 4 = 12.",
+      "guided": {
+        "prompt": "4 rows of 5 = ?",
+        "options": [
+          "9",
+          "25",
+          "20"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "3 rows of 7 = ?",
+        "options": [
+          "24",
+          "21",
+          "10"
+        ],
+        "answer": 1
+      },
+      "practical": "Draw arrays for two facts and rotate them to compare row and column counts."
+    },
+    {
+      "id": "library-3-math-5",
+      "level": 3,
+      "domain": "math",
+      "prereq": "trail-3-deep-equal-groups",
+      "title": "Read a simple bar graph",
+      "teach": "A bar graph uses bar lengths to show quantities. Read the scale before comparing bars.",
+      "example": "If each grid square represents two votes, a bar four squares high represents eight votes.",
+      "guided": {
+        "prompt": "A bar three squares high on a scale of two shows?",
+        "options": [
+          "5",
+          "6",
+          "3"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Bars show 12 and 8 votes. Difference?",
+        "options": [
+          "4",
+          "8",
+          "20"
+        ],
+        "answer": 0
+      },
+      "practical": "Make a bar graph of pretend survey results with a labeled scale."
+    },
+    {
+      "id": "library-3-space-4",
+      "level": 3,
+      "domain": "space",
+      "prereq": "trail-3-6",
+      "title": "Calculate missing rectangle side",
+      "teach": "Area equals length multiplied by width. If area and one side are known, divide to find the other side.",
+      "example": "A rectangle has area 24 square units and width 4 units; length is 24 ÷ 4 = 6.",
+      "guided": {
+        "prompt": "Area 30 square units, width 5. Length?",
+        "options": [
+          "5",
+          "25",
+          "6"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Area 28 square units, length 7. Width?",
+        "options": [
+          "21",
+          "4",
+          "7"
+        ],
+        "answer": 1
+      },
+      "practical": "Draw rectangles on squared paper and find missing side lengths."
+    },
+    {
+      "id": "library-3-space-5",
+      "level": 3,
+      "domain": "space",
+      "prereq": "trail-3-6",
+      "title": "Identify a right angle",
+      "teach": "A right angle measures 90 degrees and is the angle at a square corner. Turning the corner does not change its angle.",
+      "example": "A rectangular paper corner can be used as a right-angle template.",
+      "guided": {
+        "prompt": "Which angle is a right angle?",
+        "options": [
+          "180 degrees",
+          "90 degrees",
+          "45 degrees"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "If a square is rotated, what happens to its corner angles?",
+        "options": [
+          "They remain right angles",
+          "They become acute",
+          "They disappear"
+        ],
+        "answer": 0
+      },
+      "practical": "Use a paper square corner to compare angles in safe everyday objects."
+    },
+    {
+      "id": "library-3-science-4",
+      "level": 3,
+      "domain": "science",
+      "prereq": "trail-3-7",
+      "title": "Compare dissolving and melting",
+      "teach": "Dissolving mixes a substance into a solvent; melting changes a solid into a liquid of the same substance.",
+      "example": "Sugar can dissolve in water; ice melts into liquid water.",
+      "guided": {
+        "prompt": "Which describes sugar mixed into water?",
+        "options": [
+          "Melting into pure sugar liquid",
+          "Freezing",
+          "Dissolving"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Which describes ice becoming liquid water?",
+        "options": [
+          "Condensing",
+          "Melting",
+          "Dissolving into sugar"
+        ],
+        "answer": 1
+      },
+      "practical": "With an adult, observe sugar dissolving in room-temperature water and ice melting; do not taste unknown samples."
+    },
+    {
+      "id": "library-3-science-5",
+      "level": 3,
+      "domain": "science",
+      "prereq": "trail-3-7",
+      "title": "Explain a simple food chain",
+      "teach": "A food chain shows energy transfer through feeding. Many chains begin with organisms that make food using sunlight.",
+      "example": "Grass is eaten by a grasshopper, which may be eaten by a bird.",
+      "guided": {
+        "prompt": "Which organism is the producer in that example?",
+        "options": [
+          "Bird",
+          "Grass",
+          "Grasshopper"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "What does an arrow from grasshopper to bird show in a food chain?",
+        "options": [
+          "Energy transfer through feeding",
+          "The bird becomes a plant",
+          "A weather forecast"
+        ],
+        "answer": 0
+      },
+      "practical": "Draw a simple local food chain using plausible organisms, and check the relationships with an adult."
+    },
+    {
+      "id": "library-3-logic-4",
+      "level": 3,
+      "domain": "logic",
+      "prereq": "trail-3-8",
+      "title": "Trace a repeat with a condition",
+      "teach": "A repeated procedure can check a condition each time. Trace inputs one at a time.",
+      "example": "For each number, add one only if it is even. Input 2, 3, 4 becomes 3, 3, 5.",
+      "guided": {
+        "prompt": "Apply that rule to 6, 7, 8.",
+        "options": [
+          "7, 8, 9",
+          "6, 7, 8",
+          "7, 7, 9"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "Apply it to 1, 2, 3.",
+        "options": [
+          "1, 2, 3",
+          "1, 3, 3",
+          "2, 3, 4"
+        ],
+        "answer": 1
+      },
+      "practical": "Write a short conditional rule and trace it over a list of numbers."
+    },
+    {
+      "id": "library-3-logic-5",
+      "level": 3,
+      "domain": "logic",
+      "prereq": "trail-3-8",
+      "title": "Find an edge case",
+      "teach": "An edge case is an unusual or boundary input that may reveal a flaw in a rule.",
+      "example": "A rule divides by the number of groups. Zero groups cannot be used as a divisor.",
+      "guided": {
+        "prompt": "Which input needs special handling?",
+        "options": [
+          "4 groups",
+          "0 groups",
+          "2 groups"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "A list-counting rule should also be tested on what?",
+        "options": [
+          "An empty list",
+          "Only the longest list",
+          "Only a favorite list"
+        ],
+        "answer": 0
+      },
+      "practical": "Test a simple counting or sorting rule with an empty list and a single item."
+    },
+    {
+      "id": "library-3-engineering-4",
+      "level": 3,
+      "domain": "engineering",
+      "prereq": "trail-3-7",
+      "title": "Compare strength and material use",
+      "teach": "A design may use less material while meeting the same goal. Compare results under common conditions.",
+      "example": "Two bridges span the same gap and hold the same load; one uses half as much paper.",
+      "guided": {
+        "prompt": "Which uses material more efficiently?",
+        "options": [
+          "Bridge using more paper",
+          "Neither can ever be compared",
+          "Bridge using less paper"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "What must be checked first?",
+        "options": [
+          "Only designer name",
+          "Both meet the same goal safely",
+          "Only color"
+        ],
+        "answer": 1
+      },
+      "practical": "Compare two safe paper prototypes with the same span and light load."
+    },
+    {
+      "id": "library-3-engineering-5",
+      "level": 3,
+      "domain": "engineering",
+      "prereq": "trail-3-7",
+      "title": "Record a design revision",
+      "teach": "A revision should identify a problem, change one feature and record the resulting performance.",
+      "example": "A paper support buckles; change its fold and test with the same load.",
+      "guided": {
+        "prompt": "What should a revision record?",
+        "options": [
+          "An invented result",
+          "Change and test result",
+          "Only the final name"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "If the revision holds less load, what should you do?",
+        "options": [
+          "Record it and reconsider",
+          "Claim it was stronger",
+          "Erase all results"
+        ],
+        "answer": 0
+      },
+      "practical": "Sketch a before-and-after prototype and record one measured result."
+    },
+    {
+      "id": "library-3-art-4",
+      "level": 3,
+      "domain": "art",
+      "prereq": "trail-3-3",
+      "title": "Use proportion in a drawing",
+      "teach": "Proportion compares the sizes of parts relative to each other. Artists can use measurements to make relationships consistent.",
+      "example": "If a drawing of a door is twice the height of a window, keep that relationship in a scaled sketch.",
+      "guided": {
+        "prompt": "A window is 3 units tall and a door is twice as tall. Door height?",
+        "options": [
+          "3 units",
+          "9 units",
+          "6 units"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "If both dimensions are doubled, what happens to their ratio?",
+        "options": [
+          "It disappears",
+          "It stays the same",
+          "It always halves"
+        ],
+        "answer": 1
+      },
+      "practical": "Draw a simple building with measured proportional parts."
+    },
+    {
+      "id": "library-3-art-5",
+      "level": 3,
+      "domain": "art",
+      "prereq": "trail-3-3",
+      "title": "Choose colors for communication",
+      "teach": "Color can help group information, but labels and shapes should also carry meaning so color is not the only cue.",
+      "example": "A chart uses both distinct patterns and labels for two categories.",
+      "guided": {
+        "prompt": "Which chart is easier to interpret without color?",
+        "options": [
+          "Blank chart",
+          "Patterned and labeled chart",
+          "Color-only unlabeled chart"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which helps distinguish map routes?",
+        "options": [
+          "Different line patterns and labels",
+          "Identical unlabeled lines",
+          "Decorative shadows only"
+        ],
+        "answer": 0
+      },
+      "practical": "Draw a two-route map that remains understandable in grayscale."
+    },
+    {
+      "id": "library-3-life-4",
+      "level": 3,
+      "domain": "life",
+      "prereq": "trail-3-3",
+      "title": "Distinguish advertising from evidence",
+      "teach": "An advertisement aims to persuade. It may include evidence, but claims need independent checks.",
+      "example": "A poster calls a toy the best without explaining any comparison. That claim is not enough evidence.",
+      "guided": {
+        "prompt": "Which supports a claim better?",
+        "options": [
+          "A large slogan",
+          "A bright color",
+          "A fair documented comparison"
+        ],
+        "answer": 2
+      },
+      "transfer": {
+        "prompt": "What should you do with an exaggerated claim?",
+        "options": [
+          "Share it as proven",
+          "Check the evidence",
+          "Believe it automatically"
+        ],
+        "answer": 1
+      },
+      "practical": "Compare fictional advertisements and discuss what evidence would be needed."
+    },
+    {
+      "id": "library-3-life-5",
+      "level": 3,
+      "domain": "life",
+      "prereq": "trail-3-3",
+      "title": "Use a shared plan",
+      "teach": "A shared project works better when tasks, responsibilities and time are agreed and understood.",
+      "example": "A team assigns one person to measure and another to record, then checks the result together.",
+      "guided": {
+        "prompt": "What helps the team?",
+        "options": [
+          "Hiding instructions",
+          "Clear responsibilities",
+          "Everyone doing unrelated tasks"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "If a task is unfinished, what is helpful?",
+        "options": [
+          "Discuss and revise the plan",
+          "Blame without checking",
+          "Pretend it is finished"
+        ],
+        "answer": 0
+      },
+      "practical": "Plan a small safe household or school activity with an adult and share responsibilities."
+    },
+    {
+      "id": "library-4-language-4",
+      "level": 4,
+      "domain": "language",
+      "prereq": "trail-4-3",
+      "title": "Compare two explanations",
+      "teach": "Different explanations can fit a claim to different degrees. Compare the evidence and avoid stating more than it supports.",
+      "example": "A paper bridge held more load after folding; this supports the fold improving performance in that test.",
+      "guided": {
+        "prompt": "Which is the cautious explanation?",
+        "options": [
+          "The result proves all bridges are safe.",
+          "The fold improved performance in this test.",
+          "All folds always make everything stronger."
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "A plant grew more near a window in one trial. What can be concluded?",
+        "options": [
+          "Light may be related; more controlled trials are needed.",
+          "All plants need exactly the same light.",
+          "Water never matters."
+        ],
+        "answer": 0
+      },
+      "practical": "Write two possible explanations for a safe observation and identify evidence that distinguishes them."
+    },
+    {
+      "id": "library-4-language-5",
+      "level": 4,
+      "domain": "language",
+      "prereq": "trail-4-3",
+      "title": "Build a coherent paragraph",
+      "teach": "A paragraph can develop one main idea with supporting details and a concluding connection.",
+      "example": "A paragraph about a test begins with its purpose, presents results, then explains what they suggest.",
+      "guided": {
+        "prompt": "Which order supports clarity?",
+        "options": [
+          "Purpose, evidence, explanation",
+          "Unrelated fact, ending, random claim",
+          "Conclusion only"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which detail belongs in a paragraph about a bridge test?",
+        "options": [
+          "An unrelated favorite song",
+          "A random fictional event",
+          "The measured supported load"
+        ],
+        "answer": 2
+      },
+      "practical": "Write a short paragraph with one central claim, two relevant details and a cautious conclusion."
+    },
+    {
+      "id": "library-4-math-4",
+      "level": 4,
+      "domain": "math",
+      "prereq": "trail-4-deep-two-step",
+      "title": "Use equivalent fractions in addition",
+      "teach": "Fractions of the same whole need equal-size parts before adding. Rewrite them with a common denominator.",
+      "example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+      "guided": {
+        "prompt": "1/2 + 1/6 = ?",
+        "options": [
+          "1/8",
+          "2/3",
+          "2/8"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "1/3 + 1/6 = ?",
+        "options": [
+          "1/2",
+          "2/9",
+          "1/9"
+        ],
+        "answer": 0
+      },
+      "practical": "Use equal paper strips to represent each addition before calculating."
+    },
+    {
+      "id": "library-4-math-5",
+      "level": 4,
+      "domain": "math",
+      "prereq": "trail-4-deep-two-step",
+      "title": "Calculate an average",
+      "teach": "An arithmetic mean shares a total equally across the number of values. Add the values and divide by how many there are.",
+      "example": "Three measurements 4, 6 and 8 have mean 18 ÷ 3 = 6.",
+      "guided": {
+        "prompt": "Mean of 3, 6, 9?",
+        "options": [
+          "6",
+          "9",
+          "18"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Mean of 5, 7, 12?",
+        "options": [
+          "12",
+          "24",
+          "8"
+        ],
+        "answer": 2
+      },
+      "practical": "Record three safe measurements, calculate their mean and discuss why measurements may differ."
+    },
+    {
+      "id": "library-4-space-4",
+      "level": 4,
+      "domain": "space",
+      "prereq": "trail-4-6",
+      "title": "Compare volume with unit cubes",
+      "teach": "Volume measures three-dimensional space. A rectangular box's volume is length times width times height in cubic units.",
+      "example": "A box 3 by 2 by 2 units holds 12 unit cubes if filled without gaps.",
+      "guided": {
+        "prompt": "Volume of a 4 by 2 by 3 box?",
+        "options": [
+          "14 square units",
+          "24 cubic units",
+          "9 units"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "A 2 by 3 by 3 box holds how many unit cubes?",
+        "options": [
+          "18",
+          "8",
+          "12"
+        ],
+        "answer": 0
+      },
+      "practical": "Build or sketch layers of equal cubes and explain length, width and height."
+    },
+    {
+      "id": "library-4-space-5",
+      "level": 4,
+      "domain": "space",
+      "prereq": "trail-4-6",
+      "title": "Read coordinates on a grid",
+      "teach": "Coordinates locate a point by its horizontal and vertical positions. Read the horizontal coordinate first in an x-y grid.",
+      "example": "Point (3, 2) is three units right and two units up from the origin on a positive grid.",
+      "guided": {
+        "prompt": "Which coordinate is four right and one up?",
+        "options": [
+          "(4, 1)",
+          "(1, 4)",
+          "(4, 4)"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Point (2, 5) has vertical coordinate?",
+        "options": [
+          "2",
+          "7",
+          "5"
+        ],
+        "answer": 2
+      },
+      "practical": "Draw a positive coordinate grid, plot points and describe a route."
+    },
+    {
+      "id": "library-4-science-4",
+      "level": 4,
+      "domain": "science",
+      "prereq": "trail-4-deep-fair-design",
+      "title": "Distinguish correlation from causation",
+      "teach": "Two measurements changing together does not by itself prove that one causes the other. Other factors may explain the pattern.",
+      "example": "More ice cream sales and more swimming can both occur in warmer weather.",
+      "guided": {
+        "prompt": "What can explain both in this example?",
+        "options": [
+          "Swimming creates summer",
+          "Warmer weather",
+          "Ice cream necessarily causes swimming"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "What helps investigate a possible causal effect?",
+        "options": [
+          "A fair controlled test where appropriate",
+          "A single coincidence",
+          "Ignoring other factors"
+        ],
+        "answer": 0
+      },
+      "practical": "Discuss a fictional correlation and propose a safe way to investigate it."
+    },
+    {
+      "id": "library-4-science-5",
+      "level": 4,
+      "domain": "science",
+      "prereq": "trail-4-deep-fair-design",
+      "title": "Use a prediction and compare results",
+      "teach": "A prediction states an expected observation based on an idea. A result can support or challenge it without proving a universal rule.",
+      "example": "Predict that a folded paper bridge holds more pieces; compare both designs under identical conditions.",
+      "guided": {
+        "prompt": "If the prediction fails, what should happen?",
+        "options": [
+          "Record the result and reconsider the idea",
+          "Change the recorded result",
+          "Ignore the test"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What makes a useful prediction?",
+        "options": [
+          "An untestable slogan",
+          "A hidden preference",
+          "A specific observable outcome"
+        ],
+        "answer": 2
+      },
+      "practical": "Predict and test a safe paper design, then compare the prediction with the result."
+    },
+    {
+      "id": "library-4-logic-4",
+      "level": 4,
+      "domain": "logic",
+      "prereq": "trail-4-8",
+      "title": "Use a search strategy",
+      "teach": "A search strategy chooses how to examine possible solutions. An ordered search can avoid revisiting the same option.",
+      "example": "To find a name in a short alphabetically sorted list, inspect the order instead of guessing repeatedly.",
+      "guided": {
+        "prompt": "What is an advantage of systematic search?",
+        "options": [
+          "It guarantees every task is easy",
+          "Fewer repeated checks",
+          "No need to check anything"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Which helps search a small grid for a route?",
+        "options": [
+          "Record visited positions",
+          "Forget every move",
+          "Repeat one blocked move forever"
+        ],
+        "answer": 0
+      },
+      "practical": "Find a route on paper using a record of explored positions."
+    },
+    {
+      "id": "library-4-logic-5",
+      "level": 4,
+      "domain": "logic",
+      "prereq": "trail-4-8",
+      "title": "Separate necessary and sufficient conditions",
+      "teach": "A necessary condition must hold for a claim; a sufficient condition guarantees it. They are not always the same.",
+      "example": "Having four sides is necessary for a square, but is not sufficient because other quadrilaterals have four sides.",
+      "guided": {
+        "prompt": "Is having four sides enough to guarantee a square?",
+        "options": [
+          "No",
+          "Yes, always",
+          "Only if drawn large"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "Which guarantees a square among simple quadrilaterals?",
+        "options": [
+          "Four sides only",
+          "Any two equal sides",
+          "Four equal sides and four right angles"
+        ],
+        "answer": 2
+      },
+      "practical": "Write a rule for a familiar shape and test whether it is sufficient."
+    },
+    {
+      "id": "library-4-engineering-4",
+      "level": 4,
+      "domain": "engineering",
+      "prereq": "trail-4-deep-fair-design",
+      "title": "Estimate material before construction",
+      "teach": "A material estimate predicts how much is needed. It should include a reasonable allowance for joins or waste when relevant.",
+      "example": "Two panels each need 12 square units of paper; together they need 24 before any allowance.",
+      "guided": {
+        "prompt": "Three panels each need 8 square units. Total before allowance?",
+        "options": [
+          "18",
+          "24",
+          "11"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Why plan a small allowance for joins?",
+        "options": [
+          "Joins may need extra material",
+          "It proves all designs are equal",
+          "It replaces measurements"
+        ],
+        "answer": 0
+      },
+      "practical": "Plan a paper model, estimate the material and compare with the actual use."
+    },
+    {
+      "id": "library-4-engineering-5",
+      "level": 4,
+      "domain": "engineering",
+      "prereq": "trail-4-deep-fair-design",
+      "title": "Evaluate a design against multiple criteria",
+      "teach": "A design can satisfy one goal but fail another. Decide which criteria are strict constraints and which can be traded off.",
+      "example": "A bridge holds more load but exceeds a strict one-sheet limit, so it cannot win under that constraint.",
+      "guided": {
+        "prompt": "Which design qualifies under a one-sheet limit?",
+        "options": [
+          "One-sheet design meeting the required load",
+          "Two-sheet design exceeding the limit",
+          "Any design with a nice color"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "What if two designs meet all strict constraints?",
+        "options": [
+          "Reject both automatically",
+          "Choose at random without checking",
+          "Compare remaining criteria and evidence"
+        ],
+        "answer": 2
+      },
+      "practical": "Make a decision table for two safe paper prototypes and justify the selection."
+    },
+    {
+      "id": "library-4-art-4",
+      "level": 4,
+      "domain": "art",
+      "prereq": "trail-4-3",
+      "title": "Use visual analogy with care",
+      "teach": "A visual analogy compares one idea to another to aid understanding. It should not be mistaken for an exact explanation.",
+      "example": "A tree with branches may illustrate related ideas, but ideas do not literally grow as wood.",
+      "guided": {
+        "prompt": "What is a limitation of the analogy?",
+        "options": [
+          "It must be literally true",
+          "It simplifies the real relationship",
+          "It proves ideas are made of wood"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "What makes an analogy helpful?",
+        "options": [
+          "It highlights a relevant similarity and acknowledges limits",
+          "It hides every difference",
+          "It uses unrelated decoration"
+        ],
+        "answer": 0
+      },
+      "practical": "Draw a visual analogy for learning and explain what it represents and what it does not."
+    },
+    {
+      "id": "library-4-art-5",
+      "level": 4,
+      "domain": "art",
+      "prereq": "trail-4-3",
+      "title": "Design an accessible information poster",
+      "teach": "An accessible poster uses readable text, strong contrast and clear organization. Meaning should not rely only on color.",
+      "example": "A chart uses labels, different patterns and high contrast instead of red and green alone.",
+      "guided": {
+        "prompt": "Which is more accessible?",
+        "options": [
+          "High contrast, labels and patterns",
+          "Tiny pale text",
+          "Color-only codes without labels"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "How can a poster be checked?",
+        "options": [
+          "Only count decorations",
+          "Hide the heading",
+          "Ask a reader to find the main information"
+        ],
+        "answer": 2
+      },
+      "practical": "Design a poster, test it with a willing reader and revise one confusing element."
+    },
+    {
+      "id": "library-4-life-4",
+      "level": 4,
+      "domain": "life",
+      "prereq": "trail-4-3",
+      "title": "Compare decisions using opportunity cost",
+      "teach": "Choosing one use of a limited resource means giving up another possible use. The next best alternative is the opportunity cost.",
+      "example": "A class has ten tokens and can buy either a paper pack or a model kit. If it chooses paper, the value of the forgone kit is its opportunity cost.",
+      "guided": {
+        "prompt": "If the tokens can buy either paper or a kit, and paper is chosen, what is forgone?",
+        "options": [
+          "The tokens multiply",
+          "The kit",
+          "Both purchases"
+        ],
+        "answer": 1
+      },
+      "transfer": {
+        "prompt": "Why consider alternatives before choosing?",
+        "options": [
+          "Resources are limited",
+          "Every choice has identical results",
+          "Evidence is irrelevant"
+        ],
+        "answer": 0
+      },
+      "practical": "Compare two fictional uses of a limited budget and describe what is forgone."
+    },
+    {
+      "id": "library-4-life-5",
+      "level": 4,
+      "domain": "life",
+      "prereq": "trail-4-3",
+      "title": "Recognize uncertainty in a decision",
+      "teach": "A responsible decision can be made with incomplete information, but important uncertainties should be acknowledged and checked.",
+      "example": "A planned outdoor project may need a different plan if weather conditions are unsuitable.",
+      "guided": {
+        "prompt": "What is a responsible response to uncertain conditions?",
+        "options": [
+          "Check reliable information and make a safe alternative plan",
+          "Ignore uncertainty",
+          "Claim certainty without evidence"
+        ],
+        "answer": 0
+      },
+      "transfer": {
+        "prompt": "When new evidence changes a decision, what is appropriate?",
+        "options": [
+          "Never change any plan",
+          "Hide the evidence",
+          "Revise the plan if warranted"
+        ],
+        "answer": 2
+      },
+      "practical": "Plan a fictional group activity with a safe backup and explain what information would change the plan."
     }
   ]
 }

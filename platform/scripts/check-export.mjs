@@ -18,7 +18,7 @@ console.log(JSON.stringify({files,bytes,largest,actualCatalogEntries:m.total,ind
 /* Opt-in offline plan; hashes cover exact served bytes, not merely lesson counts. */
 const digest=b=>createHash("sha256").update(b).digest("hex");
 function asset(path,source=path){const bytes=readFileSync(resolve(root,source));return {path,bytes:bytes.length,sha256:digest(bytes)}}
-const shell=[asset("","index.html"),asset("catalog-worker.mjs"),asset("search-core.mjs"),asset("catalog/manifest.json"),...m.chunks.map(c=>asset("catalog/"+c.index))];
+const shell=[asset("","index.html"),asset("catalog-worker.mjs"),asset("search-core.mjs"),asset("mark.svg"),asset("mark-junior.svg"),asset("catalog/manifest.json"),...m.chunks.map(c=>asset("catalog/"+c.index))];
 function shellWalk(dir){for(const item of readdirSync(dir,{withFileTypes:true})){const p=resolve(dir,item.name);if(item.isDirectory())shellWalk(p);else if(!p.endsWith(".map"))shell.push(asset(relative(root,p).split("\\").join("/")))}}
 shellWalk(resolve(root,"_next/static"));
 const packs=Object.fromEntries(["junior","advanced"].map(a=>[a,{count:m.counts[a],assets:m.chunks.filter(c=>c.academy===a).map(c=>asset("catalog/"+c.content))}]));
