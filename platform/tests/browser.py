@@ -50,8 +50,19 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("button",name="Try by myself →")).to_be_disabled()
             page.locator(".trail-objects button").nth(1).click()
             page.get_by_role("button",name="Try by myself →").click()
+            # Transfer practice is resumed after refresh; correct result records immediately.
+            page.reload()
+            expect(page.get_by_role("heading",name="Look and point",exact=True)).to_be_visible()
+            expect(page.get_by_role("heading",name="Find the cup.")).to_be_visible()
+            page.locator(".trail-objects button").nth(0).click()
+            expect(page.get_by_role("button",name="Next lesson → Same picture")).to_have_count(0)
             page.locator(".trail-objects button").nth(2).click()
-            page.get_by_role("button",name="Finish this little step ✓").click()
+            expect(page.get_by_role("heading",name="Little step complete!")).to_be_visible()
+            assert page.evaluate("JSON.parse(localStorage.getItem('origin-junior-structured-v1')).finished.includes('trail-0-1')")
+            page.get_by_role("button",name="Next lesson → Same picture").click()
+            expect(page.get_by_role("heading",name="Same picture",exact=True)).to_be_visible()
+            expect(page.get_by_role("button",name="Try with me →")).to_be_disabled()
+            page.get_by_role("button",name="Back to my trail",exact=False).click()
             expect(page.locator(".trail-steps button").nth(1)).to_be_enabled()
             expect(page.locator(".trail-steps button").nth(2)).to_be_disabled()
             page.goto(url+"#junior/worlds/4")
@@ -59,6 +70,7 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".world-tile")).to_have_count(0)
             page.reload()
             expect(page.locator(".trail-steps button").nth(1)).to_be_enabled()
+            expect(page.get_by_text("1 of 24 lessons complete",exact=True)).to_be_visible()
             # Solve the rest of the real pre-symbol trail, including pairing and counting.
             trail=json.loads((Path(__file__).resolve().parents[1]/"src/ui/structured-path.json").read_text())
             def solve_trail_round(r):
@@ -94,7 +106,8 @@ with TemporaryDirectory() as temp:
                 solve_trail_round(t["guided"])
                 page.get_by_role("button",name="Try by myself →").click()
                 solve_trail_round(t["transfer"])
-                page.get_by_role("button",name="Finish this little step ✓").click()
+                expect(page.get_by_role("heading",name="Little step complete!")).to_be_visible()
+                page.get_by_role("button",name="See my learning trail").click()
             for i,t in enumerate([t for t in trail if t["level"]==0]):
                 if i>0: finish_trail_task(i,t)
             page.get_by_role("button",name="Show what I can do →",exact=True).click()
