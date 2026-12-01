@@ -21,6 +21,8 @@ for(const dir of [catalog,legacy,generated]){rmSync(dir,{recursive:true,force:tr
 for(const [path,content] of files){const target=resolve(catalog,path);mkdirSync(dirname(target),{recursive:true});writeFileSync(target,content)}
 const audit=reviewAudit(entries,manifest.revision);writeFileSync(resolve(catalog,"review-audit.json"),JSON.stringify(audit,null,2)+"\n");console.log("Curriculum audit:",JSON.stringify({total:audit.total,withPracticeGuides:audit.withPracticeGuides,flaggedForDepth:audit.flaggedForDepth,withObjectives:audit.withObjectives,withMisconceptions:audit.withMisconceptions,withFurtherReading:audit.withFurtherReading,independentlyReviewed:audit.independentlyReviewed}));
 writeFileSync(resolve(generated,"advanced-pathways.json"),JSON.stringify(ctx.ORIGIN_ADVANCED_PATHS,null,2));
+const advancedEntries=entries.filter(e=>e.academy==="advanced");const pathwayIds=ctx.ORIGIN_ADVANCED_PATHS.flatMap(d=>d.paths.flatMap(p=>p.lessons.map(l=>"advanced:"+l.id)));if(pathwayIds.length!==advancedEntries.length||new Set(pathwayIds).size!==advancedEntries.length||advancedEntries.some(e=>!pathwayIds.includes(e.id)))throw Error("Advanced pathways and lesson catalog differ");
+writeFileSync(resolve(generated,"advanced-lessons.json"),JSON.stringify(advancedEntries));
 writeFileSync(resolve(generated,"inspiration.json"),JSON.stringify(ctx.ORIGIN_INSPIRATION,null,2));
 writeFileSync(resolve(generated,"knowledge-network.json"),JSON.stringify(ctx.ORIGIN_KNOWLEDGE_NETWORK,null,2));
 const json=JSON.stringify(manifest,null,2)+"\n";writeFileSync(resolve(catalog,"manifest.json"),json);writeFileSync(resolve(generated,"manifest.json"),json);
