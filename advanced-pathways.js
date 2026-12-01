@@ -563,11 +563,11 @@ LESSONS.push(...[
     "task": "Create a six-step inventory table with changing arrivals and withdrawals. Verify the balance and identify which changes alter the final stock.",
     "question": "A tank receives 5 L/min and loses 2 L/min for 4 minutes. How much does its volume increase?",
     "options": [
-      "12 L",
       "28 L",
-      "3 L"
+      "3 L",
+      "12 L"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Net inflow is 3 L/min, multiplied by 4 minutes.",
     "objective": "Construct and check a stock-flow balance with consistent units.",
     "misconception": "A high inflow rate does not imply that a stock is growing if outflows are larger.",
@@ -583,11 +583,11 @@ LESSONS.push(...[
     "task": "Draw a triangle on graph paper. Apply the scaling matrix and then a reflection across the vertical axis; compare coordinates and areas.",
     "question": "What does the matrix with rows (1,0) and (0,-1) do to (3,4)?",
     "options": [
+      "(4,3)",
       "(3,-4)",
-      "(-3,4)",
-      "(4,3)"
+      "(-3,4)"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The first coordinate stays fixed and the second changes sign.",
     "objective": "Interpret a two-dimensional matrix through its action on coordinates.",
     "misconception": "Matrix multiplication is not generally commutative.",
@@ -623,11 +623,11 @@ LESSONS.push(...[
     "task": "Design a six-case test matrix for a fictional temperature alarm, including exact threshold, invalid input and recovery.",
     "question": "Which is a boundary test for an alarm that activates at 40 degrees?",
     "options": [
-      "Try exactly 40 degrees",
       "Only test 100 degrees",
-      "Inspect the logo"
+      "Inspect the logo",
+      "Try exactly 40 degrees"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "The exact threshold checks the transition between states.",
     "objective": "Design measurable acceptance tests including failure cases.",
     "misconception": "Passing normal cases alone does not demonstrate reliability.",
@@ -643,11 +643,11 @@ LESSONS.push(...[
     "task": "Compare two fictional explanations for a failed project. Make a table of supporting and disconfirming observations for each.",
     "question": "Which procedure best reduces selective interpretation?",
     "options": [
+      "Choose the most confident speaker",
       "Specify evaluation criteria before observing the outcome",
-      "Ignore contradictory data",
-      "Choose the most confident speaker"
+      "Ignore contradictory data"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Predefined criteria reduce opportunities to reinterpret results selectively.",
     "objective": "Evaluate psychological evidence without diagnosing individuals.",
     "misconception": "Bias labels are not proof of someone's motives or personality.",
@@ -683,11 +683,11 @@ LESSONS.push(...[
     "task": "Sketch field lines and equipotential lines for a simplified parallel-plate arrangement and compare three distances.",
     "question": "Which quantity is a vector?",
     "options": [
-      "Electric field",
       "Electric potential",
-      "Electric charge magnitude"
+      "Electric charge magnitude",
+      "Electric field"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Electric field has both magnitude and direction.",
     "objective": "Relate uniform electric fields to potential differences.",
     "misconception": "Voltage is not the same quantity as electric current.",
@@ -703,11 +703,11 @@ LESSONS.push(...[
     "task": "Plot a fictional rate curve from substrate values 1, 2, 4, 8 and rates 2, 3, 4, 4.5. Explain the pattern without assuming exact kinetics.",
     "question": "Why can increasing substrate yield little extra rate at high concentration?",
     "options": [
+      "Equilibrium ceases to exist",
       "Most enzyme active sites are occupied",
-      "All substrates become enzymes",
-      "Equilibrium ceases to exist"
+      "All substrates become enzymes"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The amount of available catalytic enzyme limits further increases.",
     "objective": "Interpret enzyme saturation and explain the role of catalysts.",
     "misconception": "Enzymes do not change the reaction's equilibrium constant.",
@@ -743,11 +743,11 @@ LESSONS.push(...[
     "task": "Build a three-year table with income and prices, calculate real income and compare nominal versus real growth.",
     "question": "If nominal income rises 5% and the relevant price index rises 10%, what happens to real income?",
     "options": [
-      "It decreases",
       "It rises by exactly 5%",
-      "It stays unchanged"
+      "It stays unchanged",
+      "It decreases"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "The ratio 1.05/1.10 is below one.",
     "objective": "Calculate purchasing-power changes from nominal values and price indices.",
     "misconception": "A higher nominal income does not necessarily imply greater purchasing power.",
@@ -763,11 +763,11 @@ LESSONS.push(...[
     "task": "Write an observation, inference and limitation for a fictional comparison of two algorithms. Identify one independent follow-up test.",
     "question": "Which conclusion is best supported by one successful simulation?",
     "options": [
+      "The result proves the theory conclusively",
       "The model produced the reported result under stated assumptions",
-      "The method works in every real-world context",
-      "The result proves the theory conclusively"
+      "The method works in every real-world context"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The evidence is conditional on the simulated setting.",
     "objective": "Communicate findings with scope, assumptions and limitations.",
     "misconception": "A narrow limitation does not automatically invalidate a useful finding.",
