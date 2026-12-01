@@ -116,7 +116,7 @@ with TemporaryDirectory() as temp:
                         if pos in seen or len(steps)>r["max"]: continue
                         seen.add(pos)
                         if pos==tuple(r["goal"]):
-                            for name in steps: page.locator(".manip-directions button").get_by_text(name,exact=False).click()
+                            for name in steps: page.locator(".manip-directions button").filter(has_text=name).click()
                             break
                         for name,dx,dy in [("Right",1,0),("Left",-1,0),("Up",0,-1),("Down",0,1)]:
                             dest=(pos[0]+dx,pos[1]+dy)
@@ -169,6 +169,22 @@ with TemporaryDirectory() as temp:
             page.set_viewport_size({"width":1360,"height":900})
             page.get_by_role("button",name="My adventures",exact=True).click()
             expect(page.locator(".trail-worldcard").nth(2).get_by_role("button")).to_be_disabled()
+            # A separate synthetic local fixture checks interaction mechanics in later adventures.
+            # This is test-only data and does not affect any real learner or the natural unlock test.
+            baseline=page.evaluate("localStorage.getItem('origin-junior-structured-v1')")
+            for level in (2,3,4):
+                current=[t for t in trail if t["level"]==level]
+                newids={t["id"] for t in current if t["guided"]["kind"] in ["grid","shade","build"]}
+                for target in [t for t in current if t["id"] in newids]:
+                    payload={"started":list(range(level+1)),"approved":list(range(level)),"finished":[t["id"] for t in trail if t["level"]<level]+[t["id"] for t in current if t["id"]!=target["id"]],"active":level}
+                    page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',JSON.stringify(s))",payload)
+                    page.reload()
+                    expect(page.locator(".trail-shell")).to_have_class("trail-shell junior-vivid trail-theme-"+str(level))
+                    finish_trail_task(current.index(target),target)
+                    expect(page.get_by_text(str(len(current))+" of "+str(len(current))+" lessons complete",exact=True)).to_be_visible()
+                    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            page.evaluate("(s)=>localStorage.setItem('origin-junior-structured-v1',s)",baseline)
+            page.reload()
             page.get_by_text("For grown-ups",exact=True).click()
             page.get_by_role("button",name="Open grown-up resource archive").click()
             expect(page.get_by_role("heading",name="Small steps. Infinite discoveries.")).to_be_visible()

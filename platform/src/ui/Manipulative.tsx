@@ -5,7 +5,7 @@ export type ManipulativeRound={kind:"collect"|"sort"|"grid"|"build"|"shade";prom
 const words=["nothing","one","two","three","four","five","six","seven","eight","nine","ten"];
 export default function Manipulative({r,pre,onPass}:{r:ManipulativeRound;pre:boolean;onPass:()=>void}){
  const [selected,setSelected]=useState<number[]>([]),[assign,setAssign]=useState<Record<number,number>>({}),[pick,setPick]=useState(-1),[position,setPosition]=useState(r.start||[0,0]),[moves,setMoves]=useState(0),[counts,setCounts]=useState<number[]>(()=>r.units?.map(()=>0)||[]),[passed,setPassed]=useState(false),[msg,setMsg]=useState("");
- const total=counts.reduce((s,v,i)=>s+v*(r.weights?.[i]||0),0),size=pre?3:4;
+ const total=counts.reduce((s,v,i)=>s+v*(r.weights?.[i]||0),0);
  function finish(ok:boolean){setMsg(ok?"You did it!":"Not quite yet. Try changing your arrangement.");if(ok){setPassed(true);onPass()}}
  function reset(){setSelected([]);setAssign({});setPick(-1);setPosition(r.start||[0,0]);setMoves(0);setCounts(r.units?.map(()=>0)||[]);setMsg("")}
  function move(dx:number,dy:number){if(passed||moves>=(r.max||0))return;const x=position[0]+dx,y=position[1]+dy;if(x<0||x>=4||y<0||y>=4||r.blocks?.some(b=>b[0]===x&&b[1]===y)){setMsg("That square is blocked. Try another direction.");return}setPosition([x,y]);setMoves(m=>m+1);setMsg("");if(x===r.goal?.[0]&&y===r.goal?.[1])finish(true);else if(moves+1===r.max)setMsg("You used all your moves. Try a different route.")}
