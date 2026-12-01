@@ -1,0 +1,2 @@
+export type ExpansionActivity={id:string;area:string;level:number;kind:string;title:string;intro:string;passage?:string;prompt?:string;options?:string[];answer?:string|string[];feedback:string;fields?:string[];steps?:string[]};
+export const areas:{id:string;title:string;mark:string;target:number;desc:string}[];export const levels:string[];export const activities:ExpansionActivity[];export function listActivities(area:string,level:number):ExpansionActivity[];export function checkAnswer(activity:ExpansionActivity,value:string|string[]):boolean|null;

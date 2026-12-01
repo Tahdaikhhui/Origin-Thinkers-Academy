@@ -1,0 +1,1 @@
+export function mountExpansion(root:HTMLElement,options?:{lockedLevel?:number;initialArea?:string;speak?:(text:string,status:(message:string)=>void,override?:SpeechSynthesisVoice,slow?:boolean)=>void;stop?:()=>void}):()=>void;

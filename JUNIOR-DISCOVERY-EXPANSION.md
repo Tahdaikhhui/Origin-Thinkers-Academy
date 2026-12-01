@@ -1,0 +1,5 @@
+# Junior discovery expansion
+
+1,100 additional structured practice entries, 275 per level, in six areas: science 100, inquiry 100, design 100, reading 200, mathematics 300 and language 300. The science, inquiry and design banks each contain 25 distinct themes with four graded protocols or briefs; the reading bank contains 50 narrative seeds with four graded passages. Mathematics and language are structured variants rather than independently authored lessons. All are supplemental, not mandatory curriculum or mastery checks.
+
+Journal entries record learner work without auto-grading the experiment or design. Objective activities check submitted answers. No new audio claims: existing voice resources remain unchanged. Adult supervision is required for hands-on activities. The materials, age suitability, educational depth and scientific protocols still require independent review. The new library uses a separate local storage key and does not change previous progress. Both static exports include a standalone library route. Full CI and production verification required.

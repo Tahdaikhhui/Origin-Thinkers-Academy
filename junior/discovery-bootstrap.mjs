@@ -1,0 +1,1 @@
+import {mountExpansion} from "../platform/src/ui/junior-expansion-player.mjs";import {speak,stop} from "../platform/src/ui/junior-legacy-voice.mjs";mountExpansion(document.getElementById("discovery"),{speak,stop});
