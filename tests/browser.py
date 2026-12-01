@@ -145,6 +145,8 @@ with TemporaryDirectory() as temp:
             page.get_by_role("button",name="Open discovery board").click()
             directory=page.frame_locator(".ib-discovery-frame")
             expect(directory.locator(".room")).to_have_count(16)
+            expect(directory.locator(".pathway")).to_have_count(4)
+            expect(directory.locator("[data-field]")).to_have_count(15)
             expect(directory.locator("#inventory")).to_have_text("189 minds · 15 discovery fields")
             expect(directory.locator("img")).to_have_count(0)
             directory.locator("#all").click()
@@ -163,7 +165,8 @@ with TemporaryDirectory() as temp:
             directory.locator("#fields").click()
             directory.locator('[data-field="concept-math"]').click()
             expect(directory.get_by_role("heading",name="Mathematics",exact=True)).to_be_visible()
-            assert directory.locator(".mind").count()>4
+            expect(directory.locator(".mind")).to_have_count(17)
+            expect(directory.locator("#field-context")).to_contain_text("Number, proof & patterns")
             page.goto(url+"junior/#inspiration")
             page.get_by_role("button",name="Open discovery board").click()
             directory=page.frame_locator(".ib-discovery-frame")
