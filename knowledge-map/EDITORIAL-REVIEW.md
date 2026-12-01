@@ -1,0 +1,5 @@
+# Atlas editorial review
+
+The first source-checked editorial expansion adds 37 three-part biographies (22 philosophical and psychological figures, 15 mathematical pioneers), with explicit further-reading links to academic and institutional sources. The 24 original detailed profiles are retained; their historical and image provenance has not been independently re-audited in this increment. The remaining 128 people have concise contributions only. No independent peer review is claimed. Internal provenance remains in expanded-network.json under reviewStatus. No historical relationships or portrait rights have been newly asserted. Public biographies no longer display development-source wording; historical uncertainties and limits are still explained in their proper context.
+
+Next steps: verify each remaining concise profile against credible sources, expand biography sections, audit existing biographies and references, and review each historical relationship individually. The graph remains one connected network (189 people, 214 nodes, 269 edges).
