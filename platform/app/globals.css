@@ -204,3 +204,6 @@ body:has(.junior-vivid){background:#fff5ef}body:has(.junior-vivid.trail-theme-1)
 
 /* Origin O: one sculptural glyph, with a distinct seed at its starting point. */
 .origin-brand-title{letter-spacing:.045em;font-weight:900}.origin-brand-sub{letter-spacing:.215em}.origin-brand-junior .origin-brand-title{color:#643d9f;text-shadow:0 1px 0 #f1b5d9,0 2px 0 #d49bdb,0 3px 0 #f6e4fb}.origin-brand-junior .origin-brand-sub{color:#285b8e}.origin-emblem{filter:drop-shadow(0 3px 3px #19234525)}.origin-brand-lockup:hover .origin-emblem{filter:drop-shadow(0 4px 5px #5e6dd63b)}
+
+/* The emblem contains no lettering. Wordmark is a separate live HTML sibling. */
+.origin-brand-lockup>.origin-emblem{flex-shrink:0}.origin-brand-lockup>.origin-brand-type{align-self:center}.origin-brand-lockup .origin-emblem{isolation:isolate}
