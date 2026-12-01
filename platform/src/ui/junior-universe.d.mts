@@ -1,0 +1,10 @@
+import type {Reader} from "./junior-quality-model.mjs";
+export const extraBooks:Reader[];
+export type Model={id:string;level:number;domain:string;title:string;input:string;min:number;max:number;step:number;initial:number;unit:string;rule:string;limit:string;compute:(x:number)=>number};
+export const models:Model[];
+export type MathTool={level:number;id:string;title:string;prompt:string;target:number;min:number;max:number;step:number;visual:string;explanation:string};
+export const mathTools:MathTool[];
+export type Mission={id:string;title:string;mechanic:string;level:number;brief:string;inputs:[string,number,number,number][];goal:number;test:(v:number[])=>{value:number;pass:boolean}};
+export const missions:Mission[];
+export type DomainLesson={id:string;domain:string;name:string;level:number;title:string;body:string;question:string;answer:string;options:string[]};
+export const domainLessons:DomainLesson[];

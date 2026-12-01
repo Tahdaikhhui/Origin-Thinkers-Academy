@@ -10,7 +10,7 @@ export const books=[
 {id:"garden",level:4,title:"The Garden Evidence",pages:[["Ravi wants to understand why two similar seedlings grow differently. He notices that one receives more indirect light, but other conditions may differ too.","plant","condition"],["He plans a comparison using the same plant type, water amount and observation period. He records height and leaf condition instead of relying on height alone.","plant","comparison"],["His records suggest a relationship between light and growth in his small investigation. He explains the limits of his sample and proposes another trial.","chart","relationship"]],question:"Why does Ravi describe the limits of the investigation?",options:["Because evidence has a scope","Because measurements are useless","Because one test proves every claim"],answer:"Because evidence has a scope"}
 ];
 export const levelNames=["Genesis","Discovery","Explorer","Architect"];
-export const studioNames={reading:"Illustrated reading",science:"Model investigations",math:"Mathematics manipulatives",writing:"Handwriting practice",engineering:"Construction challenge"};
+export const studioNames={reading:"Illustrated reading",science:"Model investigations",math:"Mathematics manipulatives",writing:"Handwriting practice",engineering:"Construction challenge",domains:"Whole-child learning"};
 export function pendulumPeriod(length){return 2*Math.PI*Math.sqrt(length/9.81)}
 export function rampTime(height,length=2){return Math.sqrt(2*length*length/(9.81*height))}
 export function balanceTorque(mass,arm){return mass*9.81*arm}
