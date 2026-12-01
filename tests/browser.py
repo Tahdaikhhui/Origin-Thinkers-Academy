@@ -146,6 +146,15 @@ with TemporaryDirectory() as temp:
             directory=page.frame_locator(".ib-discovery-frame")
             expect(directory.locator(".room")).to_have_count(16)
             expect(directory.locator(".pathway")).to_have_count(4)
+            institution=b.new_page(viewport={"width":390,"height":844})
+            for area,title in [("projects","Origin Projects"),("assessment","Origin Assessment"),("educators","Origin Educators"),("institutions","Origin Institutions")]:
+                institution.goto(url+"institution/index.html#"+area)
+                expect(institution.locator("h1")).to_have_text(title)
+                expect(institution.locator(".modules article")).to_have_count(4)
+                expect(institution.locator(".actions a")).to_have_count(2)
+                assert institution.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            institution.close()
+
             expect(directory.locator("[data-field]")).to_have_count(15)
             expect(directory.locator("#inventory")).to_have_text("189 minds · 15 discovery fields")
             expect(directory.locator("img")).to_have_count(0)
@@ -264,7 +273,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="88 activities attempted")).to_be_visible()
             with page.expect_download():page.get_by_role("button",name="Download my work").click()
             page.goto(url+"#learn")
-            expect(page.locator(".lesson-card")).to_have_count(96)
+            expect(page.locator(".lesson-card")).to_have_count(120)
             lessons=page.evaluate("LESSONS")
             for l in lessons:
                 page.goto(url+"#lesson/"+l["id"])
@@ -274,7 +283,7 @@ with TemporaryDirectory() as temp:
                 expect(page.locator(".good")).to_contain_text("Correct.")
             page.goto(url+"#journey")
             expect(page.get_by_role("heading",name="Learning command centre")).to_be_visible()
-            expect(page.get_by_role("heading",name="96 of 96 checks correct")).to_be_visible()
+            expect(page.get_by_role("heading",name="120 of 120 checks correct")).to_be_visible()
             page.goto(url+"#learn")
             page.get_by_label("Progress",exact=True).select_option("new")
             expect(page.locator(".lesson-card")).to_have_count(0)
