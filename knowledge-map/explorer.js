@@ -1,5 +1,6 @@
 "use strict";
 (async function(){
+ if(new URLSearchParams(location.search).get("embed")==="1")document.body.classList.add("embedded");
  const $=id=>document.getElementById(id),svg=$("map"),world=$("world"),wireLayer=$("wires"),vertexLayer=$("vertices"),ns="http://www.w3.org/2000/svg";
  const make=(tag,attrs={},txt)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(txt!==undefined)e.textContent=txt;return e};
  const html=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
