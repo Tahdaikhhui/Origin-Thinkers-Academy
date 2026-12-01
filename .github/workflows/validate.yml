@@ -33,6 +33,8 @@ jobs:
           node --check guided-practice.js
           node --check inspiration-data.js
           node --check inspiration-board.js
+          node --check knowledge-map/explorer.js
+          node --test knowledge-map/network.test.cjs
           node --check advanced-library.js
           node --check junior/library-expansion.js
           node --check advanced-depth.js
@@ -50,7 +52,7 @@ jobs:
       - name: Package static deployment
         run: |
           mkdir -p dist
-          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js advanced-progression.js thinking-content.js thinking-studio.js journey.js guided-practice.js inspiration-data.js inspiration-board.js advanced-library.js advanced-depth.js style.css mark.svg orbit.svg .nojekyll junior
+          zip -r dist/Origin-Thinkers-Academy.zip index.html app.js curriculum.js advanced-content.js advanced-progression.js thinking-content.js thinking-studio.js journey.js guided-practice.js inspiration-data.js inspiration-board.js advanced-library.js advanced-depth.js style.css mark.svg orbit.svg .nojekyll junior knowledge-map
       - uses: actions/upload-artifact@v4
         with:
           name: origin-static-release
