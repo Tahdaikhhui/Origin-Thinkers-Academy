@@ -11,6 +11,7 @@ function allowed(v:SpeechSynthesisVoice){return /^en(?:[-_]|$)/i.test(v.lang)&&!
 function voices(){return typeof window!=="undefined"&&"speechSynthesis" in window?window.speechSynthesis.getVoices().filter(allowed).sort((a,b)=>Number(natural.test(b.name))*10+Number(female.test(b.name))-Number(natural.test(a.name))*10-Number(female.test(a.name))):[]}
 function selected(vs:SpeechSynthesisVoice[]){return vs.find(v=>v.voiceURI===stored(KEY))||vs.find(v=>natural.test(v.name)&&female.test(v.name))}
 let token=0;
+export function stopLessonAudio(){stop()}
 function stop(){token++;if(typeof window!=="undefined"&&"speechSynthesis" in window)window.speechSynthesis.cancel()}
 function normalize(s:string){return s.replace(/\s+/g," ").trim()}
 export function speakLesson(text:string,status:(s:string)=>void,override?:SpeechSynthesisVoice,slow=false){
