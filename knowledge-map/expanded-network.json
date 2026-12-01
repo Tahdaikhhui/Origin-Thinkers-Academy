@@ -179,7 +179,7 @@
       "era": "c. 428–348 BCE",
       "contribution": "Systematic philosophy, epistemology, political thought and education.",
       "sourceNumber": 2,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -280,7 +280,20 @@
       "era": "c. 470–391 BCE",
       "contribution": "Chinese rational argumentation, impartial concern and early logical inquiry.",
       "sourceNumber": 4,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "An early Chinese thinker of the Warring States era, Mozi opposed costly warfare and hereditary privilege."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Mozi collection defends impartial concern, merit-based appointments and arguments tested against practical consequences. Its later logical chapters reflect the work of the Mohist school."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "abu-nasr-al-farabi",
@@ -290,7 +303,25 @@
       "era": "c. 870–950",
       "contribution": "Logic, classification of knowledge and political philosophy.",
       "sourceNumber": 5,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-reference-consulted",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Working in the Arabic-speaking intellectual world, al-Farabi developed a philosophical vocabulary for interpreting Greek learning."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Classification of the Sciences and Virtuous City connect logic, education and political order. He treated philosophical demonstration as distinct from rhetorical persuasion."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+          }
+        ]
+      }
     },
     {
       "id": "ibn-rushd-averroes",
@@ -300,7 +331,25 @@
       "era": "1126–1198",
       "contribution": "Rational inquiry and transmission of Aristotelian philosophy.",
       "sourceNumber": 6,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-reference-consulted",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "A physician, jurist and philosopher in medieval al-Andalus, Ibn Rushd worked within multiple scholarly traditions."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Aristotelian commentaries and Decisive Treatise investigate demonstration and interpretation. His reception in Latin Europe was complex and should not be reduced to simple transmission."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/archives/spr2025/entries/ibn-rushd/"
+          }
+        ]
+      }
     },
     {
       "id": "francis-bacon",
@@ -310,7 +359,7 @@
       "era": "1561–1626",
       "contribution": "Systematic empirical inquiry and inductive scientific reasoning.",
       "sourceNumber": 7,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -342,7 +391,7 @@
       "era": "1596–1650",
       "contribution": "Methodical doubt, rationalism and analytical geometry.",
       "sourceNumber": 8,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -374,7 +423,7 @@
       "era": "1711–1776",
       "contribution": "Empiricism, causality, skepticism and human nature.",
       "sourceNumber": 9,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -406,7 +455,7 @@
       "era": "1724–1804",
       "contribution": "Critical philosophy, moral autonomy and the structures of human knowledge.",
       "sourceNumber": 10,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -438,7 +487,25 @@
       "era": "1902–1994",
       "contribution": "Falsifiability and critical examination of scientific theories.",
       "sourceNumber": 11,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-reference-consulted",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Popper developed his philosophy amid twentieth-century debates about scientific explanation, political authority and intellectual certainty."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Logic of Scientific Discovery emphasizes risky predictions and attempts at refutation. Falsifiability is a methodological proposal, not a complete description of every scientific discipline."
+          }
+        ],
+        "references": [
+          {
+            "label": "Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/popper/"
+          }
+        ]
+      }
     },
     {
       "id": "thomas-samuel-kuhn",
@@ -448,7 +515,20 @@
       "era": "1922–1996",
       "contribution": "Paradigm shifts and the historical dynamics of scientific revolutions.",
       "sourceNumber": 12,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Trained in physics, Kuhn turned to the history of science to examine how research communities change."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Structure of Scientific Revolutions distinguishes normal science from periods of conceptual upheaval. Paradigms organize inquiry, but scientific change is not necessarily irrational or arbitrary."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "epicurus",
@@ -458,7 +538,7 @@
       "era": "341–270 BCE",
       "contribution": "Rational pursuit of happiness, freedom from fear and understanding desire.",
       "sourceNumber": 13,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -490,7 +570,7 @@
       "era": "c. 334–262 BCE",
       "contribution": "Founded Stoicism and its philosophy of reason and virtue.",
       "sourceNumber": 14,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -522,7 +602,7 @@
       "era": "c. 279–206 BCE",
       "contribution": "Stoic logic, judgment and cognitive accounts of emotion.",
       "sourceNumber": 15,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -554,7 +634,7 @@
       "era": "c. 4 BCE–65 CE",
       "contribution": "Philosophical analysis of anger, grief, mortality and emotional discipline.",
       "sourceNumber": 16,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -586,7 +666,7 @@
       "era": "c. 50–135 CE",
       "contribution": "Personal agency, rational judgment and the limits of human control.",
       "sourceNumber": 17,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -618,7 +698,7 @@
       "era": "121–180",
       "contribution": "Applied Stoic philosophy to adversity, leadership and moral responsibility.",
       "sourceNumber": 18,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -650,7 +730,7 @@
       "era": "1632–1677",
       "contribution": "Naturalistic understanding of emotions, freedom and human motivation.",
       "sourceNumber": 19,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -682,7 +762,20 @@
       "era": "1788–1860",
       "contribution": "Desire, suffering and irrational motivation.",
       "sourceNumber": 20,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Schopenhauer developed an account of human existence in nineteenth-century Germany that challenged optimistic theories of reason."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The World as Will and Representation interprets desire as a recurring source of suffering. Its metaphysical conception of will is philosophical, not an experimentally established mechanism."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "s-ren-kierkegaard",
@@ -692,7 +785,20 @@
       "era": "1813–1855",
       "contribution": "Anxiety, individuality, choice and existential responsibility.",
       "sourceNumber": 21,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kierkegaard wrote in nineteenth-century Copenhagen, using pseudonyms and literary voices to explore individual existence and commitment."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Either/Or and The Concept of Anxiety examine choice, possibility and responsibility. His religious commitments matter historically even when readers explore the secular implications of his arguments."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "friedrich-nietzsche",
@@ -702,7 +808,7 @@
       "era": "1844–1900",
       "contribution": "Critique of morality, nihilism, values and self-overcoming.",
       "sourceNumber": 22,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -734,7 +840,20 @@
       "era": "1905–1980",
       "contribution": "Existential freedom, responsibility and self-deception.",
       "sourceNumber": 23,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Sartre combined philosophy, literature and public engagement in twentieth-century France, particularly during and after occupation."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Being and Nothingness analyzes freedom, consciousness and bad faith. His accounts of responsibility confront the tension between human agency and concrete historical constraints."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "simone-de-beauvoir",
@@ -744,7 +863,20 @@
       "era": "1908–1986",
       "contribution": "Identity, freedom, gender and social oppression.",
       "sourceNumber": 24,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "De Beauvoir developed existential philosophy through novels, essays and political engagement in twentieth-century France."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Second Sex studies how social institutions and expectations shape women's lives. Her analysis of situated freedom challenges explanations that treat historically contingent roles as inevitable."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "thucydides",
@@ -754,7 +886,20 @@
       "era": "c. 460–400 BCE",
       "contribution": "Critical historiography, political realism and international conflict.",
       "sourceNumber": 25,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "An Athenian historian and military commander, Thucydides examined the long conflict between Athens and Sparta."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His History of the Peloponnesian War analyzes decisions, fear, power and political rhetoric. Reconstructed speeches require careful interpretation rather than treatment as verbatim transcripts."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "chanakya-kautilya",
@@ -764,7 +909,20 @@
       "era": "Traditionally 4th century BCE",
       "contribution": "Statecraft, administration, political strategy and economics.",
       "sourceNumber": 26,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Tradition associates Chanakya with the rise of the Mauryan Empire; the precise biography and authorship remain uncertain."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Arthashastra, attributed to Kautilya, treats administration, taxation, diplomacy and strategy. Its composite textual history makes sole authorship and exact dating matters of scholarly debate."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "han-fei",
@@ -774,7 +932,20 @@
       "era": "c. 280–233 BCE",
       "contribution": "Political institutions, authority and incentives.",
       "sourceNumber": 27,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Han Fei wrote during the late Warring States period, when competing Chinese states sought durable institutions."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Han Feizi analyzes law, administrative technique and the power attached to office. His framework illuminates institutional incentives while raising substantial ethical questions about coercive rule."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "marcus-tullius-cicero",
@@ -784,7 +955,20 @@
       "era": "106–43 BCE",
       "contribution": "Republican government, natural law and civic responsibility.",
       "sourceNumber": 28,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Cicero was a Roman lawyer, orator and statesman who lived through the republic's political breakdown."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "On the Republic, On Duties and his speeches investigate law, civic obligation and political judgment. His arguments reflect Roman social hierarchies and require critical historical reading."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "ibn-khaldun",
@@ -794,7 +978,20 @@
       "era": "1332–1406",
       "contribution": "Social cohesion, political economy and the rise and fall of civilizations.",
       "sourceNumber": 29,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ibn Khaldun held political and scholarly roles across North Africa and the wider medieval Islamic world."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Muqaddimah analyzes group solidarity, taxation, occupations and dynastic change. Its historical models offer comparative insight without constituting universal laws of all civilizations."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "niccolo-machiavelli",
@@ -804,7 +1001,7 @@
       "era": "1469–1527",
       "contribution": "Political realism, strategic leadership, republicanism and the dynamics of power.",
       "sourceNumber": 30,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -836,7 +1033,20 @@
       "era": "1588–1679",
       "contribution": "Social contract theory, sovereignty and political order.",
       "sourceNumber": 31,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hobbes developed political philosophy in the context of seventeenth-century English conflict and debates about sovereignty."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Leviathan argues that political authority can arise from agreement to escape insecurity. Its defense of concentrated sovereignty remains controversial in discussions of liberty and institutional accountability."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-locke",
@@ -846,7 +1056,20 @@
       "era": "1632–1704",
       "contribution": "Individual rights, legitimate government and empiricism.",
       "sourceNumber": 32,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Locke participated in English intellectual and political debates about knowledge, toleration and legitimate political authority."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "An Essay Concerning Human Understanding examines experience and ideas; the Two Treatises address consent and rights. His historical involvement in colonial affairs complicates readings of his universal principles."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "montesquieu",
@@ -856,7 +1079,20 @@
       "era": "1689–1755",
       "contribution": "Separation of governmental powers.",
       "sourceNumber": 33,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Montesquieu studied legal and political institutions through comparative inquiry in eighteenth-century France and across European history."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Spirit of the Laws examines relationships among institutions, society and political liberty. His analysis of distributed power shaped constitutional thought, although modern arrangements differ considerably."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "jean-jacques-rousseau",
@@ -866,7 +1102,20 @@
       "era": "1712–1778",
       "contribution": "Popular sovereignty, political legitimacy and social inequality.",
       "sourceNumber": 34,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Rousseau wrote across education, political theory and literature during the European Enlightenment, challenging prevailing social conventions."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Social Contract investigates legitimate collective authority, while Émile examines education. His account of the general will remains contested because collective authority can conflict with individual freedom."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "adam-smith",
@@ -876,7 +1125,20 @@
       "era": "1723–1790",
       "contribution": "Division of labor, market economics and moral sentiments.",
       "sourceNumber": 35,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Smith taught moral philosophy in Scotland and examined commerce within the broader social life of communities."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Theory of Moral Sentiments studies sympathy and judgment; The Wealth of Nations analyzes specialization and exchange. He also recognized dangers of monopoly and concentrated commercial power."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "mary-wollstonecraft",
@@ -886,7 +1148,20 @@
       "era": "1759–1797",
       "contribution": "Women's intellectual equality, education and political rights.",
       "sourceNumber": 36,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Wollstonecraft wrote during the revolutionary debates of the late eighteenth century, connecting education with political rights."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "A Vindication of the Rights of Woman argues that unequal educational opportunities impede rational independence. Her work challenges institutions that turn contingent social arrangements into supposed natural limitations."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-stuart-mill",
@@ -896,7 +1171,20 @@
       "era": "1806–1873",
       "contribution": "Individual liberty, freedom of expression and representative government.",
       "sourceNumber": 37,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Mill received intensive early education and became a philosopher, political economist and parliamentary advocate in Victorian Britain."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "On Liberty defends individuality and free discussion, while Utilitarianism explores moral evaluation. His arguments about freedom require attention to conflicts between individual action and harm to others."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "karl-marx",
@@ -906,7 +1194,20 @@
       "era": "1818–1883",
       "contribution": "Analysis of capitalism, class relations and material conditions.",
       "sourceNumber": 38,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Marx studied political economy and social conflict amid nineteenth-century industrialization, spending much of his career in exile."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Capital analyzes production, accumulation and the organization of wage labor. His historical and economic claims remain subject to empirical criticism and divergent political interpretations."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "emile-durkheim",
@@ -916,7 +1217,20 @@
       "era": "1858–1917",
       "contribution": "Sociology as a systematic discipline and the study of social institutions.",
       "sourceNumber": 39,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Durkheim helped establish sociology within French universities by treating social phenomena as subjects of systematic inquiry."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Rules of Sociological Method and Suicide examine social facts and patterns beyond individual motives. Statistical associations in historical data must not be mistaken for automatic causal proof."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "max-weber",
@@ -926,7 +1240,20 @@
       "era": "1864–1920",
       "contribution": "Bureaucracy, authority, rationalization and social organization.",
       "sourceNumber": 40,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Weber investigated modern institutions, religion and economic organization in the context of German historical social science."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Economy and Society develops concepts of authority and bureaucracy; The Protestant Ethic studies connections between belief and conduct. His ideal types are analytical tools rather than literal descriptions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-maynard-keynes",
@@ -936,7 +1263,20 @@
       "era": "1883–1946",
       "contribution": "Macroeconomics and management of aggregate demand.",
       "sourceNumber": 41,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Keynes combined economic theory with public policy during international financial crises and the Great Depression."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The General Theory examines employment, interest and aggregate demand, challenging assumptions of automatic full employment. Policy implications depend on institutional conditions, inflation and the circumstances of each economy."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "hannah-arendt",
@@ -946,7 +1286,20 @@
       "era": "1906–1975",
       "contribution": "Totalitarianism, political freedom and individual responsibility.",
       "sourceNumber": 42,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "A Jewish political thinker forced into exile from Nazi Germany, Arendt examined twentieth-century political catastrophe and freedom."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Origins of Totalitarianism and The Human Condition investigate domination, public action and responsibility. Her interpretations remain debated and should be distinguished from the historical events she analyzed."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "gustav-theodor-fechner",
@@ -956,7 +1309,7 @@
       "era": "1801–1887",
       "contribution": "Quantitative study of sensation and perception.",
       "sourceNumber": 43,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -988,7 +1341,7 @@
       "era": "1832–1920",
       "contribution": "Established experimental psychology as an independent discipline.",
       "sourceNumber": 44,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1020,7 +1373,7 @@
       "era": "1842–1910",
       "contribution": "Consciousness, attention, habits and psychological functionalism.",
       "sourceNumber": 45,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1052,7 +1405,20 @@
       "era": "1849–1936",
       "contribution": "Classical conditioning and associative learning.",
       "sourceNumber": 46,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Pavlov trained in physiology in imperial Russia and developed laboratory methods for studying digestion and reflexes."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His conditioned-reflex experiments showed that learned cues can elicit responses through association. Classical conditioning explains particular forms of learning, not the entirety of human thought or behavior."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "hermann-ebbinghaus",
@@ -1062,7 +1428,7 @@
       "era": "1850–1909",
       "contribution": "Experimental investigation of memory and forgetting.",
       "sourceNumber": 47,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1094,7 +1460,20 @@
       "era": "1856–1939",
       "contribution": "Psychoanalysis, unconscious motivation and psychological conflict.",
       "sourceNumber": 48,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Freud trained as a physician in Vienna and developed psychoanalysis through clinical observation and theoretical interpretation."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Interpretation of Dreams proposes an account of unconscious mental activity. His influence on culture is substantial, but many specific psychoanalytic claims lack strong modern empirical support."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "alfred-adler",
@@ -1104,7 +1483,20 @@
       "era": "1870–1937",
       "contribution": "Individual psychology, inferiority feelings and social motivation.",
       "sourceNumber": 49,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Adler emerged from early Viennese psychoanalysis before developing an independent approach known as individual psychology."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His work emphasized striving, feelings of inferiority and social interest in interpreting conduct. These historical concepts should not be used as automatic explanations or diagnoses of individuals."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "carl-gustav-jung",
@@ -1114,7 +1506,20 @@
       "era": "1875–1961",
       "contribution": "Analytical psychology, psychological types and individuation.",
       "sourceNumber": 50,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Jung was a Swiss psychiatrist whose collaboration and later disagreement with Freud shaped his independent theoretical programme."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Analytical psychology explored symbols, psychological types and the collective unconscious. Jung's cultural influence should be distinguished from the limited empirical support for some of his theoretical constructs."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "santiago-ramon-y-cajal",
@@ -1124,7 +1529,20 @@
       "era": "1852–1934",
       "contribution": "Neuron doctrine and the cellular organization of the nervous system.",
       "sourceNumber": 51,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Cajal used painstaking microscopy and drawing to investigate the nervous system in late nineteenth-century Spain."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Applying and refining staining methods, he provided evidence that neurons are distinct cells. The neuron doctrine became foundational, although modern neuroscience also investigates electrical coupling and glial functions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "jean-piaget",
@@ -1134,7 +1552,20 @@
       "era": "1896–1980",
       "contribution": "Cognitive development and the construction of knowledge in children.",
       "sourceNumber": 52,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Piaget studied children's reasoning through observation, interviews and tasks, developing a theory of intellectual development."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His research described how children construct and reorganize knowledge through interaction with their environment. Later findings question rigid stage boundaries and emphasize task design, experience and individual variation."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "lev-vygotsky",
@@ -1144,7 +1575,20 @@
       "era": "1896–1934",
       "contribution": "Social interaction, language and cognitive development.",
       "sourceNumber": 53,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Vygotsky developed psychological theory in the early Soviet period, emphasizing the cultural and social organization of cognition."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Thought and Language explores the relation between speech and thinking; the zone of proximal development concerns supported learning. Modern instructional applications require evidence beyond invoking his terminology."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "burrhus-frederic-skinner",
@@ -1154,7 +1598,20 @@
       "era": "1904–1990",
       "contribution": "Operant conditioning and behavioral reinforcement.",
       "sourceNumber": 54,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Skinner developed experimental approaches to behavior at American universities, using controlled environments to study learning."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Behavior of Organisms and later writings analyze how consequences influence responding. Operant principles are useful in defined settings but do not provide a complete account of cognition."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "carl-ransom-rogers",
@@ -1164,7 +1621,20 @@
       "era": "1902–1987",
       "contribution": "Person-centered psychotherapy and therapeutic empathy.",
       "sourceNumber": 55,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Rogers developed a humanistic approach to counseling and psychotherapy in twentieth-century America, emphasizing the therapeutic relationship."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Client-Centered Therapy explores empathy, genuineness and acceptance as conditions for personal exploration. Its historical contributions should be evaluated against evidence for particular therapeutic outcomes and populations."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "viktor-emil-frankl",
@@ -1174,7 +1644,20 @@
       "era": "1905–1997",
       "contribution": "Logotherapy and meaning in human existence.",
       "sourceNumber": 56,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Frankl was an Austrian psychiatrist and Holocaust survivor whose professional work preceded and continued after imprisonment."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His logotherapy emphasizes the search for meaning; Man's Search for Meaning links personal testimony with philosophical reflections. Meaning-making is not a requirement imposed on people experiencing suffering."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "abraham-harold-maslow",
@@ -1184,7 +1667,20 @@
       "era": "1908–1970",
       "contribution": "Humanistic psychology and theories of human motivation.",
       "sourceNumber": 57,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Maslow helped develop humanistic psychology as an alternative to dominant behavioral and psychoanalytic approaches in America."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1943 theory of human motivation discusses needs and self-actualization. The familiar rigid pyramid is a later simplification, and empirical support for a universal hierarchy is limited."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "albert-ellis",
@@ -1194,7 +1690,20 @@
       "era": "1913–2007",
       "contribution": "Rational emotive behavior therapy.",
       "sourceNumber": 58,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ellis developed a direct, structured approach to psychotherapy that examined beliefs and their relation to emotional distress."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Rational emotive behavior therapy uses disputation and behavioral practice to reconsider unhelpful beliefs. Its ideas are part of a broader clinical tradition, not grounds for diagnosing learners."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "aaron-temkin-beck",
@@ -1204,7 +1713,20 @@
       "era": "1921–2021",
       "contribution": "Cognitive therapy and modern evidence-based psychotherapy.",
       "sourceNumber": 59,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Beck developed cognitive therapy through clinical research on depression and the patterns of thought associated with distress."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His work on automatic thoughts and cognitive distortions encouraged structured treatment and empirical evaluation. Cognitive behavioral approaches have differing evidence across conditions and require appropriate professional application."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "daniel-kahneman",
@@ -1214,7 +1736,20 @@
       "era": "1934–2024",
       "contribution": "Judgment, cognitive biases and behavioral economics.",
       "sourceNumber": 60,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kahneman studied judgment and decision-making, working with Amos Tversky on systematic patterns in responses to uncertainty."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Their research on heuristics and prospect theory challenged simple descriptions of rational choice. Effects depend on framing, context and research design; cognitive shortcuts are not uniformly harmful."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "amos-tversky",
@@ -1224,7 +1759,20 @@
       "era": "1937–1996",
       "contribution": "Judgment under uncertainty, heuristics and prospect theory.",
       "sourceNumber": 61,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Tversky worked in mathematical psychology, examining how people compare possibilities and make judgments under uncertainty."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His collaboration with Kahneman produced research on heuristics, framing and prospect theory. Experimental deviations from normative models identify specific patterns rather than proving that humans are generally irrational."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "euclid-of-alexandria",
@@ -1234,7 +1782,7 @@
       "era": "c. 300 BCE",
       "contribution": "Axiomatic geometry and systematic mathematical proof.",
       "sourceNumber": 62,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1266,7 +1814,7 @@
       "era": "c. 287–212 BCE",
       "contribution": "Mechanics, hydrostatics and advanced geometrical methods.",
       "sourceNumber": 63,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1298,7 +1846,7 @@
       "era": "476–c. 550",
       "contribution": "Mathematical astronomy, trigonometry and numerical methods.",
       "sourceNumber": 64,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1330,7 +1878,7 @@
       "era": "598–c. 670",
       "contribution": "Arithmetic rules involving zero and negative numbers.",
       "sourceNumber": 65,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1430,7 +1978,7 @@
       "era": "c. 1170–1240s",
       "contribution": "Popularized Hindu-Arabic arithmetic in medieval Europe.",
       "sourceNumber": 67,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1462,7 +2010,7 @@
       "era": "c. 1350–1425",
       "contribution": "Infinite series and early mathematical analysis in India.",
       "sourceNumber": 68,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1494,7 +2042,7 @@
       "era": "1623–1662",
       "contribution": "Probability theory, mechanical calculation and fluid mechanics.",
       "sourceNumber": 69,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1526,7 +2074,7 @@
       "era": "1646–1716",
       "contribution": "Independently developed calculus; advanced binary arithmetic.",
       "sourceNumber": 70,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1558,7 +2106,7 @@
       "era": "c. 1701–1761",
       "contribution": "Foundational mathematical framework for probabilistic inference.",
       "sourceNumber": 71,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1590,7 +2138,7 @@
       "era": "1707–1783",
       "contribution": "Mathematical analysis, graph theory and mathematical notation.",
       "sourceNumber": 72,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1622,7 +2170,7 @@
       "era": "1777–1855",
       "contribution": "Number theory, statistics, geometry and mathematical physics.",
       "sourceNumber": 73,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1654,7 +2202,7 @@
       "era": "1815–1864",
       "contribution": "Boolean algebra, underlying modern digital logic.",
       "sourceNumber": 74,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1686,7 +2234,7 @@
       "era": "1826–1866",
       "contribution": "Geometry of curved spaces and advanced mathematical analysis.",
       "sourceNumber": 75,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1718,7 +2266,7 @@
       "era": "1882–1935",
       "contribution": "Abstract algebra and the relationship between symmetry and conservation laws.",
       "sourceNumber": 76,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1750,7 +2298,7 @@
       "era": "1906–1978",
       "contribution": "Incompleteness theorems and fundamental limits of formal mathematical systems.",
       "sourceNumber": 77,
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "biography": {
         "sections": [
           {
@@ -1782,7 +2330,20 @@
       "era": "c. 965–1040",
       "contribution": "Experimental optics and the scientific understanding of vision.",
       "sourceNumber": 78,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Ibn al-Haytham pursued mathematical and physical investigations in the medieval Islamic world, including extended work in Cairo."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Book of Optics analyzes vision through light entering the eye, using geometry and observation. His methods were influential, although modern experimental science developed through multiple traditions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "nicolaus-copernicus",
@@ -1792,7 +2353,20 @@
       "era": "1473–1543",
       "contribution": "Heliocentric astronomical model.",
       "sourceNumber": 79,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Copernicus worked as a canon and mathematical astronomer in Renaissance Europe, using established astronomical techniques in new ways."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "On the Revolutions of the Heavenly Spheres placed Earth among planets orbiting the Sun. His model retained circular motions and required later observational and mathematical developments."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "galileo",
@@ -1871,7 +2445,20 @@
       "era": "1571–1630",
       "contribution": "Mathematical laws of planetary motion.",
       "sourceNumber": 81,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Kepler used astronomical measurements, notably those collected by Tycho Brahe, to revise inherited models of planetary motion."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Astronomia Nova and Harmonices Mundi introduced relationships now summarized as three planetary laws. These empirical regularities preceded Newton's dynamical explanation and illustrate the importance of precise observation."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "newton",
@@ -2022,7 +2609,20 @@
       "era": "1858–1947",
       "contribution": "Energy quantization and the origins of quantum theory.",
       "sourceNumber": 84,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Planck investigated thermodynamics and thermal radiation within the German physics community around the turn of the twentieth century."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His treatment of blackbody radiation introduced discrete energy elements in 1900. The interpretation of quantization evolved through later work and was not a complete quantum theory at its inception."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "curie",
@@ -2178,7 +2778,20 @@
       "era": "1885–1962",
       "contribution": "Quantum models of atomic structure.",
       "sourceNumber": 87,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bohr worked in Denmark and Britain, developing atomic models during the transition from classical to quantum physics."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1913 atomic model explained important hydrogen spectral features through discrete states. Later quantum mechanics replaced its literal electron orbits while retaining the importance of quantized energies."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "erwin-schrodinger",
@@ -2188,7 +2801,20 @@
       "era": "1887–1961",
       "contribution": "Wave mechanics and the mathematical description of quantum systems.",
       "sourceNumber": 88,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Schrödinger worked across several European universities during the period when quantum mechanics acquired its mathematical structure."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1926 wave equation describes the evolution of quantum states in nonrelativistic settings. The famous cat thought experiment highlights interpretive problems rather than a laboratory claim about cats."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "werner-heisenberg",
@@ -2198,7 +2824,20 @@
       "era": "1901–1976",
       "contribution": "Matrix mechanics and the uncertainty principle.",
       "sourceNumber": 89,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Heisenberg helped develop quantum mechanics in the 1920s through collaboration with physicists working on atomic spectra."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Matrix mechanics emphasizes observable quantities, and his uncertainty relation constrains simultaneous precision for certain observables. Uncertainty is not simply a consequence of imperfect measuring instruments."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "paul-adrien-maurice-dirac",
@@ -2208,7 +2847,20 @@
       "era": "1902–1984",
       "contribution": "Relativistic quantum mechanics and prediction of antimatter.",
       "sourceNumber": 90,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Dirac combined mathematical elegance with physical investigation at Cambridge during the development of modern quantum theory."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His relativistic electron equation connected quantum mechanics and special relativity and contributed to the prediction of antimatter. Its historical interpretation developed alongside experiments and quantum field theory."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "robert-boyle",
@@ -2218,7 +2870,20 @@
       "era": "1627–1691",
       "contribution": "Experimental chemistry and quantitative gas laws.",
       "sourceNumber": 91,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Boyle participated in seventeenth-century experimental natural philosophy, collaborating with instrument makers and other early scientific investigators."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Sceptical Chymist questioned prevailing explanations of material composition, while gas experiments established pressure-volume relationships. Boyle's law describes idealized conditions of fixed temperature and amount of gas."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "antoine-laurent-lavoisier",
@@ -2228,7 +2893,20 @@
       "era": "1743–1794",
       "contribution": "Conservation of mass and the quantitative foundations of modern chemistry.",
       "sourceNumber": 92,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Lavoisier used precise measurement to reform chemical explanation in eighteenth-century France, working with collaborators including Marie-Anne Paulze."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His Elementary Treatise of Chemistry helped systematize nomenclature and conservation of mass in reactions. The chemical revolution also depended on earlier discoveries and contributions by other investigators."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "john-dalton",
@@ -2238,7 +2916,20 @@
       "era": "1766–1844",
       "contribution": "Modern chemical atomic theory.",
       "sourceNumber": 93,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Dalton investigated gases, meteorology and chemical composition in the context of early nineteenth-century British science."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His atomic theory explained combining proportions using discrete particles with characteristic masses. Several early formulas were incorrect, demonstrating how useful theories can require revision as evidence improves."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "amedeo-avogadro",
@@ -2248,7 +2939,20 @@
       "era": "1776–1856",
       "contribution": "Molecular understanding of gases and chemical quantities.",
       "sourceNumber": 94,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Avogadro taught physics in Italy and addressed disagreements about the relationship between gases and chemical composition."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His 1811 hypothesis distinguished molecules from constituent atoms and linked gas volume with particle number at equal conditions. Widespread acceptance followed later work by other chemists."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "dmitri-ivanovich-mendeleev",
@@ -2258,7 +2962,20 @@
       "era": "1834–1907",
       "contribution": "Periodic classification and prediction of undiscovered elements.",
       "sourceNumber": 95,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Mendeleev developed a systematic arrangement of chemical elements while teaching and writing chemistry textbooks in Russia."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His periodic table organized recurring properties and identified gaps for undiscovered elements. Modern ordering by atomic number refined the original mass-based framework and clarified apparent exceptions."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "fritz-haber",
@@ -2268,7 +2985,20 @@
       "era": "1868–1934",
       "contribution": "Chemical synthesis of ammonia from atmospheric nitrogen.",
       "sourceNumber": 96,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Haber conducted chemical research in Germany during rapid industrial development and the political upheavals of the early twentieth century."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His ammonia synthesis research supplied a route for nitrogen fixation, later scaled industrially with Bosch. His role in chemical warfare illustrates the moral responsibility attached to scientific capability."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "carl-bosch",
@@ -2278,7 +3008,20 @@
       "era": "1874–1940",
       "contribution": "Industrial-scale ammonia production and high-pressure chemical engineering.",
       "sourceNumber": 97,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Bosch worked in German chemical industry, solving engineering problems involved in scaling laboratory reactions to industrial production."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His high-pressure equipment and process development enabled large-scale ammonia synthesis. Its benefits for agriculture coexist with environmental consequences of intensive nitrogen use and broader industrial applications."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "linus-carl-pauling",
@@ -2288,7 +3031,20 @@
       "era": "1901–1994",
       "contribution": "Chemical bonding and molecular structure.",
       "sourceNumber": 98,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Pauling brought quantum theory and structural chemistry together during a career spanning chemistry, biology and public advocacy."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The Nature of the Chemical Bond systematizes relationships among electronic structure, bonding and molecular geometry. His later claims about vitamin C require separate evaluation from his established chemical research."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "robert-hooke",
@@ -2298,7 +3054,20 @@
       "era": "1635–1703",
       "contribution": "Microscopic observations and introduction of the biological term \"cell.\"",
       "sourceNumber": 99,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Hooke worked with the Royal Society in Restoration England, investigating instruments, mechanics, architecture and microscopic structures."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Micrographia documented intricate observations, including the compartments in cork that he called cells. Modern cell theory arose later and should not be attributed to his observations alone."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "antonie-van-leeuwenhoek",
@@ -2308,7 +3077,20 @@
       "era": "1632–1723",
       "contribution": "Microscopic discovery of bacteria and other microorganisms.",
       "sourceNumber": 100,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Leeuwenhoek was a Dutch tradesman and microscopist who developed powerful single-lens instruments and communicated observations to scholars."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His letters describe microorganisms and other structures previously difficult to observe. Careful instrument construction and repeated observation helped extend the accessible scale of biological inquiry."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "darwin",
@@ -2387,7 +3169,20 @@
       "era": "1823–1913",
       "contribution": "Independent formulation of natural selection and advances in biogeography.",
       "sourceNumber": 102,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Wallace conducted extensive fieldwork in the Amazon and Malay Archipelago, studying geographic patterns of species diversity."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His independently developed account of natural selection was presented alongside Darwin's work in 1858. His biogeographic research also demonstrated the importance of historical barriers and environmental differences."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "gregor-johann-mendel",
@@ -2397,7 +3192,20 @@
       "era": "1822–1884",
       "contribution": "Fundamental principles of biological inheritance.",
       "sourceNumber": 103,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Mendel studied inheritance through controlled pea crosses at an Augustinian monastery in Brno during the nineteenth century."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His experiments identified regular patterns in the transmission of selected traits. Mendelian ratios describe particular inheritance conditions, while many traits involve multiple genes and environmental influences."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "friedrich-miescher",
@@ -2407,7 +3215,20 @@
       "era": "1844–1895",
       "contribution": "First isolation of DNA, then called nuclein.",
       "sourceNumber": 104,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Miescher investigated the chemical composition of cells in nineteenth-century European laboratories, working with biological material rich in nuclei."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "He isolated a phosphorus-containing substance he called nuclein, now recognized as DNA-containing material. The biological role of DNA was established through many subsequent studies."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "rosalind-elsie-franklin",
@@ -2417,7 +3238,20 @@
       "era": "1920–1958",
       "contribution": "Crucial X-ray diffraction evidence for DNA structure.",
       "sourceNumber": 105,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Franklin applied X-ray diffraction and structural analysis to coal, DNA and later viruses during her scientific career."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "Her DNA measurements, including work with Raymond Gosling, provided crucial constraints on molecular structure. Accurate credit must recognize collaborators and the circumstances under which data were shared."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "james-dewey-watson",
@@ -2427,7 +3261,20 @@
       "era": "1928–2025",
       "contribution": "Co-developed the double-helix model of DNA.",
       "sourceNumber": 106,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Watson worked in molecular biology during efforts to understand the molecular basis of genetic inheritance."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "With Francis Crick he proposed the double-helix DNA model in 1953, drawing on evidence from multiple researchers. His later racist statements are not supported by his scientific achievement."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "francis-harry-compton-crick",
@@ -2437,7 +3284,20 @@
       "era": "1916–2004",
       "contribution": "DNA structure and molecular mechanisms of genetic information.",
       "sourceNumber": 107,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Crick moved from physics into biological research and collaborated with Watson on the structure of DNA."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "The double-helix model suggested a mechanism for copying genetic information; later work addressed information flow and the genetic code. Many researchers contributed to testing and extending these ideas."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "maurice-hugh-frederick-wilkins",
@@ -2447,7 +3307,20 @@
       "era": "1916–2004",
       "contribution": "X-ray diffraction research contributing to the discovery of DNA structure.",
       "sourceNumber": 108,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Wilkins investigated biological molecules using physical methods at King's College London after work in wartime research."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His X-ray studies contributed evidence about DNA fibers during the development of the double-helix model. The history of discovery requires recognition of Franklin, Gosling and other participants."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "frederick-sanger",
@@ -2457,7 +3330,20 @@
       "era": "1918–2013",
       "contribution": "Protein and DNA sequencing methods.",
       "sourceNumber": 109,
-      "reviewStatus": "provided-list-review-pending"
+      "reviewStatus": "editorial-draft",
+      "biography": {
+        "sections": [
+          {
+            "heading": "Life and intellectual context",
+            "text": "Sanger pursued biochemical analysis at Cambridge, developing techniques for determining the sequence of complex biological molecules."
+          },
+          {
+            "heading": "Ideas, discoveries and enduring significance",
+            "text": "His work established the amino-acid sequence of insulin and later a widely used DNA sequencing method. Sequencing enables genetic analysis, but sequence alone does not explain every biological function."
+          }
+        ],
+        "references": []
+      }
     },
     {
       "id": "hippocrates-of-kos",
@@ -4047,7 +4933,7 @@
       "label": "John Bowlby",
       "era": "1907–1990",
       "contribution": "Attachment theory: early relationships and emotional development.",
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "references": [
         "https://dictionary.apa.org/attachment-theory"
       ],
@@ -4080,7 +4966,7 @@
       "label": "Mary Ainsworth",
       "era": "1913–1999",
       "contribution": "Empirical investigation of infant attachment patterns.",
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "references": [
         "https://dictionary.apa.org/attachment-theory"
       ],
@@ -4113,7 +4999,7 @@
       "label": "Albert Bandura",
       "era": "1925–2021",
       "contribution": "Social learning, observational learning and self-efficacy.",
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "references": [
         "https://news.stanford.edu/stories/2021/07/psychology-professor-albert-bandura-dead-95"
       ],
@@ -4157,7 +5043,7 @@
       "label": "Elizabeth Loftus",
       "era": "20th–21st century",
       "contribution": "Memory distortion, misinformation and eyewitness reliability.",
-      "reviewStatus": "source-checked-editorial",
+      "reviewStatus": "editorial-reference-listed",
       "references": [
         "https://www.apa.org/research/action/speaking-of-psychology/memory-manipulated"
       ],
