@@ -11,6 +11,7 @@ export default function InspirationBoard(){
  const [open,setOpen]=useState(false),[field,setField]=useState(""),[id,setId]=useState("");
  const heading=useRef<HTMLHeadingElement>(null),toggle=useRef<HTMLButtonElement>(null),changed=useRef(false);
  const members=profiles.filter(p=>p.domain===field),selected=members.find(p=>p.id===id);
+ useEffect(()=>{const reset=()=>{changed.current=false;setOpen(false);setField("");setId("")};window.addEventListener("hashchange",reset);return()=>window.removeEventListener("hashchange",reset)},[]);
  useEffect(()=>{if(!changed.current)return;if(open)heading.current?.focus({preventScroll:true});else toggle.current?.focus({preventScroll:true})},[open,field,id]);
  function change(f:string,p=""){changed.current=true;setField(f);setId(p)}
  function collapse(){changed.current=true;setOpen(false);setField("");setId("")}
