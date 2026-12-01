@@ -31,7 +31,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Identify premises, distinguish logical validity from empirical truth, then test the premises. A well-formed argument is a tool, not a substitute for evidence."
+          "text": "Identify premises, distinguish logical validity from empirical truth, then test the premises. A well-formed argument is a tool, not a substitute for evidence. Ask which observation could reveal a false premise."
         }
       ],
       "connections": [
@@ -534,7 +534,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Trace a conversion from electrical input to mechanical output. Evaluate a machine through measured performance and losses, not the fame of its inventor."
+          "text": "Trace a conversion from electrical input to mechanical output. Evaluate a machine through measured performance and losses, not the fame of its inventor. Compare the measured output with the original design goal."
         }
       ],
       "connections": [
@@ -654,7 +654,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Look for a common mathematical structure beneath separate observations. A successful unification predicts new results, not just a more elegant description of old ones."
+          "text": "Look for a common mathematical structure beneath separate observations. A successful unification predicts new results, not just a more elegant description of old ones. Check that its predictions agree with independent measurements."
         }
       ],
       "connections": [
@@ -700,7 +700,7 @@ globalThis.ORIGIN_INSPIRATION=[
     "source": "https://www.pasteur.fr/en/institut-pasteur/history",
     "portraitKind": "Historical portrait",
     "biography": {
-      "title": "Making the invisible causes of disease investigateable",
+      "title": "Making the invisible causes of disease open to investigation",
       "sections": [
         {
           "heading": "The life behind the ideas",
@@ -716,7 +716,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Investigate a plausible cause using controls and reproducible observations. Distinguish contamination prevention from treatment, and never conduct unsafe microbial experiments outside suitable supervision."
+          "text": "Investigate a plausible cause using controls and reproducible observations. Distinguish contamination prevention from treatment, and never conduct unsafe microbial experiments outside suitable supervision. Reliable evidence must guide any proposed public-health intervention."
         }
       ],
       "connections": [
@@ -779,7 +779,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Specify inputs, operations, intermediate values and outputs. A computational idea becomes useful when its assumptions and instructions can be examined and tested."
+          "text": "Specify inputs, operations, intermediate values and outputs. A computational idea becomes useful when its assumptions and instructions can be examined and tested. Try the procedure with more than one valid input."
         }
       ],
       "connections": [
@@ -838,7 +838,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Define a task precisely, specify the rules and ask whether the method can always terminate correctly. Distinguish logical possibility from feasible performance."
+          "text": "Define a task precisely, specify the rules and ask whether the method can always terminate correctly. Distinguish logical possibility from feasible performance. Record the assumptions and the resources the procedure requires."
         }
       ],
       "connections": [
@@ -1186,7 +1186,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Separate the invention of an object from the engineering of a repeatable process. A useful technology needs production, distribution, verification and access."
+          "text": "Separate the invention of an object from the engineering of a repeatable process. A useful technology needs production, distribution, verification and access. Consider who can actually obtain and understand the reproduced knowledge."
         }
       ],
       "connections": [
@@ -1387,6 +1387,11 @@ globalThis.ORIGIN_INSPIRATION=[
           "target": "galileo",
           "kind": "Shared method",
           "explanation": "Galileo's challenge to inherited explanations illustrates the value of testing authority against reasons and evidence."
+        },
+        {
+          "target": "confucius",
+          "kind": "Parallel tradition",
+          "explanation": "The two traditions investigate the formation of character and responsible action through education; they developed independently, not through a documented exchange."
         }
       ],
       "references": [
@@ -1427,7 +1432,7 @@ globalThis.ORIGIN_INSPIRATION=[
         },
         {
           "heading": "The Origin lesson",
-          "text": "Distinguish the message, its encoding, the physical channel and the receiver. Ask what is uncertain and how errors can be detected or corrected."
+          "text": "Distinguish the message, its encoding, the physical channel and the receiver. Ask what is uncertain and how errors can be detected or corrected. Compare the trade-off between redundancy, speed and reliability."
         }
       ],
       "connections": [
