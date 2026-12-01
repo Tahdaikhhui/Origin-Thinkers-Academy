@@ -1922,6 +1922,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Adler_und_Leonhard_Seif_(1925)_(cropped).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Alfred_Adler_und_Leonhard_Seif_(1925)_(cropped).jpg",
+        "credit": "Deutsche Gesellschaft für Individualpsychologie e.V.",
+        "license": "CC BY-SA 3.0 DE",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "kind": "Archival photograph, 1925; existing crop",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -2457,6 +2466,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
           }
         ]
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brahmagupta.svg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Brahmagupta.svg",
+        "credit": "Kelam, based on Roger Nelsen",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "Modern diagram of Brahmagupta's identity — not a portrait",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -2721,6 +2739,15 @@
             "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/"
           }
         ]
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayes_tab.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayes_tab.jpg",
+        "credit": "Simon Harriyott",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "kind": "Commemorative plaque — not a portrait; commonly circulated likeness is disputed",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -4095,6 +4122,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Miescher.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Miescher.jpg",
+        "credit": "PBS NOVA archival reproduction; photographer unknown",
+        "license": "Public domain (Commons catalog; independent rights audit pending)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Friedrich_Miescher.jpg#Licensing",
+        "kind": "Historical photograph; original photographer unidentified",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -4362,6 +4398,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Zahrawi_Portrait.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Al-Zahrawi_Portrait.jpg",
+        "credit": "Michel Bakni; digitally processed stamp image",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "Retrospective imagined depiction derived from a 1964 Syrian stamp; not an authenticated likeness",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -4795,6 +4840,15 @@
           }
         ],
         "references": []
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Engine_newcomen.svg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Engine_newcomen.svg",
+        "credit": "MdeVicente",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "Diagram of the atmospheric steam engine — not a portrait",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -5119,6 +5173,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charles_Parsons_(1854-1931)%2C_Engineer_(2551040213).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Parsons_(1854-1931)%2C_Engineer_(2551040213).jpg",
+        "credit": "Russell and Sons; Smithsonian Libraries, SIL14-P001-13",
+        "license": "No known copyright restrictions (Smithsonian/Flickr Commons)",
+        "licenseUrl": "https://www.flickr.com/commons/usage/",
+        "kind": "Archival photogravure, before 1931",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
@@ -6047,6 +6110,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atalla1963.png?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Atalla1963.png",
+        "credit": "HP Associates; photographer not identified in retrieved catalog",
+        "license": "Public domain in the United States (published without notice; Commons catalog)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Atalla1963.png#Licensing",
+        "kind": "Archival photograph, 1963",
+        "provenance": "Commons catalog consulted; image delivery and independent rights audit pending"
       }
     },
     {
