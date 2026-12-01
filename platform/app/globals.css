@@ -477,3 +477,5 @@ body:has(.junior-vivid){background:#fff5ef}body:has(.junior-vivid.trail-theme-1)
 
 /* The Atlas is an immersive workspace, not a small content card. */
 .origin-atlas-embed iframe{height:clamp(500px,80dvh,1100px);border:1px solid #38739c;box-shadow:0 0 35px #1a8cce25;border-radius:16px;background:#030b18}.origin-knowledge-page .origin-section-heading{padding-block:12px 20px}.origin-knowledge-page .origin-section-heading h1{font-size:clamp(30px,4vw,54px)}.origin-knowledge-page .origin-section-heading p:last-child{margin:.5rem auto}.origin-public-shell.public-knowledge #origin-public-main{max-width:1600px;width:100%;padding-inline:clamp(10px,2vw,28px)}@media(max-width:600px){.origin-atlas-embed iframe{height:max(480px,70dvh)}}
+
+.ib-discovery-frame{display:block;width:100%;height:clamp(520px,78dvh,1050px);border:1px solid #3d7499;border-radius:16px;background:#071323;margin:0 0 12px;box-shadow:0 8px 35px #07152245}

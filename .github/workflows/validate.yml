@@ -34,6 +34,7 @@ jobs:
           node --check inspiration-data.js
           node --check inspiration-board.js
           node --check knowledge-map/explorer.js
+          node --check knowledge-map/discovery.js
           node --test knowledge-map/network.test.cjs
           node --check advanced-library.js
           node --check junior/library-expansion.js

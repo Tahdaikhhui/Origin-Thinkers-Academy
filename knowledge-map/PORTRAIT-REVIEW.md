@@ -1,0 +1,5 @@
+# Portrait and discovery inventory
+
+The discovery library reads the same expanded-network.json as the interactive Atlas. All 189 individuals belong to at least one of the 15 fields, with membership derived from real person–concept graph edges. The full library is searchable and does not duplicate people in the all-minds view. Fields are browsing aids, not changes to historical relationships.
+
+Portrait inventory: 24 existing image records retained, plus nine newly identified Wikimedia Commons historical images with source, credit, rights label, and license link. The new sources were identified from Commons file descriptions and license statements. Remote image delivery and older portrait metadata have not been comprehensively re-audited. 156 individuals have no sourced portrait record; their selected profile displays a clearly labeled typographic name emblem rather than an invented likeness. Portraits load only upon profile selection. Image errors preserve a source link and substitute an emblem. No AI-generated historical likenesses or unsupported licenses are included. The remaining portrait sourcing and complete historical audit are open tasks.

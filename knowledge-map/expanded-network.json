@@ -201,6 +201,14 @@
             "url": "https://plato.stanford.edu/entries/plato/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plato_Silanio_Louvre_Ma3654.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Plato_Silanio_Louvre_Ma3654.jpg",
+        "credit": "Marie-Lan Nguyen (Jastrow)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Roman marble copy after an ancient Greek portrait"
       }
     },
     {
@@ -413,6 +421,14 @@
             "url": "https://plato.stanford.edu/archives/sum2026/entries/descartes-works/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
+        "credit": "Attributed to Frans Hals; Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait"
       }
     },
     {
@@ -445,6 +461,14 @@
             "url": "https://plato.stanford.edu/entries/hume/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Hume_Ramsay.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg",
+        "credit": "Allan Ramsay, 1766",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait"
       }
     },
     {
@@ -477,6 +501,14 @@
             "url": "https://plato.stanford.edu/entries/kant/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikant1790.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Ikant1790.jpg",
+        "credit": "Wikimedia Commons; historical painting, c. 1790",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait"
       }
     },
     {
@@ -720,6 +752,14 @@
             "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcus_Aurelius_(bust).jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_(bust).jpg",
+        "credit": "Zubro, Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "kind": "Photograph of historical sculpture"
       }
     },
     {
@@ -835,6 +875,14 @@
             "url": "https://plato.stanford.edu/entries/nietzsche/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nietzsche1882.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg",
+        "credit": "Gustav-Adolf Schultze, 1882",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph"
       }
     },
     {
@@ -1038,6 +1086,14 @@
             "url": "https://plato.stanford.edu/entries/machiavelli/"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+        "credit": "Santi di Tito",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Posthumous painted portrait"
       }
     },
     {
@@ -1493,6 +1549,14 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund_Freud%2C_by_Max_Halberstadt.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud%2C_by_Max_Halberstadt.jpg",
+        "credit": "Max Halberstadt, c. 1921",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph"
       }
     },
     {
@@ -4444,6 +4508,14 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Babbage_by_Samuel_Laurence.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_by_Samuel_Laurence.jpg",
+        "credit": "Samuel Laurence",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical painted portrait"
       }
     },
     {
