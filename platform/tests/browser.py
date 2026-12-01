@@ -90,6 +90,7 @@ with TemporaryDirectory() as temp:
             atlas.locator("#search").fill("Alan Turing")
             atlas.locator("#matches button").filter(has_text="Alan Turing").click()
             expect(atlas.locator("#profile h2")).to_have_text("Alan Turing")
+            expect(atlas.locator("#profile")).not_to_contain_text("individual historical review pending")
             atlas.locator("#close").click()
             expect(atlas.locator("#detail")).to_be_hidden()
             expect(page.locator(".ib-chain-node")).to_have_count(0)
