@@ -50,6 +50,11 @@ with TemporaryDirectory() as temp:
             expect(page.locator(".ib-quote-intro > .ib-tribute")).to_have_count(1)
             expect(page.locator(".ib-knowledge")).to_be_visible()
             expect(page.locator(".ib-chain-node")).to_have_count(6)
+            expect(page.locator(".ib-network-wires")).to_be_visible()
+            expect(page.locator(".ib-network-node")).to_have_count(6)
+            assert page.locator(".ib-network-edge").count() >= 3
+            assert page.locator(".ib-network-node").evaluate_all("(es)=>new Set(es.map(e=>e.style.left)).size>=2 && new Set(es.map(e=>e.style.top)).size>=2")
+            expect(page.locator(".ib-network-hub")).to_contain_text("Space exploration")
             page.locator(".ib-chain-tabs").get_by_role("button",name="Computing",exact=True).click()
             expect(page.locator(".ib-chain-node").filter(has_text="Alan Turing")).to_be_visible()
             page.locator(".ib-chain-node").filter(has_text="Alan Turing").click()
