@@ -1,0 +1,46 @@
+"""Smoke-check the actual Pages deployment, not a local preview."""
+import os
+import time
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+from playwright.sync_api import sync_playwright, expect
+
+url=os.environ["ORIGIN_PRODUCTION_URL"].rstrip("/")+"/"
+sha=os.environ["ORIGIN_EXPECTED_SHA"]
+for attempt in range(12):
+    try:
+        req=Request(url+"origin-release.txt?"+urlencode({"release":sha,"attempt":attempt}),headers={"Cache-Control":"no-cache"})
+        with urlopen(req,timeout=15) as response:
+            if response.read().decode().strip()==sha:
+                break
+    except OSError as exc:
+        print("Release marker unavailable:",exc,flush=True)
+    time.sleep(10)
+else:
+    raise RuntimeError("Published site does not serve the validated release SHA. Check Pages source and competing deployments.")
+
+with sync_playwright() as p:
+    browser=p.chromium.launch()
+    page=browser.new_page(viewport={"width":1440,"height":900},service_workers="block")
+    page.goto(url+"?release="+sha+"#home",wait_until="domcontentloaded")
+    nav=page.get_by_role("navigation",name="Main academy navigation")
+    expect(nav.get_by_role("link")).to_have_count(4,timeout=30000)
+    for width in [390,768,1440]:
+        page.set_viewport_size({"width":width,"height":900})
+        for item in nav.get_by_role("link").all():
+            expect(item).to_be_visible()
+            assert item.evaluate("""e=>{const b=e.getBoundingClientRect();const r=document.createRange();r.selectNodeContents(e);return b.left>=-1&&b.right<=innerWidth+1&&[...r.getClientRects()].every(t=>t.left>=b.left-1&&t.right<=b.right+1&&t.top>=b.top-1&&t.bottom<=b.bottom+1)}""")
+    nav.get_by_role("link",name="02 Origin Gateway").click()
+    expect(page.get_by_role("heading",name="Origin Gateway",exact=True)).to_be_visible()
+    expect(page.get_by_role("link",name="Origin Intelligence",exact=False)).to_be_visible()
+    nav.get_by_role("link",name="03 Knowledge Map").click()
+    atlas=page.frame_locator("#knowledge-network iframe")
+    expect(atlas.locator(".node.person")).to_have_count(189,timeout=30000)
+    expect(atlas.locator(".node")).to_have_count(214)
+    expect(atlas.locator(".edge")).to_have_count(269)
+    atlas.locator("#options summary").click()
+    atlas.locator("#search").fill("Marcus Aurelius")
+    atlas.locator("#matches button").filter(has_text="Marcus Aurelius").click()
+    expect(atlas.locator("#profile h2")).to_have_text("Marcus Aurelius")
+    browser.close()
+print("Verified public release",sha,url,flush=True)

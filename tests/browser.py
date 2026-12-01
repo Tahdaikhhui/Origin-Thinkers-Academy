@@ -21,6 +21,18 @@ with TemporaryDirectory() as temp:
             Object.defineProperty(window,"speechSynthesis",{configurable:true,value:{getVoices:()=>[{name:'Microsoft David',voiceURI:'david',lang:'en-US',localService:true},{name:'Microsoft Jenny Natural',voiceURI:'jenny',lang:'en-US',localService:true}],cancel:()=>{},speak:u=>{window.__spoken.push(u.text);window.__voice=u.voice.voiceURI}}});
             window.SpeechSynthesisUtterance=function(text){this.text=text};""")
             page.goto(url)
+            # Detect label overflow, clipping and overlap, not just link existence.
+            for width in [320,390,600,768,1024,1440,1920]:
+                page.set_viewport_size({"width":width,"height":900})
+                nav_links=page.locator(".origin-public-nav a")
+                expect(nav_links).to_have_count(4)
+                for item in nav_links.all():
+                    expect(item).to_be_visible()
+                    assert item.evaluate("""e=>{const b=e.getBoundingClientRect();const range=document.createRange();range.selectNodeContents(e);return b.left>=-1&&b.right<=innerWidth+1&&[...range.getClientRects()].every(r=>r.left>=b.left-1&&r.right<=b.right+1&&r.top>=b.top-1&&r.bottom<=b.bottom+1)}"""),(width,item.inner_text())
+                assert nav_links.evaluate_all("""es=>es.every((e,i)=>es.slice(i+1).every(o=>{const a=e.getBoundingClientRect(),b=o.getBoundingClientRect();return a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1}))"""),width
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),width
+            page.set_viewport_size({"width":1360,"height":900})
+
             expect(page.locator(".academy-choice")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Origin Gateway").click()
             expect(page.get_by_role("heading",name="Origin Gateway",exact=True)).to_be_visible()
