@@ -78,6 +78,17 @@ with TemporaryDirectory() as temp:
                 expect(page.locator(".trail-feedback")).to_contain_text("You did it!")
             def finish_trail_task(i,t):
                 page.locator(".trail-steps button").nth(i).click()
+                if t["id"]=="trail-1-numeral-2":
+                    expect(page.get_by_role("heading",name="Meet a new number")).to_be_visible()
+                    expect(page.locator(".concrete-numeral")).to_have_count(0)
+                    page.get_by_role("button",name="Move the next object").click()
+                    expect(page.locator(".concrete-count-board > div").nth(1).locator("svg")).to_have_count(1)
+                    expect(page.locator(".concrete-numeral")).to_have_count(0)
+                    page.get_by_role("button",name="Move the next object").click()
+                    expect(page.locator(".concrete-count-board > div").nth(1).locator("svg")).to_have_count(2)
+                    expect(page.locator(".concrete-numeral")).to_have_count(0)
+                    page.get_by_role("button",name="Show the written numeral").click()
+                    expect(page.locator(".concrete-numeral")).to_have_text("2")
                 watch_demo()
                 page.get_by_role("button",name="Try with me →").click()
                 solve_trail_round(t["guided"])
