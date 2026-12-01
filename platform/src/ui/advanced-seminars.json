@@ -1,0 +1,573 @@
+{
+  "chapters": [
+    {
+      "id": "formal-quantifiers",
+      "field": "Logic & reasoning",
+      "title": "The architecture of a defensible argument",
+      "intro": "A policy can sound fair while its logical structure is incomplete. The work of reasoning is to make the structure visible, rather than merely find a persuasive conclusion.",
+      "sections": [
+        {
+          "heading": "Language becomes logic",
+          "text": "Suppose an institution says that every admitted student has passed a mathematics examination. The universe of discourse is the set of applicants; the predicate A(x) means that x was admitted, and P(x) means that x passed. The claim becomes ∀x (A(x) → P(x)). This translation preserves a distinction ordinary speech often blurs: passing is necessary for admission under the rule, but the rule does not promise admission to everyone who passes. Reversing the conditional adds a claim that the institution never made."
+        },
+        {
+          "heading": "Testing a universal claim",
+          "text": "The negation of a universal statement is an existential statement: ¬∀x F(x) is equivalent to ∃x ¬F(x). For the admissions rule, one admitted student who did not pass is enough to disprove it. By contrast, finding fifty admitted students who passed cannot establish the unrestricted universal claim unless the audit exhausts the defined population. Missing records do not automatically count as failures. In an evidence table, distinguish confirmed compliance, verified violation and unresolved evidence. The logical counterexample and the administrative audit are complementary methods, not substitutes."
+        },
+        {
+          "heading": "From validity to evidence",
+          "text": "Consider the premises: all eligible applicants passed mathematics; Rina is eligible. It follows validly that Rina passed mathematics. Yet the inference can be valid even if the first premise was mistaken. Soundness requires true premises as well as a valid form. An empirical investigation therefore asks two independent questions: does the conclusion follow, and are the premises supported? Treat a surprising conclusion as an invitation to inspect those questions rather than automatically reject the conclusion or the person presenting it."
+        },
+        {
+          "heading": "The discipline of revision",
+          "text": "A useful argument map records a conclusion, premises, assumptions and the strongest available objection. If an objection succeeds, identify the exact premise or inference that must change. If the premises survive, explain why the objection fails without misrepresenting it. Intellectual honesty includes retaining uncertainty when a relevant record is missing. In research and public debate, the distinction between logical entailment and evidential support prevents overconfident claims from masquerading as proof."
+        }
+      ],
+      "exercise": "Write both directions of the admissions rule and construct a population in which one holds but the other fails.",
+      "answer": "The converse is ∀x (P(x) → A(x)). A person who passes but is rejected can make the converse false while preserving the original. Both rules together would establish equivalence."
+    },
+    {
+      "id": "network-flow-cut",
+      "field": "Systems thinking",
+      "title": "Seeing the constraints beneath a system",
+      "intro": "A busy warehouse, a slow application and a crowded clinic may appear unrelated. Each can be understood by identifying what enters, moves through and leaves a system, along with the limits on those movements.",
+      "sections": [
+        {
+          "heading": "Draw the boundary before measuring",
+          "text": "A model begins by stating which entities and exchanges belong inside the system. A warehouse boundary might include loading docks, internal storage, routes and destinations but exclude demand generation. Define a flow in crates per hour and distinguish it from a stock in crates. A stock accumulates when inflow exceeds outflow; a route capacity limits a rate. Confusing these quantities can make a system appear to have unlimited throughput merely because it has a large inventory."
+        },
+        {
+          "heading": "Follow the flow",
+          "text": "Consider two independent paths with capacities 12 and 7 on the first route and 5 and 9 on the second. A conserved flow cannot exceed the smallest capacity along each route. The first route carries at most 7, the second at most 5, for 12 total. An attainable allocation is evidence that 12 is feasible. A cut that crosses the 7-capacity and 5-capacity links gives a separate argument that no allocation can exceed 12. For this simple network, the feasible lower bound equals the cut upper bound."
+        },
+        {
+          "heading": "Intervention and feedback",
+          "text": "Upgrading a link that already has excess capacity does not necessarily improve end-to-end throughput. After increasing a bottleneck, another constraint can become limiting. A model that describes independent routes must be revised if they share a loading dock or power supply. Operational performance also depends on queues, arrival patterns and delays. If a manager reacts to delayed demand reports by repeatedly increasing and decreasing capacity, the intervention may itself create oscillation. Identify causal assumptions separately from accounting constraints."
+        },
+        {
+          "heading": "Test a model against the world",
+          "text": "A useful field study would measure arrival and departure rates at comparable intervals, record queue lengths and identify periods of equipment outage. Compare predicted throughput with observed flow and investigate deviations. A model need not describe every detail to be useful, but it must declare its scope. An ideal capacity calculation is an upper bound under stated conditions, not a promise of operational performance."
+        }
+      ],
+      "exercise": "Add a common loading capacity of 9 crates/hour to the two-route network. Which constraint dominates?",
+      "answer": "No more than 9 can enter both paths together. Since the downstream network can carry 12, an allocation such as 5 on A and 4 on B attains 9, assuming steady flow."
+    },
+    {
+      "id": "regression-residuals",
+      "field": "Mathematics & statistics",
+      "title": "The hidden structure of a model's errors",
+      "intro": "A mathematical model can appear accurate when summarized by one number while repeatedly failing in a particular situation. Residual analysis makes that hidden structure visible.",
+      "sections": [
+        {
+          "heading": "The model is a hypothesis",
+          "text": "A linear prediction ŷ = a + bx asserts that a change in the predictor x changes the fitted prediction by b per unit, with intercept a. It does not by itself establish that changing x causes a change in y. A model may describe data generated by correlated factors. State the units and population before interpreting a coefficient; an intercept outside the observed range may have no practical meaning. Regression is a method for studying relationships, not a machine for discovering causal truth."
+        },
+        {
+          "heading": "Residuals and squared error",
+          "text": "Define residual e = y − ŷ. Positive residuals mean the model underpredicts and negative residuals mean it overpredicts. The arithmetic mean can vanish because errors cancel. The mean squared error averages e², while the root mean squared error returns to the response units. In the four-observation example, residuals −2, −2, +2, +2 have mean zero and RMSE 2. Separate the residuals by context: the morning mean is −2, the afternoon mean is +2. Their pattern suggests that time of day may matter."
+        },
+        {
+          "heading": "Fit versus generalization",
+          "text": "Adding a time-of-day indicator can fit the four constructed points exactly. It is tempting to report perfect performance, but the same observations motivated the new model. Flexible models can capture noise as well as signal. Hold out independent observations or use an appropriate validation design, and keep model selection separate from the final evaluation. If observations are clustered in time or place, random splitting can leak closely related cases across the boundary. A validation set should resemble the intended use."
+        },
+        {
+          "heading": "A more informative report",
+          "text": "Show a scatterplot with fitted predictions and a residual plot. Summarize typical error, subgroup patterns and uncertainty; compare against a simple baseline. Ask whether the improvement matters for the decision at hand. A high fit statistic cannot compensate for an invalid measurement or an unfair evaluation. The strongest model report identifies which patterns were observed, which explanations remain hypotheses and which new data could discriminate between those hypotheses."
+        }
+      ],
+      "exercise": "Find RMSE for residuals −3, −1, 1, 3, and compare it with their mean.",
+      "answer": "Mean is 0. RMSE = √((9+1+1+9)/4)=√5≈2.236 response units. Zero average error does not imply zero prediction error."
+    },
+    {
+      "id": "chemical-equilibrium",
+      "field": "Scientific inquiry",
+      "title": "Balance, rates and the logic of chemical equilibrium",
+      "intro": "A sealed system can remain visibly unchanged while its molecules continue to interconvert. Equilibrium links observable stability with microscopic change.",
+      "sections": [
+        {
+          "heading": "Conservation creates constraints",
+          "text": "In the idealized reaction A ⇌ B, assume no other processes and constant volume. If the total molar concentration is C, then [A]+[B]=C. Conservation tells us which pairs of concentrations are possible, but not which pair is at equilibrium. A second relationship is required. At fixed temperature, the stipulated ideal ratio K=[B]/[A] gives that relationship. For more complex reactions, the equilibrium expression contains activities and stoichiometric powers; this simplified ratio applies only to the chosen model."
+        },
+        {
+          "heading": "Solve before interpreting",
+          "text": "Substitute [B]=K[A] into conservation to obtain (1+K)[A]=C, so [A]=C/(1+K) and [B]=KC/(1+K). For C=0.8 mol/L and K=3, the concentrations are 0.2 and 0.6 mol/L. Both are nonnegative and sum to the original total. The numerical solution should be checked against both equations. If K approaches zero, the model favors A; if K becomes very large, almost all of the total is B. These limiting cases help identify algebra errors."
+        },
+        {
+          "heading": "Rates are not amounts",
+          "text": "Dynamic equilibrium means the forward and reverse reaction rates are equal. It does not require equal concentrations. Under a simple first-order kinetic assumption, the forward rate is kf[A] and reverse rate kr[B]. Their equality implies K=kf/kr at equilibrium for this model. Multiplying both rate constants by the same factor can leave the equilibrium ratio unchanged while changing how rapidly equilibrium is approached. The equilibrium composition alone does not tell us the time required to reach it."
+        },
+        {
+          "heading": "Conditions and measurements",
+          "text": "Real equilibria depend on temperature, composition and nonideal interactions. A measured concentration ratio is not necessarily an equilibrium constant unless the system has reached equilibrium under specified conditions. An experiment needs repeat measurements, controlled temperature and a method that distinguishes species. The classroom simulator is a calculation exercise, not a procedure for performing chemical reactions. Its value is showing how conservation and a constitutive relationship jointly determine a solution."
+        }
+      ],
+      "exercise": "At C=1.2 mol/L and K=5, calculate both concentrations and check conservation.",
+      "answer": "[A]=1.2/6=0.2 mol/L; [B]=5×0.2=1.0 mol/L. Their sum is 1.2 and ratio is 5."
+    },
+    {
+      "id": "reliability-series-parallel",
+      "field": "Engineering & design",
+      "title": "Engineering reliability from assumptions to tests",
+      "intro": "Adding components can make a design more reliable, but only when its dependencies and failure modes are understood. Reliability is a model of a specified function over a specified mission.",
+      "sections": [
+        {
+          "heading": "Define success explicitly",
+          "text": "Imagine a learning center whose information display depends on a controller and a power supply. The display is successful only if both functions are available throughout a defined mission. If their mission success probabilities are 0.9 and 0.95, and the success events are independent, the series reliability is 0.9×0.95=0.855. Independence is a mathematical assumption, not a default property of physical systems. Reliability also depends on the duration and conditions of use; probabilities from different mission definitions should not be multiplied."
+        },
+        {
+          "heading": "Parallel alternatives",
+          "text": "Two independent modules with identical reliability r can supply a function if at least one works. The probability that both fail is (1−r)², so the probability that at least one works is 1−(1−r)². At r=0.9 the result is 0.99. However, if a shared power source succeeds with probability c and is independent of the modules, total reliability becomes c[1−(1−r)²]. A common dependency can dominate the benefit of adding another component."
+        },
+        {
+          "heading": "Design trade-offs and evidence",
+          "text": "Redundancy increases component count, complexity, cost and possible maintenance demand. A designer must identify how failover operates, whether both modules can fail for the same reason, and how faults are detected. Draw a dependency diagram and define each success event. A test plan links requirements to evidence, including normal use, boundary conditions and appropriate simulated failures. No single calculation replaces verification, and an attractive prototype is not proof of safe or reliable operation."
+        },
+        {
+          "heading": "Learn from failure",
+          "text": "Distinguish a failure mode from its cause and its effect. A missing signal may be caused by a connector, software error or unavailable power; its effect may be lost instructions. Trace a failure to a measurable requirement and propose an acceptance test. Record the test setup, expected result, observed result and uncertainties. The ideal probability model is valuable because it exposes assumptions that can be challenged. A professional review should document common-mode risks rather than hide them behind impressive reliability numbers."
+        }
+      ],
+      "exercise": "With module reliability 0.8 and shared support reliability 0.9, compare one module with two.",
+      "answer": "Single: 0.9×0.8=0.72. Two: 0.9×(1−0.2²)=0.864. The common support caps reliability at 0.9 under this model."
+    },
+    {
+      "id": "moral-reasoning",
+      "field": "Philosophy & human inquiry",
+      "title": "Ethics as careful reasoning about competing duties",
+      "intro": "A public learning institution cannot resolve every question through efficiency alone. It must also consider how its decisions affect people, what obligations it has and which values justify its choices.",
+      "sections": [
+        {
+          "heading": "Separate description and judgment",
+          "text": "A description reports what is believed to be the case: ten seats exist and more than ten people request access. A normative judgment states how the institution ought to allocate those seats. The facts constrain possible decisions but do not uniquely determine a moral rule. Someone who values equal treatment might defend a lottery; another who values overcoming disadvantage might defend priority for learners with fewer alternatives. Both arguments need a defensible bridge from evidence to judgment."
+        },
+        {
+          "heading": "Three lenses, no automatic verdict",
+          "text": "A consequence-oriented approach asks what effects a policy produces and how benefits and harms are distributed. A duty-oriented approach examines obligations, rights, fairness and limits on how people may be treated. A virtue-oriented approach asks what habits and forms of judgment a good institution should cultivate. These lenses can agree or disagree, and each has difficult questions. The point is not to assign a slogan to an answer but to examine the reasoning that supports a practical decision."
+        },
+        {
+          "heading": "The strongest objection",
+          "text": "Consider a rule reserving five seats for scheduled study and five for walk-in users. Its defense is that it balances predictable access and flexibility. A strong objection is that learners without control over their working hours may still arrive too late. Another objection is that reservations could go unused. Rather than treat objections as hostility, use them to refine the policy: a release time for unused bookings, transparent criteria and a monitored pilot may improve access. Moral reasoning becomes more concrete when a rule can be examined and revised."
+        },
+        {
+          "heading": "Judgment under uncertainty",
+          "text": "An institution should avoid treating unmeasured preferences as established facts. It can gather aggregate wait times, occupancy and voluntary feedback while avoiding unnecessary personal data. A pilot should have a review date and a fair process for reporting concerns. Explain why a policy was selected, what evidence would lead to revision and what trade-offs remain. Intellectual humility does not require avoiding all decisions; it requires making the reasons and limitations of a decision inspectable."
+        }
+      ],
+      "exercise": "Defend a different allocation rule, then write the strongest fair objection to your own proposal.",
+      "answer": "Multiple answers are defensible. A strong response identifies the principle, affected groups, evidence and a plausible revision rather than claiming one unquestionable moral verdict."
+    },
+    {
+      "id": "graph-shortest-path",
+      "field": "Computer science & AI",
+      "title": "Algorithms, invariants and the cost of a path",
+      "intro": "An algorithm is not merely code that seems to work. It is an explicit procedure whose assumptions, intermediate states and termination can be reasoned about.",
+      "sections": [
+        {
+          "heading": "Represent the problem",
+          "text": "A directed weighted graph consists of vertices and edges, each permitted edge carrying a cost. The objective is to find a route from S to T minimizing the sum of edge costs, not necessarily the number of edges. The representation must fit the application: a one-way street differs from an undirected road, and elapsed time may change with traffic. The model used here has fixed nonnegative weights. The definition of the problem determines whether an algorithm's guarantees apply."
+        },
+        {
+          "heading": "Dijkstra's invariant",
+          "text": "Initialize the start distance to zero and all other tentative distances to infinity. Repeatedly choose the unsettled vertex with minimum tentative distance and relax outgoing edges: replace d(v) by d(u)+w(u,v) when that candidate is smaller. With nonnegative weights, the minimum unsettled distance is final when settled. Any alternative path would first cross from settled to unsettled vertices and cannot reduce the cost by adding a nonnegative suffix. This is the central invariant behind the method, not merely a convenient implementation rule."
+        },
+        {
+          "heading": "Trace the computation",
+          "text": "For edges S→A=4, S→B=2, B→A=1, A→T=3, B→T=7, settle S and obtain tentative A=4, B=2. Settle B, improving A to 3 and T to 9. Settle A, improving T to 6. Then settle T; predecessor links recover S→B→A→T. Keep the predecessor only when a distance is improved. If T remains unreachable, the algorithm should report no path instead of manufacturing a route."
+        },
+        {
+          "heading": "Verification and scale",
+          "text": "Test a direct edge, multiple routes, zero-weight edges, disconnected vertices and a case where a later relaxation improves an earlier tentative distance. Negative edges violate the guarantee, so reject them or choose a suitable alternative algorithm. A simple implementation scanning vertices has different performance from one using a priority queue. Measure computational costs separately from mathematical correctness. For a learning system, the same principle applies: an impressive demonstration is weaker evidence than explicit assumptions, reproducible tests and evaluation on new cases."
+        }
+      ],
+      "exercise": "Change B→A from 1 to 6 and trace the new minimum path.",
+      "answer": "After S, B=2 and A=4. Settling B gives T=9 but no improvement to A. Settling A gives T=7. Minimum route S→A→T with cost 7."
+    },
+    {
+      "id": "blackbody-radiation",
+      "field": "Physics & astronomy",
+      "title": "Reading the universe through scaling laws",
+      "intro": "Astronomy often begins with light rather than direct contact. An idealized physical law allows us to infer relationships, but what can be inferred depends on the measurements and assumptions.",
+      "sections": [
+        {
+          "heading": "Temperature and surface emission",
+          "text": "For an ideal blackbody the total emitted power per unit area is F=σT⁴, where T is absolute temperature in kelvin and σ is the Stefan–Boltzmann constant. At fixed area, doubling T multiplies emitted power by sixteen. The fourth power makes small fractional temperature changes important. A Celsius reading cannot be inserted directly into this equation, because the absolute zero underlying the thermodynamic relation is not the Celsius zero point."
+        },
+        {
+          "heading": "From surface to star",
+          "text": "A spherical emitter of radius R has area 4πR². Multiplying the area by the emitted power per area gives L=4πR²σT⁴. The luminosity ratio of two ideal stars is therefore (R₂/R₁)²(T₂/T₁)⁴. A star with twice the temperature and one-quarter the radius has equal luminosity in the simplified model. This is why temperature alone cannot determine total emitted power. The law's dimensions also check the calculation: area in square meters multiplied by watts per square meter produces watts."
+        },
+        {
+          "heading": "Wavelength and observation",
+          "text": "Wien's displacement law for the wavelength representation of a blackbody spectrum gives a peak wavelength inversely proportional to absolute temperature. Doubling temperature halves that wavelength. A peak in the frequency representation is not obtained merely by converting the wavelength peak, because the spectral density transforms with its variable. Observed bolometric flux for an ideal isotropic source at distance d is L/(4πd²), absent attenuation. A fainter observed object may be less luminous, farther away, obscured, or a combination."
+        },
+        {
+          "heading": "The role of idealization",
+          "text": "A blackbody is a reference model rather than a complete description of a stellar atmosphere. Absorption and emission features, surface conditions and intervening material can alter spectra. Reliable inference may combine calibrated spectra, distance estimates and a model of uncertainty. State whether you are predicting a ratio, estimating a physical property or interpreting observational data. The simulator uses normalized ratios, which removes constants and isolates the power-law relationships without pretending to reproduce actual telescope observations."
+        }
+      ],
+      "exercise": "Compare a star with 1.5 times the temperature and half the radius to a reference star.",
+      "answer": "L ratio = 0.5²×1.5⁴ = 1.265625. Surface emission is about 5.0625 times greater while area is one quarter."
+    },
+    {
+      "id": "genetic-drift",
+      "field": "Life sciences",
+      "title": "Randomness, populations and evolutionary inference",
+      "intro": "A population changes across generations even without a systematic advantage for one allele. Distinguishing stochastic variation from selection requires more than observing a single frequency change.",
+      "sections": [
+        {
+          "heading": "What is being sampled?",
+          "text": "An allele frequency is the fraction of relevant gene copies carrying a particular allele. It is not automatically the fraction of individuals expressing a trait. In a simplified sampling model, suppose n independent gene copies are drawn with probability p of allele A. The count X follows a binomial distribution, with expectation np and variance np(1−p). Dividing by n gives sampled frequency X/n. This is a mathematical model of sampling, not a complete description of biological inheritance."
+        },
+        {
+          "heading": "Derive the scale of variation",
+          "text": "The expected sampled frequency is p. Its variance is p(1−p)/n, so its standard deviation is √(p(1−p)/n). For p=0.5, n=10 gives about 0.158, while n=100 gives 0.05. The factor 1/√n explains why a smaller independent sample tends to fluctuate more. Doubling sample size reduces standard deviation by √2, not by two. This standard deviation measures repeated-sample spread under the stipulated model, not a guarantee that any one observation lies within that distance."
+        },
+        {
+          "heading": "Selection and drift",
+          "text": "Natural selection concerns differences in expected reproductive success associated with heritable variation. Genetic drift concerns random fluctuations due to finite reproductive sampling. Both can act in the same population, and other processes such as migration and mutation can change frequencies. A larger change in a small population does not, by itself, identify selection. Evidence about fitness, population structure and repeated observations helps discriminate mechanisms. Effective population size can differ from the count of observed individuals."
+        },
+        {
+          "heading": "Design a useful investigation",
+          "text": "Use fictional sampling data and compare many independent draws at several n and p values. Predefine the summary statistic and report the distribution rather than choosing a dramatic trial. Compare the observed spread to the theoretical binomial standard deviation. A deviation may reflect sampling variation or an inappropriate model; it is not automatically a biological discovery. A credible interpretation explains the measurement, assumptions, competing mechanisms and limits before extending the conclusion to real populations."
+        }
+      ],
+      "exercise": "At p=0.5, what n reduces the standard deviation from 0.1 to 0.05?",
+      "answer": "Set 0.5/√n equal to the target. n=25 gives 0.1; n=100 gives 0.05. Four times the sample size halves the spread."
+    },
+    {
+      "id": "carbon-mass-balance",
+      "field": "Earth & environmental systems",
+      "title": "The stock-flow logic of environmental change",
+      "intro": "A headline about declining emissions describes a rate. It does not establish that an accumulated stock has fallen. Environmental reasoning begins by keeping flows, stocks, units and boundaries separate.",
+      "sections": [
+        {
+          "heading": "The ledger of conservation",
+          "text": "For a chosen stock S, the balance over an interval is S_end=S_start+inputs−outputs. If the flows are rates, multiply each constant rate by the interval length or integrate varying rates over time. A simplified annual carbon budget may use units of carbon, not carbon dioxide. Do not add quantities expressed in incompatible units. Identify whether the boundary is a city inventory, an ecosystem or a global atmospheric stock; transfers that leave one boundary may enter another."
+        },
+        {
+          "heading": "A declining rate can still increase a stock",
+          "text": "Start at 100 carbon units. In three years the inputs are 10, 8 and 6 while outputs are 6, 6 and 5. Annual net additions are 4, 2 and 1, and the stock becomes 104, 106 and 107. Total emissions fall each year, yet the stock continues to rise because additions exceed removals. A zero net flow holds the stock constant under the defined accounting model; a negative net flow reduces it. Accumulation makes current conditions depend on prior flows."
+        },
+        {
+          "heading": "Distinguish identity from prediction",
+          "text": "Conservation is an accounting identity when all relevant flows are included consistently. A forecast requires assumptions about the future flows. For example, constant annual uptake may be useful for an illustrative scenario, but actual sinks can vary with environmental conditions and feedback. A model with fixed inflow and removal cannot establish a real climate trajectory. A sensitivity study should vary one assumption at a time and compare combined scenarios where interactions matter."
+        },
+        {
+          "heading": "Evidence across scales",
+          "text": "A watershed concentration, an urban emissions inventory and a global atmospheric stock measure different systems. Before comparing them, check the boundary, units, time period and measurement method. Missing flows and uncertain estimates should be made explicit rather than silently set to zero. The environmental value of a model is its ability to reveal relevant dependencies and clarify which evidence is needed. A responsible report distinguishes arithmetic certainty within a toy scenario from uncertainty about the world."
+        }
+      ],
+      "exercise": "Starting at 107 units, add 4 and remove 6 for two years. Find the new stock.",
+      "answer": "Each year changes the stock by −2, so after two years it is 103. The answer assumes both flows remain constant."
+    },
+    {
+      "id": "discounted-value",
+      "field": "Economics & decision science",
+      "title": "Time, alternatives and the discipline of valuation",
+      "intro": "A school may choose between two projects that cost the same today but deliver different benefits at different times. Discounted value offers a transparent way to compare a defined monetary schedule, not a complete theory of educational value.",
+      "sections": [
+        {
+          "heading": "Make the time convention explicit",
+          "text": "Let a future amount F arrive t years from now. With a constant annual discount rate r, its present value is F/(1+r)^t. The formula follows from the reverse of compound growth: a present amount P grows to P(1+r)^t under the assumed rate. Time zero is the comparison point. A positive rate reduces the present value of a fixed positive future amount; at r=0 there is no discounting. A consistent rate and cash-flow convention are essential."
+        },
+        {
+          "heading": "Compare complete alternatives",
+          "text": "Net present value is the sum of discounted receipts minus discounted costs. With initial costs of 100 tokens, project A returns 65 at each of years one and two; B returns 140 at year two. At zero discount A has NPV 30, B 40. At 10% the values are about 12.81 and 15.70. At 25% the values are −6.4 and −10.4. The ordering reverses between the latter two scenarios because earlier receipts become relatively more valuable."
+        },
+        {
+          "heading": "Sensitivity, risk and opportunity cost",
+          "text": "A single discount rate may conceal uncertainty about prices, timing, risk and competing uses of resources. Construct a small scenario table and identify which assumptions change the decision. Do not compare a nominal cash flow with a real discount rate without a consistent adjustment. For uncertain outcomes, expected values and risk tolerances need separate treatment; discounting alone does not turn a forecast into a guaranteed result. Model the feasible alternative of doing nothing, when relevant."
+        },
+        {
+          "heading": "Beyond a financial metric",
+          "text": "A public educational institution may value accessibility, reliability, learning outcomes and distributional effects that are not captured by token receipts. A comparison can include those criteria in a transparent decision matrix rather than assigning them invented monetary values. A project with higher NPV under a fictional rate need not be the better educational policy. State the assumptions and limits, identify whose outcomes are represented and explain which new evidence would justify changing the decision."
+        }
+      ],
+      "exercise": "Derive the rate at which A and B have equal present values.",
+      "answer": "65/(1+r)+65/(1+r)²=140/(1+r)². Multiply by (1+r)²: 65(1+r)+65=140. Thus r=10/65≈15.38%, assuming r>−1."
+    },
+    {
+      "id": "reproducible-computational-work",
+      "field": "Research & knowledge",
+      "title": "The research record as an intellectual instrument",
+      "intro": "A result becomes more useful when another investigator can examine how it was obtained. A transparent research record connects a question to evidence, a procedure, a result and its limits.",
+      "sections": [
+        {
+          "heading": "Start with the question",
+          "text": "A question such as whether a new procedure reduces task time must specify the tasks, comparison procedure, outcome measure and relevant population. Define a unit of observation and avoid counting repeated measurements of one unit as if they were independent units. A design should state which outcomes were planned, how observations will be excluded and how uncertainty will be reported. Exploration is valuable, but unplanned findings should not be silently described as confirmed predictions."
+        },
+        {
+          "heading": "Reconstruct the calculation",
+          "text": "Suppose the fictional recorded times are 12, 15, 9 and 24 seconds. Their total is 60 and mean 15 seconds. An analysis that excludes 24 returns mean 12. Both calculations can be reproduced, but their interpretation differs. A complete record includes exact inputs, units, transformations, inclusion rules, algorithm and expected output. If code uses randomization, record the random seed and relevant software versions; for numerical results, specify an appropriate tolerance."
+        },
+        {
+          "heading": "Reproduction is not validation",
+          "text": "Reproducibility means that specified data and computational procedure can recreate a result under stated conditions. Independent replication involves new observations or a new investigation, and can test a broader claim. A flawed procedure can reproduce perfectly, while two well-designed independent studies may differ due to sampling variation. Examine measurement validity, selection bias, uncertainty and alternative explanations. A result that generalizes across different tasks needs evidence from those tasks, not merely a successful rerun of the original code."
+        },
+        {
+          "heading": "Build a durable artifact",
+          "text": "An effective research packet contains a clear question, protocol, data dictionary, authorized or synthetic data, analysis instructions, results, deviations and a limitations section. Preserve the original data; make any corrections traceable rather than replacing evidence without documentation. Write a short abstract that matches the actual evidence. Avoid releasing confidential records or unnecessary personal identifiers. The purpose is not to make research appear flawless, but to allow other people to inspect, challenge and extend it."
+        }
+      ],
+      "exercise": "Write two competing analysis protocols for the fictional times, including a rule for exceptional observations.",
+      "answer": "A defensible primary protocol includes all valid observations and reports mean 15. An exploratory protocol may exclude only under a documented justification, report mean 12 and show both results. Neither establishes a causal improvement."
+    }
+  ],
+  "projects": [
+    {
+      "id": "learning-center",
+      "anchor": "network-flow-cut",
+      "title": "Design an accessible learning center",
+      "fields": "Systems · Engineering · Ethics · Economics",
+      "brief": "Design a fictional village learning center for 40 daily visitors, with ten seats, a two-hour morning and two-hour evening session, and a budget of 100 tokens. Compare access, capacity and operational reliability without assuming all learners have identical needs.",
+      "links": [
+        "network-flow-cut",
+        "requirements-traceability",
+        "moral-reasoning",
+        "discounted-value"
+      ],
+      "evidence": [
+        "Each session lasts 2 hours; one seat supports one learner per hour.",
+        "Expected arrivals: morning 12, evening 28. Actual demand is uncertain.",
+        "Option A: 4 additional seats cost 60 tokens; option B: another 1-hour session costs 35; option C: signage and booking support costs 15.",
+        "These are toy assumptions, not survey results."
+      ],
+      "milestones": [
+        [
+          "System map",
+          "Calculate session capacity and unmet demand. Identify what changes under each option."
+        ],
+        [
+          "Design requirements",
+          "Choose a feasible option within budget; specify accessibility and reliability acceptance criteria."
+        ],
+        [
+          "Ethical review",
+          "Defend a fair allocation policy; identify one group it may disadvantage."
+        ],
+        [
+          "Decision report",
+          "Compare at least two feasible designs and include a sensitivity scenario plus a clear recommendation."
+        ]
+      ],
+      "rubric": [
+        "Consistent capacity and budget arithmetic",
+        "Transparent assumptions and fair comparison",
+        "Explicit measurable requirements",
+        "Limitations and a plausible revision plan"
+      ]
+    },
+    {
+      "id": "watershed",
+      "anchor": "water-mass-transport",
+      "title": "Investigate a fictional watershed",
+      "fields": "Environmental science · Chemistry · Mathematics · Research",
+      "brief": "Compare two modeled river reaches over a single observation period. Decide whether dilution alone can account for the observations and design an evidence collection plan.",
+      "links": [
+        "water-mass-transport",
+        "chemical-equilibrium",
+        "regression-residuals",
+        "study-design"
+      ],
+      "evidence": [
+        "Reach A: 10 L/s at 2 mg/L; reach B: 30 L/s at 1 mg/L.",
+        "Assume simultaneous, representative readings only in the toy calculation.",
+        "No information about tributaries, reaction, settling or actual source identification."
+      ],
+      "milestones": [
+        [
+          "Mass-flow ledger",
+          "Convert each load to mg/s and g/h; distinguish concentration from load."
+        ],
+        [
+          "Competing mechanisms",
+          "List plausible unobserved flows or processes without treating them as proven."
+        ],
+        [
+          "Measurement design",
+          "Propose comparable intervals, locations and appropriate controls in a paper-only study."
+        ],
+        [
+          "Research summary",
+          "Explain which claims are supported and which data are still missing."
+        ]
+      ],
+      "rubric": [
+        "Correct units and conversion",
+        "Clear system boundaries",
+        "Alternative explanations",
+        "No real-world causal claim from toy observations"
+      ]
+    },
+    {
+      "id": "route",
+      "anchor": "graph-shortest-path",
+      "title": "Build a reproducible route planner",
+      "fields": "Computer science · Logic · Engineering · Research",
+      "brief": "Specify and test a route-planning procedure on the directed graph in the shortest-path chapter. Design a second graph and make a verification packet that another learner could execute.",
+      "links": [
+        "graph-shortest-path",
+        "formal-quantifiers",
+        "requirements-traceability",
+        "reproducible-computational-work"
+      ],
+      "evidence": [
+        "Edges S→A=4, S→B=2, B→A=1, A→T=3, B→T=7.",
+        "All costs nonnegative; no other edges.",
+        "A successful output contains total cost and a path or an explicit unreachable result."
+      ],
+      "milestones": [
+        [
+          "Formal specification",
+          "Define input, output, assumptions and success conditions."
+        ],
+        [
+          "Algorithm trace",
+          "Trace tentative distances and predecessor updates on the original graph."
+        ],
+        [
+          "Verification suite",
+          "Create tests for ties, disconnected vertices, zero-weight edges and rejected negative input."
+        ],
+        [
+          "Reproducibility packet",
+          "Provide pseudocode, both graphs, expected outputs and an explanation of the invariant."
+        ]
+      ],
+      "rubric": [
+        "Correct shortest-path reasoning",
+        "Valid edge cases",
+        "Explicit reproducibility details",
+        "Clear limits of the method"
+      ]
+    },
+    {
+      "id": "observatory",
+      "anchor": "blackbody-radiation",
+      "title": "The miniature observatory report",
+      "fields": "Physics · Mathematics · Scientific inquiry · Research",
+      "brief": "Prepare a theoretical observatory report comparing three ideal stars. Explain which inferences follow from the given data and what a real observation would require.",
+      "links": [
+        "blackbody-radiation",
+        "regression-residuals",
+        "measurement",
+        "reproducible-computational-work"
+      ],
+      "evidence": [
+        "Reference A: temperature T and radius R at distance d.",
+        "B: 2T, R/4, distance 2d.",
+        "C: 1.5T, R/2, distance d.",
+        "All sources ideal isotropic blackbodies; no attenuation."
+      ],
+      "milestones": [
+        [
+          "Scaling derivation",
+          "Derive normalized surface flux, luminosity and observed flux ratios."
+        ],
+        [
+          "Comparison table",
+          "Compute all three stars and peak wavelength ratios; show intermediate steps."
+        ],
+        [
+          "Measurement critique",
+          "Identify how uncertain radius, distance or spectral departures affect interpretation."
+        ],
+        [
+          "Scientific report",
+          "Summarize the hypothetical results and specify what real measurements would be needed."
+        ]
+      ],
+      "rubric": [
+        "Correct temperature and radius powers",
+        "Distinction between luminosity and observed flux",
+        "Explicit idealizations",
+        "Clear evidence-limited conclusion"
+      ]
+    },
+    {
+      "id": "populations",
+      "anchor": "genetic-drift",
+      "title": "A population sampling research notebook",
+      "fields": "Life sciences · Statistics · Computing · Research",
+      "brief": "Investigate how sample size influences the variability of an allele frequency in a toy binomial model. Use calculations or reproducible pseudocode, not real biological samples.",
+      "links": [
+        "genetic-drift",
+        "regression-residuals",
+        "reproducible-computational-work",
+        "preregister-analysis"
+      ],
+      "evidence": [
+        "Baseline probability p=0.5.",
+        "Sample sizes 10, 25, 100 and 400.",
+        "Each draw independent with unchanged p in the toy model."
+      ],
+      "milestones": [
+        [
+          "Preregister a prediction",
+          "State the expected relationship between n and sampling spread before generating results."
+        ],
+        [
+          "Calculate a benchmark",
+          "Compute theoretical mean and standard deviation at each sample size."
+        ],
+        [
+          "Design a simulation",
+          "Specify independent repetitions, a reproducible seed if coded, and a summary table."
+        ],
+        [
+          "Interpret the result",
+          "Compare expected and observed variability if simulated; distinguish drift from evidence of selection."
+        ]
+      ],
+      "rubric": [
+        "Accurate variance and standard deviation",
+        "Transparent replication procedure",
+        "Honest description of simulated versus observed data",
+        "No unsupported biological inference"
+      ]
+    },
+    {
+      "id": "future-decisions",
+      "anchor": "discounted-value",
+      "title": "A sustainable academy investment memo",
+      "fields": "Economics · Systems · Engineering · Philosophy",
+      "brief": "Compare two fictional educational infrastructure projects without reducing every educational value to money. Submit a defensible decision memo for a stated scenario.",
+      "links": [
+        "discounted-value",
+        "sensitivity-analysis",
+        "requirements-traceability",
+        "moral-reasoning"
+      ],
+      "evidence": [
+        "A costs 100 tokens now and returns 65 in each of two years.",
+        "B costs 100 now and returns 140 in year two.",
+        "Discount scenarios 0%, 10%, 25%.",
+        "Nonfinancial criteria: accessibility, downtime, maintenance, learning outcomes; no measured scores supplied."
+      ],
+      "milestones": [
+        [
+          "Financial model",
+          "Calculate both NPVs under all three rates and derive their crossover rate."
+        ],
+        [
+          "Requirements matrix",
+          "Describe how to assess reliability and accessibility without inventing outcomes."
+        ],
+        [
+          "Sensitivity review",
+          "Explain which assumptions could reverse the ranking and consider the no-project alternative."
+        ],
+        [
+          "Decision memo",
+          "State a conditional recommendation, identify missing evidence and describe a next test."
+        ]
+      ],
+      "rubric": [
+        "Correct discounted arithmetic",
+        "Clearly separated assumptions and evidence",
+        "Consideration of nonfinancial criteria",
+        "Conditional rather than overconfident recommendation"
+      ]
+    }
+  ]
+}
