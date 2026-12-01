@@ -1461,3 +1461,167 @@ globalThis.ORIGIN_INSPIRATION=[
     }
   }
 ];
+
+/* Curated pathways are thematic and technical, not a universal genealogy. */
+globalThis.ORIGIN_KNOWLEDGE_CHAINS=[
+  {
+    "id": "space",
+    "title": "Reason, motion & space",
+    "outcome": "Orbital science and reusable launch systems",
+    "nodes": [
+      [
+        "socrates",
+        "Examine claims",
+        "Questioning"
+      ],
+      [
+        "aristotle",
+        "Organize inference",
+        "Intellectual lineage via Plato"
+      ],
+      [
+        "galileo",
+        "Measure motion",
+        "Challenge to inherited physics"
+      ],
+      [
+        "newton",
+        "Unify motion and gravity",
+        "Scientific synthesis"
+      ],
+      [
+        "johnson",
+        "Verify orbital trajectories",
+        "Applied mechanics"
+      ],
+      [
+        "musk",
+        "Organize reusable launch systems",
+        "Technical lineage & engineering teams"
+      ]
+    ]
+  },
+  {
+    "id": "compute",
+    "title": "Numbers, computation & AI",
+    "outcome": "Accelerated computing and digital infrastructure",
+    "nodes": [
+      [
+        "khwarizmi",
+        "Systematic calculation",
+        "Mathematical procedures"
+      ],
+      [
+        "lovelace",
+        "Encode symbolic operations",
+        "Conceptual bridge"
+      ],
+      [
+        "turing",
+        "Define computability",
+        "Conceptual bridge"
+      ],
+      [
+        "hopper",
+        "Translate programming languages",
+        "Complementary computing foundations"
+      ],
+      [
+        "shannon",
+        "Quantify information",
+        "Complementary digital foundations"
+      ],
+      [
+        "huang",
+        "Scale parallel processing",
+        "Technical infrastructure & teams"
+      ]
+    ]
+  },
+  {
+    "id": "energy",
+    "title": "Fields, energy & machines",
+    "outcome": "Electric grids, motors and transport",
+    "nodes": [
+      [
+        "faraday",
+        "Discover induction",
+        "Physical mechanism"
+      ],
+      [
+        "maxwell",
+        "Unify electromagnetic fields",
+        "Documented scientific influence"
+      ],
+      [
+        "tesla",
+        "Engineer rotating-field motors",
+        "Technical foundation"
+      ],
+      [
+        "musk",
+        "Integrate electric propulsion",
+        "Technical lineage & engineering teams"
+      ]
+    ]
+  },
+  {
+    "id": "life",
+    "title": "Life, evidence & medicine",
+    "outcome": "Public health, treatment and resistance research",
+    "nodes": [
+      [
+        "darwin",
+        "Explain natural selection",
+        "Biological mechanisms"
+      ],
+      [
+        "pasteur",
+        "Investigate microorganisms",
+        "Parallel scientific revolution"
+      ],
+      [
+        "fleming",
+        "Observe bacterial inhibition",
+        "Microbiological lineage"
+      ],
+      [
+        "curie",
+        "Translate radiation science into medicine",
+        "Parallel medical innovation"
+      ]
+    ]
+  },
+  {
+    "id": "culture",
+    "title": "Education, art & shared knowledge",
+    "outcome": "Learning, communication and new ideas",
+    "nodes": [
+      [
+        "confucius",
+        "Cultivate ethical judgment",
+        "Independent philosophical tradition"
+      ],
+      [
+        "gutenberg",
+        "Reproduce knowledge at scale",
+        "Thematic connection across centuries"
+      ],
+      [
+        "leonardo",
+        "Model nature through drawing",
+        "Renaissance context"
+      ],
+      [
+        "ramanujan",
+        "Discover and verify numerical patterns",
+        "Shared intellectual method"
+      ],
+      [
+        "einstein",
+        "Revise physical assumptions",
+        "Shared intellectual method"
+      ]
+    ]
+  }
+];
