@@ -1,0 +1,9 @@
+export const VOICE_KEY:string,ONLINE_KEY:string;
+export function eligibleVoice(v:SpeechSynthesisVoice|undefined,online?:boolean):boolean;
+export function eligibleVoices(list:SpeechSynthesisVoice[],online?:boolean):SpeechSynthesisVoice[];
+export function chooseVoice(list:SpeechSynthesisVoice[],preference?:string,online?:boolean):SpeechSynthesisVoice|undefined;
+export function preference(key:string):string;
+export function getVoices():SpeechSynthesisVoice[];
+export function getSelectedVoice(list:SpeechSynthesisVoice[]):SpeechSynthesisVoice|undefined;
+export function stopSpeech():void;
+export function speakText(text:string,status:(s:string)=>void,override?:SpeechSynthesisVoice,slow?:boolean):void;
