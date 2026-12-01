@@ -1360,3 +1360,487 @@ for(const lesson of [{"track":"compute","id":"data-structures","path":0},{"track
 const computePlan=plans.find(d=>d.track==="compute");computePlan.paths[1].lessons=computePlan.paths[1].lessons.filter(id=>id!=="relational-data-model");computePlan.paths[0].lessons.push("relational-data-model");
 globalThis.ORIGIN_ADVANCED_PATHS=plans.map(d=>({track:d.track,title:TRACKS.find(t=>t.id===d.track).name,description:TRACKS.find(t=>t.id===d.track).desc,paths:d.paths.map(p=>({...p,lessons:p.lessons.map(id=>{const l=LESSONS.find(x=>x.id===id&&x.track===d.track);if(!l)throw Error('Missing pathway lesson '+id);return {id,title:l.title,level:l.level}})}))}));
 })();
+
+/* Advanced depth expansion: two original lessons per existing discipline. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "formal-quantifiers",
+    "title": "Quantifiers and logical scope",
+    "level": "Research",
+    "body": "A universal statement asserts that every member of a specified domain satisfies a predicate; an existential statement asserts at least one such member. The negation of a universal statement is the existence of a counterexample, not the universal negation. Quantifier order matters: each learner having some mentor does not imply that one mentor serves every learner. Empty domains and ambiguous predicates deserve explicit attention. Formalizing the scope prevents persuasive language from silently strengthening a claim.",
+    "example": "Every square is a rectangle. Its negation is that at least one square is not a rectangle.",
+    "task": "Negate each claim: all models fit the data; some models fit the data; every problem has some solution.",
+    "question": "What is the negation of 'Every trial succeeded'?",
+    "options": [
+      "At least one trial did not succeed",
+      "No trial succeeded",
+      "Every trial failed"
+    ],
+    "answer": 0,
+    "why": "Negating a universal claim requires only one counterexample.",
+    "objective": "Translate quantified statements and their negations.",
+    "misconception": "A single counterexample disproves a universal claim, not necessarily a statistical tendency.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "bayesian-updating",
+    "title": "Bayesian updating and evidence",
+    "level": "Applied",
+    "body": "Bayesian reasoning combines a prior probability with a likelihood describing how probable the observed evidence is under each hypothesis. The posterior is proportional to the prior multiplied by the likelihood and normalized across alternatives. A likelihood ratio measures evidence strength between two hypotheses, while the prior captures their relative plausibility before the observation. Updating depends on model assumptions, including how evidence was collected. Reusing correlated evidence as if independent can make posterior confidence unjustifiably high.",
+    "example": "Prior probability 0.2; positive evidence has likelihood 0.8 under H and 0.2 under not-H. Posterior = 0.16/(0.16+0.16)=0.5.",
+    "task": "Construct a table of 1000 hypothetical cases and calculate the posterior under two different priors.",
+    "question": "Given the example, what is the posterior probability of H?",
+    "options": [
+      "0.8",
+      "0.5",
+      "0.2"
+    ],
+    "answer": 1,
+    "why": "The two weighted likelihoods are both 0.16.",
+    "objective": "Compute posterior probability from priors and likelihoods.",
+    "misconception": "Likelihood is not the same as posterior probability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "discrete-stability",
+    "title": "Stability of discrete feedback",
+    "level": "Research",
+    "body": "A discrete feedback model updates a state at fixed time intervals. Near an equilibrium, a simple linear deviation model can be written e(t+1)=a e(t). When the magnitude of a is below one, deviations shrink; when it exceeds one, they grow. Negative multipliers cause alternating signs, which can produce oscillations. Stability of this linear approximation does not guarantee stability far from equilibrium or under delays. Explicitly identify the state, time step and operating range before interpreting the model.",
+    "example": "With e(0)=10 and a=−0.5, deviations are 10, −5, 2.5, −1.25.",
+    "task": "Simulate eight steps for a=0.5, −0.8 and 1.1; compare trajectories.",
+    "question": "Which multiplier produces shrinking alternating deviations?",
+    "options": [
+      "1.1",
+      "−1.2",
+      "−0.8"
+    ],
+    "answer": 2,
+    "why": "Its absolute value is less than one and its sign is negative.",
+    "objective": "Analyze local stability using discrete recurrence.",
+    "misconception": "Negative feedback does not automatically guarantee a stable system.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "network-flow-cut",
+    "title": "Network flow and bottleneck cuts",
+    "level": "Applied",
+    "body": "A flow network represents directed connections with nonnegative capacities. A feasible flow respects each capacity and conserves flow at intermediate vertices. A cut separates source from sink; the sum of capacities directed across it provides an upper bound on total throughput. Under standard single-commodity maximum-flow assumptions, the maximum feasible flow equals the minimum cut capacity. Real logistics may also have time, quality, shared resource and integer constraints not captured in a simple static network.",
+    "example": "Two disjoint paths have bottleneck capacities 4 and 6 units per hour. Together they carry at most 10 units per hour.",
+    "task": "Draw two paths with capacities (8,4) and (6,9); allocate a feasible maximum flow and identify a cut.",
+    "question": "What is the maximum flow in the example network?",
+    "options": [
+      "10",
+      "17",
+      "4"
+    ],
+    "answer": 0,
+    "why": "The bottlenecks are 4 and 6, and both paths can attain those values.",
+    "objective": "Use conservation and cuts to bound feasible throughput.",
+    "misconception": "Adding capacity away from a limiting cut may not increase total flow.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "integral-accumulation",
+    "title": "Integration as accumulated change",
+    "level": "Applied",
+    "body": "A definite integral accumulates a quantity whose rate varies over an interval. When a function represents velocity in meters per second, integrating with respect to seconds yields displacement in meters. The sign matters: negative velocity reduces net displacement, while total distance accumulates absolute velocity. Riemann sums approximate the integral using interval widths and sampled values. For sufficiently regular functions, smaller intervals improve the approximation. A continuous model may not describe abrupt changes or noisy measurements exactly.",
+    "example": "Velocity v(t)=2t from t=0 to 3 gives displacement ∫2t dt=9 m.",
+    "task": "Estimate the integral with three left-endpoint rectangles and compare with the exact integral.",
+    "question": "What is the exact displacement in the example?",
+    "options": [
+      "6 m",
+      "9 m",
+      "18 m"
+    ],
+    "answer": 1,
+    "why": "The antiderivative is t², evaluated from zero to three.",
+    "objective": "Connect rate, units and definite integration.",
+    "misconception": "The integral of signed velocity is displacement, not always total distance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "regression-residuals",
+    "title": "Least squares and residual analysis",
+    "level": "Research",
+    "body": "A linear regression model predicts a response using an intercept and slope. Ordinary least squares minimizes the sum of squared vertical residuals, where a residual is observed minus predicted response. The resulting coefficients describe a fitted association, not necessarily a causal effect. Residual plots help reveal curvature, changing variability or unusual observations. Extrapolating beyond the observed input range can be unreliable. Statistical inference about fitted coefficients additionally requires assumptions about sampling and error structure.",
+    "example": "For points (0,1),(1,3),(2,5), the line y=1+2x has zero residuals.",
+    "task": "Compare candidate lines y=1+2x and y=2+x on those three observations; calculate squared residual sums.",
+    "question": "Which criterion does ordinary least squares minimize?",
+    "options": [
+      "Sum of predictor values",
+      "Largest predicted value",
+      "Sum of squared residuals"
+    ],
+    "answer": 2,
+    "why": "Least squares minimizes squared vertical deviations.",
+    "objective": "Calculate residuals and interpret regression fit.",
+    "misconception": "A perfect fit to a tiny sample does not guarantee future predictive accuracy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "chemical-equilibrium",
+    "title": "Dynamic chemical equilibrium",
+    "level": "Applied",
+    "body": "In a reversible chemical reaction at equilibrium, forward and reverse reaction rates are equal, so macroscopic concentrations remain constant under unchanged conditions. The equilibrium constant is expressed using activities raised to stoichiometric powers; dilute-solution concentrations can approximate activities in suitable cases. A catalyst changes the speed of reaching equilibrium but does not change the equilibrium constant at fixed temperature. A shift in concentration may change the reaction quotient and lead to net reaction until equilibrium is restored.",
+    "example": "For ideal A ⇌ B with K=[B]/[A]=4 and total concentration 1 mol/L, [A]=0.2 and [B]=0.8 mol/L.",
+    "task": "Solve the same conservation and equilibrium equations for K=2 and total concentration 3 mol/L.",
+    "question": "At equilibrium, which quantities are equal?",
+    "options": [
+      "Forward and reverse rates",
+      "All reactant and product concentrations",
+      "All reaction constants at every temperature"
+    ],
+    "answer": 0,
+    "why": "Equal opposing rates produce no net concentration change.",
+    "objective": "Explain equilibrium using rates, mass balance and equilibrium ratios.",
+    "misconception": "Chemical equilibrium is dynamic, not a halt in molecular reaction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "diffusion-length",
+    "title": "Diffusion and characteristic times",
+    "level": "Research",
+    "body": "Diffusion is the spreading of particles driven statistically by random motion. In one-dimensional free diffusion with constant diffusivity D, mean squared displacement is 2Dt. This relation implies that a characteristic distance grows as the square root of time rather than linearly. Doubling the characteristic distance requires four times the duration under the same assumptions. Boundaries, fluid flow, interactions and changing diffusivity can alter the relationship. The characteristic distance describes a distribution, not a deterministic path of each particle.",
+    "example": "For D=0.5 mm²/s and t=9 s, root mean squared displacement is 3 mm.",
+    "task": "Compute characteristic distances for t=1,4,9,16 s and plot the relationship.",
+    "question": "How does the characteristic distance change when time quadruples?",
+    "options": [
+      "It quadruples",
+      "It doubles",
+      "It halves"
+    ],
+    "answer": 1,
+    "why": "The distance scales with the square root of time.",
+    "objective": "Interpret diffusion scaling and its assumptions.",
+    "misconception": "Individual particles do not all travel the characteristic distance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "requirements-traceability",
+    "title": "Requirements traceability and verification",
+    "level": "Applied",
+    "body": "A traceability matrix connects stakeholder needs to requirements, design choices and verification evidence. Each requirement should be testable, scoped and identifiable. Traceability makes gaps visible: a design component without a requirement may be unnecessary, while a requirement without a test may remain unverified. Verification checks whether specified requirements were met; validation considers whether the resulting system actually serves the intended need. A matrix is only as useful as the quality and currency of its evidence.",
+    "example": "A reading interface must support keyboard navigation. Requirement R1 links to a tab-order test and its observed result.",
+    "task": "Design a matrix for an offline study timer with three requirements, tests and expected outcomes.",
+    "question": "What does a requirement without a linked test indicate?",
+    "options": [
+      "Automatic failure of every component",
+      "Proof of successful validation",
+      "A verification coverage gap"
+    ],
+    "answer": 2,
+    "why": "No linked evidence establishes that requirement's verification.",
+    "objective": "Construct and interpret a requirements traceability matrix.",
+    "misconception": "Passing a test does not automatically validate the entire product.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "reliability-series-parallel",
+    "title": "Reliability in series and parallel",
+    "level": "Research",
+    "body": "Reliability over a specified mission is the probability a system performs its required function under stated conditions. For independent components that must all work, series reliability is the product of component reliabilities. For two independent redundant components where either suffices, reliability is one minus the probability both fail. Shared power, common environmental conditions and correlated design defects can invalidate independence. Redundancy also adds complexity and maintenance costs. Real reliability claims require appropriate failure data and mission definitions.",
+    "example": "Two components each with reliability 0.9 yield series reliability 0.81 and ideal parallel reliability 0.99.",
+    "task": "Compare series and parallel arrangements for components with reliability 0.8 and 0.95.",
+    "question": "What is the example's ideal parallel reliability?",
+    "options": [
+      "0.99",
+      "0.81",
+      "1.8"
+    ],
+    "answer": 0,
+    "why": "Both fail with probability 0.1×0.1=0.01.",
+    "objective": "Calculate reliability under explicit independence assumptions.",
+    "misconception": "Redundant components are not necessarily independent.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "moral-reasoning",
+    "title": "Ethical frameworks and conflicting duties",
+    "level": "Applied",
+    "body": "Ethical reasoning examines what ought to be done, not merely what people prefer. Consequentialist approaches consider outcomes; duty-based approaches consider obligations and constraints; virtue-oriented approaches emphasize character and practical judgment. Each has many variants, and their recommendations may conflict. A careful argument states affected parties, relevant facts, duties, foreseeable harms and uncertainty. Ethical disagreement is not settled by labeling a position with a philosophical school. Reasoned comparison should represent alternatives fairly and explain trade-offs.",
+    "example": "A public library must allocate limited funds between accessibility improvements and new books. Different ethical considerations may support different priorities.",
+    "task": "Write a short argument for each allocation using two distinct ethical frameworks and identify shared concerns.",
+    "question": "Which practice improves ethical deliberation?",
+    "options": [
+      "Assume one label settles the decision",
+      "State competing reasons and affected parties",
+      "Ignore foreseeable harms"
+    ],
+    "answer": 1,
+    "why": "Transparent reasoning permits meaningful comparison of competing principles.",
+    "objective": "Compare ethical frameworks in a concrete decision.",
+    "misconception": "Ethical frameworks are not interchangeable slogans.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "cognitive-bias-design",
+    "title": "Cognitive bias and experimental design",
+    "level": "Research",
+    "body": "Cognitive biases describe systematic patterns of judgment that can arise under particular conditions. Confirmation bias involves favoring information that supports existing beliefs, while framing effects concern how presentation changes choices. The size and reliability of an effect depend on population, task, measurement and replication. A classroom demonstration alone cannot establish a universal property of the mind. Random assignment, balanced wording and a predeclared analysis can help distinguish an experimental effect from selection and interpretation artifacts.",
+    "example": "Two fictional groups receive logically equivalent choices framed as gains or losses; compare choice proportions.",
+    "task": "Design a hypothetical randomized framing study without collecting personal data. State the outcome and plausible limitations.",
+    "question": "Which feature helps isolate a framing effect?",
+    "options": [
+      "Letting participants choose their preferred frame",
+      "Changing both outcomes and wording",
+      "Random assignment to equivalent descriptions"
+    ],
+    "answer": 2,
+    "why": "Random assignment and equivalent outcomes reduce confounding.",
+    "objective": "Design a controlled hypothetical study of judgment.",
+    "misconception": "A bias label does not explain every individual decision.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "graph-shortest-path",
+    "title": "Shortest paths and graph algorithms",
+    "level": "Applied",
+    "body": "A weighted graph represents nodes and edges with costs. The shortest-path problem seeks a route of minimum total edge weight between specified nodes. Dijkstra's algorithm repeatedly finalizes the tentative minimum-distance node and relaxes outgoing edges; its correctness relies on nonnegative weights. Breadth-first search suffices when all edges have equal cost. A graph model omits details not encoded as weights or constraints, and real navigation may depend on time-varying costs. Explain both correctness and computational assumptions.",
+    "example": "Edges A–B=2, B–C=3, A–C=8. The route A–B–C costs 5.",
+    "task": "Trace tentative distances from A and show why the direct edge is not optimal.",
+    "question": "What is the shortest cost from A to C?",
+    "options": [
+      "5",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "why": "The two-edge route costs 2+3=5.",
+    "objective": "Trace graph relaxation and identify valid algorithm assumptions.",
+    "misconception": "Dijkstra's algorithm is not generally correct for negative edge weights.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "evaluation-distribution-shift",
+    "title": "Model evaluation under distribution shift",
+    "level": "Research",
+    "body": "A machine-learning model may be evaluated on observations drawn from a different distribution than its training data. Covariate shift changes input frequencies while preserving the conditional target relationship, whereas concept shift changes that relationship. These distinctions depend on how the problem and population are defined. Aggregate accuracy can conceal subgroup errors or changing error costs. Robust evaluation requires held-out data representative of intended use, uncertainty estimates and checks for leakage. Performance degradation should prompt investigation rather than automatic retraining.",
+    "example": "A classifier scores 95% on clean images and 65% on blurred images; this indicates performance differs across those evaluation conditions.",
+    "task": "Design fictional evaluation slices for lighting, blur and image size, and describe sample-size caveats.",
+    "question": "What is the strongest supported conclusion from the example?",
+    "options": [
+      "The model is useless everywhere",
+      "Performance differs under the tested blur condition",
+      "All future images will be classified correctly"
+    ],
+    "answer": 1,
+    "why": "The two evaluations support a scoped comparison only.",
+    "objective": "Evaluate model performance across conditions and uncertainty.",
+    "misconception": "Training accuracy does not establish robustness under distribution shift.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "harmonic-motion",
+    "title": "Simple harmonic motion and energy",
+    "level": "Applied",
+    "body": "An ideal mass attached to a linear spring experiences restoring force F=−kx, leading to simple harmonic motion when damping and external driving are absent. Angular frequency is √(k/m), and period is 2π√(m/k). Mechanical energy alternates between kinetic and spring potential energy while total energy remains constant in the ideal model. Increasing mass lengthens the period; increasing spring stiffness shortens it. Real oscillators may exhibit damping or nonlinear restoring forces.",
+    "example": "For m=1 kg and k=4 N/m, angular frequency is 2 rad/s and period is π seconds.",
+    "task": "Calculate periods for masses 1,4 and 9 kg with fixed k=4 N/m.",
+    "question": "How does period change when mass quadruples?",
+    "options": [
+      "Quadruples",
+      "Halves",
+      "Doubles"
+    ],
+    "answer": 2,
+    "why": "Period is proportional to the square root of mass.",
+    "objective": "Relate restoring force, frequency and energy.",
+    "misconception": "An undamped ideal oscillator does not lose energy each cycle.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "blackbody-radiation",
+    "title": "Thermal radiation and blackbody scaling",
+    "level": "Research",
+    "body": "An ideal blackbody absorbs all incident radiation and emits a temperature-dependent spectrum. The Stefan–Boltzmann law gives emitted power per unit surface area as σT⁴, with temperature in kelvin. Wien's displacement law relates the peak wavelength of the wavelength-form spectrum inversely to temperature. These ideal laws help interpret stellar radiation, but actual spectra include absorption features and departures from blackbody behavior. Inferring luminosity also requires emitting area; observed flux depends on distance.",
+    "example": "If absolute temperature doubles, ideal emitted power per area rises by 2⁴=16.",
+    "task": "Compare two ideal surfaces at 300 K and 600 K; calculate the power-per-area ratio and peak-wavelength ratio.",
+    "question": "What is the emitted power-per-area ratio?",
+    "options": [
+      "16",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "why": "Absolute temperature enters the fourth power.",
+    "objective": "Use blackbody scaling while distinguishing flux, temperature and area.",
+    "misconception": "Celsius temperature cannot be substituted directly in absolute-temperature laws.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "genetic-drift",
+    "title": "Genetic drift and finite populations",
+    "level": "Research",
+    "body": "Genetic drift describes random changes in allele frequencies due to finite sampling of reproductive contributions. Unlike selection, drift does not require differences in expected reproductive success among alleles. Random fluctuations are generally stronger in smaller effective populations, and neutral alleles can become fixed or lost. A bottleneck can reduce variation, but the resulting effects depend on population history and other evolutionary forces. Effective population size may differ from census size, so a toy sampling model is not a complete population description.",
+    "example": "A neutral allele with frequency 0.5 can have frequency 0.4 after sampling ten gene copies, even without selection.",
+    "task": "Use fictional samples of 10 and 100 gene copies; compare the effect of one copy changing on frequency.",
+    "question": "In a sample of ten gene copies, one copy changes frequency by what amount?",
+    "options": [
+      "0.01",
+      "0.1",
+      "1"
+    ],
+    "answer": 1,
+    "why": "One out of ten is a tenth of the sample.",
+    "objective": "Explain drift as finite sampling and compare population scales.",
+    "misconception": "Allele frequency changes do not automatically establish natural selection.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "biological-experimental-controls",
+    "title": "Biological controls and assay interpretation",
+    "level": "Applied",
+    "body": "A biological assay measures a response under specified conditions, often using controls to distinguish the target process from background effects. A negative control tests whether a signal appears without the expected active factor; a positive control checks whether the assay can detect a known response. Technical repeats help assess measurement variation, while biological replicates sample independent biological units. These concepts differ, and treating repeated readings of one sample as independent organisms can overstate the evidence. Safety and ethical approval matter for actual biological experiments.",
+    "example": "A fictional color assay produces readings 0.1 for blank, 0.9 for positive control and 0.6 for a test sample.",
+    "task": "Plan an analysis using only fictional data; subtract the blank and identify what a failed positive control would imply.",
+    "question": "What is the blank-corrected test signal in the example?",
+    "options": [
+      "0.6",
+      "0.9",
+      "0.5"
+    ],
+    "answer": 2,
+    "why": "Subtract the background 0.1 from the test 0.6.",
+    "objective": "Interpret controls and distinguish kinds of replication.",
+    "misconception": "A signal alone does not prove an assay is specific.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "carbon-mass-balance",
+    "title": "Carbon budgets and cumulative emissions",
+    "level": "Research",
+    "body": "A carbon budget tracks changes in stocks by accounting for flows into and out of a defined system. For an atmospheric carbon stock, emissions add carbon while uptake by land and oceans removes some. The balance is an accounting identity when all relevant flows are represented consistently. Units matter: mass of carbon and mass of carbon dioxide are different quantities. A fixed uptake fraction is only a simplified scenario; real sinks change with climate, concentration and ecosystem processes. Cumulative emissions cannot be inferred from a single year's rate.",
+    "example": "A toy annual budget adds 10 units and removes 6; atmospheric stock rises by 4 units.",
+    "task": "Calculate five-year stock changes under constant flows and under declining uptake.",
+    "question": "What is the annual stock change in the example?",
+    "options": [
+      "+4 units",
+      "+16 units",
+      "−4 units"
+    ],
+    "answer": 0,
+    "why": "Stock change equals inflow minus outflow.",
+    "objective": "Construct consistent carbon stock-flow accounts.",
+    "misconception": "A declining emission rate can still increase cumulative atmospheric carbon.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "water-mass-transport",
+    "title": "Watershed pollutant load and dilution",
+    "level": "Applied",
+    "body": "A concentration measures mass per volume, whereas pollutant load describes total mass transported per time. For a well-mixed flow with concentration C and volumetric flow Q, instantaneous load is CQ, provided units are compatible. Lower concentration can coincide with higher load if discharge increases sufficiently. Mixing calculations assume conservation of the tracked substance unless reactions, settling or other losses are modeled. Field observations require representative sampling; a single concentration reading cannot establish a watershed's total annual load.",
+    "example": "A flow of 10 L/s at 2 mg/L transports 20 mg/s. A flow of 30 L/s at 1 mg/L transports 30 mg/s.",
+    "task": "Compare the two fictional flows and convert each load to grams per hour.",
+    "question": "Which flow has higher load?",
+    "options": [
+      "The 10 L/s flow",
+      "The 30 L/s flow",
+      "They are equal"
+    ],
+    "answer": 1,
+    "why": "30 mg/s exceeds 20 mg/s despite lower concentration.",
+    "objective": "Distinguish concentration, discharge and transported mass.",
+    "misconception": "Dilution does not necessarily reduce pollutant mass transport.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "elasticity-incidence",
+    "title": "Tax incidence and market elasticity",
+    "level": "Research",
+    "body": "Tax incidence concerns how a tax's economic burden is shared, which may differ from who legally remits it. In a simple competitive market, the relatively less elastic side tends to bear more of a small per-unit tax because it adjusts quantity less readily. The result depends on assumptions about market structure, supply and demand, adjustment time and the relevant market. A linear local approximation is not a universal policy prediction. Distributional effects require evidence about households, firms and alternatives.",
+    "example": "With demand elasticity magnitude 0.5 and supply elasticity 1.5, a local competitive approximation assigns consumers 1.5/(0.5+1.5)=75% of a small tax.",
+    "task": "Compare the local burden shares for three elasticity pairs; discuss the assumptions.",
+    "question": "Which side bears more in the example?",
+    "options": [
+      "Producers",
+      "Neither",
+      "Consumers"
+    ],
+    "answer": 2,
+    "why": "Demand is less elastic; the simple approximation assigns consumers 75%.",
+    "objective": "Explain economic versus legal tax incidence.",
+    "misconception": "Who sends payment to the government need not bear the full economic burden.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "discounted-value",
+    "title": "Discounted value and intertemporal choice",
+    "level": "Applied",
+    "body": "Discounting represents future amounts in present-value terms using an assumed discount rate. With constant annual rate r, a future amount F received after t years has present value F/(1+r)^t. Net present value sums discounted inflows and outflows. The choice of discount rate can reflect opportunity cost, uncertainty or normative choices depending on context. Nominal cash flows require consistent nominal rates, and real flows require real rates. This classroom model is not a recommendation for a particular investment.",
+    "example": "A fictional receipt of 121 tokens in two years discounted at 10% has present value 100 tokens.",
+    "task": "Compare two fictional project schedules using 0%, 5% and 10% discount rates.",
+    "question": "What is the example's present value?",
+    "options": [
+      "100 tokens",
+      "121 tokens",
+      "110 tokens"
+    ],
+    "answer": 0,
+    "why": "121/(1.1²)=100.",
+    "objective": "Compute discounted values and compare rate sensitivity.",
+    "misconception": "A larger future amount is not always larger in present-value terms.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "preregister-analysis",
+    "title": "Preregistration and analysis flexibility",
+    "level": "Research",
+    "body": "Preregistration records a research question, design, outcomes and planned analysis before observing the relevant results. It can reduce undisclosed flexibility and clarify which analyses were planned versus exploratory. Deviations are sometimes necessary and should be documented rather than hidden. Preregistration does not guarantee good measurement, adequate sample size, valid inference or honest execution. A transparent report distinguishes confirmatory tests from hypothesis generation and makes the analysis choices inspectable. The design should also specify exclusions, missing data and uncertainty reporting.",
+    "example": "A fictional study predeclares its primary outcome as mean task time, then notices an unexpected pattern in error counts. The new analysis should be labeled exploratory.",
+    "task": "Write a preregistration for a simulated study of two search procedures before viewing synthetic outcomes.",
+    "question": "How should an unplanned analysis be described?",
+    "options": [
+      "As if planned from the beginning",
+      "As exploratory, with the deviation disclosed",
+      "As invalid regardless of purpose"
+    ],
+    "answer": 1,
+    "why": "Exploration is useful when its status is accurately communicated.",
+    "objective": "Distinguish planned inference from exploration.",
+    "misconception": "Preregistration is not a guarantee of validity or replication.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "reproducible-computational-work",
+    "title": "Reproducible computational workflows",
+    "level": "Applied",
+    "body": "A computational result is reproducible when another investigator can recreate it from the specified inputs, code, environment and procedure, within appropriate numerical tolerances. Recording dependency versions, random seeds, data provenance and run instructions reduces ambiguity. Reproducibility is distinct from replication with new observations and from correctness: a flawed analysis can reproduce perfectly. Sensitive data should be protected; synthetic or appropriately authorized inputs may be used to illustrate a method. A useful artifact also includes expected outputs and checks.",
+    "example": "A deterministic analysis of [2,4,6] returns mean 4; a repeatable procedure records inputs, algorithm and expected result.",
+    "task": "Write a small reproducibility package for a fictional model with input table, pseudocode, expected output and verification criterion.",
+    "question": "What does reproducing the same result establish?",
+    "options": [
+      "The result must be scientifically true",
+      "The model generalizes to every population",
+      "The specified procedure can recreate the result"
+    ],
+    "answer": 2,
+    "why": "Reproducibility alone does not establish correctness or external validity.",
+    "objective": "Document a reproducible computation and its limits.",
+    "misconception": "Reproducibility is not equivalent to independent replication.",
+    "review": "original; independent review pending"
+  }
+];LESSONS.push(...added);const titles={"reason":"Formal logic & probabilistic inference","systems":"Network flows & dynamic stability","quant":"Calculus & statistical modeling","science":"Chemical and transport processes","build":"Verification & reliability engineering","human":"Ethics & cognitive science","compute":"Graph algorithms & robust learning","physical":"Oscillations & thermal radiation","bio":"Population genetics & assay design","earth":"Carbon & watershed accounting","economics":"Economic incidence & time valuation","research":"Preregistration & reproducible computation"};for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-depth',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

@@ -25,7 +25,9 @@ with sync_playwright() as p:
     page=browser.new_page(viewport={"width":1440,"height":900},service_workers="block")
     page.goto(url+"?release="+sha+"#home",wait_until="domcontentloaded")
     nav=page.get_by_role("navigation",name="Main academy navigation")
-    expect(nav.get_by_role("link")).to_have_count(3,timeout=30000)
+    expect(nav.get_by_role("link")).to_have_count(5,timeout=30000)
+    expect(page.locator(".origin-object-face")).to_contain_text("ORIGIN — THE ART OF WISDOM")
+    expect(page.locator(".origin-object-face strong")).to_have_text(re.compile(r"Wonder is the beginning of discovery\.\s*Reason is its instrument\.\s*Wisdom is its purpose\."))
     for width in [390,768,1440]:
         page.set_viewport_size({"width":width,"height":900})
         for item in nav.get_by_role("link").all():
@@ -33,6 +35,8 @@ with sync_playwright() as p:
             assert item.evaluate("""e=>{const b=e.getBoundingClientRect();const r=document.createRange();r.selectNodeContents(e);return b.left>=-1&&b.right<=innerWidth+1&&[...r.getClientRects()].every(t=>t.left>=b.left-1&&t.right<=b.right+1&&t.top>=b.top-1&&t.bottom<=b.bottom+1)}""")
     nav.get_by_role("link",name="02 Origin Gateway").click()
     expect(page.get_by_role("heading",name="Origin Gateway",exact=True)).to_be_visible()
+    nav.get_by_role("link",name="04 Origin Frontier").click()
+    expect(page.get_by_role("heading",name="Origin Frontier",exact=True)).to_be_visible()
     expect(page.get_by_role("link",name="Origin Intelligence",exact=False)).to_be_visible()
     nav.get_by_role("link",name="03 Knowledge & Inspiration").click()
     atlas=page.frame_locator("#knowledge-network iframe")

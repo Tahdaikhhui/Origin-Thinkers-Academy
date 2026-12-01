@@ -164,6 +164,20 @@ with TemporaryDirectory() as temp:
             studio.goto(url+"studio/index.html?scope=advanced#intelligence")
             expect(studio.get_by_role("heading",name="Advanced Intelligence Studio",exact=True)).to_be_visible()
             expect(studio.get_by_role("button",name="Open practice")).to_have_count(4)
+            studio.get_by_role("link",name="Advanced Applied Labs",exact=True).click()
+            expect(studio.get_by_role("button",name="Open experiment")).to_have_count(10)
+            studio.locator(".panel").filter(has_text="Bayesian posterior").get_by_role("button",name="Open experiment").click()
+            expect(studio.get_by_label("Prior probability",exact=True)).to_have_value("0.2")
+            expect(studio.get_by_text("Posterior: 0.500 probability",exact=True)).to_be_visible()
+            studio.get_by_label("Your prediction before changing the variable").fill("Posterior rises with prior probability.")
+            studio.get_by_role("button",name="Record observation").click()
+            expect(studio.locator("tbody tr")).to_have_count(1)
+            expect(studio.get_by_role("link",name="Study the related Advanced lesson")).to_have_attribute("href","../#advanced/lesson/advanced%3Abayesian-updating")
+            studio.get_by_role("link",name="Research Apprenticeship",exact=True).click()
+            expect(studio.get_by_role("button",name="Open research notebook")).to_have_count(10)
+            studio.locator(".panel").filter(has_text="Investigate bayesian posterior").get_by_role("button",name="Open research notebook").click()
+            studio.get_by_role("button",name="Insert recorded model observations").click()
+            expect(studio.get_by_label("Results",exact=True)).to_have_value("Simulated observations:\\n0.2 → 0.5000".replace("\\n","\n"))
             studio.goto(url+"studio/index.html?scope=junior#labs")
             expect(studio.get_by_role("heading",name="Intelligence Playground",exact=True)).to_be_visible()
             expect(studio.get_by_role("button",name="Open practice")).to_have_count(2)
@@ -607,7 +621,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="Search algorithms and invariants",exact=True)).to_be_visible(timeout=15000)
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==120 and len({l["id"] for l in lessons})==120
+            assert len(lessons)==144 and len({l["id"] for l in lessons})==144
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
