@@ -70,7 +70,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="Suin Chakma",exact=True)).to_be_visible()
             expect(page.locator(".fellow-portrait img")).to_have_js_property("complete",True)
             assert page.locator(".fellow-portrait img").evaluate("(e)=>e.naturalWidth===768 && e.naturalHeight===946")
-            expect(page.locator(".fellow-copy")).to_contain_text("moral support")
+            expect(page.locator(".fellow-copy")).to_contain_text("An artist, thinker and educator inspired by Stoicism and Marcus Aurelius, Suin Chakma bridges philosophy, Japanese language education and creative technology. His interests span game development, motion graphics, manga and animation. Through friendship and encouragement, he has helped nurture the spirit of Origin: the courage to turn ideas into action.")
             expect(page.locator(".fellow-interests")).to_have_count(0)
             expect(nav.get_by_role("link")).to_have_count(5)
             expect(nav.get_by_role("link",name="05 Origin Network")).to_have_attribute("aria-current","page")
