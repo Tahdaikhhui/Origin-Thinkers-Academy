@@ -167,6 +167,7 @@ with TemporaryDirectory() as temp:
             studio.get_by_role("link",name="Advanced Applied Labs",exact=True).click()
             expect(studio.get_by_role("button",name="Open experiment")).to_have_count(10)
             studio.locator(".panel").filter(has_text="Bayesian posterior").get_by_role("button",name="Open experiment").click()
+            expect(studio.get_by_label("Prior probability",exact=True)).to_have_value("0.2")
             expect(studio.get_by_text("Posterior: 0.500 probability",exact=True)).to_be_visible()
             studio.get_by_label("Your prediction before changing the variable").fill("Posterior rises with prior probability.")
             studio.get_by_role("button",name="Record observation").click()
