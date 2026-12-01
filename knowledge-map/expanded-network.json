@@ -1819,6 +1819,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CGJung.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:CGJung.jpg",
+        "credit": "Historical photograph; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1879,6 +1888,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Piaget.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Jean_Piaget.jpg",
+        "credit": "Roland Zumbühl, Picswiss",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "kind": "Photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -1902,6 +1920,15 @@
           }
         ],
         "references": []
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lev_Vygotsky.1923.png?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Lev_Vygotsky.1923.png",
+        "credit": "Historical photograph, 1923; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3223,6 +3250,15 @@
             "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Prof._Niels_Bohr_Wellcome_L0002337.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Prof._Niels_Bohr_Wellcome_L0002337.jpg",
+        "credit": "Wellcome Collection / Wellcome Images",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "Historical portrait photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3251,6 +3287,15 @@
             "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erwin_Schrodinger2.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Erwin_Schrodinger2.jpg",
+        "credit": "Historical photograph from early professional career; original file record",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
@@ -3307,6 +3352,15 @@
             "url": "https://educationalgames.nobelprize.org/educational/physics/quantised_world/final-1.html"
           }
         ]
+      },
+      "portrait": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Dirac%2C_1933%2C_head_and_shoulders_portrait%2C_bw.jpg?width=640",
+        "source": "https://commons.wikimedia.org/wiki/File:Paul_Dirac%2C_1933%2C_head_and_shoulders_portrait%2C_bw.jpg",
+        "credit": "Anonymous photographer, 1933",
+        "license": "Public domain (Commons file record)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "kind": "Historical photograph",
+        "provenance": "commons-file-record; delivery not independently tested"
       }
     },
     {
