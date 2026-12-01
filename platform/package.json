@@ -29,5 +29,10 @@
     "@types/react-dom": "^19.0.0",
     "wrangler": "^4.0.0",
     "@types/three": "^0.180.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.0"
+    }
   }
 }
