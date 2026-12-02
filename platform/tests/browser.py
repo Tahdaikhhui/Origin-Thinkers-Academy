@@ -701,7 +701,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_label("Discipline")).to_have_value("Ethics & Civilization")
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==240 and len({l["id"] for l in lessons})==240
+            assert len(lessons)==252 and len({l["id"] for l in lessons})==252
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
@@ -736,7 +736,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator(".as-visual-value")).to_contain_text("80 %")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/home")
-            expect(isolated.locator(".dossier-grid button")).to_have_count(88)
+            expect(isolated.locator(".dossier-grid button")).to_have_count(100)
             isolated.locator(".dossier-grid button").filter(has_text="The reading lamp acceptance review").click()
             expect(isolated.get_by_role("region",name="Extended investigation")).to_be_visible()
             dossier=isolated.locator(".advanced-dossier")
@@ -750,7 +750,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.get_by_label("My notes")).to_have_value("Inquiry: The reading lamp acceptance review\n1. R1 pass, R2 fail, R3 pass.")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/home")
-            expect(isolated.locator(".seminar-grid button")).to_have_count(78)
+            expect(isolated.locator(".seminar-grid button")).to_have_count(100)
             isolated.locator(".seminar-grid button").filter(has_text="Balance, rates and the logic of chemical equilibrium").click()
             expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
             isolated.get_by_role("button",name="Academic chapter ↓").click()
@@ -812,6 +812,17 @@ with TemporaryDirectory() as temp:
             expect(ledger.locator(".seminar-ledger-rows article")).to_have_count(0)
             isolated.reload()
             assert "Useful output rose by 8 J" in isolated.get_by_label("My notes").input_value()
+            assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            isolated.goto(url+"#advanced/lesson/advanced%3Arigor-isotope-mixing")
+            expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
+            expect(isolated.locator(".dossier-task")).to_have_count(3)
+            isolated.goto(url+"#advanced/lesson/advanced%3Atheory-missing-data-mechanisms")
+            expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
+            assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            isolated.goto(url+"#advanced/lesson/advanced%3Arigor-cluster-design-effect")
+            expect(isolated.locator("main h1")).to_have_text("Clustered observations and the design effect")
+            expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
+            expect(isolated.locator(".dossier-task")).to_have_count(3)
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/lesson/advanced%3Ainquiry-prefix-codes")
             expect(isolated.locator("main h1")).to_have_text("Prefix codes and uniquely decodable representation")
@@ -923,7 +934,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator("#advanced-pathways")).to_be_focused()
             evidence=isolated.get_by_role("region",name="Curriculum Evidence Map")
             expect(evidence.locator(".evidence-entry")).to_have_count(12)
-            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 240
+            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 252
             isolated.goto(url+"#advanced/home")
             expect(isolated.locator(".thinking-grid button")).to_have_count(12)
             isolated.get_by_role("button",name="Formal reasoning",exact=True).click()
