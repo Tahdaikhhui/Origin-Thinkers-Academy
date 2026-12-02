@@ -3,7 +3,7 @@
 ## Current candidate inventory
 
 - 168 academic lessons; 54 pathways across 12 disciplines.
-- 18 extended introductory chapters; 14 seminar models.
+- 18 extended introductory chapters; 22 seminar models with observation ledgers.
 - 24 evidence investigations; 12 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
 - 14 curated external destinations across 12 disciplines (official source pages located on 2026-12-02; no copied material).
