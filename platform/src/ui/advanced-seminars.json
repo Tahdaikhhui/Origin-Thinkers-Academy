@@ -1403,6 +1403,266 @@
       ],
       "exercise": "With outcomes 2,4,6,8 and observed treatment pair 2,6, calculate the statistic and both the absolute two-sided and positive-tail probabilities.",
       "answer": "Treated mean 4, control mean 6, statistic −2. Distribution −4,−2,0,0,2,4. Absolute-tail count 4/6; positive-tail probability P(T≥−2)=5/6. Tail direction must be prespecified."
+    },
+    {
+      "id": "depth-inclusion-exclusion",
+      "field": "Logic & reasoning",
+      "title": "Inclusion–exclusion and overlapping evidence: foundations and evidence",
+      "intro": "A fictional library report counts learners in three overlapping study groups. Distinguish inclusive disjunction from mutually exclusive categories and audit overlapping counts.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "An inclusive logical disjunction is true when at least one of its propositions is true, including the case in which both are true. Counting the members of two finite sets therefore requires attention to their intersection. If every member of A and B is counted separately, the elements lying in both sets have been counted twice. Subtract the intersection once to recover the size of the union. This connects a logical distinction to a quantitative counting rule."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For finite sets, |A∪B|=|A|+|B|−|A∩B|. In a fictional library, 24 learners use a mathematics module, 19 use a science module and 8 use both. Exactly 35 use at least one, not 43. With three sets, subtract all pairwise intersections from the sum of individual sizes, then add back the triple intersection. An element present in all three was counted three times and subtracted three times, so it must be restored once."
+        },
+        {
+          "heading": "Verify the triple-set rule by membership multiplicity",
+          "text": "The cleanest proof considers a single element and counts its contribution. An element lying in exactly one set contributes one to the individual sum and nothing to intersection terms. An element lying in two contributes two minus one, again one. An element lying in all three contributes three minus three plus one, also one. Elements outside the union contribute zero. Adding these contributions establishes the identity for every finite arrangement without requiring a drawing."
+        },
+        {
+          "heading": "Audit incomplete evidence",
+          "text": "If two groups have sizes 20 and 15 but their overlap is unknown, the union is not uniquely determined. Without any other restriction, its size lies between 20 and 35. A known population total may tighten the upper bound. A report should distinguish a measured intersection from an assumed one, because independent evidence and disjoint evidence are different concepts. Independent membership events may overlap substantially. Never infer unique participation merely by adding activity counts."
+        }
+      ],
+      "exercise": "Calculate the union size. Calculate how many members belong to A only. Explain why the triple intersection is added back.",
+      "answer": "20+18+15−6−5−4+2=40. 20−6−5+2=11. Triple members were removed three times after being counted three times, so add them once."
+    },
+    {
+      "id": "depth-queue-utilization",
+      "field": "Systems thinking",
+      "title": "Queue utilization and nonlinear waiting: foundations and evidence",
+      "intro": "A hypothetical help desk has an average service rate only slightly above its arrival rate. Calculate utilization and distinguish queue delay from total system time under stated assumptions.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A service system receives requests and processes them using limited capacity. In an ideal single-server M/M/1 model, arrivals follow a Poisson process with rate λ and independent service durations are exponentially distributed with mean 1/μ. The utilization ρ=λ/μ is dimensionless. A stationary distribution with finite mean queue length requires λ below μ. This is a highly specific stochastic model; a system with scheduled arrivals, batching or multiple servers need not obey the same waiting formula."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Under those assumptions the stationary mean time in the system, including service, is W=1/(μ−λ). Mean waiting before service is Wq=W−1/μ. Consider a fictional server with μ=12 requests per hour and λ=8. Its mean total time is a quarter hour and its mean queue wait is one sixth hour. Raising λ to ten doubles total time to half an hour even though demand rises by only one quarter. This nonlinear relationship follows from the denominator approaching zero."
+        },
+        {
+          "heading": "Derive the relationship from a stationary distribution",
+          "text": "For an M/M/1 birth–death process with λ less than μ, neighboring stationary probabilities satisfy π(n+1)=ρπ(n). Normalization of the geometric series gives π(n)=(1−ρ)ρⁿ for n≥0. The mean number in the system is ρ/(1−ρ). Applying Little's law to stable flow gives W=L/λ=1/(μ−λ) for positive arrival rate. This derivation identifies the assumptions that distinguish the formula from a general capacity rule."
+        },
+        {
+          "heading": "Design a defensible capacity comparison",
+          "text": "A real service team may have multiple workers, prioritization, shift changes, correlated arrivals or highly variable tasks. A mean wait can also conceal rare but serious delays. Compare observed arrival and service distributions, define the observation window and distinguish waiting from processing time. An ideal queue model is useful for testing a mechanism but cannot guarantee a particular service-level agreement. A responsible report presents sensitivity to both demand and capacity, and avoids treating one average as sufficient evidence."
+        }
+      ],
+      "exercise": "Calculate each utilization. Find total mean time and mean queue wait for each. Explain why the formula does not apply at λ=15.",
+      "answer": "ρ=1/3,2/3,14/15. W=6,12,60 minutes; mean service=4 minutes, so Wq=2,8,56 minutes. At equal rates the model has no stationary distribution with finite mean time."
+    },
+    {
+      "id": "depth-orthogonal-basis",
+      "field": "Mathematics & statistics",
+      "title": "Orthogonal bases and vector decomposition: foundations and evidence",
+      "intro": "A fictional data representation rotates its coordinate axes without changing the underlying vector. Compute coordinates in an orthogonal basis and verify reconstruction.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A basis of a finite-dimensional vector space is a set of linearly independent vectors spanning that space. Coordinates describe how a vector is written in the chosen basis, not a different underlying vector. In a Euclidean space, two vectors are orthogonal when their dot product equals zero. An orthonormal basis is both orthogonal and composed of unit vectors. These properties simplify coordinate calculation, because dotting a vector with one basis vector removes contributions from every other basis direction."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For an orthonormal basis e₁,…,eₙ, any vector v has representation Σ(v·eᵢ)eᵢ. In the plane, take e₁=(3/5,4/5) and e₂=(−4/5,3/5). Their dot product is zero and both have norm one. For v=(5,0), the coefficients are 3 and −4. Reconstruction gives 3e₁−4e₂=(5,0). If an orthogonal basis is not normalized, the coefficient along u is (v·u)/(u·u), not simply v·u."
+        },
+        {
+          "heading": "Energy and projection identities",
+          "text": "For orthogonal components, squared lengths add because the cross terms in the squared norm vanish. With an orthonormal basis this gives ||v||²=Σ(v·eᵢ)². If only some basis vectors are retained, their expansion is the orthogonal projection onto the corresponding subspace; the omitted part is orthogonal to it. The omitted squared length quantifies geometric approximation error under the Euclidean norm. A different norm or nonorthogonal coordinates need not obey this simple sum of squares."
+        },
+        {
+          "heading": "Construct a basis with care",
+          "text": "Starting from linearly independent vectors, Gram–Schmidt subtracts each vector's projections onto previously constructed orthonormal directions, then normalizes the remainder. A zero remainder indicates dependence in exact arithmetic. In numerical work nearly dependent inputs can cause loss of accuracy, so alternative orthogonalization methods may be preferable. The calculation must specify the inner product, especially when coordinates have different physical units or weights. Geometric reconstruction and numerical conditioning are related but distinct questions."
+        }
+      ],
+      "exercise": "Verify orthogonality. Compute the two expansion coefficients. Reconstruct v and compare its squared norm with coefficient contributions.",
+      "answer": "u·w=1−1=0. Coefficients (6+2)/2=4 and (6−2)/2=2. 4u+2w=(6,2); squared norm 40=2×16+2×4."
+    },
+    {
+      "id": "depth-reaction-order",
+      "field": "Scientific inquiry",
+      "title": "Reaction order and initial-rate inference: foundations and evidence",
+      "intro": "A fictional initial-rate table contains three concentration combinations. Derive power-law orders from controlled hypothetical rate ratios.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A reaction-rate law describes how a measured rate depends on specified concentrations under a particular model and conditions. A simple empirical form is r=k[A]ᵐ[B]ⁿ, where the exponents are reaction orders. They are not automatically equal to stoichiometric coefficients; a proposed mechanism may imply a rate law, but empirical evidence is needed to evaluate it. The units of k depend on the total order and on the units used for concentration and rate."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "To infer an exponent from ideal initial-rate data, compare cases changing one concentration while holding other factors fixed. If doubling A at fixed B multiplies rate by four, the assumed power-law model gives 2ᵐ=4 and m=2. If doubling B at fixed A doubles rate, n=1. A third independent condition helps test the fitted relationship. This is a theoretical analysis of fictional rate measurements, not a procedure for preparing or conducting chemical reactions."
+        },
+        {
+          "heading": "Check the units and the extrapolation",
+          "text": "If concentrations are in mol per liter and rates in mol per liter per second, a third-order model has rate constant units L² mol⁻² s⁻¹. This follows by dividing rate units by three powers of concentration. Units must be consistent before comparing fitted constants across models. A power law can fit a narrow range of concentrations but fail outside it because different mechanisms, saturation or other effects become important. A successful fit is therefore evidence within a specified domain."
+        },
+        {
+          "heading": "Investigate competing explanations",
+          "text": "Two or three exact fictional rows may identify parameters of a chosen simple model but do not establish a unique physical mechanism. Repeated observations and uncertainty estimates help distinguish systematic differences from measurement noise. A research report should document conditions, model assumptions and the independent test points used for evaluation. Rate measurements concern kinetics; a thermodynamic equilibrium calculation addresses a different question. This exercise uses numerical evidence only and does not authorize physical experimentation."
+        }
+      ],
+      "exercise": "Find m and n. Determine k in the stipulated units. Predict the rate at A=2,B=3 and describe a needed independent check.",
+      "answer": "m=2,n=1. k=2. Predicted rate 2×4×3=24; compare with an independently supplied hypothetical observation."
+    },
+    {
+      "id": "depth-elastic-deformation",
+      "field": "Engineering & design",
+      "title": "Stress, strain and linear elastic models: foundations and evidence",
+      "intro": "A virtual bar is compared with a second bar of twice the cross-sectional area. Calculate stress and strain and explain the limits of linear elastic predictions.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "In a simplified uniform bar under axial loading, engineering stress is force F divided by the original cross-sectional area A. Engineering strain is change in length ΔL divided by original length L₀ and is dimensionless. In a uniaxial linear elastic idealization, stress σ=Eε, where E is Young's modulus. This relation describes a limited regime of reversible material response, not all possible loading conditions or material behavior. Geometry and boundary conditions affect whether the uniform approximation is appropriate."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Combining the definitions yields ΔL=FL₀/(AE) within that idealized regime. For a fictional normalized bar with F=20, L₀=2, A=4 and E=1000 in consistent units, the extension is 0.01 length units. Doubling area at fixed force halves the predicted extension; doubling length doubles it. These proportionalities do not establish load capacity. Buckling, fracture, stress concentration, fatigue and nonlinearity are separate phenomena that the simplified equation does not represent."
+        },
+        {
+          "heading": "Distinguish stiffness from strength",
+          "text": "Young's modulus describes the slope of the ideal elastic stress–strain relationship. Yield strength and ultimate strength concern different aspects of material response. Two materials can have similar elastic stiffness but quite different limits for permanent deformation or failure. An ideal calculation of stiffness therefore cannot establish a permissible load without independently justified criteria. In real design, material variability, geometry, environmental conditions and repeated loading must be addressed under appropriate professional procedures."
+        },
+        {
+          "heading": "Build a transparent model audit",
+          "text": "Document the chosen dimensions, units, loading assumption and whether stress and strain are defined using original or changing geometry. Check the extension equation by calculating strain from stress and reconstructing length change. Then vary one input at a time to verify the predicted proportionality. A discrepancy may expose a unit conversion error or indicate that the assumed model is inappropriate. This virtual exercise develops reasoning about constitutive relations, not certification of a real component."
+        }
+      ],
+      "exercise": "Calculate stress and strain for the first bar. Calculate extension for both bars. Explain why no safety conclusion follows.",
+      "answer": "Stress=6; strain=6/900=1/150. Extension=0.02; second bar=0.01. No strength, buckling, geometry verification or real material data are supplied."
+    },
+    {
+      "id": "depth-collective-ranking",
+      "field": "Philosophy & human inquiry",
+      "title": "Collective preference cycles and social choice: foundations and evidence",
+      "intro": "A fictional three-person committee has three consistent but different rankings. Identify a majority cycle and distinguish individual preferences from collective rankings.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "An individual's ranking of alternatives can be complete and transitive while pairwise majority aggregation across individuals produces a cycle. Consider three fictional voters choosing among A, B and C. Voter one ranks A above B above C; voter two ranks B above C above A; voter three ranks C above A above B. Each individual ranking is internally consistent. A collective comparison applies a different decision rule, so its properties require separate analysis."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Comparing A with B, voters one and three prefer A. Comparing B with C, voters one and two prefer B. Comparing C with A, voters two and three prefer C. The majority relation therefore cycles A over B over C over A. This does not mean every voting method fails or that actual voters are irrational. It shows that a particular aggregation rule need not produce a transitive collective ranking. Alternative rules make different normative and procedural trade-offs."
+        },
+        {
+          "heading": "Agenda dependence and institutional design",
+          "text": "Suppose the committee first votes between A and B, then compares the winner with C. Under the cyclic profile A defeats B and C then defeats A, so C wins. Starting instead with B versus C produces B, which subsequently loses to A. Different agendas can yield different final outcomes without changing any individual's ranking. This is a reason to examine agenda-setting rules and procedural legitimacy, not a proof that any actual decision is manipulated."
+        },
+        {
+          "heading": "Evaluate rules without hiding values",
+          "text": "A positional rule assigns scores according to rank, while a pairwise rule compares alternatives directly. Neither calculation alone answers which rule is fair under every condition. Consider how a rule handles ties, strategic reports, minority interests and transparency. A normative memorandum should specify the relevant fairness criteria and distinguish mathematical properties from claims about actual behavior. The fictional example is intentionally small enough to audit every comparison and identify exactly which assumption creates the cycle."
+        }
+      ],
+      "exercise": "Calculate the winner of each pairwise comparison. Calculate all three positional scores. Explain why choosing a tie-break or agenda rule involves additional procedural assumptions.",
+      "answer": "A beats B 2–1; B beats C 2–1; C beats A 2–1. Each receives 3 points. The scores alone do not identify a unique choice; procedures and fairness criteria need justification."
+    },
+    {
+      "id": "depth-topological-order",
+      "field": "Computer science & AI",
+      "title": "Topological sorting and dependency constraints: foundations and evidence",
+      "intro": "A fictional project has tasks with prerequisite relationships. Construct and verify a topological order or identify a cycle.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A directed graph represents ordered relationships as edges from one vertex to another. In a dependency graph an edge u→v can mean that u must precede v. A topological ordering is a list of all vertices in which every directed edge points from an earlier vertex to a later one. Such an ordering exists exactly when the finite directed graph is acyclic. Multiple valid orderings may exist, so an algorithm should not assume there is a unique schedule."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Kahn's algorithm begins with the vertices of indegree zero, meaning no remaining incoming dependencies. Remove one such vertex, append it to the ordering, and decrement the indegrees of its outgoing neighbors. Repeat until all vertices are removed or no eligible vertex remains. If vertices remain with no zero-indegree vertex, the remaining graph contains a directed cycle. With adjacency lists and a suitable queue, each vertex and edge is processed a constant number of times, giving O(V+E) time."
+        },
+        {
+          "heading": "Explain correctness using an invariant",
+          "text": "At each iteration the emitted sequence already respects every dependency between emitted vertices, and every remaining indegree counts only edges originating from remaining vertices. Removing a zero-indegree vertex cannot place it before a required unprocessed predecessor because none exists. In a finite nonempty acyclic graph, some vertex must have indegree zero; otherwise following incoming edges indefinitely eventually revisits a vertex and forms a cycle. These facts establish both validity and the cycle-detection condition."
+        },
+        {
+          "heading": "Distinguish ordering from scheduling",
+          "text": "A topological order only guarantees precedence. It does not optimize elapsed time, labor, resource conflicts or deadlines. To calculate an earliest completion time in a simple unlimited-resource dependency model, attach durations and propagate maximum predecessor completion times through an order. Additional resource constraints make the problem different. A reproducible implementation checks that every vertex occurs once and every edge is respected, and tests disconnected graphs, isolated vertices and cyclic inputs."
+        }
+      ],
+      "exercise": "Track initial indegrees and each removal. Verify the resulting order against every edge. Add D→A and explain what changes.",
+      "answer": "Initial indegrees A=0,B=0,C=2,D=1,E=1; order A,B,C,D,E. Each edge points forward in the order. A→C→D→A is a directed cycle; no topological order exists."
+    },
+    {
+      "id": "depth-thermal-conduction",
+      "field": "Physics & astronomy",
+      "title": "Thermal conduction and steady heat flux: foundations and evidence",
+      "intro": "A hypothetical two-layer slab has one layer with twice the thermal resistance of the other. Calculate steady conductive power and series thermal resistance.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Thermal conduction transfers energy through a material in response to a temperature gradient. Fourier's law in one dimension writes heat flux q=−k dT/dx, with k the thermal conductivity. Heat flux is power per unit area, and the negative sign indicates transfer toward lower temperature. In a steady plane layer of uniform conductivity with fixed boundary temperatures and no internal heat generation, the temperature profile is linear under the idealized one-dimensional assumptions."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For a layer of thickness L and area A, the magnitude of steady conductive power is kAΔT/L. It is convenient to define thermal resistance R=L/(kA), giving power ΔT/R. For two ideal layers in series with identical area and no contact resistance, the same steady power passes through both and their resistances add. The temperature difference across each is proportional to its resistance. This is a simplified transport model, not a complete building or equipment assessment."
+        },
+        {
+          "heading": "Derive the steady resistance form",
+          "text": "At steady state with no internal sources, conservation requires constant conductive flux through a uniform cross section. Rearranging Fourier's law gives dT/dx=−q/k. Integrating across a uniform layer yields the temperature change −qL/k. Multiplying flux by area relates the result to power, so the resistance is L/(kA). The derivation depends on constant material properties and one-dimensional geometry; a varying conductivity or changing cross section requires an appropriately modified calculation."
+        },
+        {
+          "heading": "Separate conduction from other modes",
+          "text": "Convection and radiation at boundaries may add important heat-transfer mechanisms, while thermal contact imperfections can introduce additional resistance. During transients, heat capacity and initial conditions matter. A good model report states whether boundary temperatures are imposed or estimated, whether material conductivity is constant, and which transport modes are neglected. A calculated resistance is a conditional property of the represented geometry, not a guarantee of comfort, equipment temperature or real-world energy consumption."
+        }
+      ],
+      "exercise": "Calculate steady power. Calculate each layer's temperature drop and interface temperature from the hot side. Explain which assumptions would fail in transient heating.",
+      "answer": "20/4=5 W. Drops 5 K and 15 K; interface 25°C. Thermal energy storage changes the profile; steady common power need not hold instantly."
+    },
+    {
+      "id": "depth-diversity-index",
+      "field": "Life sciences",
+      "title": "Species diversity and effective species numbers: foundations and evidence",
+      "intro": "Two fictional survey plots each contain four species, but one is strongly dominated by a single species. Compare richness, evenness and effective diversity using synthetic abundances.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Species richness counts the distinct species recorded in a sample, while evenness concerns how abundance is distributed among them. Two communities can contain the same number of species but differ strongly in dominance. A probability-based diversity measure uses relative abundances pᵢ, which sum to one when the sampled individuals are classified consistently. Shannon diversity with natural logarithms is H=−Σpᵢln pᵢ, with a zero term interpreted by continuity."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "The effective number of equally abundant species is exp(H). Four equally abundant species give H=ln4 and effective number four. A community with proportions 0.7,0.1,0.1,0.1 has the same richness but H≈0.9404 and effective number approximately 2.56. The transformation helps interpret an index as the number of equally abundant species that would produce the same entropy. It is not a direct measure of ecological health or the value of any species."
+        },
+        {
+          "heading": "Compare diversity measures",
+          "text": "The Simpson concentration Σpᵢ² is the probability that two independent draws from the modeled abundance distribution belong to the same species. Its reciprocal is another effective diversity measure. For uniform four-species abundance, the reciprocal equals four; for proportions 0.7,0.1,0.1,0.1 it is 1/0.52≈1.92. The different values reflect different sensitivity to dominant species. A study should choose and explain the measure before interpreting differences rather than selecting the index that produces a preferred conclusion."
+        },
+        {
+          "heading": "Account for observation and scope",
+          "text": "Species detection depends on sampling effort, season, location, identification methods and other factors. A sample with no recorded individuals of a species does not establish its absence from the underlying ecosystem. Compare samples collected under defensible protocols, quantify uncertainty when possible and document whether individuals, biomass or another abundance definition was used. Diversity indices summarize one aspect of a community; they cannot alone determine ecosystem function, conservation priority or the causes of a recorded change."
+        }
+      ],
+      "exercise": "Calculate proportions and richness for both. Compute Shannon diversity using natural logarithms. Compute effective diversity and explain a sampling limitation.",
+      "answer": "Both richness 4; proportions as given by division by 100. A=ln4≈1.3863; B≈0.94045. Effective diversity A=4, B≈2.56; unequal detection can distort recorded abundance."
+    },
+    {
+      "id": "depth-difference-in-differences",
+      "field": "Research & knowledge",
+      "title": "Difference-in-differences and comparison trends: foundations and evidence",
+      "intro": "A fictional program is introduced while both participating and comparison groups improve. Calculate a two-period difference-in-differences contrast and identify its causal assumptions.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Difference-in-differences compares a change over time in a group exposed to an intervention with the change in a comparison group. In the simplest two-group, two-period setup, the estimate is (treated post minus treated pre) minus (comparison post minus comparison pre). The motivation is that a before–after change alone may include broader influences unrelated to the intervention. The method does not automatically remove every source of confounding, and its causal interpretation requires design assumptions."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Suppose fictional treated group means are 50 before and 62 after, while comparison group means are 48 before and 55 after. The treated change is 12 and comparison change is 7, so the difference-in-differences contrast is 5. Under a suitable parallel-trends assumption for untreated potential outcomes, the comparison change approximates the treated group's counterfactual change. Without this assumption, the same arithmetic remains descriptive but need not identify an intervention effect."
+        },
+        {
+          "heading": "Make the counterfactual explicit",
+          "text": "Using the comparison trend of ten, the treated group's hypothesized untreated post outcome is forty plus ten, or fifty. Its observed post outcome is fifty-eight, giving the same contrast of eight. This is an inferred counterfactual under the assumed trend relationship, not an observed value. Equal initial levels are unnecessary in the elementary design, but relevant differences in changes over time can invalidate the causal interpretation. The study design should explain why the comparison is credible."
+        },
+        {
+          "heading": "Evaluate design threats and uncertainty",
+          "text": "Changes in group composition, anticipation, spillovers, differential shocks and measurement changes can all undermine the simple comparison. Repeated pretreatment periods can help assess the plausibility of parallel trends but cannot directly observe the counterfactual after exposure. Group means alone are insufficient for a defensible uncertainty estimate without additional sampling or design information. In more complex staggered intervention settings, treatment-effect heterogeneity requires careful method choice. Report the arithmetic, assumptions and limitations separately rather than converting a descriptive contrast into a guaranteed causal effect."
+        }
+      ],
+      "exercise": "Compute both changes and the difference-in-differences contrast. Compare earlier pre-period trends. Explain why matching earlier changes cannot establish parallel counterfactual trends after treatment.",
+      "answer": "Changes 18 and 10; contrast 8. Both groups rose by 6 from the earlier period to pre. Pre-trend agreement is informative but future untreated trends are unobserved; differential shocks may occur."
     }
   ],
   "projects": [
@@ -2410,6 +2670,252 @@
         "Prespecified tail convention",
         "Correct conditional interpretation",
         "No fabricated participant data"
+      ]
+    },
+    {
+      "id": "depth-overlap-audit-project",
+      "anchor": "depth-inclusion-exclusion",
+      "title": "A reproducible overlapping-evidence audit",
+      "fields": "Logic · Computing · Research",
+      "brief": "Audit synthetic overlapping study categories and construct an independent membership check.",
+      "links": [
+        "depth-inclusion-exclusion",
+        "depth-topological-order",
+        "research-bayesian-evidence"
+      ],
+      "evidence": [
+        "A=20,B=18,C=15; AB=6,AC=5,BC=4,ABC=2.",
+        "All intersections include triple members.",
+        "No actual learner data."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define the universe and intersection conventions."
+        ],
+        [
+          "Computation",
+          "Calculate union, exactly-one, exactly-two and exactly-three counts."
+        ],
+        [
+          "Verification",
+          "Build a seven-region Venn ledger and reconstruct all margins."
+        ],
+        [
+          "Research report",
+          "Explain why double counting is distinct from statistical independence."
+        ]
+      ],
+      "rubric": [
+        "Correct region counts",
+        "All margins reconstructed",
+        "No invented records",
+        "Bounded interpretation"
+      ]
+    },
+    {
+      "id": "depth-queue-capacity-project",
+      "anchor": "depth-queue-utilization",
+      "title": "A virtual service capacity benchmark",
+      "fields": "Systems · Mathematics · Engineering",
+      "brief": "Compare waiting time and utilization in a stipulated single-server model.",
+      "links": [
+        "depth-queue-utilization",
+        "research-fixed-point-stability",
+        "methods-queue-averages"
+      ],
+      "evidence": [
+        "Service rate 15 per hour; arrivals 5,10,14 per hour.",
+        "Candidate service rate 20 per hour.",
+        "Stationary M/M/1 assumptions only."
+      ],
+      "milestones": [
+        [
+          "Protocol",
+          "Define utilization, service time and waiting time."
+        ],
+        [
+          "Scenario table",
+          "Compute all six demand/capacity combinations."
+        ],
+        [
+          "Independent check",
+          "Use Little's law and geometric mean system size to reproduce the totals."
+        ],
+        [
+          "Recommendation memorandum",
+          "Describe the model trade-off and omitted operational evidence without promising a service level."
+        ]
+      ],
+      "rubric": [
+        "Correct time units",
+        "All scenarios compared",
+        "Independent verification",
+        "Explicit assumptions"
+      ]
+    },
+    {
+      "id": "depth-orthogonal-representation-project",
+      "anchor": "depth-orthogonal-basis",
+      "title": "A geometric representation portfolio",
+      "fields": "Mathematics · Computing · Physics",
+      "brief": "Derive and verify vector coordinates using a rotated basis.",
+      "links": [
+        "depth-orthogonal-basis",
+        "research-least-squares",
+        "theory-eigen-directions"
+      ],
+      "evidence": [
+        "u=(1,1),w=(1,−1); v=(6,2).",
+        "Compare nonnormalized and normalized basis coefficients.",
+        "Retain only the u component in a projection."
+      ],
+      "milestones": [
+        [
+          "Basis audit",
+          "Verify spanning, independence and orthogonality."
+        ],
+        [
+          "Reconstruction",
+          "Compute coordinates, reconstruct v and verify norm identity."
+        ],
+        [
+          "Approximation",
+          "Compute projection error and prove residual orthogonality."
+        ],
+        [
+          "Transfer",
+          "Explain how numerical near-dependence or a weighted inner product changes interpretation."
+        ]
+      ],
+      "rubric": [
+        "Correct coefficients",
+        "Reconstruction exact",
+        "Projection independently checked",
+        "Clear scope"
+      ]
+    },
+    {
+      "id": "depth-material-heat-project",
+      "anchor": "depth-elastic-deformation",
+      "title": "Two ideal engineering models: stiffness and heat flow",
+      "fields": "Engineering · Physics · Mathematics",
+      "brief": "Compare symbolic axial deformation and plane-layer heat resistance as separate mechanisms.",
+      "links": [
+        "depth-elastic-deformation",
+        "depth-thermal-conduction",
+        "analysis-dimensional-similarity"
+      ],
+      "evidence": [
+        "Normalized bar F=30,L=3,A=5,E=900.",
+        "Thermal layers R=1 and 3 K/W; ΔT=20 K.",
+        "No real material properties or load certification."
+      ],
+      "milestones": [
+        [
+          "Model definitions",
+          "State both equations, dimensions and assumptions."
+        ],
+        [
+          "Sensitivity table",
+          "Double area in the mechanical example and double resistance in the thermal example."
+        ],
+        [
+          "Independent verification",
+          "Calculate strain from stress; reconstruct thermal temperature drops."
+        ],
+        [
+          "Design audit",
+          "Identify unmodeled failure modes and explain why no physical safety claim is possible."
+        ]
+      ],
+      "rubric": [
+        "Correct independent models",
+        "Unit consistency",
+        "Verification complete",
+        "No certification claim"
+      ]
+    },
+    {
+      "id": "depth-collective-choice-project",
+      "anchor": "depth-collective-ranking",
+      "title": "Collective decisions and public-good incentives",
+      "fields": "Ethics · Economics · Research",
+      "brief": "Compare a fictional voting cycle with a separate contribution dilemma; distinguish descriptive and normative claims.",
+      "links": [
+        "depth-collective-ranking",
+        "depth-public-good",
+        "analysis-distributive-justice"
+      ],
+      "evidence": [
+        "Rankings A>B>C, B>C>A, C>A>B.",
+        "Three participants; each contribution costs 1 and yields 0.4 benefit to each.",
+        "All preferences and payoffs stipulated."
+      ],
+      "milestones": [
+        [
+          "Pairwise table",
+          "Compute all voting comparisons and positional scores."
+        ],
+        [
+          "Incentive model",
+          "Calculate individual and collective marginal contribution gains."
+        ],
+        [
+          "Institutional design",
+          "Propose a transparent agenda rule and separate contribution mechanism."
+        ],
+        [
+          "Normative review",
+          "Identify fairness premises and explain why neither model establishes actual behavior."
+        ]
+      ],
+      "rubric": [
+        "Correct voting cycle",
+        "Correct incentive arithmetic",
+        "Distinct mechanisms",
+        "Transparent ethical assumptions"
+      ]
+    },
+    {
+      "id": "depth-comparison-research-project",
+      "anchor": "depth-difference-in-differences",
+      "title": "A counterfactual comparison research notebook",
+      "fields": "Research · Statistics · Ethics",
+      "brief": "Analyze fictional group trends and distinguish descriptive comparisons from causal claims.",
+      "links": [
+        "depth-difference-in-differences",
+        "research-power-and-effects",
+        "analysis-randomization-inference"
+      ],
+      "evidence": [
+        "Treated means 34,40,58; comparison means 38,44,54.",
+        "First two periods precede hypothetical intervention.",
+        "Only group means are available."
+      ],
+      "milestones": [
+        [
+          "Protocol",
+          "Specify estimand, treatment timing and comparison assumption."
+        ],
+        [
+          "Estimate",
+          "Compute pre-trends, changes and difference-in-differences."
+        ],
+        [
+          "Sensitivity",
+          "Construct an alternative differential-shock explanation yielding the same contrast."
+        ],
+        [
+          "Research memorandum",
+          "State data needed for uncertainty and design checks without inventing causal evidence."
+        ]
+      ],
+      "rubric": [
+        "Correct contrast",
+        "Counterfactual assumption explicit",
+        "Alternative explanation examined",
+        "No fabricated significance"
       ]
     }
   ]

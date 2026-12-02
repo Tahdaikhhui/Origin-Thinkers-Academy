@@ -830,3 +830,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A p-value is not the posterior probability that the null hypothesis holds."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:depth-inclusion-exclusion": {
+    "goal": "Distinguish inclusive disjunction from mutually exclusive categories and audit overlapping counts.",
+    "steps": [
+      "Calculate the union size.",
+      "Calculate how many members belong to A only.",
+      "Explain why the triple intersection is added back."
+    ],
+    "transfer": "Calculate how many learners are in exactly two groups.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Adding category counts is valid only when their overlaps are appropriately accounted for."
+  },
+  "advanced:depth-queue-utilization": {
+    "goal": "Calculate utilization and distinguish queue delay from total system time under stated assumptions.",
+    "steps": [
+      "Calculate each utilization.",
+      "Find total mean time and mean queue wait for each.",
+      "Explain why the formula does not apply at λ=15."
+    ],
+    "transfer": "Compare λ=10 with service capacities 15 and 20 per hour.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Spare average capacity does not guarantee negligible waiting."
+  },
+  "advanced:depth-orthogonal-basis": {
+    "goal": "Compute coordinates in an orthogonal basis and verify reconstruction.",
+    "steps": [
+      "Verify orthogonality.",
+      "Compute the two expansion coefficients.",
+      "Reconstruct v and compare its squared norm with coefficient contributions."
+    ],
+    "transfer": "Normalize u and w and recompute the coordinates of v.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Orthogonal vectors need not have unit length."
+  },
+  "advanced:depth-reaction-order": {
+    "goal": "Derive power-law orders from controlled hypothetical rate ratios.",
+    "steps": [
+      "Find m and n.",
+      "Determine k in the stipulated units.",
+      "Predict the rate at A=2,B=3 and describe a needed independent check."
+    ],
+    "transfer": "Explain how changing temperature across rows could confound inference of reaction order.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Reaction order does not generally follow directly from the balanced chemical equation."
+  },
+  "advanced:depth-elastic-deformation": {
+    "goal": "Calculate stress and strain and explain the limits of linear elastic predictions.",
+    "steps": [
+      "Calculate stress and strain for the first bar.",
+      "Calculate extension for both bars.",
+      "Explain why no safety conclusion follows."
+    ],
+    "transfer": "Find how the extension changes if both length and area double.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A small calculated elastic extension does not certify a structure as safe."
+  },
+  "advanced:depth-collective-ranking": {
+    "goal": "Identify a majority cycle and distinguish individual preferences from collective rankings.",
+    "steps": [
+      "Calculate the winner of each pairwise comparison.",
+      "Calculate all three positional scores.",
+      "Explain why choosing a tie-break or agenda rule involves additional procedural assumptions."
+    ],
+    "transfer": "Replace voter 3's ranking with A>C>B and recompute pairwise results.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Transitive individual rankings do not guarantee transitive pairwise majority outcomes."
+  },
+  "advanced:depth-topological-order": {
+    "goal": "Construct and verify a topological order or identify a cycle.",
+    "steps": [
+      "Track initial indegrees and each removal.",
+      "Verify the resulting order against every edge.",
+      "Add D→A and explain what changes."
+    ],
+    "transfer": "Find a second valid ordering for the original graph using a different tie rule.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A topological ordering is not necessarily unique or a shortest path."
+  },
+  "advanced:depth-thermal-conduction": {
+    "goal": "Calculate steady conductive power and series thermal resistance.",
+    "steps": [
+      "Calculate steady power.",
+      "Calculate each layer's temperature drop and interface temperature from the hot side.",
+      "Explain which assumptions would fail in transient heating."
+    ],
+    "transfer": "Double both layer resistances and compare steady power.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A higher conductivity does not necessarily mean a larger total heat transfer without considering geometry and boundary conditions."
+  },
+  "advanced:depth-diversity-index": {
+    "goal": "Compare richness, evenness and effective diversity using synthetic abundances.",
+    "steps": [
+      "Calculate proportions and richness for both.",
+      "Compute Shannon diversity using natural logarithms.",
+      "Compute effective diversity and explain a sampling limitation."
+    ],
+    "transfer": "Compare two samples with identical relative abundances but different total counts.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Equal richness does not establish equal diversity or ecological condition."
+  },
+  "advanced:depth-sediment-budget": {
+    "goal": "Construct a sediment control-volume balance and diagnose unexplained residuals.",
+    "steps": [
+      "Calculate the predicted storage change.",
+      "Find the residual measured minus predicted.",
+      "Give two possible explanations without claiming a mechanism is established."
+    ],
+    "transfer": "Compute four-day storage change if output drops to 90 after the first day.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A change in storage does not uniquely identify where erosion or deposition occurred."
+  },
+  "advanced:depth-public-good": {
+    "goal": "Distinguish private marginal incentive from collective surplus in a public-good model.",
+    "steps": [
+      "Find the private net change from contributing.",
+      "Find the combined net change per contribution.",
+      "Compare total net benefit when zero versus all three contribute."
+    ],
+    "transfer": "Find the per-person benefit threshold at which a contribution breaks even privately.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A socially beneficial contribution need not be individually profitable under a given incentive structure."
+  },
+  "advanced:depth-difference-in-differences": {
+    "goal": "Calculate a two-period difference-in-differences contrast and identify its causal assumptions.",
+    "steps": [
+      "Compute both changes and the difference-in-differences contrast.",
+      "Compare earlier pre-period trends.",
+      "Explain why matching earlier changes cannot establish parallel counterfactual trends after treatment."
+    ],
+    "transfer": "Recompute if the comparison post mean is 62 and interpret the descriptive contrast.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Subtracting a comparison trend does not prove causality without assumptions."
+  }
+});

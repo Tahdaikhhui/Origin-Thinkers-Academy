@@ -3330,3 +3330,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Quantitative welfare analysis",
   "research": "Experimental design and exact inference"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-analytic-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original disciplinary depth expansion; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "depth-inclusion-exclusion",
+    "title": "Inclusion–exclusion and overlapping evidence",
+    "level": "Research",
+    "body": "An inclusive logical disjunction is true when at least one of its propositions is true, including the case in which both are true. Counting the members of two finite sets therefore requires attention to their intersection. If every member of A and B is counted separately, the elements lying in both sets have been counted twice. Subtract the intersection once to recover the size of the union. This connects a logical distinction to a quantitative counting rule. For finite sets, |A∪B|=|A|+|B|−|A∩B|. In a fictional library, 24 learners use a mathematics module, 19 use a science module and 8 use both. Exactly 35 use at least one, not 43. With three sets, subtract all pairwise intersections from the sum of individual sizes, then add back the triple intersection. An element present in all three was counted three times and subtracted three times, so it must be restored once.",
+    "example": "24+19−8=35 distinct learners.",
+    "task": "Calculate the union size. Calculate how many members belong to A only. Explain why the triple intersection is added back.",
+    "question": "If A contains 20 members, B contains 15 and their overlap is 5, what is the union size?",
+    "options": [
+      "30",
+      "35",
+      "40"
+    ],
+    "answer": 0,
+    "why": "Subtract the five double-counted members.",
+    "objective": "Distinguish inclusive disjunction from mutually exclusive categories and audit overlapping counts.",
+    "misconception": "Adding category counts is valid only when their overlaps are appropriately accounted for.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "depth-queue-utilization",
+    "title": "Queue utilization and nonlinear waiting",
+    "level": "Research",
+    "body": "A service system receives requests and processes them using limited capacity. In an ideal single-server M/M/1 model, arrivals follow a Poisson process with rate λ and independent service durations are exponentially distributed with mean 1/μ. The utilization ρ=λ/μ is dimensionless. A stationary distribution with finite mean queue length requires λ below μ. This is a highly specific stochastic model; a system with scheduled arrivals, batching or multiple servers need not obey the same waiting formula. Under those assumptions the stationary mean time in the system, including service, is W=1/(μ−λ). Mean waiting before service is Wq=W−1/μ. Consider a fictional server with μ=12 requests per hour and λ=8. Its mean total time is a quarter hour and its mean queue wait is one sixth hour. Raising λ to ten doubles total time to half an hour even though demand rises by only one quarter. This nonlinear relationship follows from the denominator approaching zero.",
+    "example": "λ=8,μ=12 per hour yields W=15 minutes and Wq=10 minutes.",
+    "task": "Calculate each utilization. Find total mean time and mean queue wait for each. Explain why the formula does not apply at λ=15.",
+    "question": "Under M/M/1 assumptions, λ=9 and μ=12 give total mean time of what?",
+    "options": [
+      "5 minutes",
+      "20 minutes",
+      "45 minutes"
+    ],
+    "answer": 1,
+    "why": "1/(12−9) hour equals 20 minutes.",
+    "objective": "Calculate utilization and distinguish queue delay from total system time under stated assumptions.",
+    "misconception": "Spare average capacity does not guarantee negligible waiting.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "depth-orthogonal-basis",
+    "title": "Orthogonal bases and vector decomposition",
+    "level": "Research",
+    "body": "A basis of a finite-dimensional vector space is a set of linearly independent vectors spanning that space. Coordinates describe how a vector is written in the chosen basis, not a different underlying vector. In a Euclidean space, two vectors are orthogonal when their dot product equals zero. An orthonormal basis is both orthogonal and composed of unit vectors. These properties simplify coordinate calculation, because dotting a vector with one basis vector removes contributions from every other basis direction. For an orthonormal basis e₁,…,eₙ, any vector v has representation Σ(v·eᵢ)eᵢ. In the plane, take e₁=(3/5,4/5) and e₂=(−4/5,3/5). Their dot product is zero and both have norm one. For v=(5,0), the coefficients are 3 and −4. Reconstruction gives 3e₁−4e₂=(5,0). If an orthogonal basis is not normalized, the coefficient along u is (v·u)/(u·u), not simply v·u.",
+    "example": "v=(5,0) has coefficients 3 and −4 in the stated rotated orthonormal basis.",
+    "task": "Verify orthogonality. Compute the two expansion coefficients. Reconstruct v and compare its squared norm with coefficient contributions.",
+    "question": "What is the dot product of distinct orthonormal basis vectors?",
+    "options": [
+      "1",
+      "−1",
+      "0"
+    ],
+    "answer": 2,
+    "why": "Orthogonality means zero dot product.",
+    "objective": "Compute coordinates in an orthogonal basis and verify reconstruction.",
+    "misconception": "Orthogonal vectors need not have unit length.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "depth-reaction-order",
+    "title": "Reaction order and initial-rate inference",
+    "level": "Research",
+    "body": "A reaction-rate law describes how a measured rate depends on specified concentrations under a particular model and conditions. A simple empirical form is r=k[A]ᵐ[B]ⁿ, where the exponents are reaction orders. They are not automatically equal to stoichiometric coefficients; a proposed mechanism may imply a rate law, but empirical evidence is needed to evaluate it. The units of k depend on the total order and on the units used for concentration and rate. To infer an exponent from ideal initial-rate data, compare cases changing one concentration while holding other factors fixed. If doubling A at fixed B multiplies rate by four, the assumed power-law model gives 2ᵐ=4 and m=2. If doubling B at fixed A doubles rate, n=1. A third independent condition helps test the fitted relationship. This is a theoretical analysis of fictional rate measurements, not a procedure for preparing or conducting chemical reactions.",
+    "example": "Doubling A and quadrupling rate gives m=2.",
+    "task": "Find m and n. Determine k in the stipulated units. Predict the rate at A=2,B=3 and describe a needed independent check.",
+    "question": "If tripling B triples rate at fixed A, what is its inferred order?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "why": "3ⁿ=3 implies n=1.",
+    "objective": "Derive power-law orders from controlled hypothetical rate ratios.",
+    "misconception": "Reaction order does not generally follow directly from the balanced chemical equation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "depth-elastic-deformation",
+    "title": "Stress, strain and linear elastic models",
+    "level": "Research",
+    "body": "In a simplified uniform bar under axial loading, engineering stress is force F divided by the original cross-sectional area A. Engineering strain is change in length ΔL divided by original length L₀ and is dimensionless. In a uniaxial linear elastic idealization, stress σ=Eε, where E is Young's modulus. This relation describes a limited regime of reversible material response, not all possible loading conditions or material behavior. Geometry and boundary conditions affect whether the uniform approximation is appropriate. Combining the definitions yields ΔL=FL₀/(AE) within that idealized regime. For a fictional normalized bar with F=20, L₀=2, A=4 and E=1000 in consistent units, the extension is 0.01 length units. Doubling area at fixed force halves the predicted extension; doubling length doubles it. These proportionalities do not establish load capacity. Buckling, fracture, stress concentration, fatigue and nonlinearity are separate phenomena that the simplified equation does not represent.",
+    "example": "F=20,L₀=2,A=4,E=1000 gives ΔL=0.01.",
+    "task": "Calculate stress and strain for the first bar. Calculate extension for both bars. Explain why no safety conclusion follows.",
+    "question": "What quantity is dimensionless?",
+    "options": [
+      "Stress",
+      "Strain",
+      "Young's modulus"
+    ],
+    "answer": 1,
+    "why": "Strain is a ratio of lengths.",
+    "objective": "Calculate stress and strain and explain the limits of linear elastic predictions.",
+    "misconception": "A small calculated elastic extension does not certify a structure as safe.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "depth-collective-ranking",
+    "title": "Collective preference cycles and social choice",
+    "level": "Research",
+    "body": "An individual's ranking of alternatives can be complete and transitive while pairwise majority aggregation across individuals produces a cycle. Consider three fictional voters choosing among A, B and C. Voter one ranks A above B above C; voter two ranks B above C above A; voter three ranks C above A above B. Each individual ranking is internally consistent. A collective comparison applies a different decision rule, so its properties require separate analysis. Comparing A with B, voters one and three prefer A. Comparing B with C, voters one and two prefer B. Comparing C with A, voters two and three prefer C. The majority relation therefore cycles A over B over C over A. This does not mean every voting method fails or that actual voters are irrational. It shows that a particular aggregation rule need not produce a transitive collective ranking. Alternative rules make different normative and procedural trade-offs.",
+    "example": "A beats B, B beats C, and C beats A in the specified profile.",
+    "task": "Calculate the winner of each pairwise comparison. Calculate all three positional scores. Explain why choosing a tie-break or agenda rule involves additional procedural assumptions.",
+    "question": "What does the majority cycle demonstrate?",
+    "options": [
+      "All voters are irrational",
+      "Pairwise majority aggregation can be nontransitive",
+      "No collective decision is possible"
+    ],
+    "answer": 1,
+    "why": "The aggregation rule can generate a cycle despite individually transitive rankings.",
+    "objective": "Identify a majority cycle and distinguish individual preferences from collective rankings.",
+    "misconception": "Transitive individual rankings do not guarantee transitive pairwise majority outcomes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "depth-topological-order",
+    "title": "Topological sorting and dependency constraints",
+    "level": "Research",
+    "body": "A directed graph represents ordered relationships as edges from one vertex to another. In a dependency graph an edge u→v can mean that u must precede v. A topological ordering is a list of all vertices in which every directed edge points from an earlier vertex to a later one. Such an ordering exists exactly when the finite directed graph is acyclic. Multiple valid orderings may exist, so an algorithm should not assume there is a unique schedule. Kahn's algorithm begins with the vertices of indegree zero, meaning no remaining incoming dependencies. Remove one such vertex, append it to the ordering, and decrement the indegrees of its outgoing neighbors. Repeat until all vertices are removed or no eligible vertex remains. If vertices remain with no zero-indegree vertex, the remaining graph contains a directed cycle. With adjacency lists and a suitable queue, each vertex and edge is processed a constant number of times, giving O(V+E) time.",
+    "example": "For A→C, B→C and C→D, both A,B,C,D and B,A,C,D are valid.",
+    "task": "Track initial indegrees and each removal. Verify the resulting order against every edge. Add D→A and explain what changes.",
+    "question": "Which vertex may Kahn's algorithm remove next?",
+    "options": [
+      "A remaining vertex of indegree zero",
+      "Any vertex of maximum indegree",
+      "Only a vertex with no outgoing edges"
+    ],
+    "answer": 0,
+    "why": "It has no remaining prerequisites.",
+    "objective": "Construct and verify a topological order or identify a cycle.",
+    "misconception": "A topological ordering is not necessarily unique or a shortest path.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "depth-thermal-conduction",
+    "title": "Thermal conduction and steady heat flux",
+    "level": "Research",
+    "body": "Thermal conduction transfers energy through a material in response to a temperature gradient. Fourier's law in one dimension writes heat flux q=−k dT/dx, with k the thermal conductivity. Heat flux is power per unit area, and the negative sign indicates transfer toward lower temperature. In a steady plane layer of uniform conductivity with fixed boundary temperatures and no internal heat generation, the temperature profile is linear under the idealized one-dimensional assumptions. For a layer of thickness L and area A, the magnitude of steady conductive power is kAΔT/L. It is convenient to define thermal resistance R=L/(kA), giving power ΔT/R. For two ideal layers in series with identical area and no contact resistance, the same steady power passes through both and their resistances add. The temperature difference across each is proportional to its resistance. This is a simplified transport model, not a complete building or equipment assessment.",
+    "example": "R₁=2,R₂=3 K/W and ΔT=10 K yield power 2 W.",
+    "task": "Calculate steady power. Calculate each layer's temperature drop and interface temperature from the hot side. Explain which assumptions would fail in transient heating.",
+    "question": "In a series steady-state model, what is the total thermal resistance?",
+    "options": [
+      "R₁R₂",
+      "R₁+R₂",
+      "R₁−R₂"
+    ],
+    "answer": 1,
+    "why": "The temperature drops add at common power.",
+    "objective": "Calculate steady conductive power and series thermal resistance.",
+    "misconception": "A higher conductivity does not necessarily mean a larger total heat transfer without considering geometry and boundary conditions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "depth-diversity-index",
+    "title": "Species diversity and effective species numbers",
+    "level": "Research",
+    "body": "Species richness counts the distinct species recorded in a sample, while evenness concerns how abundance is distributed among them. Two communities can contain the same number of species but differ strongly in dominance. A probability-based diversity measure uses relative abundances pᵢ, which sum to one when the sampled individuals are classified consistently. Shannon diversity with natural logarithms is H=−Σpᵢln pᵢ, with a zero term interpreted by continuity. The effective number of equally abundant species is exp(H). Four equally abundant species give H=ln4 and effective number four. A community with proportions 0.7,0.1,0.1,0.1 has the same richness but H≈0.9404 and effective number approximately 2.56. The transformation helps interpret an index as the number of equally abundant species that would produce the same entropy. It is not a direct measure of ecological health or the value of any species.",
+    "example": "Equal proportions 0.25 give effective diversity four.",
+    "task": "Calculate proportions and richness for both. Compute Shannon diversity using natural logarithms. Compute effective diversity and explain a sampling limitation.",
+    "question": "Which community has maximum Shannon diversity among four species?",
+    "options": [
+      "All four equally abundant",
+      "One overwhelmingly dominant",
+      "Exactly one species present"
+    ],
+    "answer": 0,
+    "why": "Uniform relative abundance maximizes entropy for fixed richness.",
+    "objective": "Compare richness, evenness and effective diversity using synthetic abundances.",
+    "misconception": "Equal richness does not establish equal diversity or ecological condition.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "depth-sediment-budget",
+    "title": "Sediment continuity and channel storage",
+    "level": "Research",
+    "body": "A sediment budget tracks material entering, leaving and accumulating inside a specified control volume over a chosen period. If mass is conserved and all relevant source and sink terms are accounted for, change in stored mass equals inputs minus outputs. Erosion and deposition within the control volume redistribute material but do not create or destroy total sediment mass. Their effect on storage depends on whether the boundary is drawn around the whole system or just a particular compartment. For a fictional channel reach, upstream input is 120 mass units per day, tributary input 30 and downstream export 100. With no other sources or sinks, net storage increases by 50 per day. Over four days at constant rates the increase is 200 units. If the downstream export is only estimated, uncertainty in the difference can be large relative to the net change. A mass-balance residual indicates missing terms or measurement inconsistency, not automatically a specific transport mechanism.",
+    "example": "120+30−100=50 mass units per day.",
+    "task": "Calculate the predicted storage change. Find the residual measured minus predicted. Give two possible explanations without claiming a mechanism is established.",
+    "question": "Which term belongs in the storage equation?",
+    "options": [
+      "Input minus output",
+      "Input plus output regardless of direction",
+      "Output divided by input"
+    ],
+    "answer": 0,
+    "why": "Conservation uses signed boundary flows.",
+    "objective": "Construct a sediment control-volume balance and diagnose unexplained residuals.",
+    "misconception": "A change in storage does not uniquely identify where erosion or deposition occurred.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "depth-public-good",
+    "title": "Public goods and voluntary contribution incentives",
+    "level": "Research",
+    "body": "A pure public good is characterized by nonrival consumption and nonexcludability within a specified model. Nonrival means one person's use does not reduce the available benefit to others; nonexcludability means withholding access from noncontributors is infeasible or costly. These properties can make private willingness to contribute differ from the collective benefit of provision. Real goods often exhibit partial rivalry or excludability, so the categories describe modeled properties rather than fixed labels. Consider two fictional individuals each choosing whether to contribute one token. Each token contributed generates 0.75 token of benefit for each person. A contributor pays one token and receives 0.75 from their own contribution, so the private marginal net change is −0.25, holding the other person's choice fixed. The combined benefit of a contribution is 1.5 and its cost is one, a net gain of 0.5. This difference illustrates an incentive problem, not a claim about every actual participant's motivations.",
+    "example": "Private net −0.25 and collective net +0.5 per contribution.",
+    "task": "Find the private net change from contributing. Find the combined net change per contribution. Compare total net benefit when zero versus all three contribute.",
+    "question": "Which property means one person's use does not reduce another person's benefit?",
+    "options": [
+      "Nonrivalry",
+      "Excludability",
+      "Scarcity of every unit"
+    ],
+    "answer": 0,
+    "why": "Nonrival consumption permits shared benefit.",
+    "objective": "Distinguish private marginal incentive from collective surplus in a public-good model.",
+    "misconception": "A socially beneficial contribution need not be individually profitable under a given incentive structure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "depth-difference-in-differences",
+    "title": "Difference-in-differences and comparison trends",
+    "level": "Research",
+    "body": "Difference-in-differences compares a change over time in a group exposed to an intervention with the change in a comparison group. In the simplest two-group, two-period setup, the estimate is (treated post minus treated pre) minus (comparison post minus comparison pre). The motivation is that a before–after change alone may include broader influences unrelated to the intervention. The method does not automatically remove every source of confounding, and its causal interpretation requires design assumptions. Suppose fictional treated group means are 50 before and 62 after, while comparison group means are 48 before and 55 after. The treated change is 12 and comparison change is 7, so the difference-in-differences contrast is 5. Under a suitable parallel-trends assumption for untreated potential outcomes, the comparison change approximates the treated group's counterfactual change. Without this assumption, the same arithmetic remains descriptive but need not identify an intervention effect.",
+    "example": "(62−50)−(55−48)=5.",
+    "task": "Compute both changes and the difference-in-differences contrast. Compare earlier pre-period trends. Explain why matching earlier changes cannot establish parallel counterfactual trends after treatment.",
+    "question": "Which assumption is central to the simple causal interpretation?",
+    "options": [
+      "The groups have exactly equal initial means",
+      "The untreated potential outcomes would follow parallel trends",
+      "The treatment group never changes"
+    ],
+    "answer": 1,
+    "why": "Parallel untreated trends support the counterfactual comparison.",
+    "objective": "Calculate a two-period difference-in-differences contrast and identify its causal assumptions.",
+    "misconception": "Subtracting a comparison trend does not prove causality without assumptions.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Counting and logical structure",
+  "systems": "Capacity, variability and service systems",
+  "quant": "Linear algebra and geometric reasoning",
+  "science": "Kinetics and model discrimination",
+  "build": "Material response and design limitations",
+  "human": "Institutions, preference aggregation and fairness",
+  "compute": "Graph algorithms and formal verification",
+  "physical": "Transport physics and conservation",
+  "bio": "Ecological measurement and interpretation",
+  "earth": "Earth surface transport and mass balances",
+  "economics": "Collective provision and institutional economics",
+  "research": "Quasi-experimental causal reasoning"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-disciplinary-depth',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

@@ -1093,3 +1093,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Under the sharp null, outcomes remain fixed while assignment labels vary."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "depth-inclusion-exclusion": {
+    "scene": "A fictional library report counts learners in three overlapping study groups.",
+    "prompt": "Why might the sum of the group totals exceed the number of people?",
+    "reveal": "One person can belong to several groups; inclusion–exclusion counts each union member once."
+  },
+  "depth-queue-utilization": {
+    "scene": "A hypothetical help desk has an average service rate only slightly above its arrival rate.",
+    "prompt": "Does a modest increase in demand necessarily produce a modest increase in waiting?",
+    "reveal": "No. The ideal M/M/1 delay increases nonlinearly as utilization approaches one."
+  },
+  "depth-orthogonal-basis": {
+    "scene": "A fictional data representation rotates its coordinate axes without changing the underlying vector.",
+    "prompt": "Can the coordinates change while the vector remains the same?",
+    "reveal": "Yes. A basis changes the representation, not the underlying geometric vector."
+  },
+  "depth-reaction-order": {
+    "scene": "A fictional initial-rate table contains three concentration combinations.",
+    "prompt": "What does a fourfold rate increase after doubling one concentration imply in the stipulated power-law model?",
+    "reveal": "It implies second order in that concentration if other factors are fixed."
+  },
+  "depth-elastic-deformation": {
+    "scene": "A virtual bar is compared with a second bar of twice the cross-sectional area.",
+    "prompt": "What happens to its ideal extension if all other modeled quantities remain fixed?",
+    "reveal": "It halves according to FL₀/(AE)."
+  },
+  "depth-collective-ranking": {
+    "scene": "A fictional three-person committee has three consistent but different rankings.",
+    "prompt": "Can majority preference be cyclic?",
+    "reveal": "Yes, each pairwise comparison can have a different majority coalition."
+  },
+  "depth-topological-order": {
+    "scene": "A fictional project has tasks with prerequisite relationships.",
+    "prompt": "What indicates that no dependency-respecting ordering exists?",
+    "reveal": "A directed cycle makes it impossible to place every prerequisite before its dependent."
+  },
+  "depth-thermal-conduction": {
+    "scene": "A hypothetical two-layer slab has one layer with twice the thermal resistance of the other.",
+    "prompt": "Which layer has the larger temperature drop under steady ideal heat flow?",
+    "reveal": "The layer with twice the resistance has twice the temperature drop."
+  },
+  "depth-diversity-index": {
+    "scene": "Two fictional survey plots each contain four species, but one is strongly dominated by a single species.",
+    "prompt": "Does equal richness require equal Shannon diversity?",
+    "reveal": "No. The distribution of relative abundances changes the index."
+  },
+  "depth-sediment-budget": {
+    "scene": "A virtual river reach receives more sediment than is exported during a stipulated interval.",
+    "prompt": "What must happen to stored sediment if all boundary terms are complete?",
+    "reveal": "Its mass increases by the difference between inflow and outflow."
+  },
+  "depth-public-good": {
+    "scene": "Two fictional participants benefit from a shared resource regardless of who contributes.",
+    "prompt": "Can each prefer not to contribute even when joint contribution raises combined welfare?",
+    "reveal": "Yes, if private benefit is below individual cost but total benefit exceeds it."
+  },
+  "depth-difference-in-differences": {
+    "scene": "A fictional program is introduced while both participating and comparison groups improve.",
+    "prompt": "How can the comparison trend change the estimated contrast?",
+    "reveal": "Subtract its improvement from the treated group's improvement."
+  }
+});
