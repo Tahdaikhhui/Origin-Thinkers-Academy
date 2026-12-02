@@ -88,7 +88,7 @@ with sync_playwright() as p:
     expect(page.get_by_role("button",name="Check answer",exact=True)).to_be_visible()
     page.goto(url+"#advanced/home")
     expect(page.get_by_role("heading",name="Advanced Seminar Library")).to_be_visible()
-    expect(page.locator(".seminar-grid button")).to_have_count(12)
+    expect(page.locator(".seminar-grid button")).to_have_count(18)
     expect(page.locator(".dossier-grid button")).to_have_count(12)
     page.locator(".seminar-grid button").filter(has_text="Balance, rates and the logic of chemical equilibrium").click()
     expect(page.locator(".seminar-reading section")).to_have_count(4)
@@ -102,6 +102,17 @@ with sync_playwright() as p:
     expect(lab.locator(".seminar-results strong").first).to_have_text("20")
     lab.get_by_role("slider",name="Half-life (hours)",exact=True).fill("2")
     expect(lab.locator(".seminar-results strong").first).to_have_text("5")
+    expect(page.get_by_role("article",name="Academic chapter")).to_be_visible()
+    page.goto(url+"legacy/#journey")
+    expect(page.get_by_role("heading",name="Learning command centre")).to_be_visible()
+    expect(page.locator("body>header>.button")).to_have_count(0)
+    for width in [390,768,1440,1920]:
+        page.set_viewport_size({"width":width,"height":900})
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),width
+        assert page.locator("body>header a:visible, body>header button:visible").evaluate_all("""es=>es.every((e,i)=>es.slice(i+1).every(o=>{const a=e.getBoundingClientRect(),b=o.getBoundingClientRect();return a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1}))"""),width
+    expect(page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Origin Gateway",exact=True)).to_have_attribute("href","../#academy")
+    page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Origin Gateway",exact=True).click()
+    expect(page.get_by_role("heading",name="Origin Gateway",exact=True)).to_be_visible(timeout=15000)
     page.goto(url+"institution/index.html#projects")
     expect(page.locator("h1")).to_have_text("Origin Projects")
     expect(page.locator(".modules article")).to_have_count(4)

@@ -311,6 +311,162 @@
       ],
       "exercise": "Write two competing analysis protocols for the fictional times, including a rule for exceptional observations.",
       "answer": "A defensible primary protocol includes all valid observations and reports mean 15. An exploratory protocol may exclude only under a documented justification, report mean 12 and show both results. Neither establishes a causal improvement."
+    },
+    {
+      "id": "methods-quadrature",
+      "field": "Mathematics",
+      "title": "From rectangles to a reliable integral",
+      "intro": "Approximating a changing rate requires more than substituting its final value. This chapter connects geometric area, numerical approximation and a defensible error bound.",
+      "sections": [
+        {
+          "heading": "A sum of local contributions",
+          "text": "Let the rate be f(x)=x² over the interval from zero to b, where b is positive. Divide the interval into n equal pieces of width h=b/n. A rectangle of height f(ih) approximates the contribution on interval i. Adding all n rectangles gives the left endpoint estimate Lₙ=h³Σi² for i from zero to n−1. This is a finite arithmetic computation, not the exact accumulated quantity unless the approximation happens to agree."
+        },
+        {
+          "heading": "Bounds from monotonicity",
+          "text": "Because x² increases on the nonnegative interval, its left endpoint value is never greater than its value elsewhere inside a subinterval. The right endpoint value is never smaller. Therefore the true integral lies between the left sum and right sum. The difference between these sums telescopes to h[f(b)−f(0)]=b³/n. This provides a simple bound on how far the left estimate can be below the true area, under these specific assumptions."
+        },
+        {
+          "heading": "Compare with a known solution",
+          "text": "The antiderivative of x² is x³/3, so the exact integral from zero to b is b³/3. At b=2 and n=4, the left estimate is 1.75 while the right estimate is 3.75; the exact answer is about 2.6667. At n=8, the left estimate becomes 2.1875. Comparing against an exact benchmark is a powerful way to test the implementation, but only when the benchmark is independently established."
+        },
+        {
+          "heading": "Use the model responsibly",
+          "text": "For a smooth function without a known antiderivative, numerical methods become particularly valuable. A convergence study compares successively finer partitions and records the resulting estimates. However, agreement between two approximations does not rule out a systematic mistake, discontinuity or an unresolved narrow feature. Identify the function class, interval and numerical method before making a claim about accuracy. The interactive laboratory varies n and b, allowing a learner to test monotonicity and the predicted convergence behavior."
+        }
+      ],
+      "exercise": "At b=2, what n guarantees that the gap between the left and right sums is at most 0.1?",
+      "answer": "The gap is b³/n=8/n. Require 8/n ≤ 0.1, so n ≥ 80. This bound applies to the stipulated increasing function and is not a general error bound."
+    },
+    {
+      "id": "methods-delayed-feedback",
+      "field": "Systems thinking",
+      "title": "When a correction becomes an oscillation",
+      "intro": "A good intention to reduce an error does not guarantee a stable system. The timing and strength of correction can determine whether deviations shrink or grow.",
+      "sections": [
+        {
+          "heading": "Two correction rules",
+          "text": "Consider a target error of zero and an immediate controller described by z(n+1)=(1−g)z(n), with initial error one. After n updates the error is (1−g)ⁿ. The sign of the multiplier determines whether the errors alternate, and its magnitude determines whether they shrink. If g lies strictly between zero and two, the magnitude of the multiplier is less than one, so the immediate model converges to zero."
+        },
+        {
+          "heading": "Add a single interval of delay",
+          "text": "Now suppose the correction uses the previous interval's error: e(n+1)=e(n)−g e(n−1). The state includes two successive values rather than only one. With initial errors both equal to one and g=0.5, the next values are 0.5, zero, −0.25 and −0.25. A correction based on older information can carry a state across its target. The fact that the first few steps shrink does not establish the behavior of all later steps."
+        },
+        {
+          "heading": "Investigate the characteristic equation",
+          "text": "For a candidate sequence proportional to λⁿ, substitution produces λ²−λ+g=0. For g greater than one quarter, the roots are complex conjugates, with product g. Their common modulus is √g. Thus a gain above one gives growing modes in this ideal delayed recurrence, even though an immediate controller with gain between one and two would converge. A special initial state can matter in recurrence analysis, so examine the actual trajectory as well as the modal calculation."
+        },
+        {
+          "heading": "From mathematical stability to design",
+          "text": "Real feedback loops include sensing noise, actuator limits, uncertain delays, changing loads and nonlinear dynamics. A bounded classroom trajectory does not establish product safety or robust stability. A design review should specify the operating range, characterize delay, and test disturbances with an appropriate model and supervised procedures. Compare predictions with independently observed responses rather than tuning the model until it matches one favorable run. In the laboratory, the contrast between immediate and delayed trajectories isolates the effect of timing."
+        }
+      ],
+      "exercise": "Compare immediate and delayed modal behavior for gain 1.25.",
+      "answer": "The immediate multiplier is −0.25 and its magnitude is below one. The delayed roots are complex with modulus √1.25, greater than one. The specified delayed trajectory can grow despite the immediate model converging."
+    },
+    {
+      "id": "methods-decay-kinetics",
+      "field": "Scientific inquiry",
+      "title": "The mathematics of proportional change",
+      "intro": "A quantity that loses a constant fraction in equal time intervals follows an exponential pattern. The distinction between fractional and absolute change is fundamental to interpreting such models.",
+      "sections": [
+        {
+          "heading": "State the rate assumption",
+          "text": "Let N(t) be a positive amount and assume its rate of change equals −kN(t), with constant k greater than zero. The units of k are inverse time, so multiplying by N gives amount per unit time. Separating variables gives dN/N=−k dt. Integrating between the initial and later states yields ln(N/N₀)=−kt. Exponentiating gives N=N₀ exp(−kt), which remains positive at every finite time under the stated ideal assumptions."
+        },
+        {
+          "heading": "Understand the half-life",
+          "text": "Define H as the time at which the amount equals half its initial value. Then exp(−kH)=1/2, giving H=ln(2)/k. Substitution yields N(t)=N₀2^(−t/H). The model predicts that successive half-life intervals lose the same fraction but different absolute quantities. Starting from 80 units, the losses over three intervals are 40, 20 and 10, leaving ten units. The sum of remaining amount and cumulative loss equals the starting amount if no source enters."
+        },
+        {
+          "heading": "Check the structure against observations",
+          "text": "When a positive observed signal is consistent with first-order decay and has negligible background, plotting its natural logarithm against time should approximately give a straight line with slope −k. A nonzero background, mixed processes or varying conditions can change that pattern. Do not take the logarithm of zero or negative values without addressing the measurement model. Inspect residuals and uncertainty, and distinguish a fitted curve from evidence for a unique physical mechanism."
+        },
+        {
+          "heading": "Use the classroom model as a testable claim",
+          "text": "The interactive timeline fixes the starting amount at 80 while allowing the elapsed time and half-life to vary. Its graph represents a calculated idealization, not measurements of a real substance. Predict how changing H at fixed t changes the remaining amount before moving the control. Record two scenarios with the units and assumptions. A useful explanation connects the change in the graph to the exponential relationship rather than merely reporting the value shown by the interface."
+        }
+      ],
+      "exercise": "An amount of 80 has a four-hour half-life. When does it reach ten in the ideal model?",
+      "answer": "Ten is one eighth of 80, or three halvings. Three intervals of four hours give 12 hours."
+    },
+    {
+      "id": "methods-thermal-mixing",
+      "field": "Scientific inquiry",
+      "title": "Conservation and the weighted temperature",
+      "intro": "Thermal equilibrium is a useful case of conservation reasoning. A temperature is not an amount of energy, so the arithmetic mean is not generally the correct final state.",
+      "sections": [
+        {
+          "heading": "Define a closed thermal model",
+          "text": "Take two bodies at different initial temperatures. Assume they exchange energy only with one another, have constant positive heat capacities, undergo no phase change and eventually reach the same final temperature. Write the heat capacities as Cw and Cc, in energy per temperature interval. An energy change for either body is its heat capacity multiplied by the temperature difference. This simplified account deliberately excludes the thermal capacity of a container and any heat exchange with the surroundings."
+        },
+        {
+          "heading": "Derive the final temperature",
+          "text": "The warmer body's energy change is Cw(Tf−Tw), and the cooler body's change is Cc(Tf−Tc). Conservation sets their sum to zero. Collecting the final-temperature terms gives (Cw+Cc)Tf=CwTw+CcTc. Dividing gives a weighted mean. If both heat capacities are equal, the result is the ordinary mean. If one is much larger, the equilibrium temperature is correspondingly closer to that body's initial temperature. This follows from the algebra without introducing a new rule."
+        },
+        {
+          "heading": "Verify limiting cases and units",
+          "text": "Let the cooler starting temperature be 20°C and the warm one 60°C, and define r=Cw/Cc. The result is (60r+20)/(r+1). At r=1, the result is 40°C. At r=1/3, it is 30°C. As r tends toward zero, the prediction tends toward 20°C; as r grows large, it approaches 60°C. Each result lies between the starting temperatures. Checking this range is an independent sanity test of the equation."
+        },
+        {
+          "heading": "The limits of a temperature prediction",
+          "text": "The model supplies an equilibrium temperature, not the time needed to reach it. Heat-transfer rates depend on contact, material properties, geometry and surrounding conditions. If the heat capacities depend strongly on temperature, or if a phase change occurs, a different energy relationship is needed. A real measurement would require appropriate equipment and a safe supervised procedure. The interactive balance chamber is a paper-and-screen model intended to isolate conservation and weighting, not an instruction to manipulate hot materials."
+        }
+      ],
+      "exercise": "Warm heat capacity is twice the cooler heat capacity; initial temperatures are 50°C and 20°C. Calculate the result.",
+      "answer": "Tf=(2×50+20)/3=40°C. It lies within the initial range, closer to the warmer temperature."
+    },
+    {
+      "id": "methods-phase-interference",
+      "field": "Physics",
+      "title": "How waves reinforce and cancel",
+      "intro": "Two waves can combine into a larger or smaller displacement. The phase relationship explains the outcome of superposition at a point without implying that energy has disappeared.",
+      "sections": [
+        {
+          "heading": "Represent the individual waves",
+          "text": "Consider two sinusoidal signals with equal amplitude A and equal angular frequency. At a modeled location write their displacements as A sin θ and A sin(θ+φ), where θ changes with time and φ is their phase difference. The linear superposition assumption says the combined displacement is the sum. The same frequency allows a compact expression for the result; with different frequencies the amplitude envelope can vary over time."
+        },
+        {
+          "heading": "Derive the resultant amplitude",
+          "text": "Apply the trigonometric identity sin u+sin v=2 sin((u+v)/2) cos((u−v)/2). Substituting u=θ and v=θ+φ gives 2A cos(φ/2) sin(θ+φ/2). The amplitude is the absolute magnitude of the coefficient, 2A|cos(φ/2)|. The phase of the resulting sinusoid can also depend on the sign of the coefficient. A calculator expecting radians must convert a phase specified in degrees before evaluating the cosine."
+        },
+        {
+          "heading": "Three reference cases",
+          "text": "At zero phase difference, both waves have equal displacement at every instant, so the resultant amplitude is 2A. At 180 degrees they have opposite displacement and the modeled amplitude is zero. At 90 degrees the amplitude is √2 times A, not A or 2A. A useful verification compares these three analytical benchmarks with the computed graph. The amplitude varies nonlinearly with phase, and the symmetry around 180 degrees follows from the absolute cosine expression."
+        },
+        {
+          "heading": "Do not confuse displacement with energy",
+          "text": "A zero displacement at one location is not proof that the total energy of the physical system has vanished. Interference may redistribute energy in space, and the interaction of sources and fields requires a fuller physical model. The classroom graph does not represent spatial propagation or energy flux. It allows an investigation of a mathematical relation under linearity and equal-frequency assumptions. To extend the explanation, distinguish temporal phase, spatial path differences, boundary conditions and the specific physical quantity being measured."
+        }
+      ],
+      "exercise": "For single-wave amplitude 3 cm, find the combined amplitude at a phase difference of 120 degrees.",
+      "answer": "The phase half-angle is 60 degrees. The absolute cosine is 0.5, so the combined amplitude is 2×3×0.5=3 cm."
+    },
+    {
+      "id": "methods-saturation-kinetics",
+      "field": "Life sciences",
+      "title": "From substrate availability to a saturation curve",
+      "intro": "A bounded response cannot increase proportionally to its input forever. Enzyme kinetics provides a mathematical example of diminishing gains and the need to test model assumptions.",
+      "sections": [
+        {
+          "heading": "Read the model's quantities",
+          "text": "The Michaelis–Menten initial-rate model is v=Vmax S/(Km+S), where S is substrate concentration, Vmax is a limiting rate and Km has the same concentration units as S. Assume positive Km and fixed Vmax, and use the model under the kinetic conditions for which it is intended. The ratio S/(Km+S) is dimensionless, so v has the units of Vmax. This simple dimensional check prevents treating a concentration parameter as a reaction rate."
+        },
+        {
+          "heading": "Locate the half-maximum point",
+          "text": "When S equals Km, the numerator contains Km and the denominator contains twice Km. Thus v equals Vmax/2. At S=2Km the predicted rate is two thirds of Vmax, while at S=3Km it is three quarters. Equal increments of substrate produce smaller increments of rate as the concentration rises. The limiting rate is approached as S becomes large compared with Km, but is not reached at a finite positive S in the exact ideal equation."
+        },
+        {
+          "heading": "Interpret changes in the curve",
+          "text": "If Vmax remains fixed and Km increases, a larger substrate concentration is needed to reach half the maximum rate. This shifts the saturation curve without changing its stipulated limiting value. However, a fitted Km should not automatically be interpreted as a binding affinity in every mechanism. Estimating kinetic parameters requires suitable data over a range of concentrations, uncertainty assessment and attention to whether the model is appropriate. A similar-looking curve can arise from different underlying mechanisms."
+        },
+        {
+          "heading": "Separate calculation from experiment",
+          "text": "The interactive model sets Vmax at 12 relative rate units and lets the learner vary S and Km. At S=2 and Km=2 it returns six; at S=4 with the same Km it returns eight. These are computed teaching values, not measurements of a particular enzyme or organism. Predict the curve's behavior, record the calculated values and explain what evidence would be needed to fit a model to real data. Actual biological experiments require appropriate training, facilities and review."
+        }
+      ],
+      "exercise": "At what substrate concentration, expressed as a multiple of Km, is the model rate 90% of Vmax?",
+      "answer": "Solve S/(Km+S)=0.9. Then 0.1S=0.9Km, so S=9Km. The result is conditional on the ideal model."
     }
   ],
   "projects": [
