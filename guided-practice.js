@@ -2984,3 +2984,1027 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Reliable scores alone do not guarantee comparable measurement across groups."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-modus-ponens": {
+    "goal": "Symbolize the multiples-of-ten argument. Explain why validity and soundness differ.",
+    "steps": [
+      "Symbolize the multiples-of-ten argument.",
+      "Construct a counterexample to affirming the consequent.",
+      "Explain why validity and soundness differ."
+    ],
+    "transfer": "Test a conditional about prime numbers for valid detachment and invalid reversal.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Observing the consequent does not prove the antecedent."
+  },
+  "advanced:completion-scope-ambiguity": {
+    "goal": "Write two interpretations of a sentence containing all and not. Identify the interpretation supported by the report.",
+    "steps": [
+      "Write two interpretations of a sentence containing all and not.",
+      "Construct a mixed population separating them.",
+      "Identify the interpretation supported by the report."
+    ],
+    "transfer": "Compare everyone may enter with there is someone everyone may enter with, using explicit quantifiers.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Negating all is not the same as negating each."
+  },
+  "advanced:completion-argument-mapping": {
+    "goal": "Draw the mammal argument with two linked premises. Identify where a factual objection would attach.",
+    "steps": [
+      "Draw the mammal argument with two linked premises.",
+      "Draw two independent reports as convergent support.",
+      "Identify where a factual objection would attach."
+    ],
+    "transfer": "Map a hypothetical policy argument with one linked reason and one independent objection.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A visually elaborate argument map does not prove the claims."
+  },
+  "advanced:completion-base-rate-neglect": {
+    "goal": "Construct the two-by-two frequency table. Repeat with prevalence ten percent and unchanged test rates.",
+    "steps": [
+      "Construct the two-by-two frequency table.",
+      "Compute the positive predictive proportion.",
+      "Repeat with prevalence ten percent and unchanged test rates."
+    ],
+    "transfer": "Explain why a screening threshold may need re-evaluation in a population with different prevalence.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Sensitivity reverses the conditioning direction of positive predictive value."
+  },
+  "advanced:completion-defeasible-defaults": {
+    "goal": "Write the bird default and its penguin exception. Describe how the conclusion changes after new evidence.",
+    "steps": [
+      "Write the bird default and its penguin exception.",
+      "Distinguish the default from a universal implication.",
+      "Describe how the conclusion changes after new evidence."
+    ],
+    "transfer": "Design a toy library-return default with a more specific exception and explicit priority.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A default is not a deductive guarantee."
+  },
+  "advanced:completion-eulerian-network": {
+    "goal": "Draw the square and add a diagonal. Find an open traversal beginning and ending at the odd vertices.",
+    "steps": [
+      "Draw the square and add a diagonal.",
+      "Compute each degree.",
+      "Find an open traversal beginning and ending at the odd vertices."
+    ],
+    "transfer": "Construct a connected six-edge graph with all even degrees and exhibit its circuit.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Eulerian edge coverage is not Hamiltonian vertex coverage."
+  },
+  "advanced:completion-feedback-gain": {
+    "goal": "Solve the scalar feedback equation. Explain how delay can invalidate a static stability inference.",
+    "steps": [
+      "Solve the scalar feedback equation.",
+      "Compute the closed-loop gain at A=10 and A=20.",
+      "Explain how delay can invalidate a static stability inference."
+    ],
+    "transfer": "Compare the percentage change in open-loop and closed-loop gain under a ten percent forward-gain increase.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Negative feedback is not an unconditional guarantee of stability."
+  },
+  "advanced:completion-renewal-residual": {
+    "goal": "Compute the first two moments of the example intervals. Compare with fixed intervals of two minutes.",
+    "steps": [
+      "Compute the first two moments of the example intervals.",
+      "Evaluate the residual-time formula.",
+      "Compare with fixed intervals of two minutes."
+    ],
+    "transfer": "Derive the length-biased interval probabilities for intervals of two and six minutes occurring equally often.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Sampling at random times differs from sampling at event boundaries."
+  },
+  "advanced:completion-network-assortativity": {
+    "goal": "List endpoint degree pairs for a five-vertex star. Explain why a regular graph can have undefined degree correlation.",
+    "steps": [
+      "List endpoint degree pairs for a five-vertex star.",
+      "Compare with a path graph.",
+      "Explain why a regular graph can have undefined degree correlation."
+    ],
+    "transfer": "Construct two small graphs with different component structure and discuss why degree correlation cannot capture that difference.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Assortativity alone does not characterize a network's topology."
+  },
+  "advanced:completion-inventory-bullwhip": {
+    "goal": "Calculate the variance ratio. Specify matched sampling intervals for a comparison.",
+    "steps": [
+      "Calculate the variance ratio.",
+      "Identify one possible batching mechanism.",
+      "Specify matched sampling intervals for a comparison."
+    ],
+    "transfer": "Simulate weekly purchases of ten units with orders placed only every four weeks and compare variability.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Order variability is not necessarily customer-demand variability."
+  },
+  "advanced:completion-euler-polynomial": {
+    "goal": "Evaluate the example at one and two. Verify the quotient identity by multiplication.",
+    "steps": [
+      "Evaluate the example at one and two.",
+      "Divide the polynomial by x−1.",
+      "Verify the quotient identity by multiplication."
+    ],
+    "transfer": "Find a cubic with a double root at two and test both p(2) and p′(2).",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A zero remainder does not determine root multiplicity."
+  },
+  "advanced:completion-gram-schmidt": {
+    "goal": "Compute the projection coefficient. Normalize both orthogonal vectors.",
+    "steps": [
+      "Compute the projection coefficient.",
+      "Verify the dot product is zero.",
+      "Normalize both orthogonal vectors."
+    ],
+    "transfer": "Apply Gram–Schmidt to (1,0,1) and (0,1,1), then verify their span and orthogonality.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Orthogonalization preserves span, not the original vector lengths."
+  },
+  "advanced:completion-conditional-expectation": {
+    "goal": "Calculate both weighted contributions. Repeat when the first mode occurs 50% of the time.",
+    "steps": [
+      "Calculate both weighted contributions.",
+      "Compare with an unweighted mean.",
+      "Repeat when the first mode occurs 50% of the time."
+    ],
+    "transfer": "Decompose the expectation of a fair die by whether its value is even or odd.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Conditional averages need the correct group probabilities."
+  },
+  "advanced:completion-chebyshev-bound": {
+    "goal": "Convert a twelve-unit deviation into standard deviations. Compare with a three-point distribution having the stated mean and variance.",
+    "steps": [
+      "Convert a twelve-unit deviation into standard deviations.",
+      "Calculate the bound.",
+      "Compare with a three-point distribution having the stated mean and variance."
+    ],
+    "transfer": "Find a deviation threshold that guarantees at most five percent probability by Chebyshev's inequality.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An upper bound is not necessarily a sharp probability prediction."
+  },
+  "advanced:completion-power-series-radius": {
+    "goal": "Identify the common ratio. Check both boundary points.",
+    "steps": [
+      "Identify the common ratio.",
+      "Derive the open convergence interval.",
+      "Check both boundary points."
+    ],
+    "transfer": "Analyze Σ xⁿ/n for n≥1 and compare its two endpoints.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A radius does not settle endpoint convergence."
+  },
+  "advanced:completion-raoult-law": {
+    "goal": "Calculate both partial pressures. Explain the difference between liquid and vapor composition.",
+    "steps": [
+      "Calculate both partial pressures.",
+      "Compute total pressure and vapor fractions.",
+      "Explain the difference between liquid and vapor composition."
+    ],
+    "transfer": "Repeat for liquid mole fractions 0.8 and 0.2 at the same pure pressures.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Equal liquid mole fractions do not imply equal vapor mole fractions."
+  },
+  "advanced:completion-beer-lambert": {
+    "goal": "Calculate the example absorbance. Describe why a blank is useful.",
+    "steps": [
+      "Calculate the example absorbance.",
+      "Find the transmittance 10 raised to negative absorbance.",
+      "Describe why a blank is useful."
+    ],
+    "transfer": "Compare two path lengths at fixed concentration and check whether observed absorbances scale proportionally.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Absorbance is logarithmic in transmittance, not a direct percent of light absorbed."
+  },
+  "advanced:completion-electrolysis-charge": {
+    "goal": "Compute electron amount for the example. Explain how current efficiency changes product yield.",
+    "steps": [
+      "Compute electron amount for the example.",
+      "Repeat for a two-electron transformation.",
+      "Explain how current efficiency changes product yield."
+    ],
+    "transfer": "Calculate theoretical product amount for a hypothetical three-electron transformation at 50% current efficiency.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The ideal charge-to-product relation assumes a specified reaction and current efficiency."
+  },
+  "advanced:completion-isotope-abundance": {
+    "goal": "Verify the fractions sum to one. Repeat using equal abundances.",
+    "steps": [
+      "Verify the fractions sum to one.",
+      "Calculate their weighted mass contributions.",
+      "Repeat using equal abundances."
+    ],
+    "transfer": "Infer the heavier isotope fraction from a hypothetical two-isotope mean of 11.4 with masses ten and twelve.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Atomic mass of a mixture is not generally an unweighted isotope average."
+  },
+  "advanced:completion-chemical-rate-integral": {
+    "goal": "Derive the reciprocal concentration equation by separation. Compare half-lives for two initial concentrations.",
+    "steps": [
+      "Derive the reciprocal concentration equation by separation.",
+      "Calculate concentration after four seconds.",
+      "Compare half-lives for two initial concentrations."
+    ],
+    "transfer": "Explain how a reciprocal concentration plot could distinguish this model from a first-order model.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Not every reaction involving two molecules follows this specific single-reactant rate law."
+  },
+  "advanced:completion-strain-gauge": {
+    "goal": "Convert 500 microstrain to a fraction. Identify two sources of measurement error.",
+    "steps": [
+      "Convert 500 microstrain to a fraction.",
+      "Calculate the resistance change.",
+      "Identify two sources of measurement error."
+    ],
+    "transfer": "Compare tensile and compressive strain for a positive gauge factor.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A local strain reading is not a full structural stress analysis."
+  },
+  "advanced:completion-pwm-average": {
+    "goal": "Compute average and RMS voltage. Compare with constant 3 V operation.",
+    "steps": [
+      "Compute average and RMS voltage.",
+      "Calculate mean power into a hypothetical 12 Ω resistor.",
+      "Compare with constant 3 V operation."
+    ],
+    "transfer": "Repeat the calculations at a duty cycle of one half.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Average voltage and RMS voltage characterize different effects."
+  },
+  "advanced:completion-hydraulic-pascal": {
+    "goal": "Compute the output force. Compare ideal input and output work.",
+    "steps": [
+      "Compute the output force.",
+      "Find output displacement for 5 cm input travel.",
+      "Compare ideal input and output work."
+    ],
+    "transfer": "Analyze a fictional system with an output piston half the input area.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Hydraulic force multiplication does not create energy."
+  },
+  "advanced:completion-beam-section": {
+    "goal": "Compute the two section moments. Explain why section orientation matters.",
+    "steps": [
+      "Compute the two section moments.",
+      "Check the length-to-fourth units.",
+      "Explain why section orientation matters."
+    ],
+    "transfer": "Compare a rectangular section with a square of equal area under the same bending axis convention.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Area alone does not determine bending stiffness."
+  },
+  "advanced:completion-process-capability": {
+    "goal": "Compute both indices for the centered example. Explain the difference between specifications and control limits.",
+    "steps": [
+      "Compute both indices for the centered example.",
+      "Repeat for mean 10.4 mm.",
+      "Explain the difference between specifications and control limits."
+    ],
+    "transfer": "Compare two fictional processes with identical Cp but different means and Cpk.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Capability indices are not substitutes for establishing process stability."
+  },
+  "advanced:completion-psychological-reactance": {
+    "goal": "Identify the manipulated feature in the learning example. List an alternative explanation for resistance.",
+    "steps": [
+      "Identify the manipulated feature in the learning example.",
+      "Specify a possible measure of perceived freedom.",
+      "List an alternative explanation for resistance."
+    ],
+    "transfer": "Design a fictional randomized comparison of two equally informative instructional messages.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Disagreement is not by itself a diagnosis of psychological reactance."
+  },
+  "advanced:completion-virtue-epistemology": {
+    "goal": "Identify the investigator's relevant intellectual trait. Compare reliable competence and responsible motivation.",
+    "steps": [
+      "Identify the investigator's relevant intellectual trait.",
+      "Explain why the corrected belief still needs evidence.",
+      "Compare reliable competence and responsible motivation."
+    ],
+    "transfer": "Construct a hypothetical case where intellectual courage without care leads to an unjustified conclusion.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Intellectual virtue is not infallibility."
+  },
+  "advanced:completion-procedural-justice": {
+    "goal": "Identify three safeguards in the panel example. Propose a transparent appeal mechanism.",
+    "steps": [
+      "Identify three safeguards in the panel example.",
+      "Explain why outcomes and procedures differ.",
+      "Propose a transparent appeal mechanism."
+    ],
+    "transfer": "Compare two fictional allocation procedures yielding the same distribution but differing in participation and transparency.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Fair outcomes and fair procedures are distinct evaluative dimensions."
+  },
+  "advanced:completion-moral-responsibility-control": {
+    "goal": "Identify the agent's options and constraints. Compare alternative-possibility and reasons-responsive analyses.",
+    "steps": [
+      "Identify the agent's options and constraints.",
+      "Distinguish causation from responsibility.",
+      "Compare alternative-possibility and reasons-responsive analyses."
+    ],
+    "transfer": "Construct two fictional cases with equal causal contribution but different levels of coercion.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Causal participation is not identical to full moral responsibility."
+  },
+  "advanced:completion-cognitive-dissonance": {
+    "goal": "Identify the potentially inconsistent cognitions. Propose evidence distinguishing rationalization from evidence-based revision.",
+    "steps": [
+      "Identify the potentially inconsistent cognitions.",
+      "Describe two possible responses.",
+      "Propose evidence distinguishing rationalization from evidence-based revision."
+    ],
+    "transfer": "Design a fictional experiment comparing opportunities to correct behavior with opportunities to justify it.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Not all belief change reflects cognitive dissonance."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-bloom-filter": {
+    "goal": "Draw the bit array in the example. Explain why clearing a shared bit is unsafe.",
+    "steps": [
+      "Draw the bit array in the example.",
+      "Trace an insertion and a negative query.",
+      "Explain why clearing a shared bit is unsafe."
+    ],
+    "transfer": "Design a small toy filter with a deliberate false positive and compare it with an exact set.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A Bloom filter's positive result is not proof of membership."
+  },
+  "advanced:completion-avl-rotation": {
+    "goal": "Draw the three nodes before rotation. Verify the in-order traversal.",
+    "steps": [
+      "Draw the three nodes before rotation.",
+      "Trace the pointer changes.",
+      "Verify the in-order traversal."
+    ],
+    "transfer": "Trace insertion of 30, 10 and 20 and explain why a double rotation is needed.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Balancing a search tree must not change its in-order key sequence."
+  },
+  "advanced:completion-b-tree": {
+    "goal": "Draw a node with separators 20 and 50. Explain how a full node can split.",
+    "steps": [
+      "Draw a node with separators 20 and 50.",
+      "Route keys 10, 35 and 70.",
+      "Explain how a full node can split."
+    ],
+    "transfer": "Compare the approximate height of ideal binary and ten-way indexes containing one million entries.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "B-tree terminology and occupancy bounds vary by implementation."
+  },
+  "advanced:completion-breadth-first": {
+    "goal": "Trace the queue from A. Reconstruct a shortest path to D.",
+    "steps": [
+      "Trace the queue from A.",
+      "Record distance and predecessor values.",
+      "Reconstruct a shortest path to D."
+    ],
+    "transfer": "Construct a weighted graph where the fewest-edge route is more expensive than another route.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Breadth-first search is not a general weighted shortest-path algorithm."
+  },
+  "advanced:completion-depth-first": {
+    "goal": "Trace discovery and finish times for the example. Explain why C→A proves a cycle.",
+    "steps": [
+      "Trace discovery and finish times for the example.",
+      "Mark the active stack at each step.",
+      "Explain why C→A proves a cycle."
+    ],
+    "transfer": "Construct an acyclic directed graph with an edge to a finished vertex and trace its DFS.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A visited mark alone cannot distinguish directed back edges from all other edges."
+  },
+  "advanced:completion-dijkstra-weighted": {
+    "goal": "Initialize the tentative distances. Trace the improvement to B.",
+    "steps": [
+      "Initialize the tentative distances.",
+      "Finalize A and C in order.",
+      "Trace the improvement to B."
+    ],
+    "transfer": "Construct a three-vertex directed graph where a negative edge invalidates premature finalization.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Dijkstra requires nonnegative edge weights for its standard guarantee."
+  },
+  "advanced:completion-memoization": {
+    "goal": "Draw the recursive call tree for F(5). Compare distinct cached computations with recursive calls.",
+    "steps": [
+      "Draw the recursive call tree for F(5).",
+      "Identify repeated indices.",
+      "Compare distinct cached computations with recursive calls."
+    ],
+    "transfer": "Design a cache key for a fictional calculation that depends on both an input and a configuration revision.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A cache key must represent all relevant dependencies."
+  },
+  "advanced:completion-bipartite-color": {
+    "goal": "Color a four-cycle. Identify the exact conflicting edge.",
+    "steps": [
+      "Color a four-cycle.",
+      "Attempt to color a triangle.",
+      "Identify the exact conflicting edge."
+    ],
+    "transfer": "Determine whether adding a diagonal to an even cycle always preserves its bipartiteness; provide a counterexample.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The absence of conflicts in one connected component does not certify every component."
+  },
+  "advanced:completion-kmp-prefix": {
+    "goal": "List the proper prefixes of ABAB. Build the prefix-length table for A, AB, ABA and ABAB.",
+    "steps": [
+      "List the proper prefixes of ABAB.",
+      "Identify their matching suffixes.",
+      "Build the prefix-length table for A, AB, ABA and ABAB."
+    ],
+    "transfer": "Trace a pattern search for ABAB in ABACABAB and identify the reuse after a mismatch.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A proper prefix cannot be the entire string."
+  },
+  "advanced:completion-huffman-tree": {
+    "goal": "Combine the two least probable symbols. Compute its weighted average depth.",
+    "steps": [
+      "Combine the two least probable symbols.",
+      "Draw the resulting binary tree.",
+      "Compute its weighted average depth."
+    ],
+    "transfer": "Construct a Huffman code for probabilities 0.4, 0.3, 0.2 and 0.1 and compute average length.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Prefix-free coding is not equivalent to assigning every symbol a fixed-length code."
+  },
+  "advanced:completion-transaction-isolation": {
+    "goal": "Trace both transactions' reads. Check the availability invariant after both commit.",
+    "steps": [
+      "Trace both transactions' reads.",
+      "Trace their separate writes.",
+      "Check the availability invariant after both commit."
+    ],
+    "transfer": "Design a fictional inventory reservation invariant that could be violated by concurrent updates to different records.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Absence of same-row write conflicts does not guarantee serializability."
+  },
+  "advanced:completion-elastic-spring-series": {
+    "goal": "Calculate the series equivalent stiffness. Compare with the parallel configuration.",
+    "steps": [
+      "Calculate the series equivalent stiffness.",
+      "Find extension under a 20 N force.",
+      "Compare with the parallel configuration."
+    ],
+    "transfer": "Derive the equivalent stiffness of three identical springs in series and in parallel.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Static equivalent stiffness does not determine every distributed dynamic mode."
+  },
+  "advanced:completion-rolling-motion": {
+    "goal": "Write the hoop's total kinetic energy in terms of v. Compare the predicted speeds after the same drop.",
+    "steps": [
+      "Write the hoop's total kinetic energy in terms of v.",
+      "Repeat for a uniform solid disk.",
+      "Compare the predicted speeds after the same drop."
+    ],
+    "transfer": "Derive the ideal acceleration of a rolling solid sphere on an incline from energy conservation.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Rolling without slipping does not imply zero rotation or zero friction."
+  },
+  "advanced:completion-angular-impulse": {
+    "goal": "Compute the example impulse. Explain why torque impulse is not work.",
+    "steps": [
+      "Compute the example impulse.",
+      "Reverse torque for one additional second and find net impulse.",
+      "Explain why torque impulse is not work."
+    ],
+    "transfer": "Compare two torque-time profiles with equal total impulse but different durations.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Angular impulse and rotational work are different quantities."
+  },
+  "advanced:completion-electric-potential-energy": {
+    "goal": "Convert microcoulombs to coulombs. Repeat for a negative charge.",
+    "steps": [
+      "Convert microcoulombs to coulombs.",
+      "Compute energy change and field work.",
+      "Repeat for a negative charge."
+    ],
+    "transfer": "Analyze the sign of potential-energy change for positive and negative charges moving through both potential increases and decreases.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Electric potential and charge potential energy are not interchangeable."
+  },
+  "advanced:completion-kirchhoff-loop": {
+    "goal": "Choose a loop direction. Solve for current and both drops.",
+    "steps": [
+      "Choose a loop direction.",
+      "Write the signed loop equation.",
+      "Solve for current and both drops."
+    ],
+    "transfer": "Analyze two opposing ideal voltage sources in a simple series-resistance loop.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Loop equations require consistent orientation and all relevant electromotive forces."
+  },
+  "advanced:completion-transformer-ratios": {
+    "goal": "Calculate the voltage ratio. Explain why changing flux matters.",
+    "steps": [
+      "Calculate the voltage ratio.",
+      "Compare currents under an ideal equal-power assumption.",
+      "Explain why changing flux matters."
+    ],
+    "transfer": "Compare two hypothetical turns ratios for the same input voltage and power.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Transformer ratios assume ideal coupling and an appropriate varying input."
+  },
+  "advanced:completion-thermal-entropy": {
+    "goal": "Compute the example entropy change. Explain why system and total entropy differ.",
+    "steps": [
+      "Compute the example entropy change.",
+      "Reverse the reversible transfer and find its sign.",
+      "Explain why system and total entropy differ."
+    ],
+    "transfer": "Compute total entropy change when 600 J moves directly from a 400 K reservoir to a 300 K reservoir.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Irreversible entropy changes cannot always be computed from actual heat divided by one temperature."
+  },
+  "advanced:completion-acoustic-standing-resonance": {
+    "goal": "Compute the amplitude coefficient. Reverse the media and compare coefficient sign.",
+    "steps": [
+      "Compute the amplitude coefficient.",
+      "Square it for reflected intensity fraction.",
+      "Reverse the media and compare coefficient sign."
+    ],
+    "transfer": "Analyze normal-incidence reflection for an impedance ratio of nine to one.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Pressure amplitude fraction and reflected intensity fraction are not the same."
+  },
+  "advanced:completion-compton-shift": {
+    "goal": "Evaluate the angle factor at zero and ninety degrees. Explain the significance of photon momentum.",
+    "steps": [
+      "Evaluate the angle factor at zero and ninety degrees.",
+      "Evaluate it at 180 degrees.",
+      "Explain the significance of photon momentum."
+    ],
+    "transfer": "Compare ideal shifts at sixty and one hundred twenty degrees using their cosine values.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The formula assumes a free target electron initially at rest."
+  },
+  "advanced:completion-de-broglie": {
+    "goal": "Write the nonrelativistic wavelength expression. Identify why a relativistic correction can matter.",
+    "steps": [
+      "Write the nonrelativistic wavelength expression.",
+      "Compare particles of equal speed and different masses.",
+      "Identify why a relativistic correction can matter."
+    ],
+    "transfer": "Compare two hypothetical particles with equal momentum but different mass and explain their wavelengths.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Matter-wave wavelength is not a particle's physical diameter."
+  },
+  "advanced:completion-lorentz-time": {
+    "goal": "Compute γ for 0.6c. Explain which clock measures proper time.",
+    "steps": [
+      "Compute γ for 0.6c.",
+      "Calculate laboratory elapsed time.",
+      "Explain which clock measures proper time."
+    ],
+    "transfer": "Compare γ at 0.6c and 0.8c and interpret their difference.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Proper time refers to the events along the clock's worldline."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-mitosis-meiosis": {
+    "goal": "Draw three homologous pairs before replication. Represent sister-chromatid separation in meiosis II.",
+    "steps": [
+      "Draw three homologous pairs before replication.",
+      "Represent homolog separation in meiosis I.",
+      "Represent sister-chromatid separation in meiosis II."
+    ],
+    "transfer": "Trace DNA content and chromosome number separately through a hypothetical 2n=4 meiosis.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "DNA replication is not equivalent to a change in ploidy."
+  },
+  "advanced:completion-operon-control": {
+    "goal": "Draw a promoter, operator and downstream genes. Identify where repression and activation act.",
+    "steps": [
+      "Draw a promoter, operator and downstream genes.",
+      "Compare four glucose-lactose conditions.",
+      "Identify where repression and activation act."
+    ],
+    "transfer": "Design a fictional reporter experiment distinguishing loss of repression from loss of activation.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The lac operon is not controlled by lactose alone."
+  },
+  "advanced:completion-membrane-potential": {
+    "goal": "Identify the concentration ratio convention. Explain how reversing charge changes the sign.",
+    "steps": [
+      "Identify the concentration ratio convention.",
+      "Compute the logarithm for a tenfold ratio.",
+      "Explain how reversing charge changes the sign."
+    ],
+    "transfer": "Compare hypothetical potassium-like and chloride-like ions with equal inside-to-outside concentration ratios.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An individual equilibrium potential is not automatically the whole-cell membrane voltage."
+  },
+  "advanced:completion-antibody-affinity": {
+    "goal": "Write the equilibrium binding expression. Compare with Kd=6 nM at the same concentrations.",
+    "steps": [
+      "Write the equilibrium binding expression.",
+      "Calculate occupancy at 2 and 6 nM for Kd=2 nM.",
+      "Compare with Kd=6 nM at the same concentrations."
+    ],
+    "transfer": "Explain why a multivalent binding experiment may not estimate single-site affinity directly.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Affinity and avidity are distinct binding concepts."
+  },
+  "advanced:completion-receptor-signaling": {
+    "goal": "Draw the two activation levels. Identify one process that could limit amplification.",
+    "steps": [
+      "Draw the two activation levels.",
+      "Calculate output if each intermediate modifies three substrates.",
+      "Identify one process that could limit amplification."
+    ],
+    "transfer": "Construct a hypothetical cascade with negative feedback and explain its expected response to sustained input.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Signal amplification does not imply unbounded or linear response."
+  },
+  "advanced:completion-oxygen-dissociation": {
+    "goal": "Identify P50 on a schematic sigmoid curve. Distinguish oxygen saturation from bound oxygen amount.",
+    "steps": [
+      "Identify P50 on a schematic sigmoid curve.",
+      "Compare two curves with different P50 values.",
+      "Distinguish oxygen saturation from bound oxygen amount."
+    ],
+    "transfer": "Explain how an unchanged saturation can coexist with changed oxygen content in two hypothetical samples.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Saturation and oxygen content are different measurements."
+  },
+  "advanced:completion-life-table": {
+    "goal": "Calculate both interval survival fractions. Compare conditional deaths with deaths as a fraction of the original cohort.",
+    "steps": [
+      "Calculate both interval survival fractions.",
+      "Find conditional mortality for each interval.",
+      "Compare conditional deaths with deaths as a fraction of the original cohort."
+    ],
+    "transfer": "Create a hypothetical three-age life table and identify the interval with highest conditional mortality.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Conditional mortality uses the population at risk at the interval's start."
+  },
+  "advanced:completion-metapopulation": {
+    "goal": "Solve the equilibrium equation. Explain what occurs when e exceeds c.",
+    "steps": [
+      "Solve the equilibrium equation.",
+      "Compare equilibria at two extinction rates.",
+      "Explain what occurs when e exceeds c."
+    ],
+    "transfer": "Analyze a fictional connectivity intervention that increases c while leaving e unchanged.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Stable patch occupancy need not imply stable occupancy of each patch."
+  },
+  "advanced:completion-phylogenetic-parsimony": {
+    "goal": "Draw both candidate splits. Compare scores for the character.",
+    "steps": [
+      "Draw both candidate splits.",
+      "Assign internal states to minimize changes.",
+      "Compare scores for the character."
+    ],
+    "transfer": "Add a second conflicting fictional character and compare total parsimony scores.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Minimum change count is a model-based criterion, not historical certainty."
+  },
+  "advanced:completion-competitive-exclusion": {
+    "goal": "Define a limiting resource and competitor density. Identify one coexistence mechanism omitted from a constant homogeneous model.",
+    "steps": [
+      "Define a limiting resource and competitor density.",
+      "Explain mutual invasibility.",
+      "Identify one coexistence mechanism omitted from a constant homogeneous model."
+    ],
+    "transfer": "Compare two fictional competition models, one with weak interspecific competition and one with strong competition.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Resource overlap alone does not establish inevitable exclusion."
+  },
+  "advanced:completion-soil-water-balance": {
+    "goal": "Sum the inputs and outputs separately. Identify one omitted flux that might matter.",
+    "steps": [
+      "Sum the inputs and outputs separately.",
+      "Compute the storage change.",
+      "Identify one omitted flux that might matter."
+    ],
+    "transfer": "Create a hypothetical dry-week balance and calculate irrigation needed to maintain storage under specified losses.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An unchanged storage volume does not imply absent water fluxes."
+  },
+  "advanced:completion-darcy-transmissivity": {
+    "goal": "Compute transmissivity. Repeat with half the saturated thickness.",
+    "steps": [
+      "Compute transmissivity.",
+      "Calculate flow per unit width at the stated gradient.",
+      "Repeat with half the saturated thickness."
+    ],
+    "transfer": "Compare two hypothetical layered aquifers using the sum of horizontal layer transmissivities.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Transmissivity is not the same quantity as hydraulic conductivity."
+  },
+  "advanced:completion-potential-temperature": {
+    "goal": "Explain why temperatures must use kelvins. Compare two parcels at equal temperature but different pressure.",
+    "steps": [
+      "Explain why temperatures must use kelvins.",
+      "Calculate θ at the reference pressure.",
+      "Compare two parcels at equal temperature but different pressure."
+    ],
+    "transfer": "Use an ideal dry potential-temperature profile to explain the qualitative difference between stable and unstable stratification.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Actual temperature and potential temperature are distinct variables."
+  },
+  "advanced:completion-latent-heat-flux": {
+    "goal": "Convert evaporation depth or mass to mass flux. Explain why surface drying can change the flux.",
+    "steps": [
+      "Convert evaporation depth or mass to mass flux.",
+      "Calculate the latent energy transfer.",
+      "Explain why surface drying can change the flux."
+    ],
+    "transfer": "Compare two fictional surfaces with equal total available energy but different partitions between sensible and latent heat.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Latent heat flux depends on phase-change rate, not temperature alone."
+  },
+  "advanced:completion-pressure-gradient-ocean": {
+    "goal": "Calculate gauge pressure at ten metres. Explain the difference between gauge and absolute pressure.",
+    "steps": [
+      "Calculate gauge pressure at ten metres.",
+      "Repeat at twenty metres.",
+      "Explain the difference between gauge and absolute pressure."
+    ],
+    "transfer": "Compute the pressure increment through two hypothetical layers with different constant densities.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Pressure-depth proportionality assumes constant density and gravity."
+  },
+  "advanced:completion-ocean-ekman": {
+    "goal": "Compute the transport magnitude. Explain why the equatorial limit is problematic.",
+    "steps": [
+      "Compute the transport magnitude.",
+      "Draw the integrated direction in each hemisphere.",
+      "Explain why the equatorial limit is problematic."
+    ],
+    "transfer": "Use a fictional coastal wind direction to reason qualitatively about offshore or onshore Ekman transport.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Ekman transport is a depth-integrated quantity, not a single surface velocity."
+  },
+  "advanced:completion-clausius-clapeyron": {
+    "goal": "Calculate the derivative at 290 K. Explain how relative humidity depends on both vapor pressures.",
+    "steps": [
+      "Calculate the derivative at 290 K.",
+      "Repeat at 300 K.",
+      "Explain how relative humidity depends on both vapor pressures."
+    ],
+    "transfer": "Estimate the small-temperature-change saturation-pressure ratio for a hypothetical two-kelvin warming.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Saturation vapor pressure is not a direct prediction of atmospheric water content."
+  },
+  "advanced:completion-radiative-emissivity": {
+    "goal": "Write the emitted flux expression. Distinguish emitted from net outgoing flux.",
+    "steps": [
+      "Write the emitted flux expression.",
+      "Compare the two emissivities.",
+      "Distinguish emitted from net outgoing flux."
+    ],
+    "transfer": "Analyze a fictional surface warmer than its surrounding enclosure and determine the sign of net radiation.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Zero net radiation does not mean zero emission."
+  },
+  "advanced:completion-plate-motion": {
+    "goal": "Draw the perpendicular and tangential axes. Determine the angle relative to one axis.",
+    "steps": [
+      "Draw the perpendicular and tangential axes.",
+      "Calculate the velocity magnitude.",
+      "Determine the angle relative to one axis."
+    ],
+    "transfer": "Compare two fictional boundaries with equal relative speed but different component directions.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Relative velocity does not uniquely identify the driving forces."
+  },
+  "advanced:completion-sediment-shields": {
+    "goal": "Check the units of the numerator and denominator. Explain why critical thresholds can vary.",
+    "steps": [
+      "Check the units of the numerator and denominator.",
+      "Compare the parameter for two grain diameters.",
+      "Explain why critical thresholds can vary."
+    ],
+    "transfer": "Compare two hypothetical beds with different grain density at equal stress and diameter.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An incipient-motion threshold is not a complete transport-rate equation."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-cross-price-elasticity": {
+    "goal": "Calculate the approximate elasticity. Identify one condition that must be held fixed.",
+    "steps": [
+      "Calculate the approximate elasticity.",
+      "Compare its sign with a hypothetical negative response.",
+      "Identify one condition that must be held fixed."
+    ],
+    "transfer": "Design a fictional price experiment estimating cross-price elasticity while controlling a common demand shock.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Cross-price elasticity is a response measure rather than a simple correlation."
+  },
+  "advanced:completion-consumer-budget": {
+    "goal": "Find both intercepts. Recompute the boundary if the first price doubles.",
+    "steps": [
+      "Find both intercepts.",
+      "Check whether bundle (8,6) is affordable.",
+      "Recompute the boundary if the first price doubles."
+    ],
+    "transfer": "Compare two fictional households with equal budgets but different relative prices and identify their feasible sets.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Affordability alone does not determine preferred consumption."
+  },
+  "advanced:completion-cournot-competition": {
+    "goal": "Derive the first firm's marginal revenue. Compute equilibrium price and profit before fixed costs.",
+    "steps": [
+      "Derive the first firm's marginal revenue.",
+      "Solve the symmetric best-response equation.",
+      "Compute equilibrium price and profit before fixed costs."
+    ],
+    "transfer": "Repeat with hypothetical marginal cost twenty and compare total output.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Cournot quantity competition is not a universal description of strategic markets."
+  },
+  "advanced:completion-bertrand-competition": {
+    "goal": "Describe a firm's incentive when both prices exceed cost. Identify a capacity assumption.",
+    "steps": [
+      "Describe a firm's incentive when both prices exceed cost.",
+      "Explain why below-cost sales are unattractive in the standard model.",
+      "Identify a capacity assumption."
+    ],
+    "transfer": "Construct a differentiated-product scenario in which a small price cut does not capture all customers.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The marginal-cost result depends on restrictive model assumptions."
+  },
+  "advanced:completion-price-floor": {
+    "goal": "Solve the unrestricted equilibrium. Distinguish actual transactions from offered supply.",
+    "steps": [
+      "Solve the unrestricted equilibrium.",
+      "Calculate quantities at the binding floor.",
+      "Distinguish actual transactions from offered supply."
+    ],
+    "transfer": "Compare a hypothetical price floor with a government purchasing program that absorbs excess units.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A price floor does not imply that all offered units are transacted."
+  },
+  "advanced:completion-fiscal-multiplier": {
+    "goal": "Derive the equilibrium income equation. Repeat with c=0.5.",
+    "steps": [
+      "Derive the equilibrium income equation.",
+      "Calculate the example's output change.",
+      "Repeat with c=0.5."
+    ],
+    "transfer": "Extend the hypothetical model to proportional taxes and derive the revised multiplier algebraically.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A theoretical multiplier is not automatically an empirical policy effect."
+  },
+  "advanced:completion-money-velocity": {
+    "goal": "Calculate velocity for the example. Explain why an identity is not a causal model.",
+    "steps": [
+      "Calculate velocity for the example.",
+      "Repeat after money doubles at fixed nominal output.",
+      "Explain why an identity is not a causal model."
+    ],
+    "transfer": "Construct two hypothetical economies with identical money growth but different nominal-output growth and infer velocity changes.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "MV=PY does not assume velocity is constant."
+  },
+  "advanced:completion-balance-of-payments": {
+    "goal": "Identify the current-account transaction in the example. Explain why errors and omissions may be recorded.",
+    "steps": [
+      "Identify the current-account transaction in the example.",
+      "Describe its financial counterpart without imposing a sign convention.",
+      "Explain why errors and omissions may be recorded."
+    ],
+    "transfer": "Construct a hypothetical export settled through a financial claim and trace both sides of the transaction.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A current-account balance alone does not establish economic health."
+  },
+  "advanced:completion-moral-hazard": {
+    "goal": "Identify the hidden action in the warranty example. Propose one trade-off between protection and monitoring.",
+    "steps": [
+      "Identify the hidden action in the warranty example.",
+      "Describe the incentive change from full coverage.",
+      "Propose one trade-off between protection and monitoring."
+    ],
+    "transfer": "Compare fictional contracts with different risk sharing and monitoring costs.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Moral hazard does not by itself imply a moral failing."
+  },
+  "advanced:completion-repeated-games": {
+    "goal": "Compute the discounted cooperation payoff. Solve their inequality.",
+    "steps": [
+      "Compute the discounted cooperation payoff.",
+      "Compute the deviation-and-punishment payoff.",
+      "Solve their inequality."
+    ],
+    "transfer": "Change the fictional punishment payoff to two and recompute the threshold.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Deterring one deviation does not automatically verify every equilibrium requirement."
+  },
+  "advanced:completion-instrumental-variables": {
+    "goal": "Draw the proposed instrument-exposure-outcome graph. State one possible exclusion violation.",
+    "steps": [
+      "Draw the proposed instrument-exposure-outcome graph.",
+      "Compute the Wald ratio.",
+      "State one possible exclusion violation."
+    ],
+    "transfer": "Compare a fictional strong instrument with one having a near-zero treatment contrast and discuss uncertainty.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Instrument relevance is necessary but not sufficient for causal identification."
+  },
+  "advanced:completion-matching-overlap": {
+    "goal": "Identify a region without comparison units. Explain why balance is not an identification proof.",
+    "steps": [
+      "Identify a region without comparison units.",
+      "Describe one consequence of discarding it.",
+      "Explain why balance is not an identification proof."
+    ],
+    "transfer": "Construct fictional treated and untreated covariate lists and identify which units can be matched within a specified caliper.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Matching does not automatically establish exchangeability."
+  },
+  "advanced:completion-sensitivity-bounds": {
+    "goal": "Write the simplified bias adjustment. Find the bias value that would reduce the contrast to zero.",
+    "steps": [
+      "Write the simplified bias adjustment.",
+      "Calculate both ends of the range.",
+      "Find the bias value that would reduce the contrast to zero."
+    ],
+    "transfer": "Compare two hypothetical sensitivity ranges and explain why their scientific justification matters.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Sensitivity analysis is conditional rather than a universal guarantee."
+  },
+  "advanced:completion-meta-analysis": {
+    "goal": "Compute both inverse-variance weights. Compare with an unweighted average.",
+    "steps": [
+      "Compute both inverse-variance weights.",
+      "Calculate the weighted estimate.",
+      "Compare with an unweighted average."
+    ],
+    "transfer": "Add a fictional highly imprecise study and evaluate how much the pooled estimate changes.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Inverse-variance precision weighting does not remove systematic bias."
+  },
+  "advanced:completion-publication-bias": {
+    "goal": "Describe the selection process in the fictional field. Identify a source of information about missing studies.",
+    "steps": [
+      "Describe the selection process in the fictional field.",
+      "Explain why the visible mean may be biased.",
+      "Identify a source of information about missing studies."
+    ],
+    "transfer": "Design a review workflow using a hypothetical study registry to compare completed and published trials.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Funnel-plot asymmetry is not a unique diagnosis."
+  },
+  "advanced:completion-survival-censoring": {
+    "goal": "Draw an event and censoring timeline. Compute the next factor if one of three has an event.",
+    "steps": [
+      "Draw an event and censoring timeline.",
+      "Compute the first risk-set factor.",
+      "Compute the next factor if one of three has an event."
+    ],
+    "transfer": "Construct a fictional time-to-event dataset with two censored observations and trace each risk set.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Censoring is not the same as absence of the event forever."
+  },
+  "advanced:completion-likelihood-profile": {
+    "goal": "Identify the parameter of interest and nuisance parameter. Explain one regularity limitation of likelihood-ratio thresholds.",
+    "steps": [
+      "Identify the parameter of interest and nuisance parameter.",
+      "Describe the constrained optimization for three candidate values.",
+      "Explain one regularity limitation of likelihood-ratio thresholds."
+    ],
+    "transfer": "Compare a fictional profile-likelihood curve with a slice that holds nuisance parameters fixed.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Profiling is not equivalent to integrating over nuisance parameters."
+  },
+  "advanced:completion-simulation-study": {
+    "goal": "Calculate the example Monte Carlo error. Describe two data-generating mechanisms worth testing.",
+    "steps": [
+      "Calculate the example Monte Carlo error.",
+      "Compare it at four thousand replicates.",
+      "Describe two data-generating mechanisms worth testing."
+    ],
+    "transfer": "Design a fictional simulation evaluating interval coverage under symmetric and strongly skewed distributions.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Monte Carlo precision and real-world generalizability are distinct."
+  },
+  "advanced:completion-cross-validation-leakage": {
+    "goal": "Draw a five-fold training and evaluation sequence. Move feature selection inside the fold-specific pipeline.",
+    "steps": [
+      "Draw a five-fold training and evaluation sequence.",
+      "Locate the leakage in the example.",
+      "Move feature selection inside the fold-specific pipeline."
+    ],
+    "transfer": "Design a fictional grouped validation scheme where repeated measurements from the same individual never cross training and evaluation folds.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Splitting only the final estimator does not prevent preprocessing leakage."
+  },
+  "advanced:completion-estimand-missingness": {
+    "goal": "Define population, intervention and outcome for the example. Explain one missing-data issue for each.",
+    "steps": [
+      "Define population, intervention and outcome for the example.",
+      "Contrast assignment-policy and hypothetical no-switch questions.",
+      "Explain one missing-data issue for each."
+    ],
+    "transfer": "Construct a fictional study with treatment discontinuation and specify two distinct estimands before choosing analysis methods.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An estimator and an estimand are not interchangeable."
+  }
+});

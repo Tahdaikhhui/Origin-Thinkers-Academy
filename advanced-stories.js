@@ -2095,3 +2095,475 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Group-dependent item functioning or measurement parameters could contribute to the observed gap."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-modus-ponens": {
+    "scene": "A fictional classifier marks every square as a rectangle, and a displayed figure is a rectangle.",
+    "prompt": "Must it be a square?",
+    "reveal": "No. The reverse implication fails because nonsquare rectangles exist."
+  },
+  "completion-scope-ambiguity": {
+    "scene": "A virtual report states that not all sensors are working.",
+    "prompt": "Does that establish that none are working?",
+    "reveal": "No. At least one fails, but others may work."
+  },
+  "completion-argument-mapping": {
+    "scene": "A fictional reviewer rejects one of two independent records supporting an event.",
+    "prompt": "Must the other record become irrelevant?",
+    "reveal": "No. Convergent evidence can retain its own evidential contribution."
+  },
+  "completion-base-rate-neglect": {
+    "scene": "A virtual screening tool detects ninety percent of true cases.",
+    "prompt": "Does that imply ninety percent of positive results are true cases?",
+    "reveal": "No. The number of false positives and the underlying prevalence also matter."
+  },
+  "completion-defeasible-defaults": {
+    "scene": "A fictional knowledge base learns a new exception to an earlier default.",
+    "prompt": "Must it preserve its earlier provisional conclusion?",
+    "reveal": "No. The exception can legitimately defeat the default."
+  },
+  "completion-eulerian-network": {
+    "scene": "A fictional route inspector adds one diagonal to the square.",
+    "prompt": "Does the modified graph still admit a closed Eulerian circuit?",
+    "reveal": "No. The diagonal makes its two endpoints odd-degree vertices."
+  },
+  "completion-feedback-gain": {
+    "scene": "A virtual controller increases gain while retaining a long delay.",
+    "prompt": "Does the static gain formula prove the controller remains stable?",
+    "reveal": "No. Stability requires analysis of the dynamic loop, including delay."
+  },
+  "completion-renewal-residual": {
+    "scene": "A fictional passenger arrives at a stop at a random time rather than just after a departure.",
+    "prompt": "Are short and long intervals equally likely to contain that arrival?",
+    "reveal": "No. Longer intervals occupy more clock time and are more likely to be sampled."
+  },
+  "completion-network-assortativity": {
+    "scene": "A virtual analyst measures positive assortativity in a network.",
+    "prompt": "Does that establish the network has one connected component?",
+    "reveal": "No. Mixing patterns do not determine the number of components."
+  },
+  "completion-inventory-bullwhip": {
+    "scene": "A fictional supplier observes nearly constant customer purchases but highly irregular retailer orders.",
+    "prompt": "Must the upstream pattern reflect equivalent volatility in actual customer demand?",
+    "reveal": "No. Replenishment decisions and aggregation can amplify fluctuations independently of purchases."
+  },
+  "completion-euler-polynomial": {
+    "scene": "A virtual algebra checker finds p(3)=0.",
+    "prompt": "Does this alone prove that x−3 occurs twice as a factor?",
+    "reveal": "No. It establishes at least one factor, not its multiplicity."
+  },
+  "completion-gram-schmidt": {
+    "scene": "A virtual procedure obtains a zero residual for a new vector.",
+    "prompt": "Can it normalize that residual to a unit vector?",
+    "reveal": "No. Zero has no direction and cannot be divided by its norm."
+  },
+  "completion-conditional-expectation": {
+    "scene": "A virtual analyst averages the two mode means without weighting.",
+    "prompt": "Will this necessarily recover the overall mean?",
+    "reveal": "No. Modes with different probabilities must receive different weights."
+  },
+  "completion-chebyshev-bound": {
+    "scene": "A fictional analyst assumes the Chebyshev bound gives the exact probability of an extreme observation.",
+    "prompt": "Is this justified?",
+    "reveal": "No. The bound is an upper limit and may be far above the actual probability."
+  },
+  "completion-power-series-radius": {
+    "scene": "A virtual symbolic tool finds a radius of convergence equal to two.",
+    "prompt": "Does this determine convergence at both endpoints?",
+    "reveal": "No. Each endpoint requires a separate analysis."
+  },
+  "completion-raoult-law": {
+    "scene": "A fictional liquid contains equal amounts of two ideal components with unequal vapor pressures.",
+    "prompt": "Must the vapor contain equal mole fractions?",
+    "reveal": "No. The more volatile component contributes a larger fraction of the vapor."
+  },
+  "completion-beer-lambert": {
+    "scene": "A virtual spectrometer measures a solution well above its calibration range.",
+    "prompt": "Can the linear formula be used without checking for deviations?",
+    "reveal": "No. Extrapolation can be unreliable if the instrument or solution departs from the model."
+  },
+  "completion-electrolysis-charge": {
+    "scene": "A virtual electrochemical cell has competing reactions at the electrode.",
+    "prompt": "Does the total transferred charge uniquely determine the desired product amount?",
+    "reveal": "No. The fraction of current driving the desired reaction must also be known."
+  },
+  "completion-isotope-abundance": {
+    "scene": "A hypothetical sample has altered isotopic composition after separation.",
+    "prompt": "Must its average atomic mass match the original sample exactly?",
+    "reveal": "No. Changing isotope fractions can change the weighted average."
+  },
+  "completion-chemical-rate-integral": {
+    "scene": "A virtual reaction begins at half the original reactant concentration with unchanged k.",
+    "prompt": "Does its second-order half-life remain unchanged?",
+    "reveal": "No. The half-life doubles because it is inversely proportional to initial concentration."
+  },
+  "completion-strain-gauge": {
+    "scene": "A fictional gauge reports local strain on a complex component.",
+    "prompt": "Can the reading alone determine the entire component's stress field?",
+    "reveal": "No. A local measurement and an appropriate constitutive and structural model are needed."
+  },
+  "completion-pwm-average": {
+    "scene": "A virtual engineer assumes a resistive load dissipates the same power at the PWM average as at the actual waveform.",
+    "prompt": "Is that generally correct?",
+    "reveal": "No. Resistive heating depends on mean squared voltage, so RMS voltage matters."
+  },
+  "completion-hydraulic-pascal": {
+    "scene": "A virtual designer increases the output piston area without increasing input work.",
+    "prompt": "Can the system deliver arbitrarily large output work?",
+    "reveal": "No. Ideal force multiplication is accompanied by reduced displacement."
+  },
+  "completion-beam-section": {
+    "scene": "A fictional designer rotates a rectangular beam ninety degrees while retaining identical material and area.",
+    "prompt": "Must bending stiffness remain unchanged?",
+    "reveal": "No. The section's geometric distribution about the bending axis changes."
+  },
+  "completion-process-capability": {
+    "scene": "A virtual process drifts toward the upper specification while its variation is unchanged.",
+    "prompt": "Will Cp necessarily reveal the drift?",
+    "reveal": "No. Cp uses only specification width and variation; Cpk reflects mean displacement."
+  },
+  "completion-psychological-reactance": {
+    "scene": "A virtual tutor assumes every student who rejects a suggestion is experiencing reactance.",
+    "prompt": "Is this inference warranted?",
+    "reveal": "No. Students may disagree for evidential, practical or other reasons unrelated to perceived freedom."
+  },
+  "completion-virtue-epistemology": {
+    "scene": "A virtual evaluator trusts a claim solely because its speaker appears intellectually courageous.",
+    "prompt": "Does that establish the claim's truth?",
+    "reveal": "No. Character may matter to inquiry, but the evidence and competence relevant to the claim still require evaluation."
+  },
+  "completion-procedural-justice": {
+    "scene": "A virtual applicant receives a favorable decision made through undisclosed personal favoritism.",
+    "prompt": "Does the favorable outcome establish procedural fairness?",
+    "reveal": "No. The decision process can be unfair despite benefiting that applicant."
+  },
+  "completion-moral-responsibility-control": {
+    "scene": "A virtual assessor observes that a person causally contributed to an outcome.",
+    "prompt": "Does causal contribution alone establish full moral responsibility?",
+    "reveal": "No. Knowledge, control and coercion may alter responsibility under different accounts."
+  },
+  "completion-cognitive-dissonance": {
+    "scene": "A virtual observer sees someone change an opinion after encountering reliable evidence.",
+    "prompt": "Must this be an attempt to reduce cognitive dissonance?",
+    "reveal": "No. Evidence-based revision can occur without the proposed dissonance mechanism."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-bloom-filter": {
+    "scene": "A fictional cache receives a positive filter result.",
+    "prompt": "Can it return the requested record without checking actual storage?",
+    "reveal": "No. A positive result can be false, so the underlying store must still be consulted."
+  },
+  "completion-avl-rotation": {
+    "scene": "A virtual implementation rotates a subtree after insertion.",
+    "prompt": "Should the sorted order of its keys change?",
+    "reveal": "No. A correct rotation preserves the binary search ordering."
+  },
+  "completion-b-tree": {
+    "scene": "A virtual disk index stores more keys in each fetched node.",
+    "prompt": "Can greater branching reduce the number of block reads along a search path?",
+    "reveal": "Yes, provided the node fits the chosen block and maintains the indexing structure."
+  },
+  "completion-breadth-first": {
+    "scene": "A fictional route graph gives edges different travel costs.",
+    "prompt": "Does ordinary BFS necessarily minimize total cost?",
+    "reveal": "No. Minimizing edge count and minimizing weighted cost are different objectives."
+  },
+  "completion-depth-first": {
+    "scene": "A virtual DFS encounters an edge to a previously finished vertex.",
+    "prompt": "Does that fact alone establish a directed cycle?",
+    "reveal": "No. The endpoint's active or finished state matters."
+  },
+  "completion-dijkstra-weighted": {
+    "scene": "A fictional graph includes an edge of negative cost.",
+    "prompt": "Can the nonnegative-weight correctness proof be used unchanged?",
+    "reveal": "No. A negative edge can make a later route unexpectedly cheaper."
+  },
+  "completion-memoization": {
+    "scene": "A virtual function reads a changing configuration file but caches results using only its numeric argument.",
+    "prompt": "Can old cached values always be reused safely?",
+    "reveal": "No. The omitted configuration state may change the result."
+  },
+  "completion-bipartite-color": {
+    "scene": "A virtual conflict graph contains one triangle and many isolated vertices.",
+    "prompt": "Can the isolated vertices make the whole graph bipartite?",
+    "reveal": "No. The odd cycle in the triangle already prevents a proper two-coloring."
+  },
+  "completion-kmp-prefix": {
+    "scene": "A virtual search sees a mismatch immediately after matching ABAB's first three characters.",
+    "prompt": "Must it restart scanning the text from the original match position?",
+    "reveal": "No. The prefix table allows reuse of a compatible matched suffix."
+  },
+  "completion-huffman-tree": {
+    "scene": "A fictional encoding assigns one symbol code 0 and another code 01.",
+    "prompt": "Is that set prefix-free?",
+    "reveal": "No. Code 0 is a prefix of 01, which violates the prefix condition."
+  },
+  "completion-transaction-isolation": {
+    "scene": "A virtual database reports no direct same-row write conflict.",
+    "prompt": "Does this prove the business invariant survived?",
+    "reveal": "No. Different-row writes can jointly violate an invariant checked against earlier snapshots."
+  },
+  "completion-elastic-spring-series": {
+    "scene": "A virtual assembly connects two identical springs in series.",
+    "prompt": "Does the total extension under a given force decrease compared with one spring?",
+    "reveal": "No. Both springs extend, so total extension doubles for identical springs."
+  },
+  "completion-rolling-motion": {
+    "scene": "A virtual solid disk and thin hoop roll down the same ideal incline from rest.",
+    "prompt": "Must they acquire equal center speeds at a given vertical drop?",
+    "reveal": "No. Different rotational inertia partitions the available energy differently."
+  },
+  "completion-angular-impulse": {
+    "scene": "A simulated rotor receives equal positive and negative torque impulses.",
+    "prompt": "Is its net angular momentum change necessarily nonzero?",
+    "reveal": "No. Equal opposite angular impulses cancel when evaluated about the same fixed axis."
+  },
+  "completion-electric-potential-energy": {
+    "scene": "A virtual negative charge moves to a point of higher electrostatic potential.",
+    "prompt": "Must its potential energy increase?",
+    "reveal": "No. Its negative charge reverses the sign of the energy change."
+  },
+  "completion-kirchhoff-loop": {
+    "scene": "A virtual circuit calculation finds a loop sum of 3 V after including all ideal sources and resistor drops.",
+    "prompt": "Can that satisfy the stated ideal voltage law?",
+    "reveal": "No. A nonzero sum indicates a sign, model or calculation inconsistency under the assumptions."
+  },
+  "completion-transformer-ratios": {
+    "scene": "A virtual transformer receives a steady direct current after transients have ended.",
+    "prompt": "Can it sustain ordinary transformer action from that constant flux?",
+    "reveal": "No. Induction requires changing linked magnetic flux."
+  },
+  "completion-thermal-entropy": {
+    "scene": "A virtual body releases heat while a refrigerator cools it.",
+    "prompt": "Does the body's entropy decrease necessarily violate the second law?",
+    "reveal": "No. The combined system and surroundings must be considered, including entropy production."
+  },
+  "completion-acoustic-standing-resonance": {
+    "scene": "A virtual interface joins two ideal fluids with equal acoustic impedance.",
+    "prompt": "Does the model predict a reflected pressure wave at normal incidence?",
+    "reveal": "No. The numerator in the reflection coefficient is zero."
+  },
+  "completion-compton-shift": {
+    "scene": "A virtual scattering model predicts a negative wavelength shift for a photon scattered by a free electron initially at rest.",
+    "prompt": "Does the stated Compton formula permit that result?",
+    "reveal": "No. Since cos θ≤1, the wavelength shift is nonnegative."
+  },
+  "completion-de-broglie": {
+    "scene": "A virtual microscope uses particles with shorter wavelength than before.",
+    "prompt": "Does wavelength alone guarantee that the instrument resolves every smaller detail?",
+    "reveal": "No. Coherence, optics, interactions and detector limitations also influence resolution."
+  },
+  "completion-lorentz-time": {
+    "scene": "A fictional analyst uses an everyday speed in the time-dilation formula.",
+    "prompt": "Should the difference generally be comparable to the elapsed time itself?",
+    "reveal": "No. For speeds much smaller than c, γ is extremely close to one."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-mitosis-meiosis": {
+    "scene": "A simulated cell has replicated all its chromosomes before meiosis I.",
+    "prompt": "Has its number of homologous chromosome sets doubled?",
+    "reveal": "No. Replication increases DNA content without doubling the number of chromosome sets."
+  },
+  "completion-operon-control": {
+    "scene": "A virtual bacterium has abundant lactose and abundant glucose.",
+    "prompt": "Must expression equal its maximum under lactose availability alone?",
+    "reveal": "No. Glucose-related regulation can affect the degree of activation even when repression is relieved."
+  },
+  "completion-membrane-potential": {
+    "scene": "A virtual cell has several ion channels open simultaneously.",
+    "prompt": "Must its voltage equal the equilibrium potential of one arbitrarily chosen ion?",
+    "reveal": "No. Relative permeabilities and other ion gradients affect the actual voltage."
+  },
+  "completion-antibody-affinity": {
+    "scene": "A virtual antibody binds one target more strongly than another in an equilibrium assay.",
+    "prompt": "Does affinity alone establish its effectiveness in a living organism?",
+    "reveal": "No. Biological function also depends on specificity, accessibility, kinetics and context."
+  },
+  "completion-receptor-signaling": {
+    "scene": "A fictional cell's downstream targets are already nearly saturated.",
+    "prompt": "Must doubling the input signal double the final response?",
+    "reveal": "No. Finite target availability and other pathway constraints can limit amplification."
+  },
+  "completion-oxygen-dissociation": {
+    "scene": "A virtual blood model doubles hemoglobin concentration while preserving the same saturation.",
+    "prompt": "Must its hemoglobin-bound oxygen content remain unchanged?",
+    "reveal": "No. The number of available binding sites has increased, even though the occupied fraction is unchanged."
+  },
+  "completion-life-table": {
+    "scene": "A virtual analyst divides the deaths during the second interval by the initial cohort of 100.",
+    "prompt": "Does that give conditional mortality among those alive at age one?",
+    "reveal": "No. The conditional denominator must be the 80 individuals at risk at the interval's start."
+  },
+  "completion-metapopulation": {
+    "scene": "A virtual habitat landscape maintains seventy-five percent patch occupancy while local populations disappear and reappear.",
+    "prompt": "Does stable occupancy imply that every occupied patch is permanent?",
+    "reveal": "No. Recolonization and local extinction can balance while patch identities change."
+  },
+  "completion-phylogenetic-parsimony": {
+    "scene": "A virtual analyst has a single binary character favoring one tree.",
+    "prompt": "Does this establish that the inferred tree is certainly correct?",
+    "reveal": "No. Other characters and evolutionary models may favor alternatives."
+  },
+  "completion-competitive-exclusion": {
+    "scene": "A virtual ecologist observes two species using one shared resource.",
+    "prompt": "Must one species inevitably disappear?",
+    "reveal": "No. Other resources, niche dimensions and population processes can permit coexistence."
+  },
+  "completion-soil-water-balance": {
+    "scene": "A virtual soil model reports unchanged storage during a rainy week.",
+    "prompt": "Does that imply evapotranspiration was zero?",
+    "reveal": "No. Outputs can balance inputs while storage remains unchanged."
+  },
+  "completion-darcy-transmissivity": {
+    "scene": "A virtual aquifer loses saturated thickness while conductivity stays constant.",
+    "prompt": "Must its transmissivity remain constant?",
+    "reveal": "No. Under the homogeneous model, transmissivity scales with saturated thickness."
+  },
+  "completion-potential-temperature": {
+    "scene": "A virtual dry parcel rises adiabatically into lower pressure and cools.",
+    "prompt": "Must its potential temperature decrease by the same amount?",
+    "reveal": "No. Ideal dry adiabatic motion conserves potential temperature despite changes in actual temperature."
+  },
+  "completion-latent-heat-flux": {
+    "scene": "A virtual wet surface receives constant radiation but gradually dries.",
+    "prompt": "Must its evaporation remain constant?",
+    "reveal": "No. Water availability and other transfer constraints can alter the latent flux."
+  },
+  "completion-pressure-gradient-ocean": {
+    "scene": "A virtual instrument displays gauge pressure at the water surface.",
+    "prompt": "Must its reading equal the atmospheric absolute pressure?",
+    "reveal": "No. Gauge pressure is measured relative to its reference, which can be the local atmosphere."
+  },
+  "completion-ocean-ekman": {
+    "scene": "A virtual analyst observes a surface-current direction different from the depth-integrated Ekman transport direction.",
+    "prompt": "Does this alone contradict the ideal theory?",
+    "reveal": "No. The depth-integrated direction and individual layer currents are distinct."
+  },
+  "completion-clausius-clapeyron": {
+    "scene": "A virtual air parcel warms while its actual vapor pressure remains constant.",
+    "prompt": "Must its relative humidity remain unchanged?",
+    "reveal": "No. Saturation vapor pressure rises, so the ratio of actual to saturation pressure falls."
+  },
+  "completion-radiative-emissivity": {
+    "scene": "A virtual surface has the same temperature as its surrounding black enclosure.",
+    "prompt": "Must its emitted radiation vanish?",
+    "reveal": "No. Emission continues, but incoming absorption balances it in the stated net-exchange model."
+  },
+  "completion-plate-motion": {
+    "scene": "A virtual boundary exhibits both convergence and strike-parallel motion.",
+    "prompt": "Must it be classified as purely convergent in a local kinematic description?",
+    "reveal": "No. Both components are relevant to describing oblique relative motion."
+  },
+  "completion-sediment-shields": {
+    "scene": "A virtual river has the same Shields parameter in two different sediment beds.",
+    "prompt": "Must both have identical sediment transport rates?",
+    "reveal": "No. The parameter is a useful dimensionless ratio but does not capture all sediment and flow characteristics."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-cross-price-elasticity": {
+    "scene": "A fictional analyst sees positive cross-price elasticity between two products.",
+    "prompt": "Does this establish that the products have identical functions?",
+    "reveal": "No. It indicates a demand response consistent with substitution, not physical identity."
+  },
+  "completion-consumer-budget": {
+    "scene": "A virtual household's income doubles while both prices stay fixed.",
+    "prompt": "Does the slope of its budget boundary change?",
+    "reveal": "No. Relative prices remain unchanged, although both intercepts double."
+  },
+  "completion-cournot-competition": {
+    "scene": "A fictional firm raises its competitor's assumed output while demand and marginal cost remain fixed.",
+    "prompt": "Does its interior Cournot best response increase?",
+    "reveal": "No. Greater competing quantity reduces its residual marginal-revenue opportunity in this model."
+  },
+  "completion-bertrand-competition": {
+    "scene": "A virtual model has two sellers with distinct products and loyal customers.",
+    "prompt": "Does the homogeneous-good Bertrand conclusion automatically apply?",
+    "reveal": "No. Differentiation alters how customers respond to price differences."
+  },
+  "completion-price-floor": {
+    "scene": "A virtual regulator sets a floor of twenty in this market.",
+    "prompt": "Must the unrestricted equilibrium change?",
+    "reveal": "No. The minimum lies below the equilibrium price and is nonbinding under the model."
+  },
+  "completion-fiscal-multiplier": {
+    "scene": "A virtual economy is already constrained by production capacity.",
+    "prompt": "Can the fixed-price multiplier be applied unchanged as a real output forecast?",
+    "reveal": "No. Capacity and price responses violate key simplifying assumptions."
+  },
+  "completion-money-velocity": {
+    "scene": "A virtual economy doubles a money aggregate while nominal output remains unchanged.",
+    "prompt": "Must measured velocity remain fixed by the identity?",
+    "reveal": "No. Given unchanged nominal output, measured velocity halves."
+  },
+  "completion-balance-of-payments": {
+    "scene": "A virtual analyst counts the imported goods but omits the payment-side financial transaction.",
+    "prompt": "Is the resulting ledger a complete double-entry account?",
+    "reveal": "No. The import must have an accounting counterpart in the relevant financial or other account."
+  },
+  "completion-moral-hazard": {
+    "scene": "A virtual insurer faces uncertainty about applicants' existing risk characteristics before enrollment.",
+    "prompt": "Is that alone the standard hidden-action moral hazard problem?",
+    "reveal": "No. Pre-contract hidden type information is commonly analyzed as adverse selection."
+  },
+  "completion-repeated-games": {
+    "scene": "A virtual game has players who place almost no weight on future rounds.",
+    "prompt": "Will a distant future penalty necessarily prevent a profitable immediate deviation?",
+    "reveal": "No. Heavy discounting reduces the present value of future consequences."
+  },
+  "completion-instrumental-variables": {
+    "scene": "A virtual encouragement directly changes the outcome even among people whose treatment is unchanged.",
+    "prompt": "Could this threaten the exclusion restriction?",
+    "reveal": "Yes. The instrument may affect outcomes through a pathway other than treatment."
+  },
+  "completion-matching-overlap": {
+    "scene": "A virtual analyst obtains excellent balance on measured age and baseline scores.",
+    "prompt": "Does this prove no unmeasured confounding remains?",
+    "reveal": "No. Balance diagnostics address measured variables, not every possible common cause."
+  },
+  "completion-sensitivity-bounds": {
+    "scene": "A virtual report finds its conclusion unchanged over a narrow chosen bias range.",
+    "prompt": "Does this prove the result is unaffected by all unmeasured confounding?",
+    "reveal": "No. The finding is conditional on the chosen range and sensitivity model."
+  },
+  "completion-meta-analysis": {
+    "scene": "A virtual synthesis includes studies of fundamentally different outcome scales without conversion.",
+    "prompt": "Can their numerical effect estimates be pooled directly as though they measured the same quantity?",
+    "reveal": "No. A common interpretable effect definition must be established first."
+  },
+  "completion-publication-bias": {
+    "scene": "A virtual review finds an asymmetric funnel plot.",
+    "prompt": "Does the asymmetry uniquely establish publication bias?",
+    "reveal": "No. Other mechanisms can generate asymmetry, so supporting evidence is needed."
+  },
+  "completion-survival-censoring": {
+    "scene": "A virtual analyst treats every censored individual as permanently event-free.",
+    "prompt": "Is that consistent with the meaning of right censoring?",
+    "reveal": "No. Future event status after the last observation is unknown."
+  },
+  "completion-likelihood-profile": {
+    "scene": "A virtual analyst fixes nuisance parameters at their global estimates for every θ value.",
+    "prompt": "Is this necessarily the profile likelihood?",
+    "reveal": "No. True profiling reoptimizes nuisance parameters at each candidate value of θ."
+  },
+  "completion-simulation-study": {
+    "scene": "A virtual simulation doubles its replicate count while retaining identical dataset sizes.",
+    "prompt": "Does this directly reduce the uncertainty inside each simulated study?",
+    "reveal": "No. It reduces uncertainty in the simulation's aggregate performance estimate, not the sampling variation of each generated study."
+  },
+  "completion-cross-validation-leakage": {
+    "scene": "A virtual analyst trains the classifier only on training folds but selects features using all outcome labels.",
+    "prompt": "Has the full evaluation pipeline avoided leakage?",
+    "reveal": "No. Feature selection has used held-out outcome information."
+  },
+  "completion-estimand-missingness": {
+    "scene": "A virtual report excludes every participant who changes programs without explaining its target quantity.",
+    "prompt": "Does that automatically estimate the effect of initial assignment?",
+    "reveal": "No. Exclusion can alter the estimand and introduce selection bias."
+  }
+});

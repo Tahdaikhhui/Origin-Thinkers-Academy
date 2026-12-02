@@ -2,7 +2,7 @@
 
 ## Current candidate inventory
 
-- 408 academic lessons; 258 pathways across 12 disciplines.
+- 500 academic lessons; 270 pathways across 12 disciplines.
 - 100 extended chapters; 50 seminar models with observation ledgers.
 - 100 evidence investigations; 50 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
@@ -17,15 +17,15 @@ Each candidate must pass both release workflows, both static export targets, liv
 
 | Inventory | Candidate | Target | Remaining |
 |---|---:|---:|---:|
-| Academic lessons | 408 | 500 | 92 |
+| Academic lessons | 500 | 500 | 0 |
 | Extended chapters | 100 | 100 | 0 |
 | Seminar models | 50 | 50 | 0 |
 | Evidence investigations | 100 | 100 | 0 |
 | Interdisciplinary capstones | 50 | 50 | 0 |
 
-Next increment: original academic lessons. The 100-chapter, 50-model, 100-investigation and 50-capstone inventory targets are reached in this candidate; scientific review and hosted verification remain required. Origin Advanced is the learning source; do not add an external academic resource directory or count generated variants as authored courses. The numeric register tracks candidate inventory, not publication or institutional accreditation.
+Next increment: validate the completed 500-lesson inventory, obtain independent academic review, and prioritize pedagogical depth and evidence of learner outcomes. The 500-lesson, 100-chapter, 50-model, 100-investigation and 50-capstone inventory targets are reached in this candidate; scientific review and hosted verification remain required. Origin Advanced is the learning source; do not add an external academic resource directory or count generated variants as authored courses. The numeric register tracks candidate inventory, not publication or institutional accreditation.
 
-- Expand to the aspirational 500 lessons, 100 chapters, 50 seminar models, 100 extended investigations and 50 capstones with substantive authored content, not generated variants counted as courses.
+- Audit the completed inventory of 500 lessons, 100 chapters, 50 seminar models, 100 extended investigations and 50 capstones; preserve authored content and do not count generated variants as courses.
 - Research apprenticeship: further guided studies, reproducibility packets, ethical review and feedback.
 - Competency assessment: meaningful performance evidence, transparent criteria, independent review; no intelligence, accreditation or professional credential claims.
 - Commercial foundation: assess secure accounts, progress sync, privacy and institutional management separately. No credentials, new payment systems or paid infrastructure without authorization.

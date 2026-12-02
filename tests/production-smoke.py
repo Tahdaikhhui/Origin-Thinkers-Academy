@@ -199,6 +199,9 @@ with sync_playwright() as p:
     expect(page.locator("main h1")).to_have_text("Dynamic arrays and amortized insertion cost")
     page.goto(url+"#advanced/lesson/advanced%3Amechanisms-measurement-invariance")
     expect(page.locator("main h1")).to_have_text("Measurement invariance and group comparisons")
+    for completion_id, title in [("completion-gram-schmidt","Gram–Schmidt orthogonalization"),("completion-dijkstra-weighted","Dijkstra's greedy relaxation and nonnegative weights"),("completion-mitosis-meiosis","Meiosis and chromosome-number reduction"),("completion-meta-analysis","Inverse-variance meta-analysis and study weighting")]:
+        page.goto(url+"#advanced/lesson/advanced%3A"+completion_id)
+        expect(page.locator("main h1")).to_have_text(title)
     page.goto(url+"#advanced/research")
     expect(page.locator(".research-card")).to_have_count(12)
     page.get_by_label("Search research assignments").fill("Evidence under competing")

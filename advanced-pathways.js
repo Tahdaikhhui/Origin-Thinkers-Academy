@@ -7408,3 +7408,1875 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Substitution and income effects of price changes",
   "research": "Measurement invariance and group comparisons"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-mechanisms-measurement',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: foundations and analysis; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "completion-modus-ponens",
+    "title": "Modus ponens and valid detachment",
+    "level": "Research",
+    "body": "Modus ponens is the inference from P implies Q and P to Q. The conditional excludes the case where P holds and Q fails, so the two premises together force Q. The rule does not license affirming the consequent: observing Q does not establish P when other sufficient conditions exist. In ordinary arguments the conditional may be uncertain, underspecified or merely statistical. A deductively valid form therefore needs independently supported premises before it warrants accepting its conclusion.\n\nWorked example: Every multiple of ten is even. Thirty is a multiple of ten, so thirty is even.\n\nCase analysis: A fictional classifier marks every square as a rectangle, and a displayed figure is a rectangle. Must it be a square? No. The reverse implication fails because nonsquare rectangles exist.",
+    "example": "Every multiple of ten is even. Thirty is a multiple of ten, so thirty is even.",
+    "task": "Symbolize the multiples-of-ten argument. Construct a counterexample to affirming the consequent. Explain why validity and soundness differ.",
+    "question": "What follows from P→Q and P?",
+    "options": [
+      "Q",
+      "¬Q",
+      "¬P"
+    ],
+    "answer": 0,
+    "why": "The conditional requires Q whenever P holds.",
+    "objective": "Symbolize the multiples-of-ten argument. Explain why validity and soundness differ.",
+    "misconception": "Observing the consequent does not prove the antecedent.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-scope-ambiguity",
+    "title": "Scope ambiguity in ordinary language",
+    "level": "Research",
+    "body": "The scope of a logical operator determines which parts of a statement it governs. Ambiguity arises when natural language admits several structurally different interpretations. Negation, quantification and modal expressions are frequent sources of such ambiguity. A careful argument replaces the ambiguous sentence with explicit alternatives, then determines which interpretation is supported by context. Two sentences using the same words can have different truth conditions if the operators bind differently. Formal notation helps reveal the distinction but cannot determine intended meaning without contextual evidence.\n\nWorked example: Not every student passed means at least one student did not pass; it does not mean every student failed.\n\nCase analysis: A virtual report states that not all sensors are working. Does that establish that none are working? No. At least one fails, but others may work.",
+    "example": "Not every student passed means at least one student did not pass; it does not mean every student failed.",
+    "task": "Write two interpretations of a sentence containing all and not. Construct a mixed population separating them. Identify the interpretation supported by the report.",
+    "question": "Which statement is equivalent to ¬∀x P(x) in classical logic?",
+    "options": [
+      "∀x ¬P(x)",
+      "∃x ¬P(x)",
+      "¬∃x P(x)"
+    ],
+    "answer": 1,
+    "why": "Negating a universal yields an existential counterexample.",
+    "objective": "Write two interpretations of a sentence containing all and not. Identify the interpretation supported by the report.",
+    "misconception": "Negating all is not the same as negating each.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-argument-mapping",
+    "title": "Argument maps and linked premises",
+    "level": "Research",
+    "body": "An argument map represents claims as nodes and support or objection relations as connections. Linked premises support a conclusion jointly, so neither premise may be sufficient on its own. Convergent premises provide distinct lines of support that may remain informative if another line fails. The structure is not determined merely by the order in which sentences appear. Mapping helps identify missing warrants, circular support and objections directed at specific premises rather than the ultimate conclusion. A map records proposed relations; it does not establish that the represented reasoning is valid or factually sound.\n\nWorked example: A rule that all mammals breathe air and the claim that whales are mammals jointly support the conclusion that whales breathe air.\n\nCase analysis: A fictional reviewer rejects one of two independent records supporting an event. Must the other record become irrelevant? No. Convergent evidence can retain its own evidential contribution.",
+    "example": "A rule that all mammals breathe air and the claim that whales are mammals jointly support the conclusion that whales breathe air.",
+    "task": "Draw the mammal argument with two linked premises. Draw two independent reports as convergent support. Identify where a factual objection would attach.",
+    "question": "Which structure requires premises to work together?",
+    "options": [
+      "Independent convergence",
+      "An unsupported claim",
+      "Linked support"
+    ],
+    "answer": 2,
+    "why": "Linked premises jointly provide the intended inference.",
+    "objective": "Draw the mammal argument with two linked premises. Identify where a factual objection would attach.",
+    "misconception": "A visually elaborate argument map does not prove the claims.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-base-rate-neglect",
+    "title": "Base-rate neglect and diagnostic judgments",
+    "level": "Research",
+    "body": "Diagnostic evidence should be evaluated relative to the prior frequency of the relevant condition. A positive result from a test with high sensitivity and specificity may still leave substantial uncertainty when the condition is rare. Natural-frequency tables make the comparison transparent by counting expected true positives and false positives within the same reference population. The posterior probability depends on the prevalence and test characteristics, not sensitivity alone. Choosing a reference population matters because its prior rate may differ from the population in which a test was originally evaluated.\n\nWorked example: Among 1000 hypothetical cases, 10 have a condition. A test detects nine of them and falsely flags 99 of the other 990; nine of 108 flagged cases have the condition.\n\nCase analysis: A virtual screening tool detects ninety percent of true cases. Does that imply ninety percent of positive results are true cases? No. The number of false positives and the underlying prevalence also matter.",
+    "example": "Among 1000 hypothetical cases, 10 have a condition. A test detects nine of them and falsely flags 99 of the other 990; nine of 108 flagged cases have the condition.",
+    "task": "Construct the two-by-two frequency table. Compute the positive predictive proportion. Repeat with prevalence ten percent and unchanged test rates.",
+    "question": "What is the positive predictive proportion in the example?",
+    "options": [
+      "9/108",
+      "9/10",
+      "99/990"
+    ],
+    "answer": 0,
+    "why": "The denominator includes all positive results, both true and false.",
+    "objective": "Construct the two-by-two frequency table. Repeat with prevalence ten percent and unchanged test rates.",
+    "misconception": "Sensitivity reverses the conditioning direction of positive predictive value.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-defeasible-defaults",
+    "title": "Defeasible reasoning and exception handling",
+    "level": "Research",
+    "body": "A defeasible inference licenses a provisional conclusion that can be withdrawn when relevant new information appears. Defaults summarize typical relationships without treating them as exceptionless universal laws. Unlike classical monotonic consequence, where adding premises cannot invalidate an established entailment, a default reasoning system may revise conclusions when a more specific exception is learned. Such revision need not indicate irrationality; it can reflect the difference between a reasonable provisional inference and a guaranteed conclusion. Explicit exception rules and priorities help prevent incompatible defaults from being applied without explanation.\n\nWorked example: A default that birds fly supports expecting an unfamiliar bird to fly; identifying it as a penguin defeats that expectation.\n\nCase analysis: A fictional knowledge base learns a new exception to an earlier default. Must it preserve its earlier provisional conclusion? No. The exception can legitimately defeat the default.",
+    "example": "A default that birds fly supports expecting an unfamiliar bird to fly; identifying it as a penguin defeats that expectation.",
+    "task": "Write the bird default and its penguin exception. Distinguish the default from a universal implication. Describe how the conclusion changes after new evidence.",
+    "question": "What distinguishes defeasible reasoning?",
+    "options": [
+      "Every inference is irreversible",
+      "Relevant new information can withdraw a conclusion",
+      "All defaults are universal laws"
+    ],
+    "answer": 1,
+    "why": "Defaults are revisable when exceptions or stronger reasons arise.",
+    "objective": "Write the bird default and its penguin exception. Describe how the conclusion changes after new evidence.",
+    "misconception": "A default is not a deductive guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-eulerian-network",
+    "title": "Eulerian circuits and edge traversal",
+    "level": "Research",
+    "body": "An Eulerian circuit in a graph is a closed walk that uses each edge exactly once. For a finite undirected graph whose nonisolated vertices are connected, such a circuit exists exactly when every vertex has even degree. Each visit to an intermediate vertex pairs an incoming edge with an outgoing edge, explaining the parity requirement. The connectivity condition prevents separate edge-containing components from being traversed in one walk. This is an edge-coverage problem, unlike a Hamiltonian cycle which aims to visit vertices exactly once. Directed graphs require different degree-balance conditions.\n\nWorked example: A square with four edges has degree two at every vertex and admits a circuit around its perimeter.\n\nCase analysis: A fictional route inspector adds one diagonal to the square. Does the modified graph still admit a closed Eulerian circuit? No. The diagonal makes its two endpoints odd-degree vertices.",
+    "example": "A square with four edges has degree two at every vertex and admits a circuit around its perimeter.",
+    "task": "Draw the square and add a diagonal. Compute each degree. Find an open traversal beginning and ending at the odd vertices.",
+    "question": "Which condition is required for an undirected Eulerian circuit?",
+    "options": [
+      "All edges have equal length",
+      "Every vertex has degree one",
+      "All nonisolated vertices have even degree"
+    ],
+    "answer": 2,
+    "why": "A closed edge traversal pairs incident edges at each vertex.",
+    "objective": "Draw the square and add a diagonal. Find an open traversal beginning and ending at the odd vertices.",
+    "misconception": "Eulerian edge coverage is not Hamiltonian vertex coverage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-feedback-gain",
+    "title": "Feedback sensitivity and closed-loop gain",
+    "level": "Research",
+    "body": "A simple negative feedback system compares an input reference with a fraction of the output, producing an error that drives a forward gain. In a static scalar model y=A(r−βy), solving gives closed-loop gain A/(1+Aβ). For positive A and β, increasing forward gain makes the closed-loop response less sensitive to proportional changes in A. This static result does not establish dynamical stability, because delays and frequency-dependent phase shifts can convert corrective feedback into amplification of disturbances. Real controllers also have saturation and measurement noise.\n\nWorked example: For A=10 and β=0.2, closed-loop gain is 10/3, approximately 3.33, compared with open-loop gain ten.\n\nCase analysis: A virtual controller increases gain while retaining a long delay. Does the static gain formula prove the controller remains stable? No. Stability requires analysis of the dynamic loop, including delay.",
+    "example": "For A=10 and β=0.2, closed-loop gain is 10/3, approximately 3.33, compared with open-loop gain ten.",
+    "task": "Solve the scalar feedback equation. Compute the closed-loop gain at A=10 and A=20. Explain how delay can invalidate a static stability inference.",
+    "question": "What is the static closed-loop gain when A=4 and β=0.5?",
+    "options": [
+      "4/3",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "why": "The denominator is 1+4×0.5=3.",
+    "objective": "Solve the scalar feedback equation. Explain how delay can invalidate a static stability inference.",
+    "misconception": "Negative feedback is not an unconditional guarantee of stability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-renewal-residual",
+    "title": "Residual waiting time and the inspection paradox",
+    "level": "Research",
+    "body": "When an observer samples a renewal process at a random time, longer intervals are more likely to contain the observation than shorter intervals. This length-biased sampling is the basis of the inspection paradox. For independent identically distributed positive interarrival times with finite second moment, the stationary mean residual waiting time in continuous time is E[T²]/(2E[T]). It need not equal half the mean interval because interval variability matters. The formula assumes a stationary observation regime; sampling specifically at renewal instants creates a different distribution.\n\nWorked example: For intervals of one and three minutes with equal probability, E[T]=2 and E[T²]=5, giving mean residual wait 1.25 minutes.\n\nCase analysis: A fictional passenger arrives at a stop at a random time rather than just after a departure. Are short and long intervals equally likely to contain that arrival? No. Longer intervals occupy more clock time and are more likely to be sampled.",
+    "example": "For intervals of one and three minutes with equal probability, E[T]=2 and E[T²]=5, giving mean residual wait 1.25 minutes.",
+    "task": "Compute the first two moments of the example intervals. Evaluate the residual-time formula. Compare with fixed intervals of two minutes.",
+    "question": "What is mean residual waiting time for fixed intervals of four minutes?",
+    "options": [
+      "4 minutes",
+      "2 minutes",
+      "8 minutes"
+    ],
+    "answer": 1,
+    "why": "With constant interval length, a random arrival is uniformly located within the interval.",
+    "objective": "Compute the first two moments of the example intervals. Compare with fixed intervals of two minutes.",
+    "misconception": "Sampling at random times differs from sampling at event boundaries.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-network-assortativity",
+    "title": "Degree assortativity and mixing patterns",
+    "level": "Research",
+    "body": "Degree assortativity measures the tendency of connected vertices to have similar degrees. In a standard undirected formulation it is the correlation between endpoint degrees across sampled edges, with endpoints treated symmetrically. Positive values indicate that high-degree vertices tend to connect to high-degree vertices and low-degree vertices to low-degree vertices; negative values indicate opposite-degree mixing. The statistic is undefined if the relevant endpoint degrees have no variation. It compresses a full topology into one number, so networks with identical assortativity can differ in clustering, component structure or resilience.\n\nWorked example: In an ideal star every edge joins the high-degree center to a degree-one leaf, producing perfectly negative degree mixing under the standard symmetric correlation convention when the center degree exceeds one.\n\nCase analysis: A virtual analyst measures positive assortativity in a network. Does that establish the network has one connected component? No. Mixing patterns do not determine the number of components.",
+    "example": "In an ideal star every edge joins the high-degree center to a degree-one leaf, producing perfectly negative degree mixing under the standard symmetric correlation convention when the center degree exceeds one.",
+    "task": "List endpoint degree pairs for a five-vertex star. Compare with a path graph. Explain why a regular graph can have undefined degree correlation.",
+    "question": "What does negative degree assortativity describe?",
+    "options": [
+      "Absence of all hubs",
+      "Identical degree at every vertex",
+      "Tendency toward unlike endpoint degrees"
+    ],
+    "answer": 2,
+    "why": "A negative correlation reflects unlike endpoint degree pairing.",
+    "objective": "List endpoint degree pairs for a five-vertex star. Explain why a regular graph can have undefined degree correlation.",
+    "misconception": "Assortativity alone does not characterize a network's topology.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-inventory-bullwhip",
+    "title": "Demand forecasting and the bullwhip effect",
+    "level": "Research",
+    "body": "The bullwhip effect describes amplification of order variability as information and ordering decisions propagate upstream through a supply chain. Forecast updating, batching, lead times and reactions to temporary shortages can cause orders to fluctuate more than final consumer demand. One simple diagnostic compares the variance of upstream orders with the variance of downstream demand measured over compatible intervals. A ratio exceeding one indicates amplification in that comparison. It does not identify which mechanism caused it. Information sharing and carefully designed replenishment rules may reduce amplification, while external disruptions and changing demand regimes complicate interpretation.\n\nWorked example: If downstream demand has variance four units squared and upstream orders have variance sixteen, the variance ratio is four.\n\nCase analysis: A fictional supplier observes nearly constant customer purchases but highly irregular retailer orders. Must the upstream pattern reflect equivalent volatility in actual customer demand? No. Replenishment decisions and aggregation can amplify fluctuations independently of purchases.",
+    "example": "If downstream demand has variance four units squared and upstream orders have variance sixteen, the variance ratio is four.",
+    "task": "Calculate the variance ratio. Identify one possible batching mechanism. Specify matched sampling intervals for a comparison.",
+    "question": "What is the amplification ratio in the example?",
+    "options": [
+      "4",
+      "12",
+      "64"
+    ],
+    "answer": 0,
+    "why": "Divide the upstream order variance by the downstream demand variance.",
+    "objective": "Calculate the variance ratio. Specify matched sampling intervals for a comparison.",
+    "misconception": "Order variability is not necessarily customer-demand variability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-euler-polynomial",
+    "title": "Polynomial division and the remainder theorem",
+    "level": "Research",
+    "body": "For a polynomial p(x), division by x−a yields a quotient polynomial q(x) and a constant remainder r such that p(x)=(x−a)q(x)+r. Evaluating at x=a eliminates the product and gives r=p(a). The factor theorem follows: x−a divides p(x) exactly when p(a)=0. This identity avoids full polynomial division when only a remainder or factor check is required. It applies over ordinary polynomial coefficient fields, not to arbitrary nonpolynomial expressions. A root's multiplicity requires additional factorization or derivative information.\n\nWorked example: For p(x)=x³−2x+1, p(1)=0, so x−1 is a factor. At x=2 the remainder on division by x−2 is five.\n\nCase analysis: A virtual algebra checker finds p(3)=0. Does this alone prove that x−3 occurs twice as a factor? No. It establishes at least one factor, not its multiplicity.",
+    "example": "For p(x)=x³−2x+1, p(1)=0, so x−1 is a factor. At x=2 the remainder on division by x−2 is five.",
+    "task": "Evaluate the example at one and two. Divide the polynomial by x−1. Verify the quotient identity by multiplication.",
+    "question": "What is the remainder when x²+1 is divided by x−2?",
+    "options": [
+      "3",
+      "5",
+      "0"
+    ],
+    "answer": 1,
+    "why": "The remainder equals p(2)=4+1=5.",
+    "objective": "Evaluate the example at one and two. Verify the quotient identity by multiplication.",
+    "misconception": "A zero remainder does not determine root multiplicity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-gram-schmidt",
+    "title": "Gram–Schmidt orthogonalization",
+    "level": "Research",
+    "body": "Gram–Schmidt converts a linearly independent list of vectors in an inner-product space into an orthogonal list spanning the same subspace. Beginning with the first vector, each later vector has its projections onto previously constructed orthogonal vectors subtracted. For a nonzero u, projection of v onto u is (v·u)/(u·u) times u in Euclidean space. Normalizing the resulting vectors gives an orthonormal basis. If the original list is dependent, a residual may be zero and cannot be normalized. Classical floating-point implementations can lose orthogonality for nearly dependent data.\n\nWorked example: For v₁=(1,1) and v₂=(1,0), subtracting half of (1,1) from v₂ produces (0.5,−0.5), orthogonal to v₁.\n\nCase analysis: A virtual procedure obtains a zero residual for a new vector. Can it normalize that residual to a unit vector? No. Zero has no direction and cannot be divided by its norm.",
+    "example": "For v₁=(1,1) and v₂=(1,0), subtracting half of (1,1) from v₂ produces (0.5,−0.5), orthogonal to v₁.",
+    "task": "Compute the projection coefficient. Verify the dot product is zero. Normalize both orthogonal vectors.",
+    "question": "What is the dot product of the two orthogonal example vectors?",
+    "options": [
+      "1",
+      "0.5",
+      "0"
+    ],
+    "answer": 2,
+    "why": "Their coordinate products sum to 0.5−0.5=0.",
+    "objective": "Compute the projection coefficient. Normalize both orthogonal vectors.",
+    "misconception": "Orthogonalization preserves span, not the original vector lengths.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-conditional-expectation",
+    "title": "Conditional expectation and partition averaging",
+    "level": "Research",
+    "body": "Conditional expectation is the mean of a random quantity given specified information. For discrete X and an event A with positive probability, E[X|A] sums each possible value weighted by its conditional probability. If events form a disjoint exhaustive partition, total expectation expresses E[X] as the sum of the conditional means weighted by the probabilities of those events. This allows complicated averages to be decomposed by regimes or subgroups. Conditional means are summaries of distributions rather than guarantees about individuals, and conditioning on a zero-probability event needs a more careful formal definition.\n\nWorked example: A fictional machine has mean output two in a mode occurring 25% of the time and six in its other mode. Overall mean output is 0.25×2+0.75×6=5.\n\nCase analysis: A virtual analyst averages the two mode means without weighting. Will this necessarily recover the overall mean? No. Modes with different probabilities must receive different weights.",
+    "example": "A fictional machine has mean output two in a mode occurring 25% of the time and six in its other mode. Overall mean output is 0.25×2+0.75×6=5.",
+    "task": "Calculate both weighted contributions. Compare with an unweighted mean. Repeat when the first mode occurs 50% of the time.",
+    "question": "What is the overall mean in the example?",
+    "options": [
+      "5",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "why": "Weight the conditional means by 0.25 and 0.75.",
+    "objective": "Calculate both weighted contributions. Repeat when the first mode occurs 50% of the time.",
+    "misconception": "Conditional averages need the correct group probabilities.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-chebyshev-bound",
+    "title": "Chebyshev's inequality and distribution-free bounds",
+    "level": "Research",
+    "body": "Chebyshev's inequality bounds the probability that a random variable with finite mean μ and finite variance σ² differs from its mean by at least k standard deviations. For positive k, the probability is at most 1/k² when σ is positive. The result follows from applying Markov's inequality to the nonnegative squared deviation. It does not assume a normal distribution, making it useful when distributional shape is unknown. The resulting bound is often loose and may exceed one for small k, in which case the trivial probability bound is better. It is a guarantee under assumptions, not an estimated exact tail probability.\n\nWorked example: For mean 50 and standard deviation 4, the probability of deviation at least 12 is at most 1/9.\n\nCase analysis: A fictional analyst assumes the Chebyshev bound gives the exact probability of an extreme observation. Is this justified? No. The bound is an upper limit and may be far above the actual probability.",
+    "example": "For mean 50 and standard deviation 4, the probability of deviation at least 12 is at most 1/9.",
+    "task": "Convert a twelve-unit deviation into standard deviations. Calculate the bound. Compare with a three-point distribution having the stated mean and variance.",
+    "question": "What is the bound for deviation at least two standard deviations?",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "answer": 1,
+    "why": "Substitute k=2 into 1/k².",
+    "objective": "Convert a twelve-unit deviation into standard deviations. Compare with a three-point distribution having the stated mean and variance.",
+    "misconception": "An upper bound is not necessarily a sharp probability prediction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-power-series-radius",
+    "title": "Power series and radius of convergence",
+    "level": "Research",
+    "body": "A power series centered at a has the form Σ cₙ(x−a)ⁿ. There is a radius of convergence R such that the series converges absolutely for distances less than R and diverges for distances greater than R. Endpoints at distance R must be considered separately. Ratio or root tests often determine the radius when their relevant limits exist. Within the open interval of convergence, power series can generally be differentiated and integrated term by term. The behavior at boundaries need not match behavior strictly inside the interval.\n\nWorked example: The geometric power series Σ xⁿ converges to 1/(1−x) for |x|<1; at x=1 and x=−1 the series does not converge.\n\nCase analysis: A virtual symbolic tool finds a radius of convergence equal to two. Does this determine convergence at both endpoints? No. Each endpoint requires a separate analysis.",
+    "example": "The geometric power series Σ xⁿ converges to 1/(1−x) for |x|<1; at x=1 and x=−1 the series does not converge.",
+    "task": "Identify the common ratio. Derive the open convergence interval. Check both boundary points.",
+    "question": "What is the radius of Σ (x/3)ⁿ?",
+    "options": [
+      "1",
+      "1/3",
+      "3"
+    ],
+    "answer": 2,
+    "why": "The geometric ratio must have magnitude less than one, so |x|<3.",
+    "objective": "Identify the common ratio. Check both boundary points.",
+    "misconception": "A radius does not settle endpoint convergence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-raoult-law",
+    "title": "Raoult's law and ideal solution vapor pressure",
+    "level": "Research",
+    "body": "For a liquid mixture that behaves ideally, Raoult's law relates the partial vapor pressure of component i to its liquid mole fraction xᵢ and pure-component saturation vapor pressure pᵢ*. The relation is pᵢ=xᵢpᵢ* at a specified temperature. Summing partial pressures gives the total vapor pressure under ideal gas assumptions. The vapor composition generally differs from the liquid composition because components can have different pure vapor pressures. Real mixtures may show positive or negative deviations due to intermolecular interactions, and ideal predictions need not describe azeotropes or highly nonideal systems.\n\nWorked example: A liquid mixture with equal mole fractions and pure vapor pressures 20 and 60 kPa has partial pressures 10 and 30 kPa, totaling 40 kPa.\n\nCase analysis: A fictional liquid contains equal amounts of two ideal components with unequal vapor pressures. Must the vapor contain equal mole fractions? No. The more volatile component contributes a larger fraction of the vapor.",
+    "example": "A liquid mixture with equal mole fractions and pure vapor pressures 20 and 60 kPa has partial pressures 10 and 30 kPa, totaling 40 kPa.",
+    "task": "Calculate both partial pressures. Compute total pressure and vapor fractions. Explain the difference between liquid and vapor composition.",
+    "question": "What is the vapor mole fraction of the 60 kPa component in the example?",
+    "options": [
+      "0.75",
+      "0.5",
+      "0.25"
+    ],
+    "answer": 0,
+    "why": "Its partial pressure is thirty of the total forty kilopascals.",
+    "objective": "Calculate both partial pressures. Explain the difference between liquid and vapor composition.",
+    "misconception": "Equal liquid mole fractions do not imply equal vapor mole fractions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-beer-lambert",
+    "title": "Beer–Lambert absorbance and calibration limits",
+    "level": "Research",
+    "body": "The Beer–Lambert relation models absorbance A as εlc for a dilute homogeneous absorbing solution, where ε is molar absorptivity, l is optical path length and c is concentration. Absorbance is defined as the negative base-ten logarithm of transmitted intensity relative to incident intensity. Under suitable conditions, plotting absorbance against concentration gives a linear calibration. Stray light, scattering, chemical association and instrumental limitations can produce deviations. A calibration should use a blank and suitable concentration range rather than assuming the theoretical linear relation is valid at every concentration.\n\nWorked example: For ε=100 L/(mol·cm), l=1 cm and c=0.002 mol/L, predicted absorbance is 0.2.\n\nCase analysis: A virtual spectrometer measures a solution well above its calibration range. Can the linear formula be used without checking for deviations? No. Extrapolation can be unreliable if the instrument or solution departs from the model.",
+    "example": "For ε=100 L/(mol·cm), l=1 cm and c=0.002 mol/L, predicted absorbance is 0.2.",
+    "task": "Calculate the example absorbance. Find the transmittance 10 raised to negative absorbance. Describe why a blank is useful.",
+    "question": "What absorbance is predicted in the example?",
+    "options": [
+      "2",
+      "0.2",
+      "0.02"
+    ],
+    "answer": 1,
+    "why": "Multiply absorptivity, path length and concentration.",
+    "objective": "Calculate the example absorbance. Describe why a blank is useful.",
+    "misconception": "Absorbance is logarithmic in transmittance, not a direct percent of light absorbed.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-electrolysis-charge",
+    "title": "Faraday's laws of electrolysis and charge accounting",
+    "level": "Research",
+    "body": "Electrolysis links the amount of chemical transformation at an electrode to the electric charge transferred through an external circuit. For a constant current I over time t, charge is Q=It. Dividing charge by the Faraday constant, approximately 96485 coulombs per mole of electrons, gives the amount of electrons transferred. A balanced half-reaction specifies how many moles of electrons are required per mole of desired transformation. The ideal calculation assumes all charge drives that reaction; competing reactions reduce current efficiency. Charge accounting alone does not determine electrode kinetics, cell voltage or real product yield.\n\nWorked example: A hypothetical one-electron transformation receiving 964.85 C at perfect current efficiency corresponds to 0.01 mol of transformed species.\n\nCase analysis: A virtual electrochemical cell has competing reactions at the electrode. Does the total transferred charge uniquely determine the desired product amount? No. The fraction of current driving the desired reaction must also be known.",
+    "example": "A hypothetical one-electron transformation receiving 964.85 C at perfect current efficiency corresponds to 0.01 mol of transformed species.",
+    "task": "Compute electron amount for the example. Repeat for a two-electron transformation. Explain how current efficiency changes product yield.",
+    "question": "How many moles of electrons correspond to 964.85 C?",
+    "options": [
+      "1",
+      "100",
+      "0.01"
+    ],
+    "answer": 2,
+    "why": "Divide charge by approximately 96485 C/mol.",
+    "objective": "Compute electron amount for the example. Explain how current efficiency changes product yield.",
+    "misconception": "The ideal charge-to-product relation assumes a specified reaction and current efficiency.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-isotope-abundance",
+    "title": "Isotopic abundance and average atomic mass",
+    "level": "Research",
+    "body": "An element's average atomic mass reflects the weighted mean of its isotope masses in a specified sample. Isotopes of the same element have the same proton number but differ in neutron number. For isotope masses mᵢ and abundance fractions fᵢ, the mean is Σfᵢmᵢ with fractions nonnegative and summing to one. Natural isotope abundances can vary between samples because of physical, chemical or nuclear processes. Mass numbers are integers counting nucleons, whereas precise isotope masses generally are not integers. Using rounded mass numbers can be suitable for an illustrative calculation but not for high-precision work.\n\nWorked example: A fictional element with isotopes of masses ten and twelve units at fractions 0.75 and 0.25 has average mass 10.5 units.\n\nCase analysis: A hypothetical sample has altered isotopic composition after separation. Must its average atomic mass match the original sample exactly? No. Changing isotope fractions can change the weighted average.",
+    "example": "A fictional element with isotopes of masses ten and twelve units at fractions 0.75 and 0.25 has average mass 10.5 units.",
+    "task": "Verify the fractions sum to one. Calculate their weighted mass contributions. Repeat using equal abundances.",
+    "question": "What is the weighted mean in the example?",
+    "options": [
+      "10.5",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "why": "The contributions are 7.5 and 3, summing to 10.5.",
+    "objective": "Verify the fractions sum to one. Repeat using equal abundances.",
+    "misconception": "Atomic mass of a mixture is not generally an unweighted isotope average.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-chemical-rate-integral",
+    "title": "Integrated second-order rate laws",
+    "level": "Research",
+    "body": "For a single-reactant reaction with disappearance rate −d[A]/dt=k[A]² and constant positive k, separating variables and integrating gives 1/[A]=1/[A]₀+kt. The reciprocal concentration is therefore linear in time under the stated kinetic model. Its half-life equals 1/(k[A]₀), so unlike ideal first-order decay the half-life depends on the initial concentration. The units of k depend on reaction order; here they are inverse concentration per unit time. Other reactions involving two reactants with unequal starting concentrations may require a different integrated expression.\n\nWorked example: For [A]₀=1 mol/L and k=0.5 L/(mol·s), the modeled concentration after two seconds is 1/(1+1)=0.5 mol/L.\n\nCase analysis: A virtual reaction begins at half the original reactant concentration with unchanged k. Does its second-order half-life remain unchanged? No. The half-life doubles because it is inversely proportional to initial concentration.",
+    "example": "For [A]₀=1 mol/L and k=0.5 L/(mol·s), the modeled concentration after two seconds is 1/(1+1)=0.5 mol/L.",
+    "task": "Derive the reciprocal concentration equation by separation. Calculate concentration after four seconds. Compare half-lives for two initial concentrations.",
+    "question": "What is the half-life in the example?",
+    "options": [
+      "1 s",
+      "2 s",
+      "0.5 s"
+    ],
+    "answer": 1,
+    "why": "Substitute the initial concentration and rate constant into 1/(k[A]₀).",
+    "objective": "Derive the reciprocal concentration equation by separation. Compare half-lives for two initial concentrations.",
+    "misconception": "Not every reaction involving two molecules follows this specific single-reactant rate law.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-strain-gauge",
+    "title": "Strain gauges and resistance-based sensing",
+    "level": "Research",
+    "body": "A resistive strain gauge converts small mechanical deformation into a change in electrical resistance. The gauge factor GF relates fractional resistance change to axial strain ε through ΔR/R≈GF ε under its calibrated operating conditions. Strain is dimensionless, often reported in microstrain, where one microstrain is 10⁻⁶. Bridge circuits can detect the small resistance changes, but temperature dependence, bonding quality and transverse sensitivity may affect measurements. The gauge measures local deformation; inferring stress requires a material model and a suitable understanding of loading geometry.\n\nWorked example: A nominal 120 Ω gauge with factor two experiences 500 microstrain. Predicted resistance change is 120×2×0.0005=0.12 Ω.\n\nCase analysis: A fictional gauge reports local strain on a complex component. Can the reading alone determine the entire component's stress field? No. A local measurement and an appropriate constitutive and structural model are needed.",
+    "example": "A nominal 120 Ω gauge with factor two experiences 500 microstrain. Predicted resistance change is 120×2×0.0005=0.12 Ω.",
+    "task": "Convert 500 microstrain to a fraction. Calculate the resistance change. Identify two sources of measurement error.",
+    "question": "What is the modeled resistance change in the example?",
+    "options": [
+      "12 Ω",
+      "120 Ω",
+      "0.12 Ω"
+    ],
+    "answer": 2,
+    "why": "Convert microstrain to dimensionless strain and multiply by resistance and gauge factor.",
+    "objective": "Convert 500 microstrain to a fraction. Identify two sources of measurement error.",
+    "misconception": "A local strain reading is not a full structural stress analysis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-pwm-average",
+    "title": "Pulse-width modulation and average actuator voltage",
+    "level": "Research",
+    "body": "Pulse-width modulation controls the fraction of each period that a switching signal remains high. Its duty cycle D is the on-time divided by the total period. An ideal signal switching between zero and a fixed supply voltage V has time-average voltage DV over a complete period. Its root-mean-square voltage instead equals V√D, which matters for resistive heating. The response of a motor, filter or other load depends on its dynamics and switching frequency; an average voltage model may omit ripple and losses. Practical switching also involves finite transition times and electromagnetic effects.\n\nWorked example: A 12 V ideal pulse train with duty cycle 0.25 has average voltage 3 V and RMS voltage 6 V.\n\nCase analysis: A virtual engineer assumes a resistive load dissipates the same power at the PWM average as at the actual waveform. Is that generally correct? No. Resistive heating depends on mean squared voltage, so RMS voltage matters.",
+    "example": "A 12 V ideal pulse train with duty cycle 0.25 has average voltage 3 V and RMS voltage 6 V.",
+    "task": "Compute average and RMS voltage. Calculate mean power into a hypothetical 12 Ω resistor. Compare with constant 3 V operation.",
+    "question": "What is the ideal average voltage in the example?",
+    "options": [
+      "3 V",
+      "6 V",
+      "12 V"
+    ],
+    "answer": 0,
+    "why": "Multiply supply voltage by the duty cycle.",
+    "objective": "Compute average and RMS voltage. Compare with constant 3 V operation.",
+    "misconception": "Average voltage and RMS voltage characterize different effects.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-hydraulic-pascal",
+    "title": "Hydraulic force multiplication and displacement",
+    "level": "Research",
+    "body": "Pascal's principle states that a pressure change applied to an enclosed fluid is transmitted throughout the fluid in ideal static conditions. For two pistons at similar elevation with negligible losses, applied pressure F₁/A₁ produces output force F₂=F₁A₂/A₁. If fluid volume is conserved, piston displacements satisfy A₁d₁=A₂d₂. Thus greater force is traded against shorter displacement; ideal work remains equal. Real hydraulic systems may include leakage, fluid compressibility, friction, height differences and pressure limitations. The simple area ratio is not a safe operating specification.\n\nWorked example: A fictional system with areas 2 and 10 cm² and input force 20 N gives ideal output force 100 N and output travel one fifth of input travel.\n\nCase analysis: A virtual designer increases the output piston area without increasing input work. Can the system deliver arbitrarily large output work? No. Ideal force multiplication is accompanied by reduced displacement.",
+    "example": "A fictional system with areas 2 and 10 cm² and input force 20 N gives ideal output force 100 N and output travel one fifth of input travel.",
+    "task": "Compute the output force. Find output displacement for 5 cm input travel. Compare ideal input and output work.",
+    "question": "What is the ideal output force in the example?",
+    "options": [
+      "4 N",
+      "100 N",
+      "20 N"
+    ],
+    "answer": 1,
+    "why": "The area ratio is five, multiplying input force by five.",
+    "objective": "Compute the output force. Compare ideal input and output work.",
+    "misconception": "Hydraulic force multiplication does not create energy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-beam-section",
+    "title": "Second moment of area and section orientation",
+    "level": "Research",
+    "body": "The second moment of area measures how cross-sectional area is distributed about a chosen bending axis. For a rectangle of width b and depth h measured perpendicular to its centroidal bending axis, I=bh³/12. In the linear Euler–Bernoulli model, bending stiffness is EI, so increasing depth can strongly increase stiffness without changing material modulus. Rotating a rectangular section changes its second moment even when its area remains identical. The geometric quantity has units of length to the fourth power and differs from mass moment of inertia. Strength and stability require further loading and material checks.\n\nWorked example: A rectangular cross-section 2 cm wide and 4 cm deep has I=128/12 cm⁴; rotating it gives I=32/12 cm⁴, four times smaller.\n\nCase analysis: A fictional designer rotates a rectangular beam ninety degrees while retaining identical material and area. Must bending stiffness remain unchanged? No. The section's geometric distribution about the bending axis changes.",
+    "example": "A rectangular cross-section 2 cm wide and 4 cm deep has I=128/12 cm⁴; rotating it gives I=32/12 cm⁴, four times smaller.",
+    "task": "Compute the two section moments. Check the length-to-fourth units. Explain why section orientation matters.",
+    "question": "What is the stiffness ratio between the two example orientations at equal E?",
+    "options": [
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 2,
+    "why": "The second moment ratio is 128/32=4.",
+    "objective": "Compute the two section moments. Explain why section orientation matters.",
+    "misconception": "Area alone does not determine bending stiffness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-process-capability",
+    "title": "Process capability and specification limits",
+    "level": "Research",
+    "body": "Process capability compares the variation of a stable manufacturing process with specified engineering tolerance limits. For a process with standard deviation σ and upper and lower specification limits USL and LSL, Cp=(USL−LSL)/(6σ) measures spread relative to tolerance width. Cpk additionally accounts for off-center mean μ by taking the smaller of (USL−μ)/(3σ) and (μ−LSL)/(3σ). These indices require reliable measurement and a stable process; interpreting them as defect probabilities generally needs additional distribution assumptions. Specification limits are design requirements, unlike control limits estimated from observed process behavior.\n\nWorked example: For fictional limits 9 and 11 mm, mean 10 mm and standard deviation 0.2 mm, Cp and Cpk both equal 2/1.2≈1.67.\n\nCase analysis: A virtual process drifts toward the upper specification while its variation is unchanged. Will Cp necessarily reveal the drift? No. Cp uses only specification width and variation; Cpk reflects mean displacement.",
+    "example": "For fictional limits 9 and 11 mm, mean 10 mm and standard deviation 0.2 mm, Cp and Cpk both equal 2/1.2≈1.67.",
+    "task": "Compute both indices for the centered example. Repeat for mean 10.4 mm. Explain the difference between specifications and control limits.",
+    "question": "Which index accounts for mean position?",
+    "options": [
+      "Cpk",
+      "Cp alone",
+      "Neither"
+    ],
+    "answer": 0,
+    "why": "Cpk uses the distance from the mean to the nearest specification boundary.",
+    "objective": "Compute both indices for the centered example. Explain the difference between specifications and control limits.",
+    "misconception": "Capability indices are not substitutes for establishing process stability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-psychological-reactance",
+    "title": "Psychological reactance and perceived autonomy",
+    "level": "Research",
+    "body": "Psychological reactance theory proposes that a perceived threat to a valued behavioral freedom can evoke motivation to restore that freedom. A person might resist a recommendation because it feels coercive rather than because its factual content is false. Reactance is a theoretical construct studied through self-reports, behavior and experimental manipulations; it should not be inferred from every disagreement. The perceived legitimacy of a restriction, importance of freedom and available alternatives can affect responses. Communicators can preserve meaningful choices and explain constraints while maintaining legitimate boundaries. Explaining resistance does not establish that every restriction is unjustified.\n\nWorked example: In a hypothetical learning experiment, two groups receive identical advice, but one receives controlling language and the other receives a choice-supportive explanation.\n\nCase analysis: A virtual tutor assumes every student who rejects a suggestion is experiencing reactance. Is this inference warranted? No. Students may disagree for evidential, practical or other reasons unrelated to perceived freedom.",
+    "example": "In a hypothetical learning experiment, two groups receive identical advice, but one receives controlling language and the other receives a choice-supportive explanation.",
+    "task": "Identify the manipulated feature in the learning example. Specify a possible measure of perceived freedom. List an alternative explanation for resistance.",
+    "question": "What is central to reactance theory?",
+    "options": [
+      "Automatic agreement with authority",
+      "Motivation to restore threatened freedom",
+      "Inability to evaluate evidence"
+    ],
+    "answer": 1,
+    "why": "A perceived threat to behavioral freedom can motivate restoration.",
+    "objective": "Identify the manipulated feature in the learning example. List an alternative explanation for resistance.",
+    "misconception": "Disagreement is not by itself a diagnosis of psychological reactance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-virtue-epistemology",
+    "title": "Virtue epistemology and intellectual character",
+    "level": "Research",
+    "body": "Virtue epistemology studies knowledge and justified belief through intellectual abilities or character traits of the knower. Different approaches emphasize reliable cognitive competences, responsible intellectual motivations, or both. Intellectual courage, humility and conscientiousness can support inquiry when they help people seek evidence and revise error. Yet a person's confidence in their own character does not guarantee that any particular belief is true or justified. Evaluating inquiry requires considering the relation between intellectual conduct, evidence, reliability and the epistemic goal. Excessive caution or misplaced courage can also undermine well-directed inquiry.\n\nWorked example: A fictional investigator publicly corrects a favored conclusion after discovering a measurement error, illustrating responsible intellectual revision rather than mere confidence.\n\nCase analysis: A virtual evaluator trusts a claim solely because its speaker appears intellectually courageous. Does that establish the claim's truth? No. Character may matter to inquiry, but the evidence and competence relevant to the claim still require evaluation.",
+    "example": "A fictional investigator publicly corrects a favored conclusion after discovering a measurement error, illustrating responsible intellectual revision rather than mere confidence.",
+    "task": "Identify the investigator's relevant intellectual trait. Explain why the corrected belief still needs evidence. Compare reliable competence and responsible motivation.",
+    "question": "Which practice best illustrates intellectual conscientiousness?",
+    "options": [
+      "Ignoring counterevidence",
+      "Equating confidence with truth",
+      "Checking evidence that could overturn a favored belief"
+    ],
+    "answer": 2,
+    "why": "Conscientious inquiry includes examining evidence against one's preferred conclusion.",
+    "objective": "Identify the investigator's relevant intellectual trait. Compare reliable competence and responsible motivation.",
+    "misconception": "Intellectual virtue is not infallibility.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-procedural-justice",
+    "title": "Procedural justice and fair decision processes",
+    "level": "Research",
+    "body": "Procedural justice concerns the fairness of the processes through which decisions are made, not only the distribution of their outcomes. Common dimensions include consistency, opportunities for affected people to express their views, impartiality, accurate information and avenues for correction. A fair procedure may support legitimacy even when some participants dislike the result, but fair process does not automatically justify substantively unjust outcomes. Conversely, a favorable result does not demonstrate that its method was fair. Different institutional settings require attention to power, access, applicable rights and the consequences of decisions.\n\nWorked example: A fictional scholarship panel publishes criteria before review, evaluates applications consistently and provides a process for correcting factual mistakes.\n\nCase analysis: A virtual applicant receives a favorable decision made through undisclosed personal favoritism. Does the favorable outcome establish procedural fairness? No. The decision process can be unfair despite benefiting that applicant.",
+    "example": "A fictional scholarship panel publishes criteria before review, evaluates applications consistently and provides a process for correcting factual mistakes.",
+    "task": "Identify three safeguards in the panel example. Explain why outcomes and procedures differ. Propose a transparent appeal mechanism.",
+    "question": "Which feature directly supports procedural fairness?",
+    "options": [
+      "An accessible mechanism to correct factual errors",
+      "Secret criteria changed for each applicant",
+      "Unreviewable personal favoritism"
+    ],
+    "answer": 0,
+    "why": "Correction mechanisms help decisions reflect accurate information and accountable procedure.",
+    "objective": "Identify three safeguards in the panel example. Propose a transparent appeal mechanism.",
+    "misconception": "Fair outcomes and fair procedures are distinct evaluative dimensions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-moral-responsibility-control",
+    "title": "Control conditions and moral responsibility",
+    "level": "Research",
+    "body": "Philosophical accounts of moral responsibility often ask what kind of control an agent must possess to be appropriately praised or blamed. Some accounts emphasize the availability of alternative possibilities, while others focus on the actual mechanism by which the person acted and its responsiveness to reasons. Knowledge, coercion, incapacity and foreseeability may also influence assessments. There is no universally accepted single control condition; philosophical disagreement concerns both its necessity and interpretation. Evaluating a case therefore requires distinguishing causal involvement from moral responsibility and specifying the normative assumptions used in the judgment.\n\nWorked example: A fictional worker follows an instruction under a credible threat, raising questions about whether the action reflects sufficiently free and reason-responsive agency.\n\nCase analysis: A virtual assessor observes that a person causally contributed to an outcome. Does causal contribution alone establish full moral responsibility? No. Knowledge, control and coercion may alter responsibility under different accounts.",
+    "example": "A fictional worker follows an instruction under a credible threat, raising questions about whether the action reflects sufficiently free and reason-responsive agency.",
+    "task": "Identify the agent's options and constraints. Distinguish causation from responsibility. Compare alternative-possibility and reasons-responsive analyses.",
+    "question": "Which question directly concerns a control condition?",
+    "options": [
+      "Was the outcome numerically large?",
+      "Could the agent respond to relevant reasons under the account?",
+      "Did someone else observe the event?"
+    ],
+    "answer": 1,
+    "why": "Reasons-responsiveness is one influential approach to the relevant kind of control.",
+    "objective": "Identify the agent's options and constraints. Compare alternative-possibility and reasons-responsive analyses.",
+    "misconception": "Causal participation is not identical to full moral responsibility.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-cognitive-dissonance",
+    "title": "Cognitive dissonance and belief revision",
+    "level": "Research",
+    "body": "Cognitive dissonance theory proposes that psychologically inconsistent cognitions can produce discomfort and motivate changes that reduce inconsistency. People may change behavior, revise beliefs, add justifying cognitions or reinterpret the importance of a conflict. The theory does not say that inconsistency always produces the same response, and the construct must be assessed through appropriate evidence rather than assumed from observed behavior alone. Belief revision motivated by discomfort may differ from revision driven by strong new evidence, although both mechanisms can coexist. A good inquiry design distinguishes these explanations through specific predictions.\n\nWorked example: A hypothetical learner values accuracy but submits an unchecked answer, then either corrects the error or rationalizes that checking never mattered.\n\nCase analysis: A virtual observer sees someone change an opinion after encountering reliable evidence. Must this be an attempt to reduce cognitive dissonance? No. Evidence-based revision can occur without the proposed dissonance mechanism.",
+    "example": "A hypothetical learner values accuracy but submits an unchecked answer, then either corrects the error or rationalizes that checking never mattered.",
+    "task": "Identify the potentially inconsistent cognitions. Describe two possible responses. Propose evidence distinguishing rationalization from evidence-based revision.",
+    "question": "Which response could reduce dissonance in the learner example?",
+    "options": [
+      "Making the original contradiction logically necessary",
+      "Eliminating all possible evidence",
+      "Correcting the inconsistent behavior"
+    ],
+    "answer": 2,
+    "why": "Changing behavior can reduce the conflict between behavior and an endorsed standard.",
+    "objective": "Identify the potentially inconsistent cognitions. Propose evidence distinguishing rationalization from evidence-based revision.",
+    "misconception": "Not all belief change reflects cognitive dissonance.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "reason": "Argument evaluation and intellectual revision",
+  "systems": "Network structure and feedback dynamics",
+  "quant": "Algebraic and probabilistic methods",
+  "science": "Solution chemistry and quantitative measurement",
+  "build": "Engineering measurement and design",
+  "human": "Moral psychology and intellectual agency"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: computation and physics; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "compute",
+    "id": "completion-bloom-filter",
+    "title": "Bloom filters and approximate membership",
+    "level": "Research",
+    "body": "A Bloom filter is a compact probabilistic data structure for testing whether a value might belong to a set. In its standard insertion-only form, it sets positions in a bit array using several hash functions. A query that finds an unset required position rules out membership, while a query finding all required positions can be a false positive. Its false-positive rate depends on array length, number of inserted keys, hash behavior and number of hash functions. Deleting individual bits is unsafe because different keys can share positions; a counting variant can support deletions under additional conditions.\n\nWorked example: An eight-bit toy filter has bits two and five set by key A. A new key B hashes to the same pair, giving a possible membership result even though B was never inserted.\n\nCase analysis: A fictional cache receives a positive filter result. Can it return the requested record without checking actual storage? No. A positive result can be false, so the underlying store must still be consulted.",
+    "example": "An eight-bit toy filter has bits two and five set by key A. A new key B hashes to the same pair, giving a possible membership result even though B was never inserted.",
+    "task": "Draw the bit array in the example. Trace an insertion and a negative query. Explain why clearing a shared bit is unsafe.",
+    "question": "What can an unset required bit establish in the standard model?",
+    "options": [
+      "The key is absent",
+      "The key is definitely present",
+      "The entire set is empty"
+    ],
+    "answer": 0,
+    "why": "An inserted key would have set all its required positions.",
+    "objective": "Draw the bit array in the example. Explain why clearing a shared bit is unsafe.",
+    "misconception": "A Bloom filter's positive result is not proof of membership.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-avl-rotation",
+    "title": "AVL trees and height-preserving rotations",
+    "level": "Research",
+    "body": "An AVL tree is a binary search tree that maintains a height-balance constraint: at every node, the heights of its left and right subtrees differ by at most one. Insertions or deletions can violate the constraint, requiring local rotations and height updates. A rotation rearranges pointers while preserving the in-order ordering of keys. For a left-left imbalance, a right rotation at the unbalanced node can restore balance. Other configurations may require two rotations. The height constraint yields logarithmic worst-case search time, but balancing operations impose maintenance overhead and require careful treatment of deletion.\n\nWorked example: Inserting keys 30, 20 and 10 into an initially empty AVL tree creates a left-left imbalance at 30. A right rotation makes 20 the root, with children 10 and 30.\n\nCase analysis: A virtual implementation rotates a subtree after insertion. Should the sorted order of its keys change? No. A correct rotation preserves the binary search ordering.",
+    "example": "Inserting keys 30, 20 and 10 into an initially empty AVL tree creates a left-left imbalance at 30. A right rotation makes 20 the root, with children 10 and 30.",
+    "task": "Draw the three nodes before rotation. Trace the pointer changes. Verify the in-order traversal.",
+    "question": "Which key becomes the root in the example after balancing?",
+    "options": [
+      "10",
+      "20",
+      "30"
+    ],
+    "answer": 1,
+    "why": "A right rotation promotes the left child, key twenty.",
+    "objective": "Draw the three nodes before rotation. Verify the in-order traversal.",
+    "misconception": "Balancing a search tree must not change its in-order key sequence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-b-tree",
+    "title": "B-trees and block-oriented search",
+    "level": "Research",
+    "body": "A B-tree is a balanced multiway search tree that stores several ordered keys in a node and partitions child subtrees into key intervals. Large branching factors reduce the number of levels needed to index many records, which is valuable when fetching a storage block costs much more than comparing keys in memory. Nodes split when insertion exceeds their allowed capacity, and deletions may require redistribution or merging. All leaves have equal depth in the standard structure. Exact minimum and maximum occupancy conventions depend on the definition used; database implementations often use related B-plus tree designs.\n\nWorked example: A toy node with separators 20 and 50 directs key 35 into the middle child because 20<35<50.\n\nCase analysis: A virtual disk index stores more keys in each fetched node. Can greater branching reduce the number of block reads along a search path? Yes, provided the node fits the chosen block and maintains the indexing structure.",
+    "example": "A toy node with separators 20 and 50 directs key 35 into the middle child because 20<35<50.",
+    "task": "Draw a node with separators 20 and 50. Route keys 10, 35 and 70. Explain how a full node can split.",
+    "question": "Which feature distinguishes a B-tree from a binary search tree?",
+    "options": [
+      "Unordered keys in every node",
+      "No balancing requirement",
+      "Multiple separators and potentially many children per node"
+    ],
+    "answer": 2,
+    "why": "A B-tree partitions the key space into multiple intervals at each internal node.",
+    "objective": "Draw a node with separators 20 and 50. Explain how a full node can split.",
+    "misconception": "B-tree terminology and occupancy bounds vary by implementation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-breadth-first",
+    "title": "Breadth-first search and unweighted distance",
+    "level": "Research",
+    "body": "Breadth-first search explores an unweighted graph in layers of increasing distance from a chosen start vertex. A queue stores discovered vertices whose outgoing neighbors remain to be processed. Marking a vertex when it is first enqueued avoids repeated insertion and establishes its first-discovery distance. In an unweighted graph, or one with identical positive edge costs, that distance is the minimum number of edges from the start. A predecessor recorded at discovery reconstructs one shortest path. With adjacency lists, the usual algorithm takes time proportional to vertices plus edges in the reachable search region.\n\nWorked example: In a graph with edges A–B, A–C and C–D, BFS from A discovers B and C at distance one and D at distance two.\n\nCase analysis: A fictional route graph gives edges different travel costs. Does ordinary BFS necessarily minimize total cost? No. Minimizing edge count and minimizing weighted cost are different objectives.",
+    "example": "In a graph with edges A–B, A–C and C–D, BFS from A discovers B and C at distance one and D at distance two.",
+    "task": "Trace the queue from A. Record distance and predecessor values. Reconstruct a shortest path to D.",
+    "question": "What is D's unweighted distance from A in the example?",
+    "options": [
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 0,
+    "why": "The route A–C–D has two edges and no direct A–D edge exists.",
+    "objective": "Trace the queue from A. Reconstruct a shortest path to D.",
+    "misconception": "Breadth-first search is not a general weighted shortest-path algorithm.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-depth-first",
+    "title": "Depth-first search and traversal forests",
+    "level": "Research",
+    "body": "Depth-first search explores a graph by following an unexplored neighbor as far as possible before backtracking. It can be implemented recursively or with an explicit stack. Discovery marks prevent endless revisiting of vertices in cyclic graphs. In a directed graph, a recursion-stack mark distinguishes a vertex whose exploration is still active from one already finished; an edge to an active ancestor reveals a directed cycle. A complete traversal may require restarting at undiscovered vertices, producing a forest rather than one tree. DFS order depends on neighbor ordering and does not generally yield shortest paths.\n\nWorked example: In a directed graph A→B, B→C and C→A, a DFS beginning at A sees C→A while A is still active, revealing a cycle.\n\nCase analysis: A virtual DFS encounters an edge to a previously finished vertex. Does that fact alone establish a directed cycle? No. The endpoint's active or finished state matters.",
+    "example": "In a directed graph A→B, B→C and C→A, a DFS beginning at A sees C→A while A is still active, revealing a cycle.",
+    "task": "Trace discovery and finish times for the example. Mark the active stack at each step. Explain why C→A proves a cycle.",
+    "question": "Which edge establishes a directed cycle in the stated DFS method?",
+    "options": [
+      "Any edge to any discovered vertex",
+      "An edge to an active ancestor",
+      "An edge to a newly discovered child"
+    ],
+    "answer": 1,
+    "why": "An active ancestor has an existing directed DFS path to the current vertex.",
+    "objective": "Trace discovery and finish times for the example. Explain why C→A proves a cycle.",
+    "misconception": "A visited mark alone cannot distinguish directed back edges from all other edges.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-dijkstra-weighted",
+    "title": "Dijkstra's greedy relaxation and nonnegative weights",
+    "level": "Research",
+    "body": "Dijkstra's algorithm computes single-source shortest path distances in graphs with nonnegative edge weights. It maintains tentative distances and repeatedly finalizes the unsettled vertex with the smallest current distance. Relaxation checks whether a route through that vertex improves a neighbor's tentative value. Nonnegative weights ensure no later route through a farther unsettled vertex can improve a finalized distance. Negative edges invalidate that argument, even when there is no negative cycle. A priority queue can efficiently select the next candidate; stale entries must be ignored when using a queue without decrease-key support.\n\nWorked example: With edges A→B cost 5, A→C cost 1 and C→B cost 2, relaxation through C improves B's tentative distance from five to three.\n\nCase analysis: A fictional graph includes an edge of negative cost. Can the nonnegative-weight correctness proof be used unchanged? No. A negative edge can make a later route unexpectedly cheaper.",
+    "example": "With edges A→B cost 5, A→C cost 1 and C→B cost 2, relaxation through C improves B's tentative distance from five to three.",
+    "task": "Initialize the tentative distances. Finalize A and C in order. Trace the improvement to B.",
+    "question": "What is the shortest A-to-B cost in the example?",
+    "options": [
+      "5",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "why": "The route through C costs one plus two.",
+    "objective": "Initialize the tentative distances. Trace the improvement to B.",
+    "misconception": "Dijkstra requires nonnegative edge weights for its standard guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-memoization",
+    "title": "Memoization and overlapping subproblems",
+    "level": "Research",
+    "body": "Memoization stores results of previously evaluated function arguments so that repeated requests can reuse them. It is particularly helpful when a recursive computation has overlapping subproblems and results depend only on the cached key and relevant stable state. The cached function should be deterministic under that key, or the cache needs a policy accounting for changes. Memoization can reduce redundant computation but uses memory and does not remove recursion-depth limits. Bottom-up dynamic programming instead evaluates subproblems in a suitable order without requiring recursive calls.\n\nWorked example: Naive recursive Fibonacci repeatedly computes F(3) while finding larger terms. A memoized implementation evaluates each distinct index at most once, apart from constant-time cache lookups.\n\nCase analysis: A virtual function reads a changing configuration file but caches results using only its numeric argument. Can old cached values always be reused safely? No. The omitted configuration state may change the result.",
+    "example": "Naive recursive Fibonacci repeatedly computes F(3) while finding larger terms. A memoized implementation evaluates each distinct index at most once, apart from constant-time cache lookups.",
+    "task": "Draw the recursive call tree for F(5). Identify repeated indices. Compare distinct cached computations with recursive calls.",
+    "question": "What makes memoization particularly useful?",
+    "options": [
+      "Repeated overlapping subproblems",
+      "Every subproblem occurs only once",
+      "Results are independent of arguments"
+    ],
+    "answer": 0,
+    "why": "Caching avoids recomputing subproblems that recur.",
+    "objective": "Draw the recursive call tree for F(5). Compare distinct cached computations with recursive calls.",
+    "misconception": "A cache key must represent all relevant dependencies.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-bipartite-color",
+    "title": "Bipartite graphs and two-color feasibility",
+    "level": "Research",
+    "body": "An undirected graph is bipartite when its vertices can be partitioned into two sets such that every edge joins different sets. Equivalently, it admits a proper two-coloring and contains no cycle of odd length. A graph traversal can attempt to color each newly reached neighbor opposite to the current vertex. A conflict between already colored adjacent vertices establishes failure. Disconnected graphs require checking each component independently. The two-color condition describes graph structure; it does not itself find an optimal matching or solve a scheduling problem with additional restrictions.\n\nWorked example: A square can be colored red, blue, red, blue around its cycle. A triangle cannot be properly colored with only two colors.\n\nCase analysis: A virtual conflict graph contains one triangle and many isolated vertices. Can the isolated vertices make the whole graph bipartite? No. The odd cycle in the triangle already prevents a proper two-coloring.",
+    "example": "A square can be colored red, blue, red, blue around its cycle. A triangle cannot be properly colored with only two colors.",
+    "task": "Color a four-cycle. Attempt to color a triangle. Identify the exact conflicting edge.",
+    "question": "Which cycle is incompatible with bipartiteness?",
+    "options": [
+      "A four-edge cycle",
+      "A three-edge cycle",
+      "A six-edge cycle"
+    ],
+    "answer": 1,
+    "why": "Alternating two colors around an odd cycle returns to a conflicting color.",
+    "objective": "Color a four-cycle. Identify the exact conflicting edge.",
+    "misconception": "The absence of conflicts in one connected component does not certify every component.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-kmp-prefix",
+    "title": "Knuth–Morris–Pratt search and prefix reuse",
+    "level": "Research",
+    "body": "The Knuth–Morris–Pratt string search algorithm avoids repeating comparisons by using information about proper prefixes of a pattern that are also suffixes. A prefix table records the length of the longest proper prefix matching a suffix for each initial segment of the pattern. On a mismatch after several matched characters, the algorithm falls back to a shorter compatible prefix rather than restarting the text position. This supports linear-time matching in the combined text and pattern lengths under standard character-comparison assumptions. Prefix table indexing and fallback conventions must be implemented consistently.\n\nWorked example: For pattern ABAB, the longest proper prefix that is also a suffix of the full pattern is AB, of length two.\n\nCase analysis: A virtual search sees a mismatch immediately after matching ABAB's first three characters. Must it restart scanning the text from the original match position? No. The prefix table allows reuse of a compatible matched suffix.",
+    "example": "For pattern ABAB, the longest proper prefix that is also a suffix of the full pattern is AB, of length two.",
+    "task": "List the proper prefixes of ABAB. Identify their matching suffixes. Build the prefix-length table for A, AB, ABA and ABAB.",
+    "question": "What is the longest proper border length of ABAB?",
+    "options": [
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "why": "AB appears as both a proper prefix and suffix.",
+    "objective": "List the proper prefixes of ABAB. Build the prefix-length table for A, AB, ABA and ABAB.",
+    "misconception": "A proper prefix cannot be the entire string.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-huffman-tree",
+    "title": "Huffman coding and weighted path lengths",
+    "level": "Research",
+    "body": "Huffman coding constructs a binary prefix code that minimizes expected codeword length for a finite symbol distribution when binary codeword lengths are integral and the standard assumptions apply. It repeatedly combines two symbols or partial trees of smallest weight, assigning their combined weight to a parent. The final tree gives codewords from root-to-leaf paths. Frequent symbols typically receive shorter codes, while no codeword is a prefix of another leaf codeword. Equal weights may admit different optimal trees. Huffman coding is distinct from arithmetic coding, which represents sequences using a different model.\n\nWorked example: For symbol probabilities 0.5, 0.25 and 0.25, codewords 0, 10 and 11 have expected length 1.5 bits per symbol.\n\nCase analysis: A fictional encoding assigns one symbol code 0 and another code 01. Is that set prefix-free? No. Code 0 is a prefix of 01, which violates the prefix condition.",
+    "example": "For symbol probabilities 0.5, 0.25 and 0.25, codewords 0, 10 and 11 have expected length 1.5 bits per symbol.",
+    "task": "Combine the two least probable symbols. Draw the resulting binary tree. Compute its weighted average depth.",
+    "question": "What is expected length for the example code?",
+    "options": [
+      "1.5 bits",
+      "2 bits",
+      "3 bits"
+    ],
+    "answer": 0,
+    "why": "Weight lengths one, two and two by their symbol probabilities.",
+    "objective": "Combine the two least probable symbols. Compute its weighted average depth.",
+    "misconception": "Prefix-free coding is not equivalent to assigning every symbol a fixed-length code.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-transaction-isolation",
+    "title": "Transaction isolation and write skew",
+    "level": "Research",
+    "body": "Database isolation controls how concurrently executing transactions observe and modify shared data. Serializability requires the committed outcome to be equivalent to some serial execution of those transactions. Snapshot isolation can prevent many read anomalies by giving transactions consistent snapshots and checking certain conflicting writes, but it does not generally guarantee serializability. Write skew can arise when two transactions read the same invariant and modify different records, each believing the invariant remains satisfied. Correct handling may require serializable isolation, explicit locking or redesigning constraints. Exact behavior depends on the database implementation and configuration.\n\nWorked example: A fictional rota requires at least one of two workers to remain available. Two transactions each read both workers as available, then each marks a different worker unavailable; the combined result violates the invariant.\n\nCase analysis: A virtual database reports no direct same-row write conflict. Does this prove the business invariant survived? No. Different-row writes can jointly violate an invariant checked against earlier snapshots.",
+    "example": "A fictional rota requires at least one of two workers to remain available. Two transactions each read both workers as available, then each marks a different worker unavailable; the combined result violates the invariant.",
+    "task": "Trace both transactions' reads. Trace their separate writes. Check the availability invariant after both commit.",
+    "question": "What does serializability require?",
+    "options": [
+      "Every operation completes simultaneously",
+      "Equivalence to some serial transaction execution",
+      "All transactions modify the same record"
+    ],
+    "answer": 1,
+    "why": "Serializable outcomes preserve the effect of a valid serial ordering.",
+    "objective": "Trace both transactions' reads. Check the availability invariant after both commit.",
+    "misconception": "Absence of same-row write conflicts does not guarantee serializability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-elastic-spring-series",
+    "title": "Equivalent stiffness of springs",
+    "level": "Research",
+    "body": "An ideal linear spring relates force magnitude to extension through F=kx. For two massless springs in series carrying the same force, extensions add, giving equivalent stiffness from 1/keq=1/k₁+1/k₂. For springs in parallel undergoing the same displacement, forces add and keq=k₁+k₂. These equations depend on the loading geometry and linear elastic range. Real springs can have preload, nonlinear response, damping and distributed mass. The equivalent stiffness describes the static relation for the selected configuration, not every dynamic vibration mode.\n\nWorked example: Two springs with stiffnesses 100 and 200 N/m have ideal series stiffness 200/3 N/m and parallel stiffness 300 N/m.\n\nCase analysis: A virtual assembly connects two identical springs in series. Does the total extension under a given force decrease compared with one spring? No. Both springs extend, so total extension doubles for identical springs.",
+    "example": "Two springs with stiffnesses 100 and 200 N/m have ideal series stiffness 200/3 N/m and parallel stiffness 300 N/m.",
+    "task": "Calculate the series equivalent stiffness. Find extension under a 20 N force. Compare with the parallel configuration.",
+    "question": "What is the parallel stiffness in the example?",
+    "options": [
+      "200/3 N/m",
+      "150 N/m",
+      "300 N/m"
+    ],
+    "answer": 2,
+    "why": "Parallel forces add at the same displacement, so the stiffnesses sum.",
+    "objective": "Calculate the series equivalent stiffness. Compare with the parallel configuration.",
+    "misconception": "Static equivalent stiffness does not determine every distributed dynamic mode.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-rolling-motion",
+    "title": "Rolling without slipping and energy partition",
+    "level": "Research",
+    "body": "For a rigid wheel rolling without slipping on a stationary surface, its center speed and angular speed satisfy v=ωR. Its kinetic energy includes translational energy mv²/2 and rotational energy Iω²/2 about its center of mass. Consequently, bodies of equal mass and radius can accelerate differently down an incline if their moments of inertia differ. In the ideal no-slip model, static friction can supply the required torque without dissipating energy at a stationary contact point. Slipping, rolling resistance and deformable surfaces change the energy balance and may require additional models.\n\nWorked example: A thin hoop has I=mR², so its rotational kinetic energy equals its translational kinetic energy when rolling without slipping.\n\nCase analysis: A virtual solid disk and thin hoop roll down the same ideal incline from rest. Must they acquire equal center speeds at a given vertical drop? No. Different rotational inertia partitions the available energy differently.",
+    "example": "A thin hoop has I=mR², so its rotational kinetic energy equals its translational kinetic energy when rolling without slipping.",
+    "task": "Write the hoop's total kinetic energy in terms of v. Repeat for a uniform solid disk. Compare the predicted speeds after the same drop.",
+    "question": "What is the rolling constraint for a rigid wheel?",
+    "options": [
+      "v=ωR",
+      "v=ω/R",
+      "v=ω²R"
+    ],
+    "answer": 0,
+    "why": "The contact point's rotational velocity cancels the translational velocity in no-slip rolling.",
+    "objective": "Write the hoop's total kinetic energy in terms of v. Compare the predicted speeds after the same drop.",
+    "misconception": "Rolling without slipping does not imply zero rotation or zero friction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-angular-impulse",
+    "title": "Angular impulse and changing rotational momentum",
+    "level": "Research",
+    "body": "Angular impulse about a fixed inertial point is the time integral of net external torque about that point. For a constant torque, it is torque multiplied by duration and equals the change in angular momentum about the same point. Torque and angular momentum are vectors, so planar calculations must retain sign conventions. A large torque acting briefly can deliver the same angular impulse as a smaller torque acting for longer. The relation does not imply equal energy transfer because work depends on angular displacement and the evolving rotation. Internal torques cancel in an appropriately chosen closed-system balance.\n\nWorked example: A constant torque of 3 N·m acting for two seconds changes angular momentum by 6 kg·m²/s in its direction.\n\nCase analysis: A simulated rotor receives equal positive and negative torque impulses. Is its net angular momentum change necessarily nonzero? No. Equal opposite angular impulses cancel when evaluated about the same fixed axis.",
+    "example": "A constant torque of 3 N·m acting for two seconds changes angular momentum by 6 kg·m²/s in its direction.",
+    "task": "Compute the example impulse. Reverse torque for one additional second and find net impulse. Explain why torque impulse is not work.",
+    "question": "What angular impulse does the example deliver?",
+    "options": [
+      "1.5 kg·m²/s",
+      "6 kg·m²/s",
+      "9 kg·m²/s"
+    ],
+    "answer": 1,
+    "why": "Multiply the constant torque by two seconds.",
+    "objective": "Compute the example impulse. Explain why torque impulse is not work.",
+    "misconception": "Angular impulse and rotational work are different quantities.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-electric-potential-energy",
+    "title": "Electric potential energy and conservative work",
+    "level": "Research",
+    "body": "Electrostatic potential energy belongs to a charge configuration. Moving a test charge q between points of electrostatic potentials Va and Vb changes its potential energy by q(Vb−Va). The work done by the electrostatic field is the negative of that change. Electric potential is energy per unit positive test charge, while electric field describes force per unit charge and is related to the spatial gradient of potential. A negative charge can gain potential energy when moving toward lower electric potential. Only potential differences enter this work relation; the absolute zero is conventional.\n\nWorked example: A positive charge of 2 μC moving across a potential increase of 5 V gains 10 μJ of electrostatic potential energy.\n\nCase analysis: A virtual negative charge moves to a point of higher electrostatic potential. Must its potential energy increase? No. Its negative charge reverses the sign of the energy change.",
+    "example": "A positive charge of 2 μC moving across a potential increase of 5 V gains 10 μJ of electrostatic potential energy.",
+    "task": "Convert microcoulombs to coulombs. Compute energy change and field work. Repeat for a negative charge.",
+    "question": "What is the energy change in the example?",
+    "options": [
+      "2.5 μJ",
+      "−10 μJ",
+      "10 μJ"
+    ],
+    "answer": 2,
+    "why": "Multiply the positive charge by the five-volt increase.",
+    "objective": "Convert microcoulombs to coulombs. Repeat for a negative charge.",
+    "misconception": "Electric potential and charge potential energy are not interchangeable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-kirchhoff-loop",
+    "title": "Kirchhoff's voltage law and circuit balance",
+    "level": "Research",
+    "body": "In a lumped circuit model without unaccounted time-varying magnetic flux linking a loop, the algebraic sum of voltage changes around a closed loop is zero. Kirchhoff's voltage law expresses this energy-accounting relation for an idealized circuit. Each resistor traversed in the direction of conventional current contributes a voltage drop IR, while a source contributes a rise or drop depending on traversal orientation. A consistent sign convention is essential. Induced electromotive forces must be included when applicable; a naive electrostatic loop argument cannot ignore changing magnetic flux. Real components can depart from ideal element models.\n\nWorked example: A fictional 12 V source drives two series resistors of 2 Ω and 4 Ω. Current is 2 A, producing voltage drops 4 and 8 V that sum to 12 V.\n\nCase analysis: A virtual circuit calculation finds a loop sum of 3 V after including all ideal sources and resistor drops. Can that satisfy the stated ideal voltage law? No. A nonzero sum indicates a sign, model or calculation inconsistency under the assumptions.",
+    "example": "A fictional 12 V source drives two series resistors of 2 Ω and 4 Ω. Current is 2 A, producing voltage drops 4 and 8 V that sum to 12 V.",
+    "task": "Choose a loop direction. Write the signed loop equation. Solve for current and both drops.",
+    "question": "What is the drop across the 4 Ω resistor?",
+    "options": [
+      "8 V",
+      "4 V",
+      "12 V"
+    ],
+    "answer": 0,
+    "why": "Current two amperes times four ohms gives eight volts.",
+    "objective": "Choose a loop direction. Solve for current and both drops.",
+    "misconception": "Loop equations require consistent orientation and all relevant electromotive forces.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-transformer-ratios",
+    "title": "Ideal transformers and alternating-flux coupling",
+    "level": "Research",
+    "body": "An ideal transformer uses changing magnetic flux to couple primary and secondary windings. For perfectly coupled windings under ideal assumptions, voltage magnitude ratio equals the turns ratio Ns/Np. Conservation of power gives the inverse ratio for current magnitudes when operating with a load. A transformer changes voltage and current levels rather than generating energy. Ordinary steady direct current does not sustain changing magnetic flux, so the simple alternating-current transformer relation does not apply to its steady state. Real devices have winding resistance, leakage flux, core losses and saturation limits.\n\nWorked example: An ideal transformer with 100 primary turns and 200 secondary turns has a secondary voltage twice the primary voltage and secondary current half the primary current for the stated power transfer.\n\nCase analysis: A virtual transformer receives a steady direct current after transients have ended. Can it sustain ordinary transformer action from that constant flux? No. Induction requires changing linked magnetic flux.",
+    "example": "An ideal transformer with 100 primary turns and 200 secondary turns has a secondary voltage twice the primary voltage and secondary current half the primary current for the stated power transfer.",
+    "task": "Calculate the voltage ratio. Compare currents under an ideal equal-power assumption. Explain why changing flux matters.",
+    "question": "What is the ideal voltage ratio for the example?",
+    "options": [
+      "1/2",
+      "2",
+      "1"
+    ],
+    "answer": 1,
+    "why": "The secondary-to-primary turns ratio is two hundred divided by one hundred.",
+    "objective": "Calculate the voltage ratio. Explain why changing flux matters.",
+    "misconception": "Transformer ratios assume ideal coupling and an appropriate varying input.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-thermal-entropy",
+    "title": "Reversible heat transfer and entropy change",
+    "level": "Research",
+    "body": "Thermodynamic entropy is a state function whose change between equilibrium states can be evaluated along a reversible path using dS=δQrev/T. For a reversible isothermal process at absolute temperature T, entropy change equals reversible heat received divided by T. Entropy is not generally equal to heat divided by an arbitrary temperature during an irreversible process. The second law requires nonnegative total entropy production for an isolated system. A subsystem may decrease its entropy while transferring entropy to its surroundings. Temperatures in these formulas must be expressed on an absolute scale.\n\nWorked example: A hypothetical system absorbs 600 J reversibly and isothermally at 300 K. Its entropy increases by 2 J/K.\n\nCase analysis: A virtual body releases heat while a refrigerator cools it. Does the body's entropy decrease necessarily violate the second law? No. The combined system and surroundings must be considered, including entropy production.",
+    "example": "A hypothetical system absorbs 600 J reversibly and isothermally at 300 K. Its entropy increases by 2 J/K.",
+    "task": "Compute the example entropy change. Reverse the reversible transfer and find its sign. Explain why system and total entropy differ.",
+    "question": "What is the entropy increase in the example?",
+    "options": [
+      "180000 J/K",
+      "0.5 J/K",
+      "2 J/K"
+    ],
+    "answer": 2,
+    "why": "Divide reversible heat received by the absolute temperature.",
+    "objective": "Compute the example entropy change. Explain why system and total entropy differ.",
+    "misconception": "Irreversible entropy changes cannot always be computed from actual heat divided by one temperature.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-acoustic-standing-resonance",
+    "title": "Acoustic impedance and wave reflection",
+    "level": "Research",
+    "body": "For a plane sound wave in a uniform medium, characteristic acoustic impedance is Z=ρc, the product of mass density and sound speed. At a planar boundary between ideal lossless fluids, a normally incident pressure wave has pressure reflection coefficient (Z₂−Z₁)/(Z₂+Z₁). Reflected intensity fraction is the square of that coefficient under these conditions. A negative pressure coefficient signifies a phase reversal in the reflected pressure wave. Oblique incidence, losses, solids and complex boundaries require more detailed analysis. Equal impedances eliminate normal-incidence reflection in the ideal model.\n\nWorked example: For impedances Z₂=3Z₁, the pressure reflection coefficient is 0.5 and reflected intensity fraction is 0.25.\n\nCase analysis: A virtual interface joins two ideal fluids with equal acoustic impedance. Does the model predict a reflected pressure wave at normal incidence? No. The numerator in the reflection coefficient is zero.",
+    "example": "For impedances Z₂=3Z₁, the pressure reflection coefficient is 0.5 and reflected intensity fraction is 0.25.",
+    "task": "Compute the amplitude coefficient. Square it for reflected intensity fraction. Reverse the media and compare coefficient sign.",
+    "question": "What fraction of incident intensity is reflected in the example?",
+    "options": [
+      "0.25",
+      "0.5",
+      "0.75"
+    ],
+    "answer": 0,
+    "why": "Square the pressure amplitude reflection coefficient of one half.",
+    "objective": "Compute the amplitude coefficient. Reverse the media and compare coefficient sign.",
+    "misconception": "Pressure amplitude fraction and reflected intensity fraction are not the same.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-compton-shift",
+    "title": "Compton scattering and photon momentum",
+    "level": "Research",
+    "body": "Compton scattering describes the change in photon wavelength when a photon scatters from a free electron initially at rest. Conservation of relativistic energy and momentum gives Δλ=(h/mec)(1−cos θ), where θ is the photon scattering angle. The coefficient h/mec is the electron Compton wavelength. The shift vanishes for forward scattering and reaches twice that coefficient for backscattering. This result illustrates photon momentum as well as quantized energy. Bound-electron effects, multiple interactions and detector resolution can complicate real spectra, so the ideal equation describes a specific scattering model.\n\nWorked example: At a scattering angle of ninety degrees, cos θ is zero, making the wavelength shift equal to one electron Compton wavelength.\n\nCase analysis: A virtual scattering model predicts a negative wavelength shift for a photon scattered by a free electron initially at rest. Does the stated Compton formula permit that result? No. Since cos θ≤1, the wavelength shift is nonnegative.",
+    "example": "At a scattering angle of ninety degrees, cos θ is zero, making the wavelength shift equal to one electron Compton wavelength.",
+    "task": "Evaluate the angle factor at zero and ninety degrees. Evaluate it at 180 degrees. Explain the significance of photon momentum.",
+    "question": "What is the shift at 180 degrees?",
+    "options": [
+      "Zero",
+      "Two Compton wavelengths",
+      "One Compton wavelength"
+    ],
+    "answer": 1,
+    "why": "The cosine of 180 degrees is minus one, making the factor two.",
+    "objective": "Evaluate the angle factor at zero and ninety degrees. Explain the significance of photon momentum.",
+    "misconception": "The formula assumes a free target electron initially at rest.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-de-broglie",
+    "title": "De Broglie wavelength and matter-wave scale",
+    "level": "Research",
+    "body": "The de Broglie relation assigns wavelength λ=h/p to a particle of momentum magnitude p, where h is Planck's constant. For nonrelativistic motion with mass m and speed v, this becomes h/(mv). Matter-wave behavior becomes experimentally important when this wavelength is comparable to relevant structural distances and coherence is maintained. The wavelength is not a literal geometric diameter of the particle. For relativistic motion, the momentum must be evaluated using the appropriate relation rather than simply mv. Wave-like interference and particle-like detection can coexist in quantum experiments.\n\nWorked example: For two hypothetical nonrelativistic particles of equal mass, doubling the speed doubles momentum and halves the de Broglie wavelength.\n\nCase analysis: A virtual microscope uses particles with shorter wavelength than before. Does wavelength alone guarantee that the instrument resolves every smaller detail? No. Coherence, optics, interactions and detector limitations also influence resolution.",
+    "example": "For two hypothetical nonrelativistic particles of equal mass, doubling the speed doubles momentum and halves the de Broglie wavelength.",
+    "task": "Write the nonrelativistic wavelength expression. Compare particles of equal speed and different masses. Identify why a relativistic correction can matter.",
+    "question": "What happens to wavelength when momentum triples?",
+    "options": [
+      "It triples",
+      "It remains unchanged",
+      "It becomes one third as large"
+    ],
+    "answer": 2,
+    "why": "Wavelength is inversely proportional to momentum.",
+    "objective": "Write the nonrelativistic wavelength expression. Identify why a relativistic correction can matter.",
+    "misconception": "Matter-wave wavelength is not a particle's physical diameter.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-lorentz-time",
+    "title": "Relativistic proper time and time dilation",
+    "level": "Research",
+    "body": "Special relativity distinguishes proper time measured along a clock's own worldline from coordinate time measured in a chosen inertial reference frame. For constant relative speed v between an inertial moving clock and a laboratory frame, elapsed laboratory coordinate time is γ times the moving clock's elapsed proper time, where γ=1/√(1−v²/c²). The relation compares specified events, not arbitrary simultaneous readings from distant clocks. At small speeds γ is close to one, while at relativistic speeds differences become substantial. Accelerated paths can be analyzed by integrating proper time rather than using a single constant-speed factor.\n\nWorked example: For v=0.6c, γ=1.25. A proper-time interval of four seconds corresponds to five seconds in the laboratory frame.\n\nCase analysis: A fictional analyst uses an everyday speed in the time-dilation formula. Should the difference generally be comparable to the elapsed time itself? No. For speeds much smaller than c, γ is extremely close to one.",
+    "example": "For v=0.6c, γ=1.25. A proper-time interval of four seconds corresponds to five seconds in the laboratory frame.",
+    "task": "Compute γ for 0.6c. Calculate laboratory elapsed time. Explain which clock measures proper time.",
+    "question": "What is laboratory elapsed time in the example?",
+    "options": [
+      "5 s",
+      "3.2 s",
+      "4 s"
+    ],
+    "answer": 0,
+    "why": "Multiply four seconds by the Lorentz factor 1.25.",
+    "objective": "Compute γ for 0.6c. Explain which clock measures proper time.",
+    "misconception": "Proper time refers to the events along the clock's worldline.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "compute": "Advanced data structures, algorithms and consistency",
+  "physical": "Mechanics, fields, waves and modern physics"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: biology and Earth science; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "bio",
+    "id": "completion-mitosis-meiosis",
+    "title": "Meiosis and chromosome-number reduction",
+    "level": "Research",
+    "body": "Meiosis generates haploid cells from a diploid precursor through two successive divisions after one round of DNA replication. During meiosis I, homologous chromosomes normally separate, reducing the chromosome-set number. During meiosis II, sister chromatids separate. Recombination between homologs and independent assortment contribute to genetic variation, although linked genes do not assort independently in every case. Chromosome number is conventionally counted by centromeres, whereas DNA content depends on replication and chromatid separation. Confusing these quantities can lead to incorrect interpretations of cell-cycle diagrams. Abnormal chromosome segregation can produce gametes with unexpected chromosome numbers.\n\nWorked example: In a hypothetical diploid species with 2n=6, a normal gamete has three chromosomes; each gamete carries one member of each homologous pair.\n\nCase analysis: A simulated cell has replicated all its chromosomes before meiosis I. Has its number of homologous chromosome sets doubled? No. Replication increases DNA content without doubling the number of chromosome sets.",
+    "example": "In a hypothetical diploid species with 2n=6, a normal gamete has three chromosomes; each gamete carries one member of each homologous pair.",
+    "task": "Draw three homologous pairs before replication. Represent homolog separation in meiosis I. Represent sister-chromatid separation in meiosis II.",
+    "question": "How many chromosomes are in a normal gamete when 2n=6?",
+    "options": [
+      "6",
+      "3",
+      "12"
+    ],
+    "answer": 1,
+    "why": "Meiosis reduces the diploid set number from two to one.",
+    "objective": "Draw three homologous pairs before replication. Represent sister-chromatid separation in meiosis II.",
+    "misconception": "DNA replication is not equivalent to a change in ploidy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-operon-control",
+    "title": "Operon regulation and conditional gene expression",
+    "level": "Research",
+    "body": "An operon is a group of genes whose transcription can be coordinated by shared regulatory DNA in many bacteria. In the classic lac operon model, a repressor can bind an operator and inhibit transcription initiation. An inducer derived from lactose reduces the repressor's operator binding; glucose availability also affects activation through a separate regulatory pathway. Strong expression therefore depends on more than a single environmental input. The model demonstrates how regulatory proteins integrate information about available resources. Actual expression is graded and condition-dependent, rather than a perfectly digital switch, and other organisms use different regulatory architectures.\n\nWorked example: In a simplified lac model, abundant lactose and low glucose favor stronger transcription than conditions with abundant glucose and no lactose.\n\nCase analysis: A virtual bacterium has abundant lactose and abundant glucose. Must expression equal its maximum under lactose availability alone? No. Glucose-related regulation can affect the degree of activation even when repression is relieved.",
+    "example": "In a simplified lac model, abundant lactose and low glucose favor stronger transcription than conditions with abundant glucose and no lactose.",
+    "task": "Draw a promoter, operator and downstream genes. Compare four glucose-lactose conditions. Identify where repression and activation act.",
+    "question": "What does operator-bound lac repressor primarily do?",
+    "options": [
+      "Copies DNA into protein",
+      "Separates chromosomes",
+      "Inhibits transcription initiation"
+    ],
+    "answer": 2,
+    "why": "The repressor restricts expression by binding regulatory DNA.",
+    "objective": "Draw a promoter, operator and downstream genes. Identify where repression and activation act.",
+    "misconception": "The lac operon is not controlled by lactose alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-membrane-potential",
+    "title": "Membrane potential and ionic equilibrium",
+    "level": "Research",
+    "body": "A cell's membrane potential reflects unequal charge distributions across a membrane with selective ion permeability. For a single ion species at electrochemical equilibrium, the Nernst equation relates the inside-minus-outside potential to the concentration ratio: E=(RT/zF) ln(cout/cin), under an ideal activity approximation. The sign depends on ion charge and the concentration convention. When multiple species are permeable, the actual membrane potential generally differs from any one ion's equilibrium potential. Pumps maintain concentration gradients over time, whereas selective permeability allows those gradients to influence voltage. Equilibrium for one ion does not imply every membrane transport process has stopped.\n\nWorked example: At roughly 37 °C, a tenfold higher intracellular concentration of a monovalent positive ion corresponds to an ideal Nernst potential near −61 mV.\n\nCase analysis: A virtual cell has several ion channels open simultaneously. Must its voltage equal the equilibrium potential of one arbitrarily chosen ion? No. Relative permeabilities and other ion gradients affect the actual voltage.",
+    "example": "At roughly 37 °C, a tenfold higher intracellular concentration of a monovalent positive ion corresponds to an ideal Nernst potential near −61 mV.",
+    "task": "Identify the concentration ratio convention. Compute the logarithm for a tenfold ratio. Explain how reversing charge changes the sign.",
+    "question": "What sign has the stated example's equilibrium potential?",
+    "options": [
+      "Negative",
+      "Positive",
+      "Necessarily zero"
+    ],
+    "answer": 0,
+    "why": "The logarithm of outside-to-inside concentration is negative for a positive ion.",
+    "objective": "Identify the concentration ratio convention. Explain how reversing charge changes the sign.",
+    "misconception": "An individual equilibrium potential is not automatically the whole-cell membrane voltage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-antibody-affinity",
+    "title": "Antibody affinity and equilibrium binding",
+    "level": "Research",
+    "body": "Affinity describes the strength of a particular binding interaction under specified conditions. For a simple one-to-one equilibrium between ligand L and binding site B, the dissociation constant Kd equals [L][B]/[LB]. When free ligand concentration is controlled and sites behave independently, the occupied fraction is [L]/(Kd+[L]). Lower Kd implies greater occupancy at the same free ligand concentration in this model. Avidity describes the combined effects of multiple interactions and can differ from single-site affinity. Binding affinity alone does not establish biological effectiveness, specificity against other targets or the kinetics of association and dissociation.\n\nWorked example: A hypothetical binding site with Kd=2 nM has fifty percent occupancy at free ligand concentration 2 nM.\n\nCase analysis: A virtual antibody binds one target more strongly than another in an equilibrium assay. Does affinity alone establish its effectiveness in a living organism? No. Biological function also depends on specificity, accessibility, kinetics and context.",
+    "example": "A hypothetical binding site with Kd=2 nM has fifty percent occupancy at free ligand concentration 2 nM.",
+    "task": "Write the equilibrium binding expression. Calculate occupancy at 2 and 6 nM for Kd=2 nM. Compare with Kd=6 nM at the same concentrations.",
+    "question": "What is occupancy when free ligand equals Kd in the simple model?",
+    "options": [
+      "0.25",
+      "0.5",
+      "1"
+    ],
+    "answer": 1,
+    "why": "The denominator is twice the numerator.",
+    "objective": "Write the equilibrium binding expression. Compare with Kd=6 nM at the same concentrations.",
+    "misconception": "Affinity and avidity are distinct binding concepts.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-receptor-signaling",
+    "title": "Signal amplification and receptor-mediated response",
+    "level": "Research",
+    "body": "A receptor can convert an extracellular binding event into intracellular changes through a signaling pathway. Amplification occurs when one activated component influences multiple downstream components, such as a catalytic enzyme modifying many substrate molecules. Cascades also contain feedback, degradation and inhibitory mechanisms that constrain output. A high extracellular signal does not necessarily produce a proportionally high response because receptors or downstream steps can saturate. Different cell types can respond differently to the same signal depending on receptor expression and pathway state. A simplified cascade diagram supports mechanistic reasoning, but must be checked against time-resolved measurements and intervention evidence.\n\nWorked example: In an illustrative two-step cascade, one activated component activates five intermediates and each intermediate modifies four substrates, yielding twenty modifications if all targets are available.\n\nCase analysis: A fictional cell's downstream targets are already nearly saturated. Must doubling the input signal double the final response? No. Finite target availability and other pathway constraints can limit amplification.",
+    "example": "In an illustrative two-step cascade, one activated component activates five intermediates and each intermediate modifies four substrates, yielding twenty modifications if all targets are available.",
+    "task": "Draw the two activation levels. Calculate output if each intermediate modifies three substrates. Identify one process that could limit amplification.",
+    "question": "What is the illustrative total number of modifications?",
+    "options": [
+      "9",
+      "5",
+      "20"
+    ],
+    "answer": 2,
+    "why": "Multiply five intermediates by four modifications per intermediate.",
+    "objective": "Draw the two activation levels. Identify one process that could limit amplification.",
+    "misconception": "Signal amplification does not imply unbounded or linear response.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-oxygen-dissociation",
+    "title": "Oxygen dissociation and cooperative transport",
+    "level": "Research",
+    "body": "Hemoglobin binds oxygen reversibly, and its oxygen saturation varies with oxygen partial pressure. Cooperative binding produces a sigmoidal equilibrium dissociation curve rather than a simple one-site hyperbola. A common descriptive measure is P50, the oxygen partial pressure at half saturation. A higher P50 generally indicates lower apparent oxygen affinity under comparable conditions. Temperature, pH, carbon dioxide and other factors can shift the curve. Saturation describes the fraction of binding sites occupied; oxygen content also depends on hemoglobin concentration and dissolved oxygen. An illustrative equilibrium curve is not a complete clinical or physiological transport model.\n\nWorked example: In a hypothetical curve with P50=26 pressure units, saturation is fifty percent at a partial pressure of 26 under the stated conditions.\n\nCase analysis: A virtual blood model doubles hemoglobin concentration while preserving the same saturation. Must its hemoglobin-bound oxygen content remain unchanged? No. The number of available binding sites has increased, even though the occupied fraction is unchanged.",
+    "example": "In a hypothetical curve with P50=26 pressure units, saturation is fifty percent at a partial pressure of 26 under the stated conditions.",
+    "task": "Identify P50 on a schematic sigmoid curve. Compare two curves with different P50 values. Distinguish oxygen saturation from bound oxygen amount.",
+    "question": "What does P50 represent?",
+    "options": [
+      "Partial pressure at half saturation",
+      "Maximum possible pressure",
+      "Half the hemoglobin concentration"
+    ],
+    "answer": 0,
+    "why": "P50 is defined by fifty percent equilibrium saturation.",
+    "objective": "Identify P50 on a schematic sigmoid curve. Distinguish oxygen saturation from bound oxygen amount.",
+    "misconception": "Saturation and oxygen content are different measurements.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-life-table",
+    "title": "Life tables and age-specific survival",
+    "level": "Research",
+    "body": "A life table summarizes survival and mortality across age intervals in a population or cohort. The quantity lₓ often denotes the proportion of an initial cohort surviving to age x. The conditional probability of dying before the next age boundary is qₓ=(lₓ−lₓ₊₁)/lₓ when lₓ is positive. This probability differs from the proportion of the original cohort dying in that interval. Cohort and period life tables have different interpretations, and changing environmental conditions can affect estimates. Life tables describe population-level patterns; they cannot predict the exact lifespan of an individual organism.\n\nWorked example: A fictional cohort begins with 100 individuals, of whom 80 reach age one and 60 reach age two. Conditional mortality between ages one and two is 20/80=0.25.\n\nCase analysis: A virtual analyst divides the deaths during the second interval by the initial cohort of 100. Does that give conditional mortality among those alive at age one? No. The conditional denominator must be the 80 individuals at risk at the interval's start.",
+    "example": "A fictional cohort begins with 100 individuals, of whom 80 reach age one and 60 reach age two. Conditional mortality between ages one and two is 20/80=0.25.",
+    "task": "Calculate both interval survival fractions. Find conditional mortality for each interval. Compare conditional deaths with deaths as a fraction of the original cohort.",
+    "question": "What is conditional mortality in the second interval?",
+    "options": [
+      "0.2",
+      "0.25",
+      "0.4"
+    ],
+    "answer": 1,
+    "why": "Twenty deaths among eighty survivors give one quarter.",
+    "objective": "Calculate both interval survival fractions. Compare conditional deaths with deaths as a fraction of the original cohort.",
+    "misconception": "Conditional mortality uses the population at risk at the interval's start.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-metapopulation",
+    "title": "Metapopulation occupancy and recolonization",
+    "level": "Research",
+    "body": "A metapopulation consists of local populations occupying habitat patches that can become extinct and recolonized. In a simple Levins model, the occupied fraction p changes according to dp/dt=cp(1−p)−ep, with positive colonization and extinction parameters c and e. The nonzero equilibrium p*=1−e/c exists when c exceeds e. Below that condition, the simple model predicts decline toward zero occupancy. It assumes equivalent patches, a large patch system and simplified dispersal; actual habitats may differ greatly in size, quality and connectivity. Occupancy measures the fraction of patches containing populations, not the number of individual organisms.\n\nWorked example: For c=0.4 and e=0.1 per time unit, the nonzero equilibrium occupancy is 0.75 in the ideal model.\n\nCase analysis: A virtual habitat landscape maintains seventy-five percent patch occupancy while local populations disappear and reappear. Does stable occupancy imply that every occupied patch is permanent? No. Recolonization and local extinction can balance while patch identities change.",
+    "example": "For c=0.4 and e=0.1 per time unit, the nonzero equilibrium occupancy is 0.75 in the ideal model.",
+    "task": "Solve the equilibrium equation. Compare equilibria at two extinction rates. Explain what occurs when e exceeds c.",
+    "question": "What is the modeled nonzero equilibrium occupancy in the example?",
+    "options": [
+      "0.25",
+      "1.33",
+      "0.75"
+    ],
+    "answer": 2,
+    "why": "Subtract the extinction-to-colonization ratio of one quarter from one.",
+    "objective": "Solve the equilibrium equation. Explain what occurs when e exceeds c.",
+    "misconception": "Stable patch occupancy need not imply stable occupancy of each patch.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-phylogenetic-parsimony",
+    "title": "Phylogenetic parsimony and character changes",
+    "level": "Research",
+    "body": "Phylogenetic parsimony evaluates candidate evolutionary trees by the minimum number of character-state changes needed to explain observed traits under a specified cost model. In simple unordered binary characters, a change from zero to one and its reversal receive equal cost. A tree grouping taxa with a shared derived character may require fewer changes than one scattering them across distant branches. Convergent evolution, reversals and unequal rates can complicate the interpretation, and different trees can have equal minimum scores. Parsimony is an inference criterion, not a guarantee that evolution literally followed the fewest possible changes. Modern phylogenetics also uses likelihood and Bayesian methods.\n\nWorked example: For four fictional taxa, A and B share state one while C and D share state zero. An unrooted tree with split AB|CD requires one change for this character, while AC|BD requires at least two.\n\nCase analysis: A virtual analyst has a single binary character favoring one tree. Does this establish that the inferred tree is certainly correct? No. Other characters and evolutionary models may favor alternatives.",
+    "example": "For four fictional taxa, A and B share state one while C and D share state zero. An unrooted tree with split AB|CD requires one change for this character, while AC|BD requires at least two.",
+    "task": "Draw both candidate splits. Assign internal states to minimize changes. Compare scores for the character.",
+    "question": "How many changes are needed for AB|CD in the example?",
+    "options": [
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "why": "The single edge separating the two state groups can carry one change.",
+    "objective": "Draw both candidate splits. Compare scores for the character.",
+    "misconception": "Minimum change count is a model-based criterion, not historical certainty.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-competitive-exclusion",
+    "title": "Niche overlap and competitive exclusion",
+    "level": "Research",
+    "body": "Competitive exclusion describes conditions under which species competing for the same limiting resource cannot coexist indefinitely at a stable equilibrium in a simple constant environment. Coexistence can instead arise from niche differences, spatial heterogeneity, temporal variation, trade-offs or interactions omitted from the simplest model. In two-species competition equations, each species' growth may depend on both its own density and its competitor's density. Whether each species can increase when rare provides a useful diagnostic of stable coexistence in common simple models. Observed overlap in resource use is not enough to determine whether competitive exclusion will occur.\n\nWorked example: In a hypothetical model with equal single-species carrying capacities and weak symmetric competition coefficients of 0.5, each species can invade the other's equilibrium and stable coexistence is possible.\n\nCase analysis: A virtual ecologist observes two species using one shared resource. Must one species inevitably disappear? No. Other resources, niche dimensions and population processes can permit coexistence.",
+    "example": "In a hypothetical model with equal single-species carrying capacities and weak symmetric competition coefficients of 0.5, each species can invade the other's equilibrium and stable coexistence is possible.",
+    "task": "Define a limiting resource and competitor density. Explain mutual invasibility. Identify one coexistence mechanism omitted from a constant homogeneous model.",
+    "question": "What is a useful diagnostic of coexistence in the stated simple competition model?",
+    "options": [
+      "Both species have identical names",
+      "Each species can increase when rare in the other's equilibrium",
+      "The combined density is always zero"
+    ],
+    "answer": 1,
+    "why": "Mutual invasibility is a diagnostic of stable coexistence in this simple setting.",
+    "objective": "Define a limiting resource and competitor density. Identify one coexistence mechanism omitted from a constant homogeneous model.",
+    "misconception": "Resource overlap alone does not establish inevitable exclusion.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-soil-water-balance",
+    "title": "Root-zone water balance and evapotranspiration",
+    "level": "Research",
+    "body": "A root-zone water balance accounts for changes in soil water storage over a chosen interval. With all flows expressed as equivalent water depths, a simplified balance is ΔS=P+I−ET−R−D, where precipitation P and irrigation I are inputs, evapotranspiration ET, runoff R and deep drainage D are outputs. Capillary rise or lateral flow may need additional terms. The balance cannot identify each unknown flux from storage measurements alone when several quantities are missing. Soil storage has physical limits that depend on root depth and water content. Time resolution and the boundary of the chosen soil volume determine what is included.\n\nWorked example: A hypothetical weekly balance has precipitation 30 mm, irrigation 10 mm, evapotranspiration 25 mm, runoff 5 mm and drainage 4 mm, giving storage increase 6 mm.\n\nCase analysis: A virtual soil model reports unchanged storage during a rainy week. Does that imply evapotranspiration was zero? No. Outputs can balance inputs while storage remains unchanged.",
+    "example": "A hypothetical weekly balance has precipitation 30 mm, irrigation 10 mm, evapotranspiration 25 mm, runoff 5 mm and drainage 4 mm, giving storage increase 6 mm.",
+    "task": "Sum the inputs and outputs separately. Compute the storage change. Identify one omitted flux that might matter.",
+    "question": "What is the storage increase in the example?",
+    "options": [
+      "14 mm",
+      "40 mm",
+      "6 mm"
+    ],
+    "answer": 2,
+    "why": "Total inputs are forty millimetres and outputs are thirty-four.",
+    "objective": "Sum the inputs and outputs separately. Identify one omitted flux that might matter.",
+    "misconception": "An unchanged storage volume does not imply absent water fluxes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-darcy-transmissivity",
+    "title": "Aquifer transmissivity and integrated groundwater flow",
+    "level": "Research",
+    "body": "Transmissivity measures the capacity of a saturated aquifer to transmit water through its saturated thickness. For a homogeneous layer of hydraulic conductivity K and thickness b, transmissivity T=Kb. Under a simplified horizontal Darcy-flow model with uniform hydraulic gradient i, discharge per unit aquifer width is Ti in magnitude. Transmissivity has dimensions of area per time, whereas hydraulic conductivity has dimensions of length per time. Heterogeneous layering, changing saturated thickness and anisotropy can make effective transmissivity direction- or condition-dependent. Pumping and boundary conditions determine actual hydraulic gradients; transmissivity alone does not determine discharge.\n\nWorked example: A fictional aquifer with K=2 m/day and saturated thickness 10 m has T=20 m²/day; at gradient 0.01, flow per unit width is 0.2 m²/day.\n\nCase analysis: A virtual aquifer loses saturated thickness while conductivity stays constant. Must its transmissivity remain constant? No. Under the homogeneous model, transmissivity scales with saturated thickness.",
+    "example": "A fictional aquifer with K=2 m/day and saturated thickness 10 m has T=20 m²/day; at gradient 0.01, flow per unit width is 0.2 m²/day.",
+    "task": "Compute transmissivity. Calculate flow per unit width at the stated gradient. Repeat with half the saturated thickness.",
+    "question": "What is transmissivity in the example?",
+    "options": [
+      "20 m²/day",
+      "5 m/day",
+      "0.2 m²/day"
+    ],
+    "answer": 0,
+    "why": "Multiply conductivity by saturated thickness.",
+    "objective": "Compute transmissivity. Repeat with half the saturated thickness.",
+    "misconception": "Transmissivity is not the same quantity as hydraulic conductivity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-potential-temperature",
+    "title": "Potential temperature and adiabatic comparison",
+    "level": "Research",
+    "body": "Potential temperature is the temperature a dry air parcel would attain if brought adiabatically and reversibly to a reference pressure p₀. For an ideal dry gas with approximately constant heat capacity, θ=T(p₀/p)^(R/cp). It provides a way to compare parcels at different pressures without confusing adiabatic temperature changes with heating or cooling by external energy exchange. In the dry ideal model, potential temperature is conserved along an adiabatic parcel trajectory. Moist processes and mixing require additional considerations. A potential-temperature profile can help diagnose dry static stability, but it is not identical to an ordinary temperature profile.\n\nWorked example: A hypothetical parcel at reference pressure p₀ has potential temperature equal to its actual absolute temperature because the pressure ratio is one.\n\nCase analysis: A virtual dry parcel rises adiabatically into lower pressure and cools. Must its potential temperature decrease by the same amount? No. Ideal dry adiabatic motion conserves potential temperature despite changes in actual temperature.",
+    "example": "A hypothetical parcel at reference pressure p₀ has potential temperature equal to its actual absolute temperature because the pressure ratio is one.",
+    "task": "Explain why temperatures must use kelvins. Calculate θ at the reference pressure. Compare two parcels at equal temperature but different pressure.",
+    "question": "What happens to θ for ideal reversible dry adiabatic motion?",
+    "options": [
+      "It always doubles",
+      "It stays constant",
+      "It becomes zero"
+    ],
+    "answer": 1,
+    "why": "Potential temperature is defined through a reversible dry adiabatic transformation to the reference pressure.",
+    "objective": "Explain why temperatures must use kelvins. Compare two parcels at equal temperature but different pressure.",
+    "misconception": "Actual temperature and potential temperature are distinct variables.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-latent-heat-flux",
+    "title": "Latent heat flux and surface evaporation",
+    "level": "Research",
+    "body": "Evaporation transfers energy because converting liquid water to vapor requires latent heat. If water mass flux E is expressed in kg per square metre per second, the associated latent heat flux is LvE, where Lv is the latent heat of vaporization at the relevant temperature. An upward evaporative flux removes energy from the surface in a conventional surface energy balance. Condensation reverses the phase change and releases latent heat. Evaporation rates depend on available energy, humidity gradients, turbulence and water supply, so latent heat alone cannot determine them. Sign conventions and averaging intervals must be made explicit.\n\nWorked example: A hypothetical evaporation of 1 kg/m² over 10000 seconds at Lv=2.5 million J/kg corresponds to mean latent heat flux 250 W/m².\n\nCase analysis: A virtual wet surface receives constant radiation but gradually dries. Must its evaporation remain constant? No. Water availability and other transfer constraints can alter the latent flux.",
+    "example": "A hypothetical evaporation of 1 kg/m² over 10000 seconds at Lv=2.5 million J/kg corresponds to mean latent heat flux 250 W/m².",
+    "task": "Convert evaporation depth or mass to mass flux. Calculate the latent energy transfer. Explain why surface drying can change the flux.",
+    "question": "What is the mean latent heat flux in the example?",
+    "options": [
+      "25 W/m²",
+      "2500 W/m²",
+      "250 W/m²"
+    ],
+    "answer": 2,
+    "why": "Divide the latent energy per square metre by the elapsed seconds.",
+    "objective": "Convert evaporation depth or mass to mass flux. Explain why surface drying can change the flux.",
+    "misconception": "Latent heat flux depends on phase-change rate, not temperature alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-pressure-gradient-ocean",
+    "title": "Hydrostatic balance and ocean pressure",
+    "level": "Research",
+    "body": "Hydrostatic balance describes a fluid whose vertical pressure gradient balances its weight per unit volume. Taking z positive upward gives dp/dz=−ρg. For constant density and gravitational acceleration, pressure increases linearly with depth by ρgh relative to surface pressure. In the ocean, density varies with temperature, salinity and pressure, so more detailed calculations integrate the density profile. Gauge pressure relative to the surface differs from absolute pressure, which includes atmospheric loading. Hydrostatic balance neglects significant vertical acceleration and does not by itself determine horizontal currents.\n\nWorked example: In a fictional constant-density water column with density 1000 kg/m³, a depth of ten metres gives a gauge pressure increase of about 98100 Pa.\n\nCase analysis: A virtual instrument displays gauge pressure at the water surface. Must its reading equal the atmospheric absolute pressure? No. Gauge pressure is measured relative to its reference, which can be the local atmosphere.",
+    "example": "In a fictional constant-density water column with density 1000 kg/m³, a depth of ten metres gives a gauge pressure increase of about 98100 Pa.",
+    "task": "Calculate gauge pressure at ten metres. Repeat at twenty metres. Explain the difference between gauge and absolute pressure.",
+    "question": "What is the ideal gauge pressure increase at ten metres in the example?",
+    "options": [
+      "98100 Pa",
+      "981 Pa",
+      "9810000 Pa"
+    ],
+    "answer": 0,
+    "why": "Multiply density, gravitational acceleration and depth.",
+    "objective": "Calculate gauge pressure at ten metres. Explain the difference between gauge and absolute pressure.",
+    "misconception": "Pressure-depth proportionality assumes constant density and gravity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-ocean-ekman",
+    "title": "Ekman transport and wind-driven surface flow",
+    "level": "Research",
+    "body": "Wind stress can transfer horizontal momentum into the ocean's surface layer. In an ideal steady homogeneous Ekman model on a rotating Earth, the depth-integrated horizontal transport is perpendicular to the applied wind stress, with magnitude |τ|/(ρ|f|), where τ is stress, ρ is seawater density and f is the Coriolis parameter. The transport lies to the right of wind stress in the Northern Hemisphere and to the left in the Southern Hemisphere. Individual currents within the layer do not necessarily point in that integrated direction. Near-equatorial conditions, coastlines, stratification and time dependence can invalidate the ideal model.\n\nWorked example: For hypothetical stress 0.1 N/m², density 1000 kg/m³ and |f|=10⁻⁴ s⁻¹, transport magnitude is 1 m²/s.\n\nCase analysis: A virtual analyst observes a surface-current direction different from the depth-integrated Ekman transport direction. Does this alone contradict the ideal theory? No. The depth-integrated direction and individual layer currents are distinct.",
+    "example": "For hypothetical stress 0.1 N/m², density 1000 kg/m³ and |f|=10⁻⁴ s⁻¹, transport magnitude is 1 m²/s.",
+    "task": "Compute the transport magnitude. Draw the integrated direction in each hemisphere. Explain why the equatorial limit is problematic.",
+    "question": "What is the transport magnitude in the example?",
+    "options": [
+      "10 m/s",
+      "1 m²/s",
+      "0.1 m²/s"
+    ],
+    "answer": 1,
+    "why": "Divide stress by density times the Coriolis parameter magnitude.",
+    "objective": "Compute the transport magnitude. Explain why the equatorial limit is problematic.",
+    "misconception": "Ekman transport is a depth-integrated quantity, not a single surface velocity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-clausius-clapeyron",
+    "title": "Saturation vapor pressure and temperature sensitivity",
+    "level": "Research",
+    "body": "The Clausius–Clapeyron relation describes how equilibrium vapor pressure varies with temperature. With ideal vapor behavior, negligible liquid volume and approximately constant latent heat of vaporization, its differential approximation is d ln es/dT=Lv/(Rv T²), where Rv is the specific gas constant for water vapor. Near ordinary terrestrial surface temperatures, this implies a fractional increase of roughly six to seven percent per kelvin in saturation vapor pressure. It does not directly predict relative humidity, which depends on actual vapor pressure as well. The fractional sensitivity changes with temperature, and precipitation depends on atmospheric dynamics and moisture transport.\n\nWorked example: At T=290 K, using Lv=2.5 million J/kg and Rv=461 J/(kg·K), the approximate fractional sensitivity is 0.064 per kelvin.\n\nCase analysis: A virtual air parcel warms while its actual vapor pressure remains constant. Must its relative humidity remain unchanged? No. Saturation vapor pressure rises, so the ratio of actual to saturation pressure falls.",
+    "example": "At T=290 K, using Lv=2.5 million J/kg and Rv=461 J/(kg·K), the approximate fractional sensitivity is 0.064 per kelvin.",
+    "task": "Calculate the derivative at 290 K. Repeat at 300 K. Explain how relative humidity depends on both vapor pressures.",
+    "question": "What is the approximate fractional sensitivity in the example?",
+    "options": [
+      "64% per K",
+      "0.064% per K",
+      "6.4% per K"
+    ],
+    "answer": 2,
+    "why": "Evaluate Lv/(RvT²), giving about 0.064 or 6.4 percent per kelvin.",
+    "objective": "Calculate the derivative at 290 K. Explain how relative humidity depends on both vapor pressures.",
+    "misconception": "Saturation vapor pressure is not a direct prediction of atmospheric water content.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-radiative-emissivity",
+    "title": "Emissivity and thermal radiative exchange",
+    "level": "Research",
+    "body": "An ideal blackbody emits thermal radiant power per area σT⁴, where σ is the Stefan–Boltzmann constant and T is absolute temperature. A graybody approximation multiplies this by emissivity ε between zero and one, giving εσT⁴. For a small gray surface exchanging radiation with large isothermal black surroundings, an idealized net outgoing flux is εσ(Ts⁴−Tsur⁴). This model assumes suitable geometry and effective spectral properties. Actual atmospheric and surface radiation is wavelength-dependent, and emissivity cannot be replaced by visible reflectivity without additional conditions. Net exchange must distinguish emitted radiation from absorbed incoming radiation.\n\nWorked example: Two fictional gray surfaces of equal temperature but emissivities 0.8 and 0.4 emit radiant fluxes in a ratio of two under the graybody approximation.\n\nCase analysis: A virtual surface has the same temperature as its surrounding black enclosure. Must its emitted radiation vanish? No. Emission continues, but incoming absorption balances it in the stated net-exchange model.",
+    "example": "Two fictional gray surfaces of equal temperature but emissivities 0.8 and 0.4 emit radiant fluxes in a ratio of two under the graybody approximation.",
+    "task": "Write the emitted flux expression. Compare the two emissivities. Distinguish emitted from net outgoing flux.",
+    "question": "What is the emitted-flux ratio for the two example surfaces?",
+    "options": [
+      "2",
+      "0.5",
+      "4"
+    ],
+    "answer": 0,
+    "why": "At equal temperature, emitted flux is proportional to emissivity.",
+    "objective": "Write the emitted flux expression. Distinguish emitted from net outgoing flux.",
+    "misconception": "Zero net radiation does not mean zero emission.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-plate-motion",
+    "title": "Plate kinematics and relative velocity",
+    "level": "Research",
+    "body": "Tectonic plate motion is commonly described through relative velocities between plates rather than absolute motion in a uniquely fixed global frame. Locally, a relative velocity vector can be resolved into components perpendicular and parallel to a plate boundary. Convergence or divergence relates to the signed perpendicular component; strike-parallel motion relates to the tangential component. In a spherical global model, plate rotations about Euler poles provide a more complete representation. Measured surface velocities can also include elastic deformation, local fault slip and other nonrigid effects. A kinematic description establishes how motion is represented, not all forces causing it.\n\nWorked example: A hypothetical relative motion of 5 cm/year perpendicular to a boundary and 12 cm/year parallel to it has magnitude 13 cm/year by the Pythagorean relation.\n\nCase analysis: A virtual boundary exhibits both convergence and strike-parallel motion. Must it be classified as purely convergent in a local kinematic description? No. Both components are relevant to describing oblique relative motion.",
+    "example": "A hypothetical relative motion of 5 cm/year perpendicular to a boundary and 12 cm/year parallel to it has magnitude 13 cm/year by the Pythagorean relation.",
+    "task": "Draw the perpendicular and tangential axes. Calculate the velocity magnitude. Determine the angle relative to one axis.",
+    "question": "What is the relative speed magnitude in the example?",
+    "options": [
+      "17 cm/year",
+      "13 cm/year",
+      "7 cm/year"
+    ],
+    "answer": 1,
+    "why": "The orthogonal components combine as the square root of 25+144.",
+    "objective": "Draw the perpendicular and tangential axes. Determine the angle relative to one axis.",
+    "misconception": "Relative velocity does not uniquely identify the driving forces.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-sediment-shields",
+    "title": "Shields parameter and sediment motion thresholds",
+    "level": "Research",
+    "body": "The Shields parameter expresses bed shear stress relative to the submerged weight scale of sediment grains: θ=τ/[(ρs−ρ)gd], where τ is bed shear stress, ρs and ρ are sediment and fluid densities, g is gravity and d is representative grain diameter. It is dimensionless and helps organize empirical thresholds for incipient grain motion. Critical values depend on grain Reynolds number, bed packing, shape, slope and other conditions. A single assumed threshold is therefore only an approximate model. Sediment transport rates also depend on factors beyond whether grains have begun moving, including sediment supply and flow variability.\n\nWorked example: In a hypothetical comparison with fixed stress and densities, doubling representative grain diameter halves the Shields parameter.\n\nCase analysis: A virtual river has the same Shields parameter in two different sediment beds. Must both have identical sediment transport rates? No. The parameter is a useful dimensionless ratio but does not capture all sediment and flow characteristics.",
+    "example": "In a hypothetical comparison with fixed stress and densities, doubling representative grain diameter halves the Shields parameter.",
+    "task": "Check the units of the numerator and denominator. Compare the parameter for two grain diameters. Explain why critical thresholds can vary.",
+    "question": "How does θ change when d doubles with other inputs fixed?",
+    "options": [
+      "It doubles",
+      "It quadruples",
+      "It halves"
+    ],
+    "answer": 2,
+    "why": "Grain diameter occurs in the denominator of the ratio.",
+    "objective": "Check the units of the numerator and denominator. Explain why critical thresholds can vary.",
+    "misconception": "An incipient-motion threshold is not a complete transport-rate equation.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "bio": "Cellular regulation, heredity and ecological dynamics",
+  "earth": "Hydrology, atmosphere, ocean and geology"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: economics and research methodology; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "economics",
+    "id": "completion-cross-price-elasticity",
+    "title": "Cross-price elasticity and related goods",
+    "level": "Research",
+    "body": "Cross-price elasticity measures how the quantity demanded of one good responds to a change in another good's price, holding relevant conditions fixed. A local elasticity can be written as the derivative of quantity with respect to the other price multiplied by that price divided by quantity. Positive cross-price elasticity is consistent with gross substitutes in this demand framework, while negative elasticity is consistent with gross complements. Estimates depend on the market boundary, time horizon and whether income is compensated. A raw correlation between two observed prices or sales quantities does not by itself identify this response.\n\nWorked example: In a hypothetical comparison, the price of good B rises by ten percent and demand for good A rises by five percent, giving an approximate cross-price elasticity of 0.5.\n\nCase analysis: A fictional analyst sees positive cross-price elasticity between two products. Does this establish that the products have identical functions? No. It indicates a demand response consistent with substitution, not physical identity.",
+    "example": "In a hypothetical comparison, the price of good B rises by ten percent and demand for good A rises by five percent, giving an approximate cross-price elasticity of 0.5.",
+    "task": "Calculate the approximate elasticity. Compare its sign with a hypothetical negative response. Identify one condition that must be held fixed.",
+    "question": "What is the approximate elasticity in the example?",
+    "options": [
+      "0.5",
+      "2",
+      "−0.5"
+    ],
+    "answer": 0,
+    "why": "Divide the percentage demand change by the percentage price change of the other good.",
+    "objective": "Calculate the approximate elasticity. Identify one condition that must be held fixed.",
+    "misconception": "Cross-price elasticity is a response measure rather than a simple correlation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-consumer-budget",
+    "title": "Budget constraints and feasible consumption",
+    "level": "Research",
+    "body": "A consumer budget constraint specifies the bundles affordable at given prices and available expenditure. For two goods with positive prices p₁ and p₂ and budget M, feasible nonnegative quantities satisfy p₁x₁+p₂x₂≤M. The boundary has intercepts M/p₁ and M/p₂ and slope −p₁/p₂ when x₁ is horizontal. Changing income at fixed prices shifts the boundary in parallel; changing one price generally rotates it around the other intercept. A budget constraint identifies feasibility, not the consumer's preferences or chosen bundle. Indivisible goods, credit constraints and nonlinear prices can alter the simple geometry.\n\nWorked example: A fictional consumer has budget 60 and prices 3 and 6. The maximum individual quantities are twenty and ten, with boundary slope −0.5.\n\nCase analysis: A virtual household's income doubles while both prices stay fixed. Does the slope of its budget boundary change? No. Relative prices remain unchanged, although both intercepts double.",
+    "example": "A fictional consumer has budget 60 and prices 3 and 6. The maximum individual quantities are twenty and ten, with boundary slope −0.5.",
+    "task": "Find both intercepts. Check whether bundle (8,6) is affordable. Recompute the boundary if the first price doubles.",
+    "question": "What is the maximum quantity of the second good in the example?",
+    "options": [
+      "20",
+      "10",
+      "360"
+    ],
+    "answer": 1,
+    "why": "Divide the budget of sixty by the second price of six.",
+    "objective": "Find both intercepts. Recompute the boundary if the first price doubles.",
+    "misconception": "Affordability alone does not determine preferred consumption.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-cournot-competition",
+    "title": "Cournot competition and quantity best responses",
+    "level": "Research",
+    "body": "The Cournot model represents firms choosing quantities while market price depends on total output. Each firm evaluates how changing its own quantity affects revenue, treating its competitors' quantities as fixed. In a simple two-firm model with inverse demand P=a−b(q₁+q₂), positive b, and common constant marginal cost c<a, the interior best response of firm one is (a−c−bq₂)/(2b), constrained to nonnegative output. A symmetric equilibrium occurs when both best responses coincide. Predictions depend on simultaneous quantity choice, demand, cost and market assumptions; actual firms may instead compete on prices, capacity or differentiated products.\n\nWorked example: With a=100, b=1 and c=10, symmetric equilibrium quantities are thirty per firm, giving total output sixty and price forty.\n\nCase analysis: A fictional firm raises its competitor's assumed output while demand and marginal cost remain fixed. Does its interior Cournot best response increase? No. Greater competing quantity reduces its residual marginal-revenue opportunity in this model.",
+    "example": "With a=100, b=1 and c=10, symmetric equilibrium quantities are thirty per firm, giving total output sixty and price forty.",
+    "task": "Derive the first firm's marginal revenue. Solve the symmetric best-response equation. Compute equilibrium price and profit before fixed costs.",
+    "question": "What is each firm's symmetric equilibrium quantity in the example?",
+    "options": [
+      "45",
+      "90",
+      "30"
+    ],
+    "answer": 2,
+    "why": "The symmetric best-response equation is q=(90−q)/2, giving thirty.",
+    "objective": "Derive the first firm's marginal revenue. Compute equilibrium price and profit before fixed costs.",
+    "misconception": "Cournot quantity competition is not a universal description of strategic markets.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-bertrand-competition",
+    "title": "Bertrand pricing and homogeneous-product assumptions",
+    "level": "Research",
+    "body": "In the textbook Bertrand duopoly, firms simultaneously choose prices for an identical product, face identical constant marginal costs and can satisfy all demand. Customers purchase from the cheaper firm, with a specified split at equal prices. When a price exceeds marginal cost, a competitor can often profit by slightly undercutting it and capturing demand. Under the standard assumptions, pricing at marginal cost is a Nash equilibrium. Capacity constraints, product differentiation, repeated interaction and asymmetric costs can change the conclusion. The model illustrates how the chosen strategic variable and institutional assumptions shape predicted competition, rather than establishing that every two-firm market has competitive prices.\n\nWorked example: If both hypothetical firms have marginal cost ten and price at twelve, either can potentially profit by charging slightly less than twelve and serving the market.\n\nCase analysis: A virtual model has two sellers with distinct products and loyal customers. Does the homogeneous-good Bertrand conclusion automatically apply? No. Differentiation alters how customers respond to price differences.",
+    "example": "If both hypothetical firms have marginal cost ten and price at twelve, either can potentially profit by charging slightly less than twelve and serving the market.",
+    "task": "Describe a firm's incentive when both prices exceed cost. Explain why below-cost sales are unattractive in the standard model. Identify a capacity assumption.",
+    "question": "What is the textbook equilibrium price with identical marginal cost ten?",
+    "options": [
+      "10",
+      "12",
+      "20"
+    ],
+    "answer": 0,
+    "why": "Under the stated model, above-cost prices invite profitable undercutting.",
+    "objective": "Describe a firm's incentive when both prices exceed cost. Identify a capacity assumption.",
+    "misconception": "The marginal-cost result depends on restrictive model assumptions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-price-floor",
+    "title": "Binding price floors and excess supply",
+    "level": "Research",
+    "body": "A price floor sets a minimum permitted transaction price in a market. In a basic competitive model with downward-sloping demand and upward-sloping supply, a floor above the unrestricted equilibrium price creates quantity supplied greater than quantity demanded. Unless another purchaser absorbs the excess or market rules differ, not every offered unit can be sold. A floor at or below equilibrium is nonbinding in that simple model. Welfare and distributional consequences depend on allocation, enforcement and the appropriate market benchmark. For example, labor markets with buyer power may respond differently from the perfectly competitive textbook case.\n\nWorked example: In a fictional market, demand is Qd=100−2P and supply is Qs=2P. Equilibrium price is 25; at a floor of 30, demand is forty and supply is sixty.\n\nCase analysis: A virtual regulator sets a floor of twenty in this market. Must the unrestricted equilibrium change? No. The minimum lies below the equilibrium price and is nonbinding under the model.",
+    "example": "In a fictional market, demand is Qd=100−2P and supply is Qs=2P. Equilibrium price is 25; at a floor of 30, demand is forty and supply is sixty.",
+    "task": "Solve the unrestricted equilibrium. Calculate quantities at the binding floor. Distinguish actual transactions from offered supply.",
+    "question": "How much excess supply occurs at the floor of thirty?",
+    "options": [
+      "40",
+      "20",
+      "60"
+    ],
+    "answer": 1,
+    "why": "Subtract demand forty from supply sixty.",
+    "objective": "Solve the unrestricted equilibrium. Distinguish actual transactions from offered supply.",
+    "misconception": "A price floor does not imply that all offered units are transacted.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-fiscal-multiplier",
+    "title": "Simple expenditure multipliers and model boundaries",
+    "level": "Research",
+    "body": "A simple fixed-price Keynesian expenditure model assumes output adjusts to planned spending, with consumption C=C₀+cY and marginal propensity to consume c between zero and one. In a closed economy without taxes, equilibrium Y=C₀+cY+I+G gives a change in output of ΔG/(1−c) for an exogenous spending change when other autonomous components remain fixed. The multiplier summarizes induced spending rounds in that stylized model. Taxes, imports, interest-rate responses, supply constraints and expectations can alter real-world multipliers. The algebra does not establish a universal causal estimate for a specific policy or economy.\n\nWorked example: For c=0.8, a hypothetical government-spending increase of ten units yields an equilibrium output increase of fifty in the specified fixed-price model.\n\nCase analysis: A virtual economy is already constrained by production capacity. Can the fixed-price multiplier be applied unchanged as a real output forecast? No. Capacity and price responses violate key simplifying assumptions.",
+    "example": "For c=0.8, a hypothetical government-spending increase of ten units yields an equilibrium output increase of fifty in the specified fixed-price model.",
+    "task": "Derive the equilibrium income equation. Calculate the example's output change. Repeat with c=0.5.",
+    "question": "What is the simple multiplier when c=0.8?",
+    "options": [
+      "0.8",
+      "1.8",
+      "5"
+    ],
+    "answer": 2,
+    "why": "Take the reciprocal of one minus the marginal propensity to consume.",
+    "objective": "Derive the equilibrium income equation. Repeat with c=0.5.",
+    "misconception": "A theoretical multiplier is not automatically an empirical policy effect.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-money-velocity",
+    "title": "Money velocity and the quantity identity",
+    "level": "Research",
+    "body": "The quantity identity MV=PY relates a defined money aggregate M, its income velocity V, the price level P and real output Y. Velocity is defined as nominal output divided by that money aggregate over a compatible period, so the identity holds by construction under consistent definitions. It does not by itself establish causal direction or a constant velocity. Institutional changes, financial conditions and payment practices can alter velocity, and real output may respond differently across time horizons. Growth-rate approximations can be useful for small changes, but exact comparisons use products of growth factors.\n\nWorked example: If hypothetical M=100 and nominal output PY=500 over a year, measured annual income velocity is five.\n\nCase analysis: A virtual economy doubles a money aggregate while nominal output remains unchanged. Must measured velocity remain fixed by the identity? No. Given unchanged nominal output, measured velocity halves.",
+    "example": "If hypothetical M=100 and nominal output PY=500 over a year, measured annual income velocity is five.",
+    "task": "Calculate velocity for the example. Repeat after money doubles at fixed nominal output. Explain why an identity is not a causal model.",
+    "question": "What is measured velocity in the example?",
+    "options": [
+      "5",
+      "0.2",
+      "50000"
+    ],
+    "answer": 0,
+    "why": "Divide nominal output by the defined money aggregate.",
+    "objective": "Calculate velocity for the example. Explain why an identity is not a causal model.",
+    "misconception": "MV=PY does not assume velocity is constant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-balance-of-payments",
+    "title": "Balance of payments and accounting counterparts",
+    "level": "Research",
+    "body": "The balance of payments records economic transactions between residents of an economy and nonresidents over a period. Its accounts distinguish current transactions such as trade and income, capital transfers and transactions in financial assets and liabilities. Double-entry accounting creates counterpart entries for each transaction, while practical statistics can include errors and omissions. Sign conventions vary, especially between net financial acquisition and net financial inflow presentations. An external-account deficit is not automatically evidence of insolvency or poor welfare; its financing, composition and economic context matter. The balance-of-payments identity records accounting consistency, not a standalone causal mechanism.\n\nWorked example: A fictional resident imports goods worth one hundred units and pays by transferring a foreign financial deposit; the goods transaction has an offsetting financial counterpart.\n\nCase analysis: A virtual analyst counts the imported goods but omits the payment-side financial transaction. Is the resulting ledger a complete double-entry account? No. The import must have an accounting counterpart in the relevant financial or other account.",
+    "example": "A fictional resident imports goods worth one hundred units and pays by transferring a foreign financial deposit; the goods transaction has an offsetting financial counterpart.",
+    "task": "Identify the current-account transaction in the example. Describe its financial counterpart without imposing a sign convention. Explain why errors and omissions may be recorded.",
+    "question": "What principle underlies the balance-of-payments accounts?",
+    "options": [
+      "Every country must export more than it imports",
+      "Double-entry accounting",
+      "All financial transactions are domestic"
+    ],
+    "answer": 1,
+    "why": "Transactions are recorded with offsetting accounting entries.",
+    "objective": "Identify the current-account transaction in the example. Explain why errors and omissions may be recorded.",
+    "misconception": "A current-account balance alone does not establish economic health.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-moral-hazard",
+    "title": "Moral hazard and hidden action incentives",
+    "level": "Research",
+    "body": "Moral hazard describes incentive problems that arise when one party's actions after an agreement affect outcomes but are imperfectly observable or contractible by another party. Risk sharing or protection can change the private cost of risky actions. This differs from adverse selection, which concerns hidden information about relevant types before contracting in common textbook formulations. Moral hazard need not imply deliberate misconduct or moral character defects. Contracts can balance risk protection and incentives through monitoring, deductibles, performance measures or other mechanisms, though such devices may introduce costs and distortions.\n\nWorked example: In a fictional warranty arrangement, a user whose maintenance effort is unobservable may face weaker private incentives to prevent failures if all repair costs are covered.\n\nCase analysis: A virtual insurer faces uncertainty about applicants' existing risk characteristics before enrollment. Is that alone the standard hidden-action moral hazard problem? No. Pre-contract hidden type information is commonly analyzed as adverse selection.",
+    "example": "In a fictional warranty arrangement, a user whose maintenance effort is unobservable may face weaker private incentives to prevent failures if all repair costs are covered.",
+    "task": "Identify the hidden action in the warranty example. Describe the incentive change from full coverage. Propose one trade-off between protection and monitoring.",
+    "question": "Which feature defines the standard hidden-action problem?",
+    "options": [
+      "Identical information about every action",
+      "A fixed price by itself",
+      "Unobservable or imperfectly contractible action after agreement"
+    ],
+    "answer": 2,
+    "why": "Moral hazard concerns incentive-relevant actions that cannot be fully observed or contracted.",
+    "objective": "Identify the hidden action in the warranty example. Propose one trade-off between protection and monitoring.",
+    "misconception": "Moral hazard does not by itself imply a moral failing.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-repeated-games",
+    "title": "Repeated games and conditional cooperation",
+    "level": "Research",
+    "body": "A repeated game allows players to interact through multiple rounds, so current actions can affect future responses. In an indefinitely repeated stage game with discount factor δ between zero and one, future payoffs have present weights δᵗ. A strategy may condition later behavior on earlier observations. Cooperation can sometimes be sustained by the threat of future punishment when the discounted loss from deviating exceeds the immediate benefit, provided strategies and beliefs satisfy the relevant equilibrium conditions. Finite horizons, imperfect observation, uncertain continuation and credible punishments change the analysis. Repetition alone does not guarantee cooperation.\n\nWorked example: In a fictional repeated interaction, cooperation gives three per round and a one-time deviation gives five followed by one each later round. Comparing 3/(1−δ) with 5+δ/(1−δ) gives a cooperation condition δ≥0.5 for this deviation calculation.\n\nCase analysis: A virtual game has players who place almost no weight on future rounds. Will a distant future penalty necessarily prevent a profitable immediate deviation? No. Heavy discounting reduces the present value of future consequences.",
+    "example": "In a fictional repeated interaction, cooperation gives three per round and a one-time deviation gives five followed by one each later round. Comparing 3/(1−δ) with 5+δ/(1−δ) gives a cooperation condition δ≥0.5 for this deviation calculation.",
+    "task": "Compute the discounted cooperation payoff. Compute the deviation-and-punishment payoff. Solve their inequality.",
+    "question": "What threshold does the example's deviation comparison give?",
+    "options": [
+      "δ≥0.5",
+      "δ≥1.5",
+      "δ=0"
+    ],
+    "answer": 0,
+    "why": "Rearrange 3≥5(1−δ)+δ to obtain 4δ≥2.",
+    "objective": "Compute the discounted cooperation payoff. Solve their inequality.",
+    "misconception": "Deterring one deviation does not automatically verify every equilibrium requirement.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-instrumental-variables",
+    "title": "Instrumental variables and identification assumptions",
+    "level": "Research",
+    "body": "An instrumental-variable design uses a variable Z that shifts an exposure X to help estimate a causal effect on outcome Y under specified assumptions. Relevance requires the instrument to affect or predict the exposure in the appropriate model. Independence or exogeneity concerns its relation to unmeasured outcome causes, while the exclusion restriction rules out a direct effect on the outcome except through the exposure. With a binary instrument and treatment, a Wald ratio divides the instrument's outcome contrast by its treatment contrast. A local average treatment effect interpretation additionally requires assumptions such as monotonicity. Strong association with treatment alone does not validate the instrument.\n\nWorked example: In a hypothetical randomized encouragement, treatment uptake rises by 0.2 and mean outcome rises by 0.4. The Wald ratio is two outcome units per induced treatment unit under the applicable assumptions.\n\nCase analysis: A virtual encouragement directly changes the outcome even among people whose treatment is unchanged. Could this threaten the exclusion restriction? Yes. The instrument may affect outcomes through a pathway other than treatment.",
+    "example": "In a hypothetical randomized encouragement, treatment uptake rises by 0.2 and mean outcome rises by 0.4. The Wald ratio is two outcome units per induced treatment unit under the applicable assumptions.",
+    "task": "Draw the proposed instrument-exposure-outcome graph. Compute the Wald ratio. State one possible exclusion violation.",
+    "question": "What is the Wald ratio in the example?",
+    "options": [
+      "0.08",
+      "2",
+      "0.5"
+    ],
+    "answer": 1,
+    "why": "Divide the outcome contrast 0.4 by the treatment contrast 0.2.",
+    "objective": "Draw the proposed instrument-exposure-outcome graph. State one possible exclusion violation.",
+    "misconception": "Instrument relevance is necessary but not sufficient for causal identification.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-matching-overlap",
+    "title": "Matching, common support and causal comparisons",
+    "level": "Research",
+    "body": "Matching attempts to compare treated and untreated units that have similar measured pre-treatment covariates. Its usefulness depends on overlap: comparable units must exist in the relevant covariate region for the chosen causal estimand. Matching can improve observed covariate balance but does not automatically remove unmeasured confounding. Researchers should assess balance after matching, describe discarded units and consider how the matched sample changes the target population. Distance choices, exact matching variables and calipers can affect the comparison. Including post-treatment variables or inappropriate colliders can introduce bias instead of improving adjustment.\n\nWorked example: A fictional study finds that every treated unit in one age range has no comparable untreated unit. Matching without extrapolation cannot estimate that region's treatment contrast directly.\n\nCase analysis: A virtual analyst obtains excellent balance on measured age and baseline scores. Does this prove no unmeasured confounding remains? No. Balance diagnostics address measured variables, not every possible common cause.",
+    "example": "A fictional study finds that every treated unit in one age range has no comparable untreated unit. Matching without extrapolation cannot estimate that region's treatment contrast directly.",
+    "task": "Identify a region without comparison units. Describe one consequence of discarding it. Explain why balance is not an identification proof.",
+    "question": "What does lack of common support mean here?",
+    "options": [
+      "Every recorded outcome is missing",
+      "All covariates must be identical everywhere",
+      "Comparable treatment groups are absent in part of covariate space"
+    ],
+    "answer": 2,
+    "why": "Overlap requires suitable comparison units where the target contrast is estimated.",
+    "objective": "Identify a region without comparison units. Explain why balance is not an identification proof.",
+    "misconception": "Matching does not automatically establish exchangeability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-sensitivity-bounds",
+    "title": "Sensitivity analysis and unmeasured confounding",
+    "level": "Research",
+    "body": "Sensitivity analysis evaluates how a result changes when uncertain assumptions or model inputs are varied. In causal inference, a sensitivity model can parameterize the possible influence of unmeasured confounders and determine how large that influence would need to be to change a conclusion. The parameter values are not automatically empirically verified; they should be justified or compared with relevant measured relationships when possible. Sensitivity analysis differs from arbitrary searching for a preferred result: the range and decision criterion should be transparent. Robustness within one assumed range does not establish robustness to every possible violation.\n\nWorked example: A fictional estimated contrast of five units is examined under a simplified additive bias assumption ranging from zero to three units. Adjusted contrasts range from two to five, conditional on that model.\n\nCase analysis: A virtual report finds its conclusion unchanged over a narrow chosen bias range. Does this prove the result is unaffected by all unmeasured confounding? No. The finding is conditional on the chosen range and sensitivity model.",
+    "example": "A fictional estimated contrast of five units is examined under a simplified additive bias assumption ranging from zero to three units. Adjusted contrasts range from two to five, conditional on that model.",
+    "task": "Write the simplified bias adjustment. Calculate both ends of the range. Find the bias value that would reduce the contrast to zero.",
+    "question": "What is the smallest adjusted contrast in the example?",
+    "options": [
+      "2",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "why": "Subtract the largest assumed positive bias of three from the estimate of five.",
+    "objective": "Write the simplified bias adjustment. Find the bias value that would reduce the contrast to zero.",
+    "misconception": "Sensitivity analysis is conditional rather than a universal guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-meta-analysis",
+    "title": "Inverse-variance meta-analysis and study weighting",
+    "level": "Research",
+    "body": "A fixed-effect inverse-variance meta-analysis combines study estimates of a common underlying effect using weights equal to the reciprocal of their estimated variances. The combined estimate is the weighted mean, and under independent estimates with known or adequately estimated variances its variance is the reciprocal of the total weight. More precise studies therefore contribute more under this model. Different populations, interventions, outcome measures and biases can challenge the common-effect assumption. Random-effects approaches address a different model of effect variation but do not solve poor study quality or incompatibility automatically. The synthesis depends on comparable effect definitions and justified inclusion decisions.\n\nWorked example: Two independent fictional estimates are 2 and 5 with variances 1 and 4. Their weights are 1 and 0.25, giving pooled estimate (2+1.25)/1.25=2.6.\n\nCase analysis: A virtual synthesis includes studies of fundamentally different outcome scales without conversion. Can their numerical effect estimates be pooled directly as though they measured the same quantity? No. A common interpretable effect definition must be established first.",
+    "example": "Two independent fictional estimates are 2 and 5 with variances 1 and 4. Their weights are 1 and 0.25, giving pooled estimate (2+1.25)/1.25=2.6.",
+    "task": "Compute both inverse-variance weights. Calculate the weighted estimate. Compare with an unweighted average.",
+    "question": "What is the pooled estimate in the example?",
+    "options": [
+      "3.5",
+      "2.6",
+      "7"
+    ],
+    "answer": 1,
+    "why": "Use weights one and one quarter and divide their weighted sum by 1.25.",
+    "objective": "Compute both inverse-variance weights. Compare with an unweighted average.",
+    "misconception": "Inverse-variance precision weighting does not remove systematic bias.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-publication-bias",
+    "title": "Publication bias and selective evidence availability",
+    "level": "Research",
+    "body": "Publication bias occurs when the availability of completed studies depends on their results or related characteristics. A literature consisting mainly of statistically significant positive findings can exaggerate an effect if less striking findings are missing. Funnel plots compare study effect estimates with a precision measure and may reveal asymmetry, but asymmetry can also arise from heterogeneity, methodological differences or chance. Study registries, protocols and searches for unpublished work can help assess the evidence base. No diagnostic plot can reconstruct all missing studies without assumptions. Distinguish publication bias across studies from selective outcome reporting within a study.\n\nWorked example: A fictional field runs ten similar experiments but publishes only the three with the largest positive estimates. A synthesis of the visible subset can be systematically misleading.\n\nCase analysis: A virtual review finds an asymmetric funnel plot. Does the asymmetry uniquely establish publication bias? No. Other mechanisms can generate asymmetry, so supporting evidence is needed.",
+    "example": "A fictional field runs ten similar experiments but publishes only the three with the largest positive estimates. A synthesis of the visible subset can be systematically misleading.",
+    "task": "Describe the selection process in the fictional field. Explain why the visible mean may be biased. Identify a source of information about missing studies.",
+    "question": "What process defines publication bias?",
+    "options": [
+      "Every study is published regardless of findings",
+      "All studies use the same sample size",
+      "Study availability depends on results or related characteristics"
+    ],
+    "answer": 2,
+    "why": "Selective availability can distort the distribution of visible evidence.",
+    "objective": "Describe the selection process in the fictional field. Identify a source of information about missing studies.",
+    "misconception": "Funnel-plot asymmetry is not a unique diagnosis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-survival-censoring",
+    "title": "Right censoring and Kaplan–Meier estimation",
+    "level": "Research",
+    "body": "Time-to-event studies may observe some individuals until an event occurs and others only until follow-up ends. Right censoring means the event has not been observed by the last known time; it does not mean the event never occurs. The Kaplan–Meier estimator multiplies conditional survival factors 1−dᵢ/nᵢ at observed event times, where dᵢ is the number of events and nᵢ the risk-set size immediately before the time. Censored individuals contribute information until censoring and then leave later risk sets. Standard interpretation requires appropriate censoring assumptions, and informative loss to follow-up can distort estimates. Competing events may require other estimands.\n\nWorked example: In a fictional risk set of five, one observed event gives factor four fifths. If one remaining individual is then censored before the next event, the next risk set contains three.\n\nCase analysis: A virtual analyst treats every censored individual as permanently event-free. Is that consistent with the meaning of right censoring? No. Future event status after the last observation is unknown.",
+    "example": "In a fictional risk set of five, one observed event gives factor four fifths. If one remaining individual is then censored before the next event, the next risk set contains three.",
+    "task": "Draw an event and censoring timeline. Compute the first risk-set factor. Compute the next factor if one of three has an event.",
+    "question": "What is the first survival factor in the example?",
+    "options": [
+      "0.8",
+      "0.2",
+      "1"
+    ],
+    "answer": 0,
+    "why": "Subtract the event proportion one fifth from one.",
+    "objective": "Draw an event and censoring timeline. Compute the next factor if one of three has an event.",
+    "misconception": "Censoring is not the same as absence of the event forever.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-likelihood-profile",
+    "title": "Profile likelihood and nuisance parameters",
+    "level": "Research",
+    "body": "Likelihood evaluates how a statistical model's parameters support the observed data through the probability or density assigned to those data. When interest centers on one parameter and other parameters are nuisance quantities, profile likelihood fixes the parameter of interest at a candidate value and maximizes the likelihood over the nuisance parameters. This produces a one-dimensional function without simply holding nuisance estimates fixed at their original optimum. Likelihood-ratio intervals can be constructed from differences in maximized log likelihood under suitable regularity conditions; small samples, boundaries and nonidentifiability can invalidate standard asymptotic thresholds.\n\nWorked example: A hypothetical model has parameters θ and η. To profile θ at two, maximize the likelihood over η conditional on θ=2, then repeat for other θ values.\n\nCase analysis: A virtual analyst fixes nuisance parameters at their global estimates for every θ value. Is this necessarily the profile likelihood? No. True profiling reoptimizes nuisance parameters at each candidate value of θ.",
+    "example": "A hypothetical model has parameters θ and η. To profile θ at two, maximize the likelihood over η conditional on θ=2, then repeat for other θ values.",
+    "task": "Identify the parameter of interest and nuisance parameter. Describe the constrained optimization for three candidate values. Explain one regularity limitation of likelihood-ratio thresholds.",
+    "question": "What is done to nuisance parameters during profiling?",
+    "options": [
+      "They must be set to zero",
+      "They are optimized at each fixed candidate",
+      "They are treated as observed outcomes"
+    ],
+    "answer": 1,
+    "why": "The profile is defined by constrained maximization over nuisance parameters.",
+    "objective": "Identify the parameter of interest and nuisance parameter. Explain one regularity limitation of likelihood-ratio thresholds.",
+    "misconception": "Profiling is not equivalent to integrating over nuisance parameters.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-simulation-study",
+    "title": "Simulation studies and Monte Carlo error",
+    "level": "Research",
+    "body": "A statistical simulation study evaluates a procedure using repeated datasets generated from specified data-generating mechanisms. It can measure bias, variance, interval coverage or decision errors because the relevant target is known under each simulated scenario. Results depend on the chosen mechanisms and do not automatically generalize to every real dataset. With R independent replicates and an estimated coverage proportion p, the approximate Monte Carlo standard error is √(p(1−p)/R). This uncertainty concerns the finite simulation estimate, distinct from the sampling uncertainty within each generated dataset. Reproducible simulation requires seeds or documented randomization, code and scenario definitions.\n\nWorked example: A fictional study estimates coverage 0.95 from 1000 independent replicates. Its approximate Monte Carlo standard error is √(0.95×0.05/1000), about 0.0069.\n\nCase analysis: A virtual simulation doubles its replicate count while retaining identical dataset sizes. Does this directly reduce the uncertainty inside each simulated study? No. It reduces uncertainty in the simulation's aggregate performance estimate, not the sampling variation of each generated study.",
+    "example": "A fictional study estimates coverage 0.95 from 1000 independent replicates. Its approximate Monte Carlo standard error is √(0.95×0.05/1000), about 0.0069.",
+    "task": "Calculate the example Monte Carlo error. Compare it at four thousand replicates. Describe two data-generating mechanisms worth testing.",
+    "question": "What happens to Monte Carlo standard error if independent replicates quadruple?",
+    "options": [
+      "It quadruples",
+      "It stays constant",
+      "It halves"
+    ],
+    "answer": 2,
+    "why": "The standard error scales as one over the square root of replicate count.",
+    "objective": "Calculate the example Monte Carlo error. Describe two data-generating mechanisms worth testing.",
+    "misconception": "Monte Carlo precision and real-world generalizability are distinct.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-cross-validation-leakage",
+    "title": "Cross-validation, preprocessing and information leakage",
+    "level": "Research",
+    "body": "Cross-validation estimates a model's predictive performance by repeatedly training on one subset of data and evaluating on held-out observations. Every data-dependent preprocessing step, including scaling, feature selection and imputation, must be fitted only on the training portion within each split when evaluating the complete pipeline. Fitting those steps on all observations can leak information about held-out data and produce optimistic estimates. Related observations, time ordering and group membership may require structured splits rather than ordinary random folds. Hyperparameter selection and final performance estimation may need separate or nested validation. Predictive performance does not automatically establish causal interpretation.\n\nWorked example: In a fictional study, feature selection uses outcome labels from all one hundred records before five-fold validation. The held-out labels have already influenced the selected features.\n\nCase analysis: A virtual analyst trains the classifier only on training folds but selects features using all outcome labels. Has the full evaluation pipeline avoided leakage? No. Feature selection has used held-out outcome information.",
+    "example": "In a fictional study, feature selection uses outcome labels from all one hundred records before five-fold validation. The held-out labels have already influenced the selected features.",
+    "task": "Draw a five-fold training and evaluation sequence. Locate the leakage in the example. Move feature selection inside the fold-specific pipeline.",
+    "question": "Where should a data-dependent feature selection step be fitted?",
+    "options": [
+      "Only within each training fold",
+      "On all outcomes before splitting",
+      "Only on the held-out test outcomes"
+    ],
+    "answer": 0,
+    "why": "The held-out fold must remain independent of fitted pipeline decisions.",
+    "objective": "Draw a five-fold training and evaluation sequence. Move feature selection inside the fold-specific pipeline.",
+    "misconception": "Splitting only the final estimator does not prevent preprocessing leakage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-estimand-missingness",
+    "title": "Estimands and intercurrent events",
+    "level": "Research",
+    "body": "An estimand specifies the precise quantity a study intends to estimate, including the population, treatment or exposure conditions, outcome variable and summary contrast. In longitudinal intervention studies, events after assignment such as discontinuation or use of another intervention can affect what outcomes mean. Different strategies address these intercurrent events through treatment-policy, hypothetical, composite or other defined approaches. The choice depends on the substantive question, not merely convenience of analysis. An estimator is a procedure for estimating the chosen quantity; missing-data assumptions concern whether the available observations identify it. A well-computed estimate may answer a different question from the one initially intended.\n\nWorked example: A fictional study compares learning programs. One question concerns assignment regardless of switching, while another concerns outcomes in a hypothetical setting where participants never switch programs.\n\nCase analysis: A virtual report excludes every participant who changes programs without explaining its target quantity. Does that automatically estimate the effect of initial assignment? No. Exclusion can alter the estimand and introduce selection bias.",
+    "example": "A fictional study compares learning programs. One question concerns assignment regardless of switching, while another concerns outcomes in a hypothetical setting where participants never switch programs.",
+    "task": "Define population, intervention and outcome for the example. Contrast assignment-policy and hypothetical no-switch questions. Explain one missing-data issue for each.",
+    "question": "What is an estimand?",
+    "options": [
+      "A software command for calculation",
+      "The target quantity defined by the scientific question",
+      "The number of missing observations"
+    ],
+    "answer": 1,
+    "why": "The estimand specifies what is being estimated rather than how the computation runs.",
+    "objective": "Define population, intervention and outcome for the example. Explain one missing-data issue for each.",
+    "misconception": "An estimator and an estimand are not interchangeable.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "economics": "Microeconomic, macroeconomic and strategic models",
+  "research": "Identification, synthesis and reproducible evaluation"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
