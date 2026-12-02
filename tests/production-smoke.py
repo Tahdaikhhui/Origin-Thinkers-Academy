@@ -169,6 +169,8 @@ with sync_playwright() as p:
     expect(page.locator("main h1")).to_have_text("Merge sort and divide-and-conquer verification")
     page.goto(url+"#advanced/lesson/advanced%3Asynthesis-bootstrap-resampling")
     expect(page.locator("main h1")).to_have_text("Bootstrap resampling and sampling uncertainty")
+    page.goto(url+"#advanced/lesson/advanced%3Aintegrated-factorial-design")
+    expect(page.locator("main h1")).to_have_text("Factorial experiments and interaction contrasts")
     page.goto(url+"#advanced/research")
     expect(page.locator(".research-card")).to_have_count(12)
     page.get_by_label("Search research assignments").fill("Evidence under competing")

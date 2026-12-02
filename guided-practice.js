@@ -1637,3 +1637,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Increasing bootstrap repetitions does not increase the number of originally observed independent units."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:integrated-equivalence-relations": {
+    "goal": "Verify equivalence-relation axioms and reconstruct their partitions.",
+    "steps": [
+      "Partition integers 0 through 11 by remainder modulo four.",
+      "Prove transitivity using divisibility of differences.",
+      "Give a counterexample to transitivity for the relation |a−b|≤1."
+    ],
+    "transfer": "Compare the partitions produced by congruence modulo two and modulo six on integers 0 through 11.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "Symmetric similarity alone does not establish an equivalence relation."
+  },
+  "advanced:integrated-state-observability": {
+    "goal": "Recover a hidden state from successive exact observations and identify the model conditions.",
+    "steps": [
+      "Use A with rows (1,2),(0,1), C=(1,0), and outputs 4 and 10.",
+      "Solve for both initial coordinates and verify the next measurement.",
+      "Replace A with the identity and explain why the second coordinate becomes unrecoverable."
+    ],
+    "transfer": "Explain how small errors in two measured outputs could affect a reconstructed hidden coordinate.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "A variable can be unmeasured directly yet recoverable from dynamics."
+  },
+  "advanced:integrated-rank-nullity": {
+    "goal": "Determine image and null-space dimensions and verify their relationship.",
+    "steps": [
+      "Solve the homogeneous equations for rows (1,2,0),(0,1,1).",
+      "Give a spanning vector for the null space and verify it by multiplication.",
+      "Explain why the rank is two and check rank plus nullity."
+    ],
+    "transfer": "Find the rank and nullity of a three-by-three matrix whose rows are all multiples of one nonzero row.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "Rank–nullity uses the input dimension, not the number of output coordinates."
+  },
+  "advanced:integrated-chemical-potential": {
+    "goal": "Interpret chemical potential differences under a specified ideal mixture model.",
+    "steps": [
+      "Use dimensionless partial pressures 1 and 4 at the same T.",
+      "Find the chemical-potential difference in units of RT.",
+      "Explain why this result does not establish the speed of equilibration."
+    ],
+    "transfer": "Compare the chemical-potential difference when both stipulated partial pressures are multiplied by the same positive factor.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "Equal concentrations across arbitrary phases do not necessarily imply equal chemical potentials."
+  },
+  "advanced:integrated-quantization-resolution": {
+    "goal": "Calculate nearest-level errors and distinguish resolution from accuracy.",
+    "steps": [
+      "Round 0.13, 0.37 and 0.91 to the nearest level on a 0.2-unit grid.",
+      "Calculate each signed rounding error and compare absolute errors with Δ/2.",
+      "Explain how a fixed positive calibration offset would change the measurement model."
+    ],
+    "transfer": "Compare the worst-case rounding bounds for two non-saturating quantizers with steps 0.1 and 0.025.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "More resolution does not automatically correct systematic calibration error."
+  },
+  "advanced:integrated-contractualism": {
+    "goal": "Compare interpersonal justification with an aggregate-benefit argument.",
+    "steps": [
+      "State the competing scheduling principles precisely.",
+      "Identify serious individual burdens and relevant reasons for each alternative.",
+      "Explain why a majority vote does not by itself settle the moral question."
+    ],
+    "transfer": "Compare a contractualist and a simple aggregate-benefit analysis of a hypothetical shared resource allocation.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "Reasonable rejection is not equivalent to any expressed dislike."
+  },
+  "advanced:integrated-strongly-connected-components": {
+    "goal": "Find strongly connected components and reason about the condensation graph.",
+    "steps": [
+      "Use edges A→B, B→C, C→A, C→D, D→E, E→D.",
+      "List mutual-reachability classes and construct the condensation graph.",
+      "Explain what changes after adding E→A."
+    ],
+    "transfer": "Construct a weakly connected directed graph with three distinct strongly connected components.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "A directed path in only one direction does not establish strong connectivity."
+  },
+  "advanced:integrated-doppler-acoustic": {
+    "goal": "Distinguish moving-source and moving-observer effects and calculate ideal frequency ratios.",
+    "steps": [
+      "Use c=100 and f_s=200 with an approaching observer speed of 20 and stationary source.",
+      "Compare with a stationary observer and approaching source speed of 20.",
+      "Explain why the two results differ despite equal closing speeds."
+    ],
+    "transfer": "Calculate the ideal observed frequency for a receding source with signed source velocity −20 and stationary observer.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "Equal closing speeds do not necessarily produce identical classical acoustic shifts."
+  },
+  "advanced:integrated-cell-cycle-checkpoints": {
+    "goal": "Describe regulated cell-cycle transitions and distinguish checkpoints from perfect guarantees.",
+    "steps": [
+      "Draw the four principal cycling phases in sequence.",
+      "Describe a hypothetical gate that delays entry into M phase.",
+      "Explain why a simplified gate cannot represent all biological regulation."
+    ],
+    "transfer": "Compare a reversible transition delay with an exit into a noncycling state in a conceptual state diagram.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "A checkpoint does not prove that every form of damage or error is detected."
+  },
+  "advanced:integrated-radiometric-decay": {
+    "goal": "Calculate elapsed model time and identify the assumptions required for dating.",
+    "steps": [
+      "Use a hypothetical half-life of 8 units and remaining fraction 1/4.",
+      "Find the elapsed time and verify the exponential relation.",
+      "Describe how parent loss after closure could undermine the interpretation."
+    ],
+    "transfer": "Compare two ideal decay systems with different half-lives but identical remaining fractions.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "A mathematical decay age is not automatically the age of every geological event."
+  },
+  "advanced:integrated-binding-price-ceiling": {
+    "goal": "Derive a binding-ceiling benchmark and separate excess demand from allocation.",
+    "steps": [
+      "Use demand P=30−q and supply P=6+q to find equilibrium.",
+      "Find quantities demanded and supplied at a ceiling of 14.",
+      "Calculate excess demand and explain why allocation remains unspecified."
+    ],
+    "transfer": "Compare the same market with a ceiling of 20 and determine whether it binds.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "A shortage calculation does not identify which individuals receive available units."
+  },
+  "advanced:integrated-factorial-design": {
+    "goal": "Compute factorial effect contrasts and distinguish interaction from significance.",
+    "steps": [
+      "Use cell means m00=8,m10=11,m01=10,m11=17.",
+      "Compute both conditional effects of A and their average.",
+      "Compute the interaction contrast and explain why cell means alone do not quantify its uncertainty."
+    ],
+    "transfer": "Construct a two-by-two table with nonzero average effects but zero additive interaction.",
+    "criteria": "Present the reasoning, verify the conclusion against the stipulated model or premises, and identify its limitations.",
+    "hint": "An interaction contrast alone does not provide uncertainty or establish causation."
+  }
+});
