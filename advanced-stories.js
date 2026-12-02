@@ -967,3 +967,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Completion may influence response and satisfaction, creating selection that needs examination."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "research-bayesian-evidence": {
+    "scene": "An archivist sees a marker on a fictional document. The marker is common among rare documents but also occurs on ordinary ones.",
+    "prompt": "Does a marker found in 80 percent of rare documents make a marked document 80 percent likely to be rare?",
+    "reveal": "No. With a 10 percent prior and a 20 percent false-marker rate, the posterior is 4/13, about 31 percent."
+  },
+  "research-fixed-point-stability": {
+    "scene": "A fictional controller keeps a variable at ten when perfectly initialized, but a small disturbance grows on successive updates.",
+    "prompt": "Does the existence of a fixed point prove the controller is stable?",
+    "reveal": "No. For a differentiable scalar discrete rule, check the local multiplier; absolute magnitude above one implies local instability."
+  },
+  "research-least-squares": {
+    "scene": "A fictional measuring instrument produces two paired readings; a learner must choose a slope rather than draw a line by eye.",
+    "prompt": "Which slope minimizes squared residuals for x=(1,2) and y=(2,3) through the origin?",
+    "reveal": "The minimizing slope is (1×2+2×3)/(1²+2²)=1.6."
+  },
+  "research-buffer-equilibrium": {
+    "scene": "Two hypothetical mixtures have equal acid-to-base ratios but different total amounts.",
+    "prompt": "Do they necessarily have equal capacity to resist a fixed amount of added acid?",
+    "reveal": "No. Equal ratio predicts equal approximate pH, but larger amounts can absorb more conversion before the ratio changes substantially."
+  },
+  "research-design-tolerance-stack": {
+    "scene": "A hypothetical prototype fits at nominal dimensions but two allowed extremes overlap.",
+    "prompt": "Can a nominal gap of 0.3 mm guarantee fit if the combined tolerance is 0.35 mm?",
+    "reveal": "No. The worst-case clearance is −0.05 mm."
+  },
+  "research-moral-framing": {
+    "scene": "A fictional academy committee reads equivalent descriptions: eighty learners retain access, or twenty learners lose access.",
+    "prompt": "If the same consequences produce different judgments, what should be examined?",
+    "reveal": "Examine framing and the reasons each judgment relies on, while keeping genuine moral differences distinct."
+  },
+  "research-dynamic-programming": {
+    "scene": "A route planner repeatedly recomputes the cheapest path to the same stop.",
+    "prompt": "Which information can be reused if all future choices depend only on the current position?",
+    "reveal": "Store the minimum cost of reaching each position and reuse it in later recurrence steps."
+  },
+  "research-standing-wave-modes": {
+    "scene": "A virtual string with fixed endpoints can vibrate in several distinct patterns.",
+    "prompt": "Why cannot arbitrary wavelengths satisfy both fixed-end conditions?",
+    "reveal": "The string must contain an integer number of half-wavelengths between its endpoints."
+  },
+  "research-population-logistic": {
+    "scene": "A hypothetical habitat population grows rapidly at first and more slowly near its modeled capacity.",
+    "prompt": "At what population is the ideal total logistic growth rate greatest?",
+    "reveal": "At K/2, where the rate is rK/4."
+  },
+  "research-reservoir-residence": {
+    "scene": "A fictional reservoir remains at the same water level while clean inflow replaces tracer-containing water.",
+    "prompt": "Does a constant volume imply that tracer mass remains constant?",
+    "reveal": "No. The outflow removes tracer; for a well-mixed conservative reservoir the concentration approaches the incoming concentration exponentially."
+  },
+  "research-game-best-responses": {
+    "scene": "Two hypothetical teams would both benefit from cooperating, but each can gain by withholding when the other cooperates.",
+    "prompt": "Can a mutually worse outcome still be a strategic equilibrium?",
+    "reveal": "Yes, if neither player can improve by changing their own action alone."
+  },
+  "research-power-and-effects": {
+    "scene": "Two hypothetical investigations estimate the same mean difference, but the smaller study has a much wider uncertainty interval.",
+    "prompt": "Does failure to reject a null in the smaller study demonstrate that the effect is absent?",
+    "reveal": "No. Its uncertainty may be compatible with both negligible and important effects."
+  }
+});

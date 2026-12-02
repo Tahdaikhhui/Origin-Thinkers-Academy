@@ -2816,3 +2816,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
 ];
 const names={"reason":"Proof by cases and explanatory inference","systems":"State-dependent dynamics and dependencies","quant":"Linear algebra and numerical differentiation","science":"Chemical quantities and state equations","build":"Design margins and uncertainty","human":"Responsibility and cognitive evidence","compute":"Algorithmic invariants and concurrency","physical":"Momentum and electrical dynamics","bio":"Population genetics and biological regulation","earth":"Groundwater and surface energy","economics":"Incremental choice and information","research":"Multiplicity and incomplete evidence"};
 LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-theory',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original research foundations; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "research-bayesian-evidence",
+    "title": "Bayesian evidence and calibrated belief",
+    "level": "Research",
+    "body": "A claim may be plausible before a new observation arrives, but plausibility is not certainty. Represent a binary hypothesis H by a prior probability p between zero and one. Its odds are p/(1−p), the ratio of probability assigned to H and its complement. Odds make the multiplicative structure of updating easier to see. A prior should represent relevant background information before considering the particular observation being evaluated; using the same observation twice would overstate its evidential contribution. For an observation E with positive probability under both hypotheses, Bayes' rule says posterior odds equal prior odds multiplied by the likelihood ratio P(E|H)/P(E|not H). This follows by dividing the two conditional-probability expressions, which share the same normalizing probability P(E). A likelihood ratio of one leaves odds unchanged; above one supports H relative to its alternative, and below one supports the alternative. Convert posterior odds o back to probability by calculating o/(1+o).",
+    "example": "Prior probability 0.1 gives odds 1:9. A likelihood ratio of 4 gives odds 4:9 and posterior 4/13.",
+    "task": "Calculate the prior odds and likelihood ratio. Calculate posterior odds and convert them to probability. Recalculate if the prior is 0.50; explain why this does not establish document authenticity.",
+    "question": "If a likelihood ratio is exactly one, what happens to prior odds?",
+    "options": [
+      "They double",
+      "They remain unchanged",
+      "They become zero"
+    ],
+    "answer": 1,
+    "why": "Multiplication by one leaves the prior odds unchanged.",
+    "objective": "Update prior odds with likelihood ratios and distinguish evidence from certainty.",
+    "misconception": "A high probability of evidence under a hypothesis does not by itself imply a high posterior probability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "research-fixed-point-stability",
+    "title": "Fixed points and local stability",
+    "level": "Research",
+    "body": "A discrete dynamical system describes how a state x changes from one step to the next through a function F: x at time n+1 equals F(x at time n). A fixed point x* satisfies F(x*)=x*. This is an algebraic condition, not a statement about how the system behaves near that point. Identifying a fixed point tells us where a trajectory could remain if initialized exactly there; understanding robustness requires examining nearby trajectories and the particular update rule. Suppose F is differentiable near x*, and write x=x*+e, where e is a small disturbance. Taylor expansion gives F(x*+e)−x*≈F'(x*)e. The derivative is a local multiplier. When its absolute value is less than one, sufficiently small deviations contract; when it exceeds one, small deviations typically grow. A negative multiplier reverses the direction of the deviation at each step. At absolute value one this first-order argument is inconclusive, and higher-order terms or direct analysis are needed.",
+    "example": "F(x)=10+0.6(x−10) gives 14→12.4→11.44, moving toward ten.",
+    "task": "Verify that ten is a fixed point for all three rules. Compute the first two steps for each multiplier. Classify the behavior and explain why local linearization cannot settle all nonlinear cases.",
+    "question": "Which multiplier contracts a small deviation while reversing its sign?",
+    "options": [
+      "1.2",
+      "0.6",
+      "−0.6"
+    ],
+    "answer": 2,
+    "why": "Its magnitude is below one and its sign is negative.",
+    "objective": "Find fixed points and assess local stability in a one-dimensional discrete system.",
+    "misconception": "A system at equilibrium need not return there after a disturbance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "research-least-squares",
+    "title": "Least squares and projection",
+    "level": "Research",
+    "body": "Suppose paired observations (xᵢ,yᵢ) are modeled by y≈bx with a line constrained to pass through the origin. The residual is yᵢ−bxᵢ. Ordinary least squares chooses b to minimize the sum S(b)=Σ(yᵢ−bxᵢ)². Squaring treats positive and negative residuals symmetrically and gives larger residuals greater influence. The chosen objective and the forced origin are assumptions, not universal rules of modeling. If a nonzero intercept is scientifically plausible, compare a model that includes it. Expanding the square and differentiating with respect to b gives S'(b)=−2Σxᵢyᵢ+2bΣxᵢ². When at least one x is nonzero, setting this derivative to zero gives b=Σxᵢyᵢ/Σxᵢ². The second derivative is 2Σxᵢ², strictly positive, so the stationary point is the unique global minimum. If every x is zero, the sum is independent of b and no unique slope can be identified. This boundary case matters because a formula with zero denominator is not a legitimate fit.",
+    "example": "At b=1.6, residuals are 0.4 and −0.2; their squared sum is 0.20.",
+    "task": "Compute Σxy, Σx² and b. Calculate residuals and verify their dot product with x. Compare squared error with b=1.5; discuss a possible model limitation.",
+    "question": "Which condition holds at the fitted slope when Σxᵢ² is positive?",
+    "options": [
+      "Σxᵢ residualᵢ=0",
+      "Every residual is zero",
+      "Every predicted value equals its observation"
+    ],
+    "answer": 0,
+    "why": "The first-order condition is exactly orthogonality to the explanatory vector.",
+    "objective": "Derive a one-parameter least-squares fit and interpret orthogonality of residuals.",
+    "misconception": "A least-squares fit does not establish causal influence or guarantee good prediction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "research-buffer-equilibrium",
+    "title": "Acid-base buffers and equilibrium ratios",
+    "level": "Research",
+    "body": "A weak acid HA can dissociate into H⁺ and its conjugate base A⁻. Under an ideal dilute approximation its acid dissociation constant is Ka≈[H⁺][A⁻]/[HA], with concentrations understood relative to a standard concentration when taking logarithms. The equilibrium involves a dynamic balance of forward and reverse processes. A buffer contains appreciable amounts of both weak acid and conjugate base. Its resistance to a disturbance comes from reversible chemical conversion between them, not from preventing reactions from occurring. Rearrange the approximate equilibrium expression to [H⁺]≈Ka[HA]/[A⁻]. Taking negative base-ten logarithms gives pH≈pKa+log₁₀([A⁻]/[HA]), where pKa=−log₁₀ Ka. The approximation is useful when activity corrections and other equilibria can reasonably be neglected. When the acid and base concentrations are equal, the logarithm is zero and pH≈pKa. A tenfold increase in base-to-acid ratio raises the predicted pH by one unit, provided the model assumptions still apply.",
+    "example": "For pKa=5 and equal amounts, pH≈5; a ratio of ten predicts pH≈6.",
+    "task": "Find the initial ideal pH. Calculate the new amounts and pH. Compare with a buffer initially containing 0.20 mol of each component under the same conversion.",
+    "question": "Under the ideal approximation, equal acid and conjugate-base concentrations imply what?",
+    "options": [
+      "pH equals 7 in all cases",
+      "pH≈pKa",
+      "The acid is completely dissociated"
+    ],
+    "answer": 1,
+    "why": "The logarithm of a ratio of one is zero.",
+    "objective": "Derive and use the Henderson–Hasselbalch relation under its assumptions.",
+    "misconception": "A buffer does not keep pH perfectly constant or absorb unlimited added acid or base.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "research-design-tolerance-stack",
+    "title": "Tolerance stacks and worst-case design",
+    "level": "Research",
+    "body": "An engineering design specifies dimensions, but physical parts vary. A nominal dimension is a target, while a tolerance specifies an allowed range under a stated convention. Consider a one-dimensional clearance C=A−B, where A is an opening and B is an inserted part. The minimum clearance comes from the smallest allowed opening and largest allowed inserted part. If a design needs positive clearance under all allowed combinations, this extreme combination is the relevant case, not merely the difference between nominal dimensions. For A in [A₀−tA,A₀+tA] and B in [B₀−tB,B₀+tB], subtraction gives minimum C=(A₀−B₀)−(tA+tB), and maximum C=(A₀−B₀)+(tA+tB). This is interval arithmetic: each extreme is attained if the two component extremes are jointly possible. A linear stack with additional terms can be bounded by adding absolute contributions to tolerance. If dimensions are physically linked, independent extreme combinations may be impossible, making a simple worst-case bound conservative but still requiring justification.",
+    "example": "An opening 20±0.2 and insert 19.7±0.15 mm have clearance from −0.05 to 0.65 mm.",
+    "task": "Calculate nominal and worst-case clearance bounds. Determine whether the current drawing guarantees the requirement. Find the minimum nominal opening if other tolerances and insert dimensions remain unchanged.",
+    "question": "What determines minimum clearance for independently allowed extremes?",
+    "options": [
+      "Largest opening and smallest part",
+      "Nominal dimensions alone",
+      "Smallest opening and largest part"
+    ],
+    "answer": 2,
+    "why": "Subtracting the largest part from the smallest opening minimizes clearance.",
+    "objective": "Calculate worst-case dimensional bounds and distinguish them from statistical tolerances.",
+    "misconception": "Nominal dimensions alone cannot guarantee assembly clearance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "research-moral-framing",
+    "title": "Moral framing, consistency and reflective equilibrium",
+    "level": "Research",
+    "body": "Moral psychology asks how people actually form judgments: how framing, emotion, experience and social context affect responses. Normative ethics asks which judgments are justified and why. These questions interact but are not identical. Evidence that a framing effect occurs may reveal an unreliable decision process, but it does not directly determine which action is morally right. Conversely a coherent moral principle does not predict every person's response. A defensible investigation must identify whether it is describing behavior, evaluating reasons, or relating the two. A fictional committee chooses between two otherwise identical policies. One description emphasizes that eighty out of one hundred beneficiaries retain access; another emphasizes that twenty lose access. The numerical outcomes match, but the descriptions may evoke different emotional responses. A useful comparison holds relevant consequences, alternatives and uncertainties fixed while changing only wording. If judgments differ, the pattern invites examination of what the wording made salient. It does not establish that every response is biased, since real descriptions can also reveal genuinely relevant differences.",
+    "example": "A gain frame and loss frame may highlight different aspects of the same 80/100 outcome.",
+    "task": "Identify what differs and what remains fixed. State a principle for assessing the policy and apply it to both frames. Construct a changed case with a morally relevant difference and explain why it might alter judgment.",
+    "question": "Which claim is normative rather than descriptive?",
+    "options": [
+      "A policy ought to treat relevantly similar learners equally",
+      "Some readers prefer the gain frame",
+      "The two descriptions use different wording"
+    ],
+    "answer": 0,
+    "why": "It proposes a principle about what ought to be done.",
+    "objective": "Distinguish descriptive judgment from normative justification and test principles across cases.",
+    "misconception": "A consistent moral judgment is not automatically correct, and popular judgment is not proof of moral truth.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "research-dynamic-programming",
+    "title": "Dynamic programming and optimal substructure",
+    "level": "Research",
+    "body": "A computational problem specifies inputs, feasible outputs and an objective. Consider a fictional route along positions zero through n. From each position a learner may move forward one or two positions, paying a specified cost upon arrival. The aim is the smallest total cost to reach n from zero. Exhaustively listing all paths repeats many calculations, because different path prefixes reach the same position. Dynamic programming becomes appropriate when an optimal solution can be constructed from correctly defined optimal solutions to smaller subproblems. Let D[i] be the minimum cost of reaching position i, and let c[i] be its arrival cost. Set D[0]=0. The first position has D[1]=c[1]. For i≥2, the final move came from either i−1 or i−2, so D[i]=c[i]+min(D[i−1],D[i−2]). This is not merely a pattern: each feasible route ends with one of these two moves, and any cheapest prefix can be extended by that final move. Those two observations establish the recurrence through induction.",
+    "example": "For arrival costs (3,1,4,2), D=(0,3,1,5,3) and an optimal route is 0→2→4.",
+    "task": "Derive the recurrence from the two possible predecessors. Compute D[2] through D[5] and reconstruct a cheapest route. Compare the result with a greedy rule that chooses the cheapest next arrival, and explain why local choices are not a proof of optimality.",
+    "question": "Why must a new state variable be added if only one two-step move is permitted?",
+    "options": [
+      "Because every program must use two arrays",
+      "Because future feasibility depends on whether the move allowance is used",
+      "Because negative numbers cannot be stored"
+    ],
+    "answer": 1,
+    "why": "The state must contain information affecting the remaining feasible decisions.",
+    "objective": "Derive a recurrence for a bounded optimization problem and justify its correctness.",
+    "misconception": "Memoization cannot make an incorrectly formulated recurrence correct.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "research-standing-wave-modes",
+    "title": "Standing waves and boundary conditions",
+    "level": "Research",
+    "body": "A transverse wave on an ideal string can travel along it while its displacement is perpendicular to the direction of propagation. In a uniform ideal string under constant tension T with linear mass density μ, small-amplitude wave speed is v=√(T/μ). A string held fixed at both ends cannot have displacement at its endpoints. These boundary conditions constrain which standing-wave patterns can persist. The wave speed depends on the string properties, whereas the allowed wavelengths also depend on its length and boundary conditions. Combine sinusoidal waves traveling in opposite directions with the same frequency and wavelength. A standing pattern can have spatial dependence sin(kx), where k=2π/λ. The boundary at x=0 is satisfied automatically, while the boundary at x=L requires sin(kL)=0. Nontrivial modes therefore satisfy kL=nπ for positive integers n. It follows that λₙ=2L/n. Using v=fλ gives fₙ=nv/(2L). This derivation assumes fixed ends and a uniform ideal string, not every possible vibrating object.",
+    "example": "L=0.8 m, v=16 m/s: modes 10,20,30 Hz.",
+    "task": "Calculate all three wavelengths and frequencies. Locate the interior nodes for n=3. Calculate frequencies if tension is quadrupled at constant density and length.",
+    "question": "For fixed ends, what happens to all modal frequencies when length doubles at constant speed?",
+    "options": [
+      "They double",
+      "They stay the same",
+      "They halve"
+    ],
+    "answer": 2,
+    "why": "fₙ=nv/(2L) is inversely proportional to length.",
+    "objective": "Derive the allowed wavelengths and frequencies for an ideal fixed-end string.",
+    "misconception": "The fundamental frequency is not the only vibration possible on a string.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "research-population-logistic",
+    "title": "Logistic population growth and carrying capacity",
+    "level": "Research",
+    "body": "If each individual contributes a constant net per-capita growth rate r, a continuous population model has dN/dt=rN. For positive r the solution grows exponentially in the absence of other constraints. The model is useful over limited ranges but cannot represent indefinite growth in a finite environment. Resource limits, density-dependent mortality and other mechanisms can alter per-capita growth. The logistic equation is one mathematical representation of such density dependence, not a universal description of every population or a claim that all populations are homogeneous. The logistic model dN/dt=rN(1−N/K) has positive parameters r and carrying capacity K. For N between zero and K the derivative is positive; at N=0 and N=K it is zero; above K the derivative is negative. These signs describe an ideal continuous model with fixed parameters. The per-capita rate r(1−N/K) decreases linearly with population size. A population below capacity can therefore grow while its per-capita growth rate declines. Separate total change per unit time from change per individual.",
+    "example": "For r=0.2 and K=1000, N=500 gives modeled growth 50 per time unit.",
+    "task": "Calculate modeled growth rates at the four states. Find the theoretical maximum rate and population. Explain what evidence would be needed before treating K as constant for an actual population.",
+    "question": "What is the ideal logistic growth rate at N=K?",
+    "options": [
+      "Zero",
+      "rK",
+      "Maximum growth"
+    ],
+    "answer": 0,
+    "why": "The density factor 1−N/K equals zero.",
+    "objective": "Analyze the sign and maximum of the ideal logistic growth rate.",
+    "misconception": "Carrying capacity is a model parameter, not an immutable universal population ceiling.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "research-reservoir-residence",
+    "title": "Reservoir residence time and transient mass balance",
+    "level": "Research",
+    "body": "Consider an ideal reservoir with constant volume V, equal volumetric inflow and outflow Q, and a dissolved conservative tracer. A well-mixed approximation assumes the tracer concentration is uniform throughout the reservoir and equal to the outflow concentration. The tracer mass M equals VC. If inflow concentration is C_in, inflow mass rate is Q C_in and outflow mass rate is QC. Conservation gives dM/dt=Q(C_in−C), assuming no internal production, decay or additional transport pathways. Since volume is constant, dM/dt=V dC/dt. The concentration equation becomes dC/dt=(Q/V)(C_in−C). With constant inflow concentration, define the characteristic time τ=V/Q, which has units of time. The solution is C(t)=C_in+[C(0)−C_in]exp(−t/τ). At t=τ, the difference from inflow concentration is about 0.368 of its initial value. The time scale describes an exponential approach, not a deadline by which every tracer particle has left the reservoir.",
+    "example": "V=1000 m³, Q=100 m³/day gives τ=10 days.",
+    "task": "Write the concentration equation and compute τ. Calculate concentrations after 10 and 20 days. Explain why the final concentration is not zero and identify a mixing limitation.",
+    "question": "In the clean-inflow ideal model, what fraction of initial concentration remains after one τ?",
+    "options": [
+      "Exactly zero",
+      "About 0.368",
+      "Exactly one half"
+    ],
+    "answer": 1,
+    "why": "Exponential decay gives e⁻¹≈0.368.",
+    "objective": "Derive a first-order well-mixed reservoir balance and interpret its time scale.",
+    "misconception": "Constant reservoir volume does not mean that no material enters or leaves.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "research-game-best-responses",
+    "title": "Best responses and strategic equilibrium",
+    "level": "Research",
+    "body": "In a strategic interaction, each participant's outcome depends not only on their own action but also on what other participants choose. A finite normal-form game represents players, available strategies and payoffs for every strategy profile. A payoff is a numerical representation of preferences within the model; it need not be money. In a two-player simultaneous game, neither player is assumed to observe the other's current choice before acting. The model's conclusions depend on what the payoff matrix includes and what information the players possess. A best response to another player's strategy is an available action that maximizes the responding player's payoff given that strategy. A pure-strategy Nash equilibrium is a profile in which every player's strategy is a best response to the others. No player can improve their own payoff by changing strategy alone while the others hold theirs fixed. A strictly dominant strategy is stronger: it is better than every alternative for every possible strategy of the other player. Games may have several pure equilibria or none.",
+    "example": "Payoffs (3,3), (0,5), (5,0), (1,1) produce the unique pure equilibrium W,W.",
+    "task": "Find each player's best responses. Identify the pure equilibrium and compare it with mutual cooperation. Recompute the result if withholding against a cooperator pays 3 instead of 6, and withholding against withholding still pays 2.",
+    "question": "What defines a pure-strategy Nash equilibrium?",
+    "options": [
+      "It maximizes the sum of payoffs",
+      "Every player is using a best response to the others",
+      "Every player receives equal payoffs"
+    ],
+    "answer": 1,
+    "why": "Equilibrium requires no profitable unilateral deviation, not equality or efficiency.",
+    "objective": "Identify best responses, dominant strategies and pure-strategy Nash equilibria.",
+    "misconception": "A Nash equilibrium need not maximize collective welfare.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "research-power-and-effects",
+    "title": "Effect sizes, statistical power and precision",
+    "level": "Research",
+    "body": "A research question should identify an estimand: the population quantity that the investigation aims to learn. For a simple study it may be a mean difference between two defined groups. An effect size expresses the magnitude of that difference in meaningful units, or in standardized units with a specified denominator. A significance test instead addresses how a test statistic behaves under a specified null model. A small p-value is not a direct measurement of practical importance, and a large p-value does not prove that the effect is zero. For independent observations with finite common variance σ², the variance of their sample mean is σ²/n and the standard error is σ/√n. For two independent sample means with common variance and equal sample size n per group, the standard error of the difference is σ√(2/n). These are sampling-model formulas, not guarantees for clustered or dependent measurements. Doubling sample size reduces standard error by a factor of √2, while quadrupling sample size halves it. Precise measurement and good design can matter as much as increasing the count.",
+    "example": "Known σ=10 and n=25 per group give SE≈2.83; at n=100 it falls to ≈1.41.",
+    "task": "Compute both standard errors. Compute corresponding interval half-widths. Explain why sample size alone cannot establish a causal effect.",
+    "question": "Under the stated independent equal-variance model, how does quadrupling both group sizes change the standard error?",
+    "options": [
+      "It halves it",
+      "It doubles it",
+      "It reduces it to zero"
+    ],
+    "answer": 0,
+    "why": "Standard error scales as the reciprocal square root of n.",
+    "objective": "Distinguish effect magnitude, uncertainty and statistical power; compare standard errors.",
+    "misconception": "A nonsignificant result does not prove there is no meaningful effect.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Probabilistic reasoning and rational revision",
+  "systems": "Dynamic stability and nonlinear systems",
+  "quant": "Optimization and statistical modeling",
+  "science": "Chemical thermodynamics and equilibrium",
+  "build": "Engineering verification and robust design",
+  "human": "Moral psychology and normative argument",
+  "compute": "Algorithm design and computational complexity",
+  "physical": "Wave mechanics and spectral structure",
+  "bio": "Population dynamics and ecological inference",
+  "earth": "Environmental transport and dynamic reservoirs",
+  "economics": "Strategic interaction and institutional design",
+  "research": "Research design and statistical inference"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-research-foundations',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

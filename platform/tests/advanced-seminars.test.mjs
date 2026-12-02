@@ -11,8 +11,8 @@ const ids=new Set(catalog.map(l=>l.legacyId));
 const model=id=>models.find(m=>m.id===id);
 const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,actual+" != "+expected);
 test("Seminar inventory and all links are present in actual Advanced catalog",()=>{
- assert.equal(seminars.chapters.length,30);assert.equal(models.length,22);assert.equal(seminars.projects.length,12);
- assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,30);assert.equal(new Set(models.map(m=>m.id)).size,22);
+ assert.equal(seminars.chapters.length,42);assert.equal(models.length,34);assert.equal(seminars.projects.length,18);
+ assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,42);assert.equal(new Set(models.map(m=>m.id)).size,34);
  assert.ok(seminars.chapters.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));
  assert.ok(models.every(m=>ids.has(m.id)&&m.derivation.length===4));
  assert.ok(seminars.projects.every(p=>ids.has(p.anchor)&&p.links.every(id=>ids.has(id))&&p.milestones.length===4&&p.rubric.length===4));
@@ -50,10 +50,10 @@ test("Inquiry inventory links to real lessons and includes matched worked reason
  const source=readFileSync(new URL("../src/ui/advanced-dossiers.ts",import.meta.url),"utf8");
  const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
  const {dossiers}=await import("data:text/javascript;base64,"+Buffer.from(js).toString("base64"));
- assert.equal(dossiers.length,24);assert.equal(new Set(dossiers.map(d=>d.id)).size,24);
- assert.equal(new Set(dossiers.map(d=>d.title)).size,24);
+ assert.equal(dossiers.length,36);assert.equal(new Set(dossiers.map(d=>d.id)).size,36);
+ assert.equal(new Set(dossiers.map(d=>d.title)).size,36);
  assert.ok(dossiers.every(d=>ids.has(d.id)&&d.evidence.length>=3&&d.tasks.length===3&&d.solution.length===3&&d.transfer.length>20&&d.limit.length>20));
- assert.equal(new Set(seminars.projects.map(p=>p.id)).size,12);
+ assert.equal(new Set(seminars.projects.map(p=>p.id)).size,18);
 });
 
 test("Intellectual development modules have valid unique curriculum links and six balanced skills",()=>{
@@ -80,3 +80,8 @@ test("Twelve original theoretical chapters cover twelve disciplines",()=>{const 
 test("Advanced is self-contained and exposes six original curriculum gateways",()=>{const academy=readFileSync(new URL("../src/ui/Academy.tsx",import.meta.url),"utf8");const experience=readFileSync(new URL("../src/ui/AdvancedExperience.tsx",import.meta.url),"utf8");assert.doesNotMatch(academy,/AcademicResources|LessonResources|AdvancedResources/);assert.equal((experience.match(/id:"advanced-/g)||[]).length,6);assert.match(academy,/item\.academy==="junior"&&item\.reference/);});
 
 test("Every Advanced curriculum discipline has a unique dimensional identity",()=>{const src=readFileSync(new URL("../src/ui/DisciplineMark.tsx",import.meta.url),"utf8");const ids=[...src.matchAll(/^ (\w+):\{color:"[^"]+",shape:"([^"]+)"/gm)];assert.equal(ids.length,12);assert.equal(new Set(ids.map(m=>m[2])).size,12);const pathways=JSON.parse(readFileSync(new URL("../.generated/advanced-pathways.json",import.meta.url),"utf8"));assert.deepEqual(ids.map(m=>m[1]).sort(),pathways.map(d=>d.track).sort());});
+
+test("Research foundations chapters and dossiers correspond to twelve distinct research lessons",async()=>{const researchIds=["research-bayesian-evidence","research-fixed-point-stability","research-least-squares","research-buffer-equilibrium","research-design-tolerance-stack","research-moral-framing","research-dynamic-programming","research-standing-wave-modes","research-population-logistic","research-reservoir-residence","research-game-best-responses","research-power-and-effects"];const ch=seminars.chapters.filter(c=>researchIds.includes(c.id));assert.equal(ch.length,12);assert.equal(new Set(ch.map(c=>c.field)).size,12);for(const c of ch){assert.ok(c.sections.every(s=>s.text.split(/\s+/).length>55));assert.ok(ids.has(c.id));}const src=readFileSync(new URL("../src/ui/advanced-dossiers.ts",import.meta.url),"utf8");const js=ts.transpileModule(src,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;const {dossiers}=await import("data:text/javascript;base64,"+Buffer.from(js).toString("base64"));assert.equal(dossiers.filter(d=>researchIds.includes(d.id)).length,12);});
+
+test("Research laboratories have independent numerical benchmarks and invariants",()=>{close(model("research-bayesian-evidence").evaluate(2,20)[0],100/3);close(model("research-bayesian-evidence").evaluate(2,20)[1],50);close(model("research-fixed-point-stability").evaluate(2,-.6)[0],1.44);close(model("research-fixed-point-stability").evaluate(1,-.6)[0],-2.4);close(model("research-least-squares").evaluate(23/14,5)[0],3/14);close(model("research-buffer-equilibrium").evaluate(.02,.1)[0],5+Math.log10(2/3));close(model("research-design-tolerance-stack").evaluate(30,.15)[0],-.05);close(model("research-moral-framing").evaluate(65,45)[1],45);for(let a=0;a<=12;a++)for(let b=0;b<=12;b++){const [d,g]=model("research-dynamic-programming").evaluate(a,b);assert.ok(d<=g);const c=[0,3,b,a,2,7,1];const enumerate=i=>i===6?0:Math.min(...[1,2].filter(k=>i+k<=6).map(k=>c[i+k]+enumerate(i+k)));close(d,enumerate(0));}assert.ok(Array.from({length:13},(_,a)=>Array.from({length:13},(_,b)=>model("research-dynamic-programming").evaluate(a,b))).flat().some(([d,g])=>d<g));close(model("research-standing-wave-modes").evaluate(3,1)[0],18);close(model("research-population-logistic").evaluate(100,200)[0],20);close(model("research-population-logistic").evaluate(250,200)[0],-25);close(model("research-reservoir-residence").evaluate(10,60)[0],2+6/Math.E);close(model("research-game-best-responses").evaluate(50,6)[0],2.5);close(model("research-game-best-responses").evaluate(50,6)[1],4);close(model("research-power-and-effects").evaluate(100,10)[0],Math.sqrt(2));});
+test("All twelve research foundations have a distinct interactive model",()=>{assert.equal(models.filter(m=>m.id.startsWith("research-")).length,12);assert.ok(models.filter(m=>m.id.startsWith("research-")).every(m=>seminars.chapters.some(c=>c.id===m.id)));});

@@ -1,0 +1,3 @@
+# Research apprenticeship candidate
+
+Twelve discipline-linked original investigations; five research notebook sections per assignment, three independent verification benchmarks and three learner self-review criteria each. A separate local storage namespace preserves existing lesson progress. JSON backups import missing drafts only; individual portfolios export evidence and learner reasoning. Direct routes, contextual return links, search and mobile layout. Editing resets self-review. No automatic competency scoring, real research participants, credential or claim of independent academic review. Both export targets and live production checks remain required.
