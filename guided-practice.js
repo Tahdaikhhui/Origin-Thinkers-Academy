@@ -2579,3 +2579,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Statistical adjustment can introduce rather than eliminate bias."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:structure-necessary-sufficient": {
+    "goal": "Express the admission rule symbolically. Identify what additional implication would establish equivalence.",
+    "steps": [
+      "Express the admission rule symbolically.",
+      "Construct a case where Q holds without P.",
+      "Identify what additional implication would establish equivalence."
+    ],
+    "transfer": "Classify each direction between being a square and being a rectangle.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Do not confuse a necessary condition with a guarantee."
+  },
+  "advanced:structure-percolation": {
+    "goal": "Draw the three-edge chain. Compare with two independent parallel single-edge routes between endpoints.",
+    "steps": [
+      "Draw the three-edge chain.",
+      "Calculate its endpoint connectivity at p=0.5.",
+      "Compare with two independent parallel single-edge routes between endpoints."
+    ],
+    "transfer": "Compare connectivity of a cycle and a chain with the same number of vertices after deleting one edge.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A finite-network connectivity probability is not itself an infinite-lattice threshold."
+  },
+  "advanced:structure-bisection": {
+    "goal": "Perform three bisection steps for x²−3. State a guaranteed midpoint error bound.",
+    "steps": [
+      "Perform three bisection steps for x²−3.",
+      "Calculate the final interval width.",
+      "State a guaranteed midpoint error bound."
+    ],
+    "transfer": "Find the number of halvings needed to reduce an initial width of five below 0.001.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A sign-changing bracket for a discontinuous function need not contain a root."
+  },
+  "advanced:structure-chromatography-retention": {
+    "goal": "Draw the origin, two spots and solvent front. Explain why changing the mobile phase may change the factors.",
+    "steps": [
+      "Draw the origin, two spots and solvent front.",
+      "Compute the two example retention factors.",
+      "Explain why changing the mobile phase may change the factors."
+    ],
+    "transfer": "Compare hypothetical chromatograms produced using two different solvent systems and discuss identification limits.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Retention factor depends on the experimental system."
+  },
+  "advanced:structure-thermal-expansion": {
+    "goal": "Compute the example free expansion. Explain the sign of stress under heating.",
+    "steps": [
+      "Compute the example free expansion.",
+      "Calculate ideal restrained stress for E=200 GPa.",
+      "Explain the sign of stress under heating."
+    ],
+    "transfer": "Repeat for cooling by 25 K and compare free displacement with fully restrained stress.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "The fully restrained stress equation assumes linear elasticity and complete axial restraint."
+  },
+  "advanced:structure-akrasia": {
+    "goal": "Identify the learner's judgment and actual choice. Compare two explanations involving motivation and attention.",
+    "steps": [
+      "Identify the learner's judgment and actual choice.",
+      "Distinguish a revised judgment from contrary action.",
+      "Compare two explanations involving motivation and attention."
+    ],
+    "transfer": "Construct two hypothetical abandoned plans, one akratic and one rationally revised.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Not every failure to follow a plan constitutes akrasia."
+  },
+  "advanced:structure-segment-tree": {
+    "goal": "Draw the binary interval tree for four values. Evaluate the inclusive range from index one to three after the update.",
+    "steps": [
+      "Draw the binary interval tree for four values.",
+      "Trace the update of index two.",
+      "Evaluate the inclusive range from index one to three after the update."
+    ],
+    "transfer": "Design the analogous tree for range maximum, specifying its identity for arbitrary real values.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "An arbitrary nonassociative operation cannot be combined as though it were a sum."
+  },
+  "advanced:structure-capacitor-energy": {
+    "goal": "Calculate charge and energy for the given capacitor. Compare energy before and after in that ideal fixed-charge scenario.",
+    "steps": [
+      "Calculate charge and energy for the given capacitor.",
+      "Double capacitance while keeping charge fixed and recalculate voltage.",
+      "Compare energy before and after in that ideal fixed-charge scenario."
+    ],
+    "transfer": "Compare the same capacitance change while connected to an ideal constant-voltage source.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Fixed charge and fixed voltage are different constraints."
+  },
+  "advanced:structure-kin-selection": {
+    "goal": "Compute the illustrative weighted benefit. Discuss why local competition could alter the net effect.",
+    "steps": [
+      "Compute the illustrative weighted benefit.",
+      "Find the threshold benefit when r=0.25 and c=1.",
+      "Discuss why local competition could alter the net effect."
+    ],
+    "transfer": "Compare two hypothetical helping actions with different costs and recipient relatedness values.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "An evolutionary explanation does not prescribe a moral obligation."
+  },
+  "advanced:structure-infiltration": {
+    "goal": "Calculate the rainfall, infiltrated and excess depths. Identify two processes omitted from this simple balance.",
+    "steps": [
+      "Calculate the rainfall, infiltrated and excess depths.",
+      "Repeat for two hours under identical assumed rates.",
+      "Identify two processes omitted from this simple balance."
+    ],
+    "transfer": "Compare a compacted hypothetical surface with a more permeable surface under the same storm.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Infiltration-excess and saturation-excess runoff are distinct mechanisms."
+  },
+  "advanced:structure-deadweight-loss": {
+    "goal": "Draw linear supply and demand with a tax wedge. Identify which trades no longer take place.",
+    "steps": [
+      "Draw linear supply and demand with a tax wedge.",
+      "Calculate revenue and deadweight loss separately.",
+      "Identify which trades no longer take place."
+    ],
+    "transfer": "Explain how an unpriced negative externality could change the efficient benchmark.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Revenue collected is not identical to deadweight loss."
+  },
+  "advanced:structure-attrition-bias": {
+    "goal": "Calculate both retention rates in the example. Specify an extreme-case sensitivity calculation for a binary outcome.",
+    "steps": [
+      "Calculate both retention rates in the example.",
+      "Describe one possible outcome-dependent dropout mechanism.",
+      "Specify an extreme-case sensitivity calculation for a binary outcome."
+    ],
+    "transfer": "Construct equal-attrition groups with contrasting unobserved outcome patterns and explain the resulting uncertainty.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Randomization does not automatically remove bias introduced by selective post-assignment missingness."
+  }
+});
