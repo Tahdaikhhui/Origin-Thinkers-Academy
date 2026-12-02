@@ -1,4 +1,5 @@
 "use client";
+import {DisciplineMark} from "./DisciplineMark";
 import {useState} from "react";
 import modules from "./advanced-thinking.json";
 import "./advanced-thinking.css";
@@ -7,7 +8,7 @@ const skills=[...new Set(modules.map(m=>m.skill))];
 export function ThinkingDirectory({onOpen}:{onOpen:(id:string)=>void}){
  const [filter,setFilter]=useState("All");
  const visible=modules.filter(m=>filter==="All"||m.skill===filter);
- return <section className="thinking-directory panel" aria-labelledby="thinking-directory-title"><p className="eyebrow">JUDGMENT · REASON · CREATION</p><h2 id="thinking-directory-title">Intellectual Development Studio</h2><p>Six reasoning disciplines and {modules.length} authored challenges. Compare your initial judgment with evidence, then develop an argument and transfer it to a new problem.</p><div className="thinking-tabs" aria-label="Reasoning disciplines">{["All",...skills].map(s=><button key={s} type="button" aria-pressed={filter===s} onClick={()=>setFilter(s)}>{s}</button>)}</div><div className="thinking-grid">{visible.map(m=><button key={m.lesson} type="button" onClick={()=>onOpen("advanced:"+m.lesson)}><small>{m.skill}</small><strong>{m.title}</strong><span>Open curriculum challenge →</span></button>)}</div></section>;
+ return <section className="thinking-directory panel" aria-labelledby="thinking-directory-title"><p className="eyebrow">JUDGMENT · REASON · CREATION</p><h2 id="thinking-directory-title">Intellectual Development Studio</h2><p>Six reasoning disciplines and {modules.length} authored challenges. Compare your initial judgment with evidence, then develop an argument and transfer it to a new problem.</p><div className="thinking-tabs" aria-label="Reasoning disciplines">{["All",...skills].map(s=><button key={s} type="button" aria-pressed={filter===s} onClick={()=>setFilter(s)}>{s}</button>)}</div><div className="thinking-grid">{visible.map(m=><button key={m.lesson} type="button" onClick={()=>onOpen("advanced:"+m.lesson)}><DisciplineMark lesson={m.lesson}/><small>{m.skill}</small><strong>{m.title}</strong><span>Open curriculum challenge →</span></button>)}</div></section>;
 }
 export function ThinkingPractice({lesson,onAdd}:{lesson:string;onAdd:(note:string)=>boolean}){
  const m=modules.find(x=>x.lesson===lesson);return m?<Challenge key={m.lesson} m={m} onAdd={onAdd}/>:null;

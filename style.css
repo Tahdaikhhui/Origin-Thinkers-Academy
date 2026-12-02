@@ -338,3 +338,5 @@ body>header>.origin-public-nav a{min-height:48px;max-width:100%;white-space:norm
 @media(max-width:900px){body>header>.origin-public-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){body>header>.origin-public-nav{grid-template-columns:repeat(2,minmax(0,1fr))}body>header>.origin-public-nav a:last-child{grid-column:1/-1}body>header>.legacy-study-nav{gap:4px}body>header>.legacy-study-nav a{font-size:13px;padding:7px}}
 @media(max-width:380px){body>header>.origin-brand-link .origin-brand-lockup{gap:5px}body>header>.origin-brand-link .origin-emblem{width:44px;height:44px}body>header>.origin-brand-link .origin-brand-title{font-size:18px}body>header>.origin-brand-link .origin-brand-sub{font-size:10px}body>header>.origin-brand-link .origin-brand-division{font-size:8px}body>header>#theme{padding:8px;font-size:12px}}
+
+.advanced-legacy-return{display:inline-block;margin:0 0 18px;padding:10px 16px;border:1px solid currentColor;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 3px 0 #0004}

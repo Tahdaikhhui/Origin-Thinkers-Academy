@@ -1,0 +1,74 @@
+/* Origin Advanced dimensional system — scoped, no external assets or motion dependency. */
+.app-shell.advanced{--bg:#090f1b;--ink:#edf4ff;--muted:#b9c8de;--surface:#152338;--panel:#101d30;--line:#455b78;--accent:#a1e7f2;--on-accent:#102234;--soft:#20364d;--hero:#20354e;--rail:#0c1626;background:radial-gradient(ellipse at 80% 0%,#20354c 0%,transparent 45%),var(--bg)}
+.app-shell.advanced .sidebar{background:linear-gradient(165deg,#1b2c43,#0c1626 48%);box-shadow:8px 0 30px #03081155}
+.app-shell.advanced .sidebar nav a,.app-shell.advanced .sidebar .tool-link{border:1px solid transparent;min-width:0;overflow-wrap:anywhere;transition:background .18s,border-color .18s}
+.app-shell.advanced .sidebar nav a{background:linear-gradient(145deg,#20344c,#132238);border-color:#40536e;box-shadow:0 3px 0 #070e1a,inset 0 1px #ffffff15;margin-bottom:4px}
+.app-shell.advanced .sidebar nav a[aria-current=page]{background:linear-gradient(145deg,#355974,#203b54);border-color:#9ce4ef;box-shadow:0 3px 0 #091523,inset 3px 0 #a1e7f2}
+.app-shell.advanced .sidebar .tool-link:hover{border-color:var(--accent)}
+.app-shell.advanced .topbar{background:linear-gradient(100deg,#14233a,#20344b);box-shadow:0 6px 20px #03081144}
+.app-shell.advanced .hero{border-color:#647f9a;background:radial-gradient(ellipse at 85% 35%,#3a5d76 0%,transparent 55%),linear-gradient(135deg,#13243b,#202d4b);box-shadow:0 8px 0 #070e1b,0 20px 44px #02071166,inset 0 1px #ffffff25}
+.app-shell.advanced .hero h1,.advanced-lesson-heading h1{color:#f1f6ff;text-shadow:0 2px #6b8498,0 5px #070e1b,0 11px 20px #0007}
+.app-shell.advanced .hero-orbit{filter:drop-shadow(0 14px 20px #02050a99)}
+.app-shell.advanced .hero-orbit>span{background:linear-gradient(145deg,#f6ffff,#80d8ef 45%,#427aab);background-clip:text;color:transparent;filter:drop-shadow(3px 5px #0b1728)}
+.advanced-gateways{margin:36px 0 52px}
+.advanced-gateway-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.advanced-portal{--portal:#a1e7f2;display:grid;grid-template-rows:auto 100px auto 1fr auto;justify-items:start;align-items:start;gap:13px;text-align:left;min-width:0;min-height:280px;padding:20px;border:1px solid #506582;border-radius:22px;background:radial-gradient(ellipse at 80% 30%,color-mix(in srgb,var(--portal) 18%,transparent),transparent 60%),linear-gradient(145deg,#23354e,#101b2d 72%);box-shadow:0 5px 0 #060d18,0 15px 28px #02071166,inset 0 1px #ffffff28;transition:transform .18s,box-shadow .18s;overflow:hidden}
+.advanced-portal strong{font-size:clamp(18px,2vw,23px);line-height:1.2;color:var(--ink);overflow-wrap:anywhere}
+.portal-index{font-size:11px;color:var(--portal);letter-spacing:.13em}.portal-description{font-size:14px;color:var(--muted);font-weight:500;line-height:1.55}.portal-enter{color:var(--portal);font-size:13px;display:flex;justify-content:space-between;width:100%;border-top:1px solid #52627a;padding-top:12px}
+.portal-object{display:grid;place-items:center;position:relative;width:100%;height:100%;perspective:260px;filter:drop-shadow(0 10px 7px #020611aa)}
+.portal-object i,.portal-object b,.portal-object em{position:absolute;width:66px;height:66px;border:1px solid var(--portal);background:linear-gradient(145deg,color-mix(in srgb,var(--portal) 68%,#fff),color-mix(in srgb,var(--portal) 18%,#142138));box-shadow:inset 2px 2px 10px #ffffff40;transform:rotate(-25deg) skew(12deg);border-radius:9px}
+.portal-object b{transform:translate(12px,8px) rotate(-25deg) skew(12deg);opacity:.5}.portal-object em{transform:translate(-10px,-8px) rotate(-25deg) skew(12deg);background:transparent}
+.portal-orbit{--portal:#b7b6ff}.portal-orbit .portal-object>*{border-radius:50%;background:transparent;transform:rotateX(50deg) rotate(28deg);width:96px;height:96px;border-width:3px}.portal-orbit .portal-object b{transform:rotateY(60deg) rotate(-30deg)}.portal-orbit .portal-object em{transform:rotateY(-60deg) rotate(30deg)}
+.portal-lens{--portal:#9ee8cf}.portal-lens .portal-object>*{border-radius:50%;width:74px;height:74px;transform:rotateY(-32deg)}.portal-lens .portal-object b{transform:translate(8px,0) rotateY(-32deg);opacity:.7}.portal-lens .portal-object em{width:40px;height:40px}
+.portal-lattice{--portal:#e3c6ff}.portal-lattice .portal-object>*{background:transparent;border-width:3px;transform:rotate(45deg) scale(.9)}.portal-lattice .portal-object b{transform:rotate(45deg) translate(14px,14px) scale(.7)}.portal-lattice .portal-object em{transform:rotate(45deg) translate(-14px,-14px) scale(.7)}
+.portal-cube{--portal:#f6d59e}.portal-cube .portal-object i{transform:rotateX(54deg) rotateZ(45deg) translateY(-19px)}.portal-cube .portal-object b{transform:translate(-22px,12px) skewY(30deg) scaleX(.72)}.portal-cube .portal-object em{transform:translate(22px,12px) skewY(-30deg) scaleX(.72);background:#65583c}
+.portal-signal{--portal:#9bc9ff}.portal-signal .portal-object>*{width:20px;height:40px;transform:translate(-27px,14px) skewY(-12deg);border-radius:4px}.portal-signal .portal-object b{height:60px;transform:translate(0,4px) skewY(-12deg);opacity:1}.portal-signal .portal-object em{height:82px;transform:translate(27px,-7px) skewY(-12deg);background:linear-gradient(145deg,#b9daff,#244a80)}
+.advanced-destination{scroll-margin-top:20px;margin-bottom:30px;min-width:0}
+.app-shell.advanced :is(.advanced-domain,.advanced-ordered button,.seminar-grid button,.dossier-grid button,.thinking-grid button,.lesson-card,.origin-learning-zones a,.evidence-entry){background:linear-gradient(145deg,#243952,#142239 75%);border:1px solid #4a607c;box-shadow:0 4px 0 #070e19,0 10px 20px #03071144,inset 0 1px #ffffff15;border-radius:16px;min-width:0;overflow-wrap:anywhere}
+.app-shell.advanced .advanced-domain:nth-child(3n+2){background:linear-gradient(145deg,#2d3459,#142239 75%)}.app-shell.advanced .advanced-domain:nth-child(3n+3){background:linear-gradient(145deg,#254a4a,#142239 75%)}
+.app-shell.advanced .advanced-domain-num,.app-shell.advanced .lesson-symbol{background:linear-gradient(145deg,#365c79,#1e344e);border:1px solid #6487a2;box-shadow:0 3px 0 #091522,inset 0 1px #fff3}
+.app-shell.advanced .lesson-card{margin-bottom:2px}.app-shell.advanced .virtual-row{padding-bottom:10px}
+.advanced-lesson-heading{padding:clamp(20px,4vw,40px);border:1px solid #647f9a;border-radius:24px;background:radial-gradient(ellipse at 95% 0%,#415775,transparent 60%),linear-gradient(145deg,#233952,#111e31);box-shadow:0 6px 0 #070e1b,0 16px 36px #02071166;margin:18px 0 24px}
+.advanced-lesson-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.advanced-lesson-stages button{justify-content:space-between;flex-wrap:wrap;padding:12px;box-shadow:0 3px 0 #0a1322;background:linear-gradient(145deg,#314b64,#192b42);font-size:14px}.advanced-lesson-stages small{color:var(--accent)}
+.app-shell.advanced .player-grid>.panel{box-shadow:0 5px 0 #070e19,0 14px 30px #02071155,inset 0 1px #fff1}.app-shell.advanced .lesson-reading .example{border:1px solid #536c88;box-shadow:0 4px 0 #0a1524;background:linear-gradient(145deg,#273e56,#1a2a40)}
+#lesson-discover,#lesson-apply,#lesson-check{scroll-margin-top:20px}
+.evidence-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}.evidence-entry{padding:18px}.evidence-entry button{max-width:100%}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.advanced-portal:hover{transform:translateY(-4px);box-shadow:0 8px 0 #060d18,0 20px 36px #02071188;border-color:var(--portal)}}
+@media(max-width:1100px){.advanced-gateway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.advanced-gateway-grid,.advanced-lesson-stages{grid-template-columns:1fr}.advanced-portal{min-height:240px}.app-shell.advanced .sidebar nav a{font-size:12px}.app-shell.advanced .lesson-card{grid-template-columns:36px minmax(0,1fr) 16px;padding:12px;gap:8px}.app-shell.advanced .lesson-symbol{width:36px;height:36px}}
+@media(prefers-reduced-motion:reduce){.app-shell.advanced .sidebar a,.advanced-portal{transition:none}}
+
+/* Discipline-specific sculptural emblems and contextual return bar */
+.app-shell.advanced .discipline-mark{display:inline-grid;place-items:center;width:66px;height:66px;flex:0 0 auto;position:relative;border-radius:16px;border:1px solid #60758f;background:radial-gradient(ellipse at 48% 24%,#38526d,#152439 68%);box-shadow:0 4px 0 #081321,inset 0 1px #ffffff20}
+.app-shell.advanced .discipline-mark svg{display:block;width:100%;height:100%;overflow:visible}
+.app-shell.advanced .discipline-mark-large{width:88px;height:88px}
+.app-shell.advanced .advanced-lesson-heading>.discipline-mark{float:right;margin:0 0 12px 12px}
+.app-shell.advanced .lesson-card{grid-template-columns:66px minmax(0,1fr) 20px;gap:16px;padding:16px}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain{background:linear-gradient(150deg,#233951,#142239);border-color:#58728c;box-shadow:0 5px 0 #091321,0 12px 22px #03071155}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=human]){background:linear-gradient(145deg,#48344e,#17233a)}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=quant]){background:linear-gradient(145deg,#4d4335,#17233a)}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=compute]){background:linear-gradient(145deg,#33496c,#17233a)}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=bio]),.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=earth]){background:linear-gradient(145deg,#294e49,#17233a)}
+.app-shell.advanced .advanced-ordered button{grid-template-columns:52px 26px minmax(0,1fr);align-items:center}.app-shell.advanced .advanced-ordered .discipline-mark{width:52px;height:52px;grid-row:span 2}.app-shell.advanced .advanced-ordered small{grid-column:3}
+.app-shell.advanced .advanced-return-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:0 0 22px;padding:8px 10px;border:1px solid #4f6682;border-radius:14px;background:linear-gradient(145deg,#223850,#142237);box-shadow:0 3px 0 #0a1424;color:var(--muted);font-size:13px}
+.app-shell.advanced .advanced-return-bar button{min-height:42px;padding:8px 12px;background:#304a63;color:#eff8ff;border-color:#7891aa;box-shadow:0 2px 0 #0a1423}
+.app-shell.advanced .advanced-return-bar a{padding:4px;text-decoration:underline;background:none;display:inline;color:var(--ink);font-size:13px}
+.app-shell.advanced .virtual-scroll{scrollbar-color:#67819b #132136}.app-shell.advanced .sidebar{scrollbar-color:#67819b #132136;scrollbar-width:thin}
+@media(max-width:620px){.app-shell.advanced .lesson-card{grid-template-columns:48px minmax(0,1fr) 12px;gap:8px;padding:12px}.app-shell.advanced .lesson-card .discipline-mark{width:48px;height:48px}.app-shell.advanced .advanced-lesson-heading>.discipline-mark{float:none}.app-shell.advanced .advanced-return-bar{gap:5px 8px}.app-shell.advanced .advanced-return-bar button{width:100%;justify-content:flex-start}}
+
+.app-shell.advanced .discipline-mark[data-discipline=reason]{--discipline:#8cdbff}
+.app-shell.advanced .discipline-mark[data-discipline=systems]{--discipline:#c1adff}
+.app-shell.advanced .discipline-mark[data-discipline=quant]{--discipline:#ffd38c}
+.app-shell.advanced .discipline-mark[data-discipline=science]{--discipline:#a3f3c7}
+.app-shell.advanced .discipline-mark[data-discipline=build]{--discipline:#ffab92}
+.app-shell.advanced .discipline-mark[data-discipline=human]{--discipline:#f4c7ee}
+.app-shell.advanced .discipline-mark[data-discipline=compute]{--discipline:#95baff}
+.app-shell.advanced .discipline-mark[data-discipline=physical]{--discipline:#9ee9f1}
+.app-shell.advanced .discipline-mark[data-discipline=bio]{--discipline:#aee69f}
+.app-shell.advanced .discipline-mark[data-discipline=earth]{--discipline:#8ce2ce}
+.app-shell.advanced .discipline-mark[data-discipline=economics]{--discipline:#e9bf85}
+.app-shell.advanced .discipline-mark[data-discipline=research]{--discipline:#cbbcf9}
+.app-shell.advanced .discipline-mark[data-discipline]{background:radial-gradient(ellipse at 45% 25%,color-mix(in srgb,var(--discipline,#a1e7f2) 26%,#192942),#142339 76%);border-color:color-mix(in srgb,var(--discipline,#a1e7f2) 44%,#435873)}
+.app-shell.advanced .discipline-mark svg{filter:drop-shadow(0 4px 3px #050d1888)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.app-shell.advanced :is(.lesson-card,.advanced-domain,.seminar-grid button,.dossier-grid button,.thinking-grid button,.orbit-links button):hover .discipline-mark svg{transform:translateY(-2px) scale(1.04);transition:transform .18s ease}.app-shell.advanced :is(.lesson-card,.advanced-domain,.seminar-grid button,.dossier-grid button,.thinking-grid button):hover{border-color:#a1e7f2}}
