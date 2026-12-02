@@ -2714,3 +2714,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Randomization does not automatically remove bias introduced by selective post-assignment missingness."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:dynamics-falsifiability": {
+    "goal": "Specify a measurable prediction for the cooling model. Identify one instrument assumption that should be checked.",
+    "steps": [
+      "Specify a measurable prediction for the cooling model.",
+      "Describe an observation that conflicts with it.",
+      "Identify one instrument assumption that should be checked."
+    ],
+    "transfer": "Compare two fictional growth models that agree at the first measurement but differ at the next.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "An unsuccessful prediction can challenge auxiliary assumptions as well as a focal theory."
+  },
+  "advanced:dynamics-saddle-node": {
+    "goal": "Solve the equilibrium equation for μ=9. Sketch the equilibrium branches as μ approaches zero.",
+    "steps": [
+      "Solve the equilibrium equation for μ=9.",
+      "Calculate the derivative at both equilibria.",
+      "Sketch the equilibrium branches as μ approaches zero."
+    ],
+    "transfer": "Analyze the equilibria and stability of dx/dt=μ−4x² for positive μ.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Disappearing equilibria are distinct from every kind of instability or tipping behavior."
+  },
+  "advanced:dynamics-simpson-rule": {
+    "goal": "Evaluate f at the three nodes in the example. Compare absolute errors with a two-interval trapezoidal estimate.",
+    "steps": [
+      "Evaluate f at the three nodes in the example.",
+      "Compute the exact integral using the power rule.",
+      "Compare absolute errors with a two-interval trapezoidal estimate."
+    ],
+    "transfer": "Apply composite Simpson quadrature to x⁴ on [0,2] using four equal subintervals.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Composite Simpson quadrature requires an even number of equal subintervals in this formulation."
+  },
+  "advanced:dynamics-langmuir-adsorption": {
+    "goal": "Calculate coverage for KP=0.1,1 and 10. Identify two assumptions that real surfaces might violate.",
+    "steps": [
+      "Calculate coverage for KP=0.1,1 and 10.",
+      "Compare the changes in coverage across these values.",
+      "Identify two assumptions that real surfaces might violate."
+    ],
+    "transfer": "Given hypothetical coverage values, determine whether they are consistent with a common positive Langmuir constant.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Adsorption capacity is finite in the single-layer model."
+  },
+  "advanced:dynamics-cantilever-deflection": {
+    "goal": "Compute the example deflection in millimetres. Describe the assumptions behind the comparison.",
+    "steps": [
+      "Compute the example deflection in millimetres.",
+      "Repeat with length 0.5 m.",
+      "Describe the assumptions behind the comparison."
+    ],
+    "transfer": "Compare two rectangular sections with the same area but different depth in the bending direction.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "The beam equation is not a complete structural safety assessment."
+  },
+  "advanced:dynamics-higher-order-desires": {
+    "goal": "Identify the first-order desires in the learner case. Explain a limitation of treating endorsement alone as autonomy.",
+    "steps": [
+      "Identify the first-order desires in the learner case.",
+      "Describe a possible second-order volition.",
+      "Explain a limitation of treating endorsement alone as autonomy."
+    ],
+    "transfer": "Construct a fictional case where someone endorses a desire under social pressure and evaluate its autonomy.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Having a second-order desire is not necessarily the same as forming a second-order volition."
+  },
+  "advanced:dynamics-kruskal-mst": {
+    "goal": "Sort the triangle edges by weight. Explain why the last edge is rejected.",
+    "steps": [
+      "Sort the triangle edges by weight.",
+      "Trace the component merges.",
+      "Explain why the last edge is rejected."
+    ],
+    "transfer": "Construct a four-vertex graph with tied edge weights and exhibit two minimum spanning trees.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A minimum spanning tree is not a shortest-path tree in general."
+  },
+  "advanced:dynamics-lorentz-force": {
+    "goal": "State the perpendicular-entry force balance. Explain why the magnetic force does no work.",
+    "steps": [
+      "State the perpendicular-entry force balance.",
+      "Derive radius from centripetal acceleration.",
+      "Explain why the magnetic force does no work."
+    ],
+    "transfer": "Compare the radius and direction of deflection for hypothetical particles with opposite charges of equal magnitude.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Magnetic deflection alone does not accelerate a point charge in the sense of increasing speed."
+  },
+  "advanced:dynamics-founder-effect": {
+    "goal": "Calculate the illustrative probability of absence. Explain how sampling size changes uncertainty.",
+    "steps": [
+      "Calculate the illustrative probability of absence.",
+      "Repeat with eight independent allele copies.",
+      "Explain how sampling size changes uncertainty."
+    ],
+    "transfer": "Compare random founder sampling with a model in which migration is deliberately nonrandom with respect to the allele.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A founder effect does not imply that a sampled allele is advantageous."
+  },
+  "advanced:dynamics-sediment-settling": {
+    "goal": "Write the balance of buoyancy-adjusted weight and drag. Explain how viscosity influences speed.",
+    "steps": [
+      "Write the balance of buoyancy-adjusted weight and drag.",
+      "Compare settling speeds for radii r and 3r.",
+      "Explain how viscosity influences speed."
+    ],
+    "transfer": "Design a hypothetical settling experiment comparing two sizes while checking the low Reynolds number assumption.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Stokes settling is not a general law for turbulent or interacting sediment grains."
+  },
+  "advanced:dynamics-laspeyres-index": {
+    "goal": "Compute both basket costs in the example. Explain the difference between index points and percent change from the base.",
+    "steps": [
+      "Compute both basket costs in the example.",
+      "Change the current price of B to eight and recompute.",
+      "Explain the difference between index points and percent change from the base."
+    ],
+    "transfer": "Create a two-good price and quantity example and compare Laspeyres and Paasche indices.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Fixed-basket price change is not automatically a complete cost-of-living measure."
+  },
+  "advanced:dynamics-interrupted-time-series": {
+    "goal": "Define the time, post-intervention and elapsed-time variables. Identify one concurrent event and one time-series error concern.",
+    "steps": [
+      "Define the time, post-intervention and elapsed-time variables.",
+      "Calculate the new trend in the example.",
+      "Identify one concurrent event and one time-series error concern."
+    ],
+    "transfer": "Propose a comparison series and explain what assumptions would make it useful.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A before-and-after trend model is not itself proof of causal identification."
+  }
+});

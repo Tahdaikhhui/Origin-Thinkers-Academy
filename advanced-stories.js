@@ -1969,3 +1969,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. The characteristics and likely outcomes of missing participants may differ despite identical proportions."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "dynamics-falsifiability": {
+    "scene": "A virtual researcher explains every possible temperature change as confirmation of the same hypothesis.",
+    "prompt": "Does this strategy distinguish the hypothesis from its competitors?",
+    "reveal": "No. If every possible outcome is treated as confirmation, the stated test has no discriminating power."
+  },
+  "dynamics-saddle-node": {
+    "scene": "A simulated system follows its attracting equilibrium as μ decreases through zero.",
+    "prompt": "Can it continue following the same real equilibrium branch into negative μ?",
+    "reveal": "No. The equilibrium equation has no real solution for negative μ."
+  },
+  "dynamics-simpson-rule": {
+    "scene": "A fictional numerical analyst uses three samples to estimate the integral of a highly irregular function.",
+    "prompt": "Does Simpson's rule guarantee exactness merely because three samples are available?",
+    "reveal": "No. Exactness depends on the function class; a general irregular integrand can have substantial error."
+  },
+  "dynamics-langmuir-adsorption": {
+    "scene": "A hypothetical adsorption experiment doubles pressure when a surface is already nearly saturated.",
+    "prompt": "Should the occupied fraction necessarily double?",
+    "reveal": "No. The ideal occupancy approaches a finite upper limit of one, so additional pressure has diminishing effect."
+  },
+  "dynamics-cantilever-deflection": {
+    "scene": "A virtual designer doubles the length while keeping load and bending stiffness fixed.",
+    "prompt": "Does the ideal tip deflection merely double?",
+    "reveal": "No. It increases eightfold because length enters the formula cubed."
+  },
+  "dynamics-higher-order-desires": {
+    "scene": "A hypothetical agent experiences an impulse and immediately acts on it, without considering whether it should guide action.",
+    "prompt": "Does the impulse alone establish a second-order volition?",
+    "reveal": "No. A second-order volition concerns which first-order desire the agent wants to be effective."
+  },
+  "dynamics-kruskal-mst": {
+    "scene": "A virtual network planner adds the cheapest remaining edge even though its endpoints are already connected.",
+    "prompt": "Should that edge be accepted by Kruskal's algorithm?",
+    "reveal": "No. Its addition would create a cycle in the current forest."
+  },
+  "dynamics-lorentz-force": {
+    "scene": "A simulated charged particle moves exactly parallel to a uniform magnetic field.",
+    "prompt": "Does the magnetic field exert a nonzero Lorentz force on it?",
+    "reveal": "No. The cross product vanishes for parallel vectors."
+  },
+  "dynamics-founder-effect": {
+    "scene": "A fictional island population has an allele frequency very different from that of its source after a small founding event.",
+    "prompt": "Does the difference alone prove natural selection favored the allele?",
+    "reveal": "No. Random sampling at founding can produce a frequency difference without selection."
+  },
+  "dynamics-sediment-settling": {
+    "scene": "A virtual sediment model applies the Stokes formula to much larger grains moving in turbulent flow.",
+    "prompt": "Is the same quadratic radius scaling guaranteed?",
+    "reveal": "No. Outside the creeping-flow regime, drag behavior differs and the Stokes assumptions fail."
+  },
+  "dynamics-laspeyres-index": {
+    "scene": "A hypothetical household replaces an expensive good with a cheaper substitute after relative prices change.",
+    "prompt": "Does a Laspeyres index immediately replace the base quantities with the household's new quantities?",
+    "reveal": "No. The Laspeyres calculation holds base-period quantities fixed."
+  },
+  "dynamics-interrupted-time-series": {
+    "scene": "A hypothetical school introduces a new curriculum on the same day that its assessment method changes.",
+    "prompt": "Can an observed level shift automatically be attributed solely to the curriculum?",
+    "reveal": "No. The assessment change is a competing explanation for the discontinuity."
+  }
+});
