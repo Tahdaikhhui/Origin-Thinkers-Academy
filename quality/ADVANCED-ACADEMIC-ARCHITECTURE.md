@@ -1,0 +1,5 @@
+# Origin Advanced — academic architecture redesign
+
+Four academic schools organize all 12 existing disciplines. Discipline study hubs offer topic pathways grouped by earliest lesson level, a complete level-based sequence and linked academic resources. Foundation / Applied / Research are recommended sequences, not validated prerequisites or accredited qualifications. Existing order inside individual pathways is preserved.
+
+500 lessons and 270 original pathways remain intact. The resource index links 100 chapters, 50 models, 100 evidence investigations, 50 capstones, intellectual challenges and research assignments to existing lesson anchors. Interdisciplinary capstones are discoverable under represented disciplines without duplicating resources. Dedicated collection routes replace the combined home directory. Existing storage keys, notes, checks, Junior and Frontier are unchanged. Browser and smoke tests retain collection counts and original lesson checks and exercise hierarchy, filtering, resource linking and mobile containment. Required validation, production verification and independent educator review remain pending.
