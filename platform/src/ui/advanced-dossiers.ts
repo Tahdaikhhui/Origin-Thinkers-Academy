@@ -1,4 +1,4 @@
-// Original, fictional investigation dossiers. Independent academic review pending.
+// Original fictional investigations; independent academic review pending.
 export const dossiers = [
   {
     "id": "formal-quantifiers",
@@ -287,5 +287,289 @@ export const dossiers = [
     ],
     "transfer": "Add a new time of 20 seconds, recompute the all-observation mean, and preserve the original analysis record.",
     "limit": "Synthetic data; a reproducible result can still be scientifically misleading."
+  },
+  {
+    "id": "methods-likelihood-ratios",
+    "field": "Logic & reasoning",
+    "title": "Two reports, one observation",
+    "scene": "A committee is evaluating whether a prototype meets a requirement. Two summaries appear to corroborate each other, but both derive from one measurement.",
+    "evidence": [
+      "Prior probability of meeting the requirement: 0.2.",
+      "The original observation has likelihood ratio 4 under the stipulated hypotheses.",
+      "Both summaries reproduce precisely the same observation."
+    ],
+    "tasks": [
+      "Convert the prior probability to odds and update on the original observation.",
+      "Calculate the result of incorrectly multiplying the likelihood ratio twice.",
+      "Specify the evidence needed to justify a second independent update."
+    ],
+    "solution": [
+      "Prior odds are 1:4; one update gives 1:1, or probability 0.5.",
+      "Multiplying twice gives odds 4:1, probability 0.8. This would double count the observation.",
+      "A second observation needs a justified conditional likelihood model. Separate measurement sources and account for shared calibration, data and other dependencies."
+    ],
+    "transfer": "If a genuinely conditionally independent second result has likelihood ratio 2, posterior odds become 2:1. Explain why.",
+    "limit": "Fictional probabilities and likelihoods; not an empirical reliability assessment."
+  },
+  {
+    "id": "methods-queue-averages",
+    "field": "Systems thinking",
+    "title": "The crowded service desk",
+    "scene": "An education center wants to reduce congestion without increasing the number of requests it completes. Two stable operating periods give different occupancy figures.",
+    "evidence": [
+      "Period A: 12 completed requests/hour, mean occupancy 6.",
+      "Period B: 12 completed requests/hour, mean occupancy 3.",
+      "Occupancy includes waiting and service; both periods use the same system boundary."
+    ],
+    "tasks": [
+      "Use Little's law to infer mean total time for each period.",
+      "Can these data alone establish that waiting time rather than service time decreased?",
+      "Design a measurement record to distinguish waiting and service."
+    ],
+    "solution": [
+      "W=L/λ: A=0.5 h (30 minutes), B=0.25 h (15 minutes).",
+      "No. Total time combines both waiting and service. The available figures cannot identify the contribution of each.",
+      "Record arrival, start of service and departure times for comparable requests, define the observation period and assess whether a steady-state approximation is appropriate."
+    ],
+    "transfer": "If occupancy becomes 8 at throughput 16/hour, compare mean time with period A.",
+    "limit": "Idealized steady-state averages; no claim about actual service performance or every individual's wait."
+  },
+  {
+    "id": "methods-group-weights",
+    "field": "Mathematics & statistics",
+    "title": "The misleading academy average",
+    "scene": "A fictional school announces improved combined scores, though neither of its two study groups changed its average. The group sizes changed.",
+    "evidence": [
+      "Period 1: group A has 30 learners averaging 60; B has 10 averaging 80.",
+      "Period 2: A has 10 learners averaging 60; B has 30 averaging 80.",
+      "Assume disjoint groups and the same score measure."
+    ],
+    "tasks": [
+      "Calculate the combined mean in both periods.",
+      "Compare changes within groups with the combined change.",
+      "Propose a report that distinguishes composition from achievement."
+    ],
+    "solution": [
+      "Period 1: (1800+800)/40=65. Period 2: (600+2400)/40=75.",
+      "Both group means stay fixed. The combined average rises ten points because the weights change.",
+      "Report group sizes and means, the observed combined mean and a fixed-weight comparison. A 50:50 comparison gives 70 in both periods."
+    ],
+    "transfer": "Construct a third period with combined mean 70 while retaining both group means.",
+    "limit": "Synthetic aggregates; changes do not establish causal effects of teaching."
+  },
+  {
+    "id": "methods-thermal-mixing",
+    "field": "Scientific inquiry",
+    "title": "The two-temperature prediction",
+    "scene": "A researcher tests an ideal thermal mixing calculation using fictional data. Two observations disagree with the prediction, but no measurement uncertainty is provided.",
+    "evidence": [
+      "Cool starting temperature 20°C; warm starting temperature 60°C.",
+      "Warm-to-cool heat-capacity ratios: trial A 1, trial B 3.",
+      "Fictional final readings: A 38°C, B 46°C.",
+      "Model assumes isolation, constant heat capacities, no phase changes or container effects."
+    ],
+    "tasks": [
+      "Calculate both ideal final temperatures.",
+      "Compute observed-minus-predicted residuals and explain what they show.",
+      "Identify at least two plausible departures from the model and a way to distinguish them in a supervised measurement design."
+    ],
+    "solution": [
+      "A=(60+20)/2=40°C. B=(180+20)/4=50°C.",
+      "Residuals are −2°C and −4°C. These show departures from the ideal values, not their cause.",
+      "Heat loss, container heat capacity or measurement bias could contribute. Appropriate reference checks, container characterization and controlled repeated measurements help distinguish them."
+    ],
+    "transfer": "Predict the ideal final temperature for warm-to-cool capacity ratio 0.5.",
+    "limit": "Illustrative paper-and-screen calculation, not instructions to perform hot-material experiments."
+  },
+  {
+    "id": "methods-tolerance-stacks",
+    "field": "Engineering & design",
+    "title": "Will the parts actually fit?",
+    "scene": "A team approves an assembly from nominal dimensions. The required clearance must hold at every allowed dimensional extreme.",
+    "evidence": [
+      "Opening C=31±0.2 mm.",
+      "Parts A=20±0.2 mm and B=10±0.1 mm.",
+      "Clearance D=C−A−B must be at least 0.6 mm.",
+      "All dimensions can vary independently within their specified bounds; no probability distribution is given."
+    ],
+    "tasks": [
+      "Calculate nominal, minimum and maximum clearance.",
+      "Decide whether the worst-case requirement passes.",
+      "Evaluate increasing nominal C to 31.2 mm without changing tolerances."
+    ],
+    "solution": [
+      "Nominal D=1 mm. Minimum=30.8−20.2−10.1=0.5 mm. Maximum=31.2−19.8−9.9=1.5 mm.",
+      "It fails the 0.6 mm minimum despite nominal fit.",
+      "New minimum=31.0−20.2−10.1=0.7 mm, so this specific requirement passes. Other fit requirements still need testing."
+    ],
+    "transfer": "Compare with halving A's tolerance while retaining the original opening.",
+    "limit": "Ideal linear dimensions only; not product safety or manufacturing certification."
+  },
+  {
+    "id": "methods-decision-framing",
+    "field": "Philosophy & human inquiry",
+    "title": "The wording of a decision",
+    "scene": "A fictional study asks whether equivalent descriptions affect choices. Two groups receive different descriptions of the same binary outcome.",
+    "evidence": [
+      "Frame A: 80 of 100 cases succeed; frame B: 20 of 100 cases fail.",
+      "Each group contains 40 participants.",
+      "A: 28 select the proposal; B: 20 select it.",
+      "No records establish random assignment or comprehension of the wording."
+    ],
+    "tasks": [
+      "Compute selection proportions and their difference.",
+      "Explain whether the observed difference alone establishes a causal framing effect.",
+      "Propose an improved comparison that preserves equivalent information."
+    ],
+    "solution": [
+      "A=28/40=70%; B=20/40=50%; difference 20 percentage points.",
+      "No. Selection differences, interpretation or sampling variation may explain the result. The missing assignment information limits causal inference.",
+      "Use a prespecified randomized comparison, equivalent wording and outcome definitions, comprehension checks, appropriate consent and an uncertainty analysis."
+    ],
+    "transfer": "If both groups select at 60%, what conclusion about this specific observed contrast follows?",
+    "limit": "Fictional counts; no psychological diagnosis or universal claim about decision-making."
+  },
+  {
+    "id": "methods-threshold-evaluation",
+    "field": "Computer science & AI",
+    "title": "The threshold review",
+    "scene": "A sorting classifier assigns scores to six labeled items. A developer proposes lowering the threshold to recover missed positives.",
+    "evidence": [
+      "Actual positives have scores 0.9, 0.7, 0.3.",
+      "Actual negatives have scores 0.8, 0.4, 0.2.",
+      "A score at or above the threshold is predicted positive.",
+      "Fictional score set; no calibrated probability claim."
+    ],
+    "tasks": [
+      "Compute TP, FP, FN and TN at threshold 0.6.",
+      "Repeat at threshold 0.3; compare precision and recall.",
+      "Explain what independent evidence would support a threshold choice."
+    ],
+    "solution": [
+      "At 0.6: TP=2, FP=1, FN=1, TN=2. Precision and recall both equal 2/3.",
+      "At 0.3: TP=3, FP=2, FN=0, TN=1. Precision=3/5, recall=1.",
+      "Define the intended error trade-off and evaluate on held-out representative labeled examples; report denominators and uncertainty."
+    ],
+    "transfer": "At threshold 0.95, explain why precision is undefined rather than automatically zero.",
+    "limit": "Tiny synthetic dataset, not a deployed or clinically validated classifier."
+  },
+  {
+    "id": "methods-geometric-flux",
+    "field": "Physics & astronomy",
+    "title": "The fading beacon",
+    "scene": "A theoretical observatory compares fictional flux measurements with an inverse-square prediction. One value deviates from the prediction.",
+    "evidence": [
+      "Reference flux at distance d: 36 units.",
+      "At 2d: observed flux 9 units.",
+      "At 3d: observed flux 3 units.",
+      "Ideal model assumes constant isotropic power and no attenuation."
+    ],
+    "tasks": [
+      "Calculate ideal flux at both distances.",
+      "Find observed-minus-predicted residuals and the relative error at 3d.",
+      "Explain alternative causes of the discrepancy and a measurement that could distinguish them."
+    ],
+    "solution": [
+      "At 2d: 36/4=9. At 3d: 36/9=4.",
+      "Residuals 0 and −1; relative error at 3d is −1/4=−25% of predicted flux.",
+      "Calibration, attenuation, changing output or nonisotropic emission could matter. Independent calibrated measurements at several distances and directions would test the model."
+    ],
+    "transfer": "At 6d, predict flux from the original reference under ideal assumptions.",
+    "limit": "Constructed observations; not actual astronomical evidence."
+  },
+  {
+    "id": "methods-screening-evidence",
+    "field": "Life sciences",
+    "title": "The denominator that changes everything",
+    "scene": "Two fictional populations receive the same stipulated screening test. A reviewer confuses sensitivity with the fraction of positive results that are true positives.",
+    "evidence": [
+      "Each population has 1000 hypothetical individuals.",
+      "Population A prevalence 2%; B prevalence 20%.",
+      "Sensitivity 90%; specificity 90% for both.",
+      "Use expected counts under the stated model."
+    ],
+    "tasks": [
+      "Calculate true and false positives in A.",
+      "Calculate them in B and compare positive predictive values.",
+      "Explain why these toy figures cannot diagnose a real individual."
+    ],
+    "solution": [
+      "A: 20 cases, 980 noncases. Expected TP=18, FP=98; PPV=18/116≈15.5%.",
+      "B: 200 cases, 800 noncases. Expected TP=180, FP=80; PPV=180/260≈69.2%.",
+      "The stipulated test characteristics and prevalence are invented; actual interpretation needs validated clinical context and appropriate professional evaluation."
+    ],
+    "transfer": "At prevalence 50% and the same rates, calculate expected PPV.",
+    "limit": "Mathematical teaching example only; no actual screening recommendation or medical advice."
+  },
+  {
+    "id": "methods-residence-scale",
+    "field": "Earth & environment",
+    "title": "Two reservoirs, different time scales",
+    "scene": "A water-system model compares two reservoirs with equal average stock but different balanced throughflows. A manager interprets residence time as the exact time for every particle.",
+    "evidence": [
+      "Reservoir A: volume 1200 L, flow 100 L/h.",
+      "Reservoir B: volume 1200 L, flow 300 L/h.",
+      "Assume steady volume and equal inflow/outflow for each.",
+      "No tracer measurements or mixing information are supplied."
+    ],
+    "tasks": [
+      "Calculate both inventory-based residence-time scales.",
+      "Explain whether these values give individual particle travel times.",
+      "Design a theoretical tracer-response comparison without assuming perfect mixing is established."
+    ],
+    "solution": [
+      "A: 1200/100=12 h; B: 1200/300=4 h.",
+      "No. Flow pathways and mixing can create a distribution of transit times.",
+      "Define a conservative tracer model, a fixed input pulse, predicted output response and sampling times. Compare alternative mixing assumptions; a real study requires appropriate authorization and procedures."
+    ],
+    "transfer": "Find the scale if B doubles its volume with flow unchanged.",
+    "limit": "Idealized accounting, not an operational drinking-water treatment procedure."
+  },
+  {
+    "id": "methods-regret-decisions",
+    "field": "Economics & decision science",
+    "title": "The uncertain infrastructure choice",
+    "scene": "An academy considers three fictional infrastructure choices. Scenario probabilities are unavailable, so the board compares maximum regret.",
+    "evidence": [
+      "Payoffs in scenario 1 and scenario 2: A=(80,10), B=(50,40), C=(65,30).",
+      "All payoffs use the same invented units; larger is better.",
+      "No scenario probabilities or nonfinancial measures are given."
+    ],
+    "tasks": [
+      "Calculate the best available payoff in each scenario and every action's regret.",
+      "Determine the minimax-regret choice.",
+      "Compare expected values assuming equal probabilities, and discuss the distinction."
+    ],
+    "solution": [
+      "Scenario maxima 80 and 40. A regrets (0,30), B (30,0), C (15,10).",
+      "Maximum regrets 30,30,15; C minimizes the maximum.",
+      "Equal-probability expected payoffs A=45, B=45, C=47.5. C also leads here, but these criteria need not agree; the equal-probability assumption is additional."
+    ],
+    "transfer": "If the probability of scenario 1 is 0.9, compare expected payoffs again.",
+    "limit": "Fictional decision exercise, not a commercial valuation or investment recommendation."
+  },
+  {
+    "id": "methods-causal-graphs",
+    "field": "Research & knowledge",
+    "title": "The tutoring study that cannot yet prove causation",
+    "scene": "An observational study reports higher later scores for learners who volunteer for tutoring. Prior achievement differs between the groups.",
+    "evidence": [
+      "Tutoring group: mean prior score 75, later score 85.",
+      "Comparison group: mean prior score 60, later score 70.",
+      "No random assignment, individual records or uncertainty estimates are supplied.",
+      "Hypothesis: prior achievement affects participation and later score."
+    ],
+    "tasks": [
+      "Draw a causal diagram and identify a backdoor path.",
+      "Compare the later-score gap and the change in each group mean.",
+      "Explain why neither contrast alone establishes an effect; propose a stronger design."
+    ],
+    "solution": [
+      "Prior achievement → tutoring and prior achievement → later score create a backdoor path; tutoring → later score is the hypothesized effect.",
+      "Later gap=15 points; both group means rise by 10. Difference in changes=0 in the reported aggregates.",
+      "Without defensible design assumptions, comparability and uncertainty, neither identifies the causal effect. A prospective randomized study where appropriate, or a justified observational adjustment design, would offer stronger evidence."
+    ],
+    "transfer": "Describe a plausible unmeasured common cause and how it might bias the comparison.",
+    "limit": "Synthetic group averages; no actual study participants or causal finding."
   }
 ];

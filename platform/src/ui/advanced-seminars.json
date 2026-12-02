@@ -724,6 +724,259 @@
         "Consideration of nonfinancial criteria",
         "Conditional rather than overconfident recommendation"
       ]
+    },
+    {
+      "id": "methods-service-design",
+      "anchor": "methods-queue-averages",
+      "title": "The equitable service desk",
+      "fields": "Systems · Statistics · Ethics · Research",
+      "brief": "Use a fictional learning center's operating records to compare service designs. Separate throughput, occupancy, waiting time and access instead of treating one average as success.",
+      "links": [
+        "methods-queue-averages",
+        "methods-group-weights",
+        "moral-reasoning",
+        "methods-causal-graphs"
+      ],
+      "evidence": [
+        "A completes 12 requests/h with mean occupancy 6; B completes 12/h with occupancy 3.",
+        "Averages include waiting and service, with no separate time records.",
+        "Two service options: appointment slots and open access; no actual learner preference data."
+      ],
+      "milestones": [
+        [
+          "Queue model",
+          "Calculate both implied mean times and list the steady-state assumptions."
+        ],
+        [
+          "Measurement plan",
+          "Specify arrival, service start and departure timestamps, subgroup summaries and data minimization."
+        ],
+        [
+          "Fairness review",
+          "Compare access policies and explain who could be disadvantaged."
+        ],
+        [
+          "Decision memo",
+          "Propose a pilot, measurable success criteria and a revision rule. Do not infer causation from these averages alone."
+        ]
+      ],
+      "rubric": [
+        "Correct throughput-time calculation",
+        "Consistent boundaries and subgroup reporting",
+        "Transparent fairness trade-offs",
+        "Evidence-limited conclusion and test plan"
+      ]
+    },
+    {
+      "id": "methods-thermal-design",
+      "anchor": "methods-thermal-mixing",
+      "title": "An ideal thermal system investigation",
+      "fields": "Chemistry · Mathematics · Engineering · Research",
+      "brief": "Analyze a theoretical heat exchange model and a small fictional set of residuals. Design a paper-only verification protocol and explain the limits of the model.",
+      "links": [
+        "methods-thermal-mixing",
+        "methods-group-weights",
+        "methods-tolerance-stacks",
+        "methods-calibration-bias"
+      ],
+      "evidence": [
+        "Cool body 20°C, warm body 60°C.",
+        "Heat-capacity ratios 1 and 3; fictional final readings 38°C and 46°C.",
+        "Assume no phase changes; container effects and measurement bias unknown."
+      ],
+      "milestones": [
+        [
+          "Energy derivation",
+          "Derive the final temperature equation and verify limiting cases."
+        ],
+        [
+          "Residual ledger",
+          "Calculate both predictions and residuals with units."
+        ],
+        [
+          "Competing explanations",
+          "Compare heat loss, instrument offset and unmodeled container heat capacity."
+        ],
+        [
+          "Verification proposal",
+          "Specify reference checks and independent observations for a supervised setting; no actual hot-object experiment is requested."
+        ]
+      ],
+      "rubric": [
+        "Correct conservation equation",
+        "Correct numerical residuals",
+        "Distinction between a discrepancy and its cause",
+        "Safe theoretical scope"
+      ]
+    },
+    {
+      "id": "methods-classifier-study",
+      "anchor": "methods-threshold-evaluation",
+      "title": "The responsible classifier benchmark",
+      "fields": "Computing · Statistics · Logic · Research",
+      "brief": "Analyze a toy scoring system and define a transparent evaluation protocol. The objective is understanding error trade-offs rather than claiming a high score proves real-world competence.",
+      "links": [
+        "methods-threshold-evaluation",
+        "methods-likelihood-ratios",
+        "methods-group-weights",
+        "preregister-analysis"
+      ],
+      "evidence": [
+        "Positive scores 0.9,0.7,0.3; negatives 0.8,0.4,0.2.",
+        "Compare thresholds 0.3,0.6,0.85.",
+        "No calibration or representative validation evidence."
+      ],
+      "milestones": [
+        [
+          "Confusion tables",
+          "Compute TP,FP,FN,TN and defined precision/recall for each threshold."
+        ],
+        [
+          "Decision rule",
+          "State a fictional relative cost of false positive and false negative and compare threshold costs."
+        ],
+        [
+          "Independent evaluation",
+          "Describe a prespecified held-out test, subgroup analysis and uncertainty reporting."
+        ],
+        [
+          "Reproducible report",
+          "Include the exact dataset, threshold convention, calculations and limitations."
+        ]
+      ],
+      "rubric": [
+        "Correct threshold inclusion convention",
+        "Correct denominators and undefined metric handling",
+        "Explicit cost assumptions",
+        "No unsupported deployment or calibration claim"
+      ]
+    },
+    {
+      "id": "methods-environment-study",
+      "anchor": "methods-residence-scale",
+      "title": "Reservoir dynamics research portfolio",
+      "fields": "Environmental science · Systems · Mathematics · Research",
+      "brief": "Compare ideal residence-time calculations with alternative mixing models. Explain which claims follow from accounting and which require independent measurements.",
+      "links": [
+        "methods-residence-scale",
+        "methods-decay-kinetics",
+        "methods-queue-averages",
+        "reproducible-computational-work"
+      ],
+      "evidence": [
+        "A and B each hold 1200 L.",
+        "Balanced flow rates 100 and 300 L/h respectively.",
+        "In an ideal completely mixed constant-volume tank, tracer concentration follows C(t)=C₀ exp(−Qt/V) with tracer-free inflow.",
+        "No actual mixing data."
+      ],
+      "milestones": [
+        [
+          "Accounting model",
+          "Calculate residence-time scales and show units."
+        ],
+        [
+          "Ideal transient model",
+          "Calculate the remaining tracer fraction after one residence-time scale in each tank."
+        ],
+        [
+          "Model alternatives",
+          "Describe how short-circuit flow or stagnant zones could alter observed responses."
+        ],
+        [
+          "Research record",
+          "Provide a fictional prediction table, explicit assumptions and a paper-only measurement design."
+        ]
+      ],
+      "rubric": [
+        "Consistent stock-flow units",
+        "Correct exponential tracer relationship",
+        "Clear distinction between ideal and actual mixing",
+        "Transparent research record"
+      ]
+    },
+    {
+      "id": "methods-budget-choice",
+      "anchor": "methods-regret-decisions",
+      "title": "A resilient educational budget",
+      "fields": "Economics · Engineering · Ethics · Systems",
+      "brief": "Compare three hypothetical projects under two uncertain payoff scenarios. Develop a defensible policy that respects a resource limit and acknowledges unmeasured outcomes.",
+      "links": [
+        "methods-regret-decisions",
+        "methods-contribution-margin",
+        "requirements-traceability",
+        "moral-reasoning"
+      ],
+      "evidence": [
+        "A=(80,10), B=(50,40), C=(65,30) in common fictional payoff units.",
+        "Scenario probabilities unknown.",
+        "Accessibility and reliability matter but have no measured scores."
+      ],
+      "milestones": [
+        [
+          "Scenario matrix",
+          "Calculate regret for each action and minimax choice."
+        ],
+        [
+          "Sensitivity analysis",
+          "Compare expected payoffs under probability 0.5 and 0.9 for scenario one."
+        ],
+        [
+          "Nonfinancial evidence",
+          "Specify requirements and measurement criteria without fabricating learner outcomes."
+        ],
+        [
+          "Conditional decision",
+          "Explain how the preferred action depends on decision rule and evidence."
+        ]
+      ],
+      "rubric": [
+        "Correct regret matrix",
+        "Correct weighted payoff comparisons",
+        "Explicit nonfinancial criteria",
+        "Conditional recommendation"
+      ]
+    },
+    {
+      "id": "methods-study-audit",
+      "anchor": "methods-causal-graphs",
+      "title": "From association to a research design",
+      "fields": "Research · Philosophy · Statistics · Logic",
+      "brief": "Critique a fictional observational tutoring comparison and develop a transparent follow-up study. Do not invent actual research outcomes or collect identifiable personal data.",
+      "links": [
+        "methods-causal-graphs",
+        "methods-group-weights",
+        "methods-epistemic-virtue",
+        "methods-calibration-bias"
+      ],
+      "evidence": [
+        "Tutoring group mean scores 75 before and 85 after.",
+        "Comparison group 60 before and 70 after.",
+        "Participation is voluntary; assignment and individual data are unavailable."
+      ],
+      "milestones": [
+        [
+          "Claim audit",
+          "Compute both contrasts and distinguish association from a causal claim."
+        ],
+        [
+          "Causal diagram",
+          "Draw hypothesized confounding paths and identify relevant unmeasured factors."
+        ],
+        [
+          "Design plan",
+          "State a suitable ethical prospective comparison, primary outcome and analysis assumptions."
+        ],
+        [
+          "Research brief",
+          "Write an abstract limited to the evidence; separate proposed design from observed results."
+        ]
+      ],
+      "rubric": [
+        "Correct group contrasts",
+        "Explicit causal assumptions",
+        "Ethical and feasible proposed design",
+        "No fabricated evidence or causal certainty"
+      ]
     }
   ]
 }

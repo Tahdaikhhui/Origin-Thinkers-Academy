@@ -11,7 +11,7 @@ const ids=new Set(catalog.map(l=>l.legacyId));
 const model=id=>models.find(m=>m.id===id);
 const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,actual+" != "+expected);
 test("Seminar inventory and all links are present in actual Advanced catalog",()=>{
- assert.equal(seminars.chapters.length,18);assert.equal(models.length,14);assert.equal(seminars.projects.length,6);
+ assert.equal(seminars.chapters.length,18);assert.equal(models.length,14);assert.equal(seminars.projects.length,12);
  assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,18);assert.equal(new Set(models.map(m=>m.id)).size,14);
  assert.ok(seminars.chapters.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));
  assert.ok(models.every(m=>ids.has(m.id)&&m.derivation.length===4));
@@ -44,4 +44,14 @@ test("Methods laboratories match independent numerical benchmarks and boundaries
  close(model("methods-thermal-mixing").evaluate(1,60)[0],40);close(model("methods-thermal-mixing").evaluate(1/3,60)[0],30);
  close(model("methods-phase-interference").evaluate(180,2)[0],0);close(model("methods-phase-interference").evaluate(90,2)[0],2*Math.SQRT2);
  close(model("methods-saturation-kinetics").evaluate(2,2)[0],6);close(model("methods-saturation-kinetics").evaluate(4,2)[0],8);
+});
+
+test("Inquiry inventory links to real lessons and includes matched worked reasoning",async()=>{
+ const source=readFileSync(new URL("../src/ui/advanced-dossiers.ts",import.meta.url),"utf8");
+ const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+ const {dossiers}=await import("data:text/javascript;base64,"+Buffer.from(js).toString("base64"));
+ assert.equal(dossiers.length,24);assert.equal(new Set(dossiers.map(d=>d.id)).size,24);
+ assert.equal(new Set(dossiers.map(d=>d.title)).size,24);
+ assert.ok(dossiers.every(d=>ids.has(d.id)&&d.evidence.length>=3&&d.tasks.length===3&&d.solution.length===3&&d.transfer.length>20&&d.limit.length>20));
+ assert.equal(new Set(seminars.projects.map(p=>p.id)).size,12);
 });
