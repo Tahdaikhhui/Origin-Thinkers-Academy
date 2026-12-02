@@ -2248,3 +2248,116 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Evidence-based revision can occur without the proposed dissonance mechanism."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-bloom-filter": {
+    "scene": "A fictional cache receives a positive filter result.",
+    "prompt": "Can it return the requested record without checking actual storage?",
+    "reveal": "No. A positive result can be false, so the underlying store must still be consulted."
+  },
+  "completion-avl-rotation": {
+    "scene": "A virtual implementation rotates a subtree after insertion.",
+    "prompt": "Should the sorted order of its keys change?",
+    "reveal": "No. A correct rotation preserves the binary search ordering."
+  },
+  "completion-b-tree": {
+    "scene": "A virtual disk index stores more keys in each fetched node.",
+    "prompt": "Can greater branching reduce the number of block reads along a search path?",
+    "reveal": "Yes, provided the node fits the chosen block and maintains the indexing structure."
+  },
+  "completion-breadth-first": {
+    "scene": "A fictional route graph gives edges different travel costs.",
+    "prompt": "Does ordinary BFS necessarily minimize total cost?",
+    "reveal": "No. Minimizing edge count and minimizing weighted cost are different objectives."
+  },
+  "completion-depth-first": {
+    "scene": "A virtual DFS encounters an edge to a previously finished vertex.",
+    "prompt": "Does that fact alone establish a directed cycle?",
+    "reveal": "No. The endpoint's active or finished state matters."
+  },
+  "completion-dijkstra-weighted": {
+    "scene": "A fictional graph includes an edge of negative cost.",
+    "prompt": "Can the nonnegative-weight correctness proof be used unchanged?",
+    "reveal": "No. A negative edge can make a later route unexpectedly cheaper."
+  },
+  "completion-memoization": {
+    "scene": "A virtual function reads a changing configuration file but caches results using only its numeric argument.",
+    "prompt": "Can old cached values always be reused safely?",
+    "reveal": "No. The omitted configuration state may change the result."
+  },
+  "completion-bipartite-color": {
+    "scene": "A virtual conflict graph contains one triangle and many isolated vertices.",
+    "prompt": "Can the isolated vertices make the whole graph bipartite?",
+    "reveal": "No. The odd cycle in the triangle already prevents a proper two-coloring."
+  },
+  "completion-kmp-prefix": {
+    "scene": "A virtual search sees a mismatch immediately after matching ABAB's first three characters.",
+    "prompt": "Must it restart scanning the text from the original match position?",
+    "reveal": "No. The prefix table allows reuse of a compatible matched suffix."
+  },
+  "completion-huffman-tree": {
+    "scene": "A fictional encoding assigns one symbol code 0 and another code 01.",
+    "prompt": "Is that set prefix-free?",
+    "reveal": "No. Code 0 is a prefix of 01, which violates the prefix condition."
+  },
+  "completion-transaction-isolation": {
+    "scene": "A virtual database reports no direct same-row write conflict.",
+    "prompt": "Does this prove the business invariant survived?",
+    "reveal": "No. Different-row writes can jointly violate an invariant checked against earlier snapshots."
+  },
+  "completion-elastic-spring-series": {
+    "scene": "A virtual assembly connects two identical springs in series.",
+    "prompt": "Does the total extension under a given force decrease compared with one spring?",
+    "reveal": "No. Both springs extend, so total extension doubles for identical springs."
+  },
+  "completion-rolling-motion": {
+    "scene": "A virtual solid disk and thin hoop roll down the same ideal incline from rest.",
+    "prompt": "Must they acquire equal center speeds at a given vertical drop?",
+    "reveal": "No. Different rotational inertia partitions the available energy differently."
+  },
+  "completion-angular-impulse": {
+    "scene": "A simulated rotor receives equal positive and negative torque impulses.",
+    "prompt": "Is its net angular momentum change necessarily nonzero?",
+    "reveal": "No. Equal opposite angular impulses cancel when evaluated about the same fixed axis."
+  },
+  "completion-electric-potential-energy": {
+    "scene": "A virtual negative charge moves to a point of higher electrostatic potential.",
+    "prompt": "Must its potential energy increase?",
+    "reveal": "No. Its negative charge reverses the sign of the energy change."
+  },
+  "completion-kirchhoff-loop": {
+    "scene": "A virtual circuit calculation finds a loop sum of 3 V after including all ideal sources and resistor drops.",
+    "prompt": "Can that satisfy the stated ideal voltage law?",
+    "reveal": "No. A nonzero sum indicates a sign, model or calculation inconsistency under the assumptions."
+  },
+  "completion-transformer-ratios": {
+    "scene": "A virtual transformer receives a steady direct current after transients have ended.",
+    "prompt": "Can it sustain ordinary transformer action from that constant flux?",
+    "reveal": "No. Induction requires changing linked magnetic flux."
+  },
+  "completion-thermal-entropy": {
+    "scene": "A virtual body releases heat while a refrigerator cools it.",
+    "prompt": "Does the body's entropy decrease necessarily violate the second law?",
+    "reveal": "No. The combined system and surroundings must be considered, including entropy production."
+  },
+  "completion-acoustic-standing-resonance": {
+    "scene": "A virtual interface joins two ideal fluids with equal acoustic impedance.",
+    "prompt": "Does the model predict a reflected pressure wave at normal incidence?",
+    "reveal": "No. The numerator in the reflection coefficient is zero."
+  },
+  "completion-compton-shift": {
+    "scene": "A virtual scattering model predicts a negative wavelength shift for a photon scattered by a free electron initially at rest.",
+    "prompt": "Does the stated Compton formula permit that result?",
+    "reveal": "No. Since cos θ≤1, the wavelength shift is nonnegative."
+  },
+  "completion-de-broglie": {
+    "scene": "A virtual microscope uses particles with shorter wavelength than before.",
+    "prompt": "Does wavelength alone guarantee that the instrument resolves every smaller detail?",
+    "reveal": "No. Coherence, optics, interactions and detector limitations also influence resolution."
+  },
+  "completion-lorentz-time": {
+    "scene": "A fictional analyst uses an everyday speed in the time-dilation formula.",
+    "prompt": "Should the difference generally be comparable to the elapsed time itself?",
+    "reveal": "No. For speeds much smaller than c, γ is extremely close to one."
+  }
+});

@@ -3317,3 +3317,248 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Not all belief change reflects cognitive dissonance."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-bloom-filter": {
+    "goal": "Draw the bit array in the example. Explain why clearing a shared bit is unsafe.",
+    "steps": [
+      "Draw the bit array in the example.",
+      "Trace an insertion and a negative query.",
+      "Explain why clearing a shared bit is unsafe."
+    ],
+    "transfer": "Design a small toy filter with a deliberate false positive and compare it with an exact set.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A Bloom filter's positive result is not proof of membership."
+  },
+  "advanced:completion-avl-rotation": {
+    "goal": "Draw the three nodes before rotation. Verify the in-order traversal.",
+    "steps": [
+      "Draw the three nodes before rotation.",
+      "Trace the pointer changes.",
+      "Verify the in-order traversal."
+    ],
+    "transfer": "Trace insertion of 30, 10 and 20 and explain why a double rotation is needed.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Balancing a search tree must not change its in-order key sequence."
+  },
+  "advanced:completion-b-tree": {
+    "goal": "Draw a node with separators 20 and 50. Explain how a full node can split.",
+    "steps": [
+      "Draw a node with separators 20 and 50.",
+      "Route keys 10, 35 and 70.",
+      "Explain how a full node can split."
+    ],
+    "transfer": "Compare the approximate height of ideal binary and ten-way indexes containing one million entries.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "B-tree terminology and occupancy bounds vary by implementation."
+  },
+  "advanced:completion-breadth-first": {
+    "goal": "Trace the queue from A. Reconstruct a shortest path to D.",
+    "steps": [
+      "Trace the queue from A.",
+      "Record distance and predecessor values.",
+      "Reconstruct a shortest path to D."
+    ],
+    "transfer": "Construct a weighted graph where the fewest-edge route is more expensive than another route.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Breadth-first search is not a general weighted shortest-path algorithm."
+  },
+  "advanced:completion-depth-first": {
+    "goal": "Trace discovery and finish times for the example. Explain why C→A proves a cycle.",
+    "steps": [
+      "Trace discovery and finish times for the example.",
+      "Mark the active stack at each step.",
+      "Explain why C→A proves a cycle."
+    ],
+    "transfer": "Construct an acyclic directed graph with an edge to a finished vertex and trace its DFS.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A visited mark alone cannot distinguish directed back edges from all other edges."
+  },
+  "advanced:completion-dijkstra-weighted": {
+    "goal": "Initialize the tentative distances. Trace the improvement to B.",
+    "steps": [
+      "Initialize the tentative distances.",
+      "Finalize A and C in order.",
+      "Trace the improvement to B."
+    ],
+    "transfer": "Construct a three-vertex directed graph where a negative edge invalidates premature finalization.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Dijkstra requires nonnegative edge weights for its standard guarantee."
+  },
+  "advanced:completion-memoization": {
+    "goal": "Draw the recursive call tree for F(5). Compare distinct cached computations with recursive calls.",
+    "steps": [
+      "Draw the recursive call tree for F(5).",
+      "Identify repeated indices.",
+      "Compare distinct cached computations with recursive calls."
+    ],
+    "transfer": "Design a cache key for a fictional calculation that depends on both an input and a configuration revision.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A cache key must represent all relevant dependencies."
+  },
+  "advanced:completion-bipartite-color": {
+    "goal": "Color a four-cycle. Identify the exact conflicting edge.",
+    "steps": [
+      "Color a four-cycle.",
+      "Attempt to color a triangle.",
+      "Identify the exact conflicting edge."
+    ],
+    "transfer": "Determine whether adding a diagonal to an even cycle always preserves its bipartiteness; provide a counterexample.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The absence of conflicts in one connected component does not certify every component."
+  },
+  "advanced:completion-kmp-prefix": {
+    "goal": "List the proper prefixes of ABAB. Build the prefix-length table for A, AB, ABA and ABAB.",
+    "steps": [
+      "List the proper prefixes of ABAB.",
+      "Identify their matching suffixes.",
+      "Build the prefix-length table for A, AB, ABA and ABAB."
+    ],
+    "transfer": "Trace a pattern search for ABAB in ABACABAB and identify the reuse after a mismatch.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A proper prefix cannot be the entire string."
+  },
+  "advanced:completion-huffman-tree": {
+    "goal": "Combine the two least probable symbols. Compute its weighted average depth.",
+    "steps": [
+      "Combine the two least probable symbols.",
+      "Draw the resulting binary tree.",
+      "Compute its weighted average depth."
+    ],
+    "transfer": "Construct a Huffman code for probabilities 0.4, 0.3, 0.2 and 0.1 and compute average length.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Prefix-free coding is not equivalent to assigning every symbol a fixed-length code."
+  },
+  "advanced:completion-transaction-isolation": {
+    "goal": "Trace both transactions' reads. Check the availability invariant after both commit.",
+    "steps": [
+      "Trace both transactions' reads.",
+      "Trace their separate writes.",
+      "Check the availability invariant after both commit."
+    ],
+    "transfer": "Design a fictional inventory reservation invariant that could be violated by concurrent updates to different records.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Absence of same-row write conflicts does not guarantee serializability."
+  },
+  "advanced:completion-elastic-spring-series": {
+    "goal": "Calculate the series equivalent stiffness. Compare with the parallel configuration.",
+    "steps": [
+      "Calculate the series equivalent stiffness.",
+      "Find extension under a 20 N force.",
+      "Compare with the parallel configuration."
+    ],
+    "transfer": "Derive the equivalent stiffness of three identical springs in series and in parallel.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Static equivalent stiffness does not determine every distributed dynamic mode."
+  },
+  "advanced:completion-rolling-motion": {
+    "goal": "Write the hoop's total kinetic energy in terms of v. Compare the predicted speeds after the same drop.",
+    "steps": [
+      "Write the hoop's total kinetic energy in terms of v.",
+      "Repeat for a uniform solid disk.",
+      "Compare the predicted speeds after the same drop."
+    ],
+    "transfer": "Derive the ideal acceleration of a rolling solid sphere on an incline from energy conservation.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Rolling without slipping does not imply zero rotation or zero friction."
+  },
+  "advanced:completion-angular-impulse": {
+    "goal": "Compute the example impulse. Explain why torque impulse is not work.",
+    "steps": [
+      "Compute the example impulse.",
+      "Reverse torque for one additional second and find net impulse.",
+      "Explain why torque impulse is not work."
+    ],
+    "transfer": "Compare two torque-time profiles with equal total impulse but different durations.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Angular impulse and rotational work are different quantities."
+  },
+  "advanced:completion-electric-potential-energy": {
+    "goal": "Convert microcoulombs to coulombs. Repeat for a negative charge.",
+    "steps": [
+      "Convert microcoulombs to coulombs.",
+      "Compute energy change and field work.",
+      "Repeat for a negative charge."
+    ],
+    "transfer": "Analyze the sign of potential-energy change for positive and negative charges moving through both potential increases and decreases.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Electric potential and charge potential energy are not interchangeable."
+  },
+  "advanced:completion-kirchhoff-loop": {
+    "goal": "Choose a loop direction. Solve for current and both drops.",
+    "steps": [
+      "Choose a loop direction.",
+      "Write the signed loop equation.",
+      "Solve for current and both drops."
+    ],
+    "transfer": "Analyze two opposing ideal voltage sources in a simple series-resistance loop.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Loop equations require consistent orientation and all relevant electromotive forces."
+  },
+  "advanced:completion-transformer-ratios": {
+    "goal": "Calculate the voltage ratio. Explain why changing flux matters.",
+    "steps": [
+      "Calculate the voltage ratio.",
+      "Compare currents under an ideal equal-power assumption.",
+      "Explain why changing flux matters."
+    ],
+    "transfer": "Compare two hypothetical turns ratios for the same input voltage and power.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Transformer ratios assume ideal coupling and an appropriate varying input."
+  },
+  "advanced:completion-thermal-entropy": {
+    "goal": "Compute the example entropy change. Explain why system and total entropy differ.",
+    "steps": [
+      "Compute the example entropy change.",
+      "Reverse the reversible transfer and find its sign.",
+      "Explain why system and total entropy differ."
+    ],
+    "transfer": "Compute total entropy change when 600 J moves directly from a 400 K reservoir to a 300 K reservoir.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Irreversible entropy changes cannot always be computed from actual heat divided by one temperature."
+  },
+  "advanced:completion-acoustic-standing-resonance": {
+    "goal": "Compute the amplitude coefficient. Reverse the media and compare coefficient sign.",
+    "steps": [
+      "Compute the amplitude coefficient.",
+      "Square it for reflected intensity fraction.",
+      "Reverse the media and compare coefficient sign."
+    ],
+    "transfer": "Analyze normal-incidence reflection for an impedance ratio of nine to one.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Pressure amplitude fraction and reflected intensity fraction are not the same."
+  },
+  "advanced:completion-compton-shift": {
+    "goal": "Evaluate the angle factor at zero and ninety degrees. Explain the significance of photon momentum.",
+    "steps": [
+      "Evaluate the angle factor at zero and ninety degrees.",
+      "Evaluate it at 180 degrees.",
+      "Explain the significance of photon momentum."
+    ],
+    "transfer": "Compare ideal shifts at sixty and one hundred twenty degrees using their cosine values.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The formula assumes a free target electron initially at rest."
+  },
+  "advanced:completion-de-broglie": {
+    "goal": "Write the nonrelativistic wavelength expression. Identify why a relativistic correction can matter.",
+    "steps": [
+      "Write the nonrelativistic wavelength expression.",
+      "Compare particles of equal speed and different masses.",
+      "Identify why a relativistic correction can matter."
+    ],
+    "transfer": "Compare two hypothetical particles with equal momentum but different mass and explain their wavelengths.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Matter-wave wavelength is not a particle's physical diameter."
+  },
+  "advanced:completion-lorentz-time": {
+    "goal": "Compute γ for 0.6c. Explain which clock measures proper time.",
+    "steps": [
+      "Compute γ for 0.6c.",
+      "Calculate laboratory elapsed time.",
+      "Explain which clock measures proper time."
+    ],
+    "transfer": "Compare γ at 0.6c and 0.8c and interpret their difference.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Proper time refers to the events along the clock's worldline."
+  }
+});

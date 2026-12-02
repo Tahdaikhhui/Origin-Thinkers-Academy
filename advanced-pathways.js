@@ -8019,3 +8019,450 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "build": "Engineering measurement and design",
   "human": "Moral psychology and intellectual agency"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: computation and physics; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "compute",
+    "id": "completion-bloom-filter",
+    "title": "Bloom filters and approximate membership",
+    "level": "Research",
+    "body": "A Bloom filter is a compact probabilistic data structure for testing whether a value might belong to a set. In its standard insertion-only form, it sets positions in a bit array using several hash functions. A query that finds an unset required position rules out membership, while a query finding all required positions can be a false positive. Its false-positive rate depends on array length, number of inserted keys, hash behavior and number of hash functions. Deleting individual bits is unsafe because different keys can share positions; a counting variant can support deletions under additional conditions.\n\nWorked example: An eight-bit toy filter has bits two and five set by key A. A new key B hashes to the same pair, giving a possible membership result even though B was never inserted.\n\nCase analysis: A fictional cache receives a positive filter result. Can it return the requested record without checking actual storage? No. A positive result can be false, so the underlying store must still be consulted.",
+    "example": "An eight-bit toy filter has bits two and five set by key A. A new key B hashes to the same pair, giving a possible membership result even though B was never inserted.",
+    "task": "Draw the bit array in the example. Trace an insertion and a negative query. Explain why clearing a shared bit is unsafe.",
+    "question": "What can an unset required bit establish in the standard model?",
+    "options": [
+      "The key is absent",
+      "The key is definitely present",
+      "The entire set is empty"
+    ],
+    "answer": 0,
+    "why": "An inserted key would have set all its required positions.",
+    "objective": "Draw the bit array in the example. Explain why clearing a shared bit is unsafe.",
+    "misconception": "A Bloom filter's positive result is not proof of membership.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-avl-rotation",
+    "title": "AVL trees and height-preserving rotations",
+    "level": "Research",
+    "body": "An AVL tree is a binary search tree that maintains a height-balance constraint: at every node, the heights of its left and right subtrees differ by at most one. Insertions or deletions can violate the constraint, requiring local rotations and height updates. A rotation rearranges pointers while preserving the in-order ordering of keys. For a left-left imbalance, a right rotation at the unbalanced node can restore balance. Other configurations may require two rotations. The height constraint yields logarithmic worst-case search time, but balancing operations impose maintenance overhead and require careful treatment of deletion.\n\nWorked example: Inserting keys 30, 20 and 10 into an initially empty AVL tree creates a left-left imbalance at 30. A right rotation makes 20 the root, with children 10 and 30.\n\nCase analysis: A virtual implementation rotates a subtree after insertion. Should the sorted order of its keys change? No. A correct rotation preserves the binary search ordering.",
+    "example": "Inserting keys 30, 20 and 10 into an initially empty AVL tree creates a left-left imbalance at 30. A right rotation makes 20 the root, with children 10 and 30.",
+    "task": "Draw the three nodes before rotation. Trace the pointer changes. Verify the in-order traversal.",
+    "question": "Which key becomes the root in the example after balancing?",
+    "options": [
+      "10",
+      "20",
+      "30"
+    ],
+    "answer": 1,
+    "why": "A right rotation promotes the left child, key twenty.",
+    "objective": "Draw the three nodes before rotation. Verify the in-order traversal.",
+    "misconception": "Balancing a search tree must not change its in-order key sequence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-b-tree",
+    "title": "B-trees and block-oriented search",
+    "level": "Research",
+    "body": "A B-tree is a balanced multiway search tree that stores several ordered keys in a node and partitions child subtrees into key intervals. Large branching factors reduce the number of levels needed to index many records, which is valuable when fetching a storage block costs much more than comparing keys in memory. Nodes split when insertion exceeds their allowed capacity, and deletions may require redistribution or merging. All leaves have equal depth in the standard structure. Exact minimum and maximum occupancy conventions depend on the definition used; database implementations often use related B-plus tree designs.\n\nWorked example: A toy node with separators 20 and 50 directs key 35 into the middle child because 20<35<50.\n\nCase analysis: A virtual disk index stores more keys in each fetched node. Can greater branching reduce the number of block reads along a search path? Yes, provided the node fits the chosen block and maintains the indexing structure.",
+    "example": "A toy node with separators 20 and 50 directs key 35 into the middle child because 20<35<50.",
+    "task": "Draw a node with separators 20 and 50. Route keys 10, 35 and 70. Explain how a full node can split.",
+    "question": "Which feature distinguishes a B-tree from a binary search tree?",
+    "options": [
+      "Multiple separators and potentially many children per node",
+      "Unordered keys in every node",
+      "No balancing requirement"
+    ],
+    "answer": 0,
+    "why": "A B-tree partitions the key space into multiple intervals at each internal node.",
+    "objective": "Draw a node with separators 20 and 50. Explain how a full node can split.",
+    "misconception": "B-tree terminology and occupancy bounds vary by implementation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-breadth-first",
+    "title": "Breadth-first search and unweighted distance",
+    "level": "Research",
+    "body": "Breadth-first search explores an unweighted graph in layers of increasing distance from a chosen start vertex. A queue stores discovered vertices whose outgoing neighbors remain to be processed. Marking a vertex when it is first enqueued avoids repeated insertion and establishes its first-discovery distance. In an unweighted graph, or one with identical positive edge costs, that distance is the minimum number of edges from the start. A predecessor recorded at discovery reconstructs one shortest path. With adjacency lists, the usual algorithm takes time proportional to vertices plus edges in the reachable search region.\n\nWorked example: In a graph with edges A–B, A–C and C–D, BFS from A discovers B and C at distance one and D at distance two.\n\nCase analysis: A fictional route graph gives edges different travel costs. Does ordinary BFS necessarily minimize total cost? No. Minimizing edge count and minimizing weighted cost are different objectives.",
+    "example": "In a graph with edges A–B, A–C and C–D, BFS from A discovers B and C at distance one and D at distance two.",
+    "task": "Trace the queue from A. Record distance and predecessor values. Reconstruct a shortest path to D.",
+    "question": "What is D's unweighted distance from A in the example?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "why": "The route A–C–D has two edges and no direct A–D edge exists.",
+    "objective": "Trace the queue from A. Reconstruct a shortest path to D.",
+    "misconception": "Breadth-first search is not a general weighted shortest-path algorithm.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-depth-first",
+    "title": "Depth-first search and traversal forests",
+    "level": "Research",
+    "body": "Depth-first search explores a graph by following an unexplored neighbor as far as possible before backtracking. It can be implemented recursively or with an explicit stack. Discovery marks prevent endless revisiting of vertices in cyclic graphs. In a directed graph, a recursion-stack mark distinguishes a vertex whose exploration is still active from one already finished; an edge to an active ancestor reveals a directed cycle. A complete traversal may require restarting at undiscovered vertices, producing a forest rather than one tree. DFS order depends on neighbor ordering and does not generally yield shortest paths.\n\nWorked example: In a directed graph A→B, B→C and C→A, a DFS beginning at A sees C→A while A is still active, revealing a cycle.\n\nCase analysis: A virtual DFS encounters an edge to a previously finished vertex. Does that fact alone establish a directed cycle? No. The endpoint's active or finished state matters.",
+    "example": "In a directed graph A→B, B→C and C→A, a DFS beginning at A sees C→A while A is still active, revealing a cycle.",
+    "task": "Trace discovery and finish times for the example. Mark the active stack at each step. Explain why C→A proves a cycle.",
+    "question": "Which edge establishes a directed cycle in the stated DFS method?",
+    "options": [
+      "An edge to an active ancestor",
+      "Any edge to any discovered vertex",
+      "An edge to a newly discovered child"
+    ],
+    "answer": 0,
+    "why": "An active ancestor has an existing directed DFS path to the current vertex.",
+    "objective": "Trace discovery and finish times for the example. Explain why C→A proves a cycle.",
+    "misconception": "A visited mark alone cannot distinguish directed back edges from all other edges.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-dijkstra-weighted",
+    "title": "Dijkstra's greedy relaxation and nonnegative weights",
+    "level": "Research",
+    "body": "Dijkstra's algorithm computes single-source shortest path distances in graphs with nonnegative edge weights. It maintains tentative distances and repeatedly finalizes the unsettled vertex with the smallest current distance. Relaxation checks whether a route through that vertex improves a neighbor's tentative value. Nonnegative weights ensure no later route through a farther unsettled vertex can improve a finalized distance. Negative edges invalidate that argument, even when there is no negative cycle. A priority queue can efficiently select the next candidate; stale entries must be ignored when using a queue without decrease-key support.\n\nWorked example: With edges A→B cost 5, A→C cost 1 and C→B cost 2, relaxation through C improves B's tentative distance from five to three.\n\nCase analysis: A fictional graph includes an edge of negative cost. Can the nonnegative-weight correctness proof be used unchanged? No. A negative edge can make a later route unexpectedly cheaper.",
+    "example": "With edges A→B cost 5, A→C cost 1 and C→B cost 2, relaxation through C improves B's tentative distance from five to three.",
+    "task": "Initialize the tentative distances. Finalize A and C in order. Trace the improvement to B.",
+    "question": "What is the shortest A-to-B cost in the example?",
+    "options": [
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 1,
+    "why": "The route through C costs one plus two.",
+    "objective": "Initialize the tentative distances. Trace the improvement to B.",
+    "misconception": "Dijkstra requires nonnegative edge weights for its standard guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-memoization",
+    "title": "Memoization and overlapping subproblems",
+    "level": "Research",
+    "body": "Memoization stores results of previously evaluated function arguments so that repeated requests can reuse them. It is particularly helpful when a recursive computation has overlapping subproblems and results depend only on the cached key and relevant stable state. The cached function should be deterministic under that key, or the cache needs a policy accounting for changes. Memoization can reduce redundant computation but uses memory and does not remove recursion-depth limits. Bottom-up dynamic programming instead evaluates subproblems in a suitable order without requiring recursive calls.\n\nWorked example: Naive recursive Fibonacci repeatedly computes F(3) while finding larger terms. A memoized implementation evaluates each distinct index at most once, apart from constant-time cache lookups.\n\nCase analysis: A virtual function reads a changing configuration file but caches results using only its numeric argument. Can old cached values always be reused safely? No. The omitted configuration state may change the result.",
+    "example": "Naive recursive Fibonacci repeatedly computes F(3) while finding larger terms. A memoized implementation evaluates each distinct index at most once, apart from constant-time cache lookups.",
+    "task": "Draw the recursive call tree for F(5). Identify repeated indices. Compare distinct cached computations with recursive calls.",
+    "question": "What makes memoization particularly useful?",
+    "options": [
+      "Repeated overlapping subproblems",
+      "Every subproblem occurs only once",
+      "Results are independent of arguments"
+    ],
+    "answer": 0,
+    "why": "Caching avoids recomputing subproblems that recur.",
+    "objective": "Draw the recursive call tree for F(5). Compare distinct cached computations with recursive calls.",
+    "misconception": "A cache key must represent all relevant dependencies.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-bipartite-color",
+    "title": "Bipartite graphs and two-color feasibility",
+    "level": "Research",
+    "body": "An undirected graph is bipartite when its vertices can be partitioned into two sets such that every edge joins different sets. Equivalently, it admits a proper two-coloring and contains no cycle of odd length. A graph traversal can attempt to color each newly reached neighbor opposite to the current vertex. A conflict between already colored adjacent vertices establishes failure. Disconnected graphs require checking each component independently. The two-color condition describes graph structure; it does not itself find an optimal matching or solve a scheduling problem with additional restrictions.\n\nWorked example: A square can be colored red, blue, red, blue around its cycle. A triangle cannot be properly colored with only two colors.\n\nCase analysis: A virtual conflict graph contains one triangle and many isolated vertices. Can the isolated vertices make the whole graph bipartite? No. The odd cycle in the triangle already prevents a proper two-coloring.",
+    "example": "A square can be colored red, blue, red, blue around its cycle. A triangle cannot be properly colored with only two colors.",
+    "task": "Color a four-cycle. Attempt to color a triangle. Identify the exact conflicting edge.",
+    "question": "Which cycle is incompatible with bipartiteness?",
+    "options": [
+      "A three-edge cycle",
+      "A four-edge cycle",
+      "A six-edge cycle"
+    ],
+    "answer": 0,
+    "why": "Alternating two colors around an odd cycle returns to a conflicting color.",
+    "objective": "Color a four-cycle. Identify the exact conflicting edge.",
+    "misconception": "The absence of conflicts in one connected component does not certify every component.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-kmp-prefix",
+    "title": "Knuth–Morris–Pratt search and prefix reuse",
+    "level": "Research",
+    "body": "The Knuth–Morris–Pratt string search algorithm avoids repeating comparisons by using information about proper prefixes of a pattern that are also suffixes. A prefix table records the length of the longest proper prefix matching a suffix for each initial segment of the pattern. On a mismatch after several matched characters, the algorithm falls back to a shorter compatible prefix rather than restarting the text position. This supports linear-time matching in the combined text and pattern lengths under standard character-comparison assumptions. Prefix table indexing and fallback conventions must be implemented consistently.\n\nWorked example: For pattern ABAB, the longest proper prefix that is also a suffix of the full pattern is AB, of length two.\n\nCase analysis: A virtual search sees a mismatch immediately after matching ABAB's first three characters. Must it restart scanning the text from the original match position? No. The prefix table allows reuse of a compatible matched suffix.",
+    "example": "For pattern ABAB, the longest proper prefix that is also a suffix of the full pattern is AB, of length two.",
+    "task": "List the proper prefixes of ABAB. Identify their matching suffixes. Build the prefix-length table for A, AB, ABA and ABAB.",
+    "question": "What is the longest proper border length of ABAB?",
+    "options": [
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "why": "AB appears as both a proper prefix and suffix.",
+    "objective": "List the proper prefixes of ABAB. Build the prefix-length table for A, AB, ABA and ABAB.",
+    "misconception": "A proper prefix cannot be the entire string.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-huffman-tree",
+    "title": "Huffman coding and weighted path lengths",
+    "level": "Research",
+    "body": "Huffman coding constructs a binary prefix code that minimizes expected codeword length for a finite symbol distribution when binary codeword lengths are integral and the standard assumptions apply. It repeatedly combines two symbols or partial trees of smallest weight, assigning their combined weight to a parent. The final tree gives codewords from root-to-leaf paths. Frequent symbols typically receive shorter codes, while no codeword is a prefix of another leaf codeword. Equal weights may admit different optimal trees. Huffman coding is distinct from arithmetic coding, which represents sequences using a different model.\n\nWorked example: For symbol probabilities 0.5, 0.25 and 0.25, codewords 0, 10 and 11 have expected length 1.5 bits per symbol.\n\nCase analysis: A fictional encoding assigns one symbol code 0 and another code 01. Is that set prefix-free? No. Code 0 is a prefix of 01, which violates the prefix condition.",
+    "example": "For symbol probabilities 0.5, 0.25 and 0.25, codewords 0, 10 and 11 have expected length 1.5 bits per symbol.",
+    "task": "Combine the two least probable symbols. Draw the resulting binary tree. Compute its weighted average depth.",
+    "question": "What is expected length for the example code?",
+    "options": [
+      "1.5 bits",
+      "2 bits",
+      "3 bits"
+    ],
+    "answer": 0,
+    "why": "Weight lengths one, two and two by their symbol probabilities.",
+    "objective": "Combine the two least probable symbols. Compute its weighted average depth.",
+    "misconception": "Prefix-free coding is not equivalent to assigning every symbol a fixed-length code.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "completion-transaction-isolation",
+    "title": "Transaction isolation and write skew",
+    "level": "Research",
+    "body": "Database isolation controls how concurrently executing transactions observe and modify shared data. Serializability requires the committed outcome to be equivalent to some serial execution of those transactions. Snapshot isolation can prevent many read anomalies by giving transactions consistent snapshots and checking certain conflicting writes, but it does not generally guarantee serializability. Write skew can arise when two transactions read the same invariant and modify different records, each believing the invariant remains satisfied. Correct handling may require serializable isolation, explicit locking or redesigning constraints. Exact behavior depends on the database implementation and configuration.\n\nWorked example: A fictional rota requires at least one of two workers to remain available. Two transactions each read both workers as available, then each marks a different worker unavailable; the combined result violates the invariant.\n\nCase analysis: A virtual database reports no direct same-row write conflict. Does this prove the business invariant survived? No. Different-row writes can jointly violate an invariant checked against earlier snapshots.",
+    "example": "A fictional rota requires at least one of two workers to remain available. Two transactions each read both workers as available, then each marks a different worker unavailable; the combined result violates the invariant.",
+    "task": "Trace both transactions' reads. Trace their separate writes. Check the availability invariant after both commit.",
+    "question": "What does serializability require?",
+    "options": [
+      "Equivalence to some serial transaction execution",
+      "Every operation completes simultaneously",
+      "All transactions modify the same record"
+    ],
+    "answer": 0,
+    "why": "Serializable outcomes preserve the effect of a valid serial ordering.",
+    "objective": "Trace both transactions' reads. Check the availability invariant after both commit.",
+    "misconception": "Absence of same-row write conflicts does not guarantee serializability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-elastic-spring-series",
+    "title": "Equivalent stiffness of springs",
+    "level": "Research",
+    "body": "An ideal linear spring relates force magnitude to extension through F=kx. For two massless springs in series carrying the same force, extensions add, giving equivalent stiffness from 1/keq=1/k₁+1/k₂. For springs in parallel undergoing the same displacement, forces add and keq=k₁+k₂. These equations depend on the loading geometry and linear elastic range. Real springs can have preload, nonlinear response, damping and distributed mass. The equivalent stiffness describes the static relation for the selected configuration, not every dynamic vibration mode.\n\nWorked example: Two springs with stiffnesses 100 and 200 N/m have ideal series stiffness 200/3 N/m and parallel stiffness 300 N/m.\n\nCase analysis: A virtual assembly connects two identical springs in series. Does the total extension under a given force decrease compared with one spring? No. Both springs extend, so total extension doubles for identical springs.",
+    "example": "Two springs with stiffnesses 100 and 200 N/m have ideal series stiffness 200/3 N/m and parallel stiffness 300 N/m.",
+    "task": "Calculate the series equivalent stiffness. Find extension under a 20 N force. Compare with the parallel configuration.",
+    "question": "What is the parallel stiffness in the example?",
+    "options": [
+      "300 N/m",
+      "200/3 N/m",
+      "150 N/m"
+    ],
+    "answer": 0,
+    "why": "Parallel forces add at the same displacement, so the stiffnesses sum.",
+    "objective": "Calculate the series equivalent stiffness. Compare with the parallel configuration.",
+    "misconception": "Static equivalent stiffness does not determine every distributed dynamic mode.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-rolling-motion",
+    "title": "Rolling without slipping and energy partition",
+    "level": "Research",
+    "body": "For a rigid wheel rolling without slipping on a stationary surface, its center speed and angular speed satisfy v=ωR. Its kinetic energy includes translational energy mv²/2 and rotational energy Iω²/2 about its center of mass. Consequently, bodies of equal mass and radius can accelerate differently down an incline if their moments of inertia differ. In the ideal no-slip model, static friction can supply the required torque without dissipating energy at a stationary contact point. Slipping, rolling resistance and deformable surfaces change the energy balance and may require additional models.\n\nWorked example: A thin hoop has I=mR², so its rotational kinetic energy equals its translational kinetic energy when rolling without slipping.\n\nCase analysis: A virtual solid disk and thin hoop roll down the same ideal incline from rest. Must they acquire equal center speeds at a given vertical drop? No. Different rotational inertia partitions the available energy differently.",
+    "example": "A thin hoop has I=mR², so its rotational kinetic energy equals its translational kinetic energy when rolling without slipping.",
+    "task": "Write the hoop's total kinetic energy in terms of v. Repeat for a uniform solid disk. Compare the predicted speeds after the same drop.",
+    "question": "What is the rolling constraint for a rigid wheel?",
+    "options": [
+      "v=ωR",
+      "v=ω/R",
+      "v=ω²R"
+    ],
+    "answer": 0,
+    "why": "The contact point's rotational velocity cancels the translational velocity in no-slip rolling.",
+    "objective": "Write the hoop's total kinetic energy in terms of v. Compare the predicted speeds after the same drop.",
+    "misconception": "Rolling without slipping does not imply zero rotation or zero friction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-angular-impulse",
+    "title": "Angular impulse and changing rotational momentum",
+    "level": "Research",
+    "body": "Angular impulse about a fixed inertial point is the time integral of net external torque about that point. For a constant torque, it is torque multiplied by duration and equals the change in angular momentum about the same point. Torque and angular momentum are vectors, so planar calculations must retain sign conventions. A large torque acting briefly can deliver the same angular impulse as a smaller torque acting for longer. The relation does not imply equal energy transfer because work depends on angular displacement and the evolving rotation. Internal torques cancel in an appropriately chosen closed-system balance.\n\nWorked example: A constant torque of 3 N·m acting for two seconds changes angular momentum by 6 kg·m²/s in its direction.\n\nCase analysis: A simulated rotor receives equal positive and negative torque impulses. Is its net angular momentum change necessarily nonzero? No. Equal opposite angular impulses cancel when evaluated about the same fixed axis.",
+    "example": "A constant torque of 3 N·m acting for two seconds changes angular momentum by 6 kg·m²/s in its direction.",
+    "task": "Compute the example impulse. Reverse torque for one additional second and find net impulse. Explain why torque impulse is not work.",
+    "question": "What angular impulse does the example deliver?",
+    "options": [
+      "1.5 kg·m²/s",
+      "6 kg·m²/s",
+      "9 kg·m²/s"
+    ],
+    "answer": 1,
+    "why": "Multiply the constant torque by two seconds.",
+    "objective": "Compute the example impulse. Explain why torque impulse is not work.",
+    "misconception": "Angular impulse and rotational work are different quantities.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-electric-potential-energy",
+    "title": "Electric potential energy and conservative work",
+    "level": "Research",
+    "body": "Electrostatic potential energy belongs to a charge configuration. Moving a test charge q between points of electrostatic potentials Va and Vb changes its potential energy by q(Vb−Va). The work done by the electrostatic field is the negative of that change. Electric potential is energy per unit positive test charge, while electric field describes force per unit charge and is related to the spatial gradient of potential. A negative charge can gain potential energy when moving toward lower electric potential. Only potential differences enter this work relation; the absolute zero is conventional.\n\nWorked example: A positive charge of 2 μC moving across a potential increase of 5 V gains 10 μJ of electrostatic potential energy.\n\nCase analysis: A virtual negative charge moves to a point of higher electrostatic potential. Must its potential energy increase? No. Its negative charge reverses the sign of the energy change.",
+    "example": "A positive charge of 2 μC moving across a potential increase of 5 V gains 10 μJ of electrostatic potential energy.",
+    "task": "Convert microcoulombs to coulombs. Compute energy change and field work. Repeat for a negative charge.",
+    "question": "What is the energy change in the example?",
+    "options": [
+      "10 μJ",
+      "2.5 μJ",
+      "−10 μJ"
+    ],
+    "answer": 0,
+    "why": "Multiply the positive charge by the five-volt increase.",
+    "objective": "Convert microcoulombs to coulombs. Repeat for a negative charge.",
+    "misconception": "Electric potential and charge potential energy are not interchangeable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-kirchhoff-loop",
+    "title": "Kirchhoff's voltage law and circuit balance",
+    "level": "Research",
+    "body": "In a lumped circuit model without unaccounted time-varying magnetic flux linking a loop, the algebraic sum of voltage changes around a closed loop is zero. Kirchhoff's voltage law expresses this energy-accounting relation for an idealized circuit. Each resistor traversed in the direction of conventional current contributes a voltage drop IR, while a source contributes a rise or drop depending on traversal orientation. A consistent sign convention is essential. Induced electromotive forces must be included when applicable; a naive electrostatic loop argument cannot ignore changing magnetic flux. Real components can depart from ideal element models.\n\nWorked example: A fictional 12 V source drives two series resistors of 2 Ω and 4 Ω. Current is 2 A, producing voltage drops 4 and 8 V that sum to 12 V.\n\nCase analysis: A virtual circuit calculation finds a loop sum of 3 V after including all ideal sources and resistor drops. Can that satisfy the stated ideal voltage law? No. A nonzero sum indicates a sign, model or calculation inconsistency under the assumptions.",
+    "example": "A fictional 12 V source drives two series resistors of 2 Ω and 4 Ω. Current is 2 A, producing voltage drops 4 and 8 V that sum to 12 V.",
+    "task": "Choose a loop direction. Write the signed loop equation. Solve for current and both drops.",
+    "question": "What is the drop across the 4 Ω resistor?",
+    "options": [
+      "4 V",
+      "8 V",
+      "12 V"
+    ],
+    "answer": 1,
+    "why": "Current two amperes times four ohms gives eight volts.",
+    "objective": "Choose a loop direction. Solve for current and both drops.",
+    "misconception": "Loop equations require consistent orientation and all relevant electromotive forces.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-transformer-ratios",
+    "title": "Ideal transformers and alternating-flux coupling",
+    "level": "Research",
+    "body": "An ideal transformer uses changing magnetic flux to couple primary and secondary windings. For perfectly coupled windings under ideal assumptions, voltage magnitude ratio equals the turns ratio Ns/Np. Conservation of power gives the inverse ratio for current magnitudes when operating with a load. A transformer changes voltage and current levels rather than generating energy. Ordinary steady direct current does not sustain changing magnetic flux, so the simple alternating-current transformer relation does not apply to its steady state. Real devices have winding resistance, leakage flux, core losses and saturation limits.\n\nWorked example: An ideal transformer with 100 primary turns and 200 secondary turns has a secondary voltage twice the primary voltage and secondary current half the primary current for the stated power transfer.\n\nCase analysis: A virtual transformer receives a steady direct current after transients have ended. Can it sustain ordinary transformer action from that constant flux? No. Induction requires changing linked magnetic flux.",
+    "example": "An ideal transformer with 100 primary turns and 200 secondary turns has a secondary voltage twice the primary voltage and secondary current half the primary current for the stated power transfer.",
+    "task": "Calculate the voltage ratio. Compare currents under an ideal equal-power assumption. Explain why changing flux matters.",
+    "question": "What is the ideal voltage ratio for the example?",
+    "options": [
+      "2",
+      "1/2",
+      "1"
+    ],
+    "answer": 0,
+    "why": "The secondary-to-primary turns ratio is two hundred divided by one hundred.",
+    "objective": "Calculate the voltage ratio. Explain why changing flux matters.",
+    "misconception": "Transformer ratios assume ideal coupling and an appropriate varying input.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-thermal-entropy",
+    "title": "Reversible heat transfer and entropy change",
+    "level": "Research",
+    "body": "Thermodynamic entropy is a state function whose change between equilibrium states can be evaluated along a reversible path using dS=δQrev/T. For a reversible isothermal process at absolute temperature T, entropy change equals reversible heat received divided by T. Entropy is not generally equal to heat divided by an arbitrary temperature during an irreversible process. The second law requires nonnegative total entropy production for an isolated system. A subsystem may decrease its entropy while transferring entropy to its surroundings. Temperatures in these formulas must be expressed on an absolute scale.\n\nWorked example: A hypothetical system absorbs 600 J reversibly and isothermally at 300 K. Its entropy increases by 2 J/K.\n\nCase analysis: A virtual body releases heat while a refrigerator cools it. Does the body's entropy decrease necessarily violate the second law? No. The combined system and surroundings must be considered, including entropy production.",
+    "example": "A hypothetical system absorbs 600 J reversibly and isothermally at 300 K. Its entropy increases by 2 J/K.",
+    "task": "Compute the example entropy change. Reverse the reversible transfer and find its sign. Explain why system and total entropy differ.",
+    "question": "What is the entropy increase in the example?",
+    "options": [
+      "2 J/K",
+      "180000 J/K",
+      "0.5 J/K"
+    ],
+    "answer": 0,
+    "why": "Divide reversible heat received by the absolute temperature.",
+    "objective": "Compute the example entropy change. Explain why system and total entropy differ.",
+    "misconception": "Irreversible entropy changes cannot always be computed from actual heat divided by one temperature.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-acoustic-standing-resonance",
+    "title": "Acoustic impedance and wave reflection",
+    "level": "Research",
+    "body": "For a plane sound wave in a uniform medium, characteristic acoustic impedance is Z=ρc, the product of mass density and sound speed. At a planar boundary between ideal lossless fluids, a normally incident pressure wave has pressure reflection coefficient (Z₂−Z₁)/(Z₂+Z₁). Reflected intensity fraction is the square of that coefficient under these conditions. A negative pressure coefficient signifies a phase reversal in the reflected pressure wave. Oblique incidence, losses, solids and complex boundaries require more detailed analysis. Equal impedances eliminate normal-incidence reflection in the ideal model.\n\nWorked example: For impedances Z₂=3Z₁, the pressure reflection coefficient is 0.5 and reflected intensity fraction is 0.25.\n\nCase analysis: A virtual interface joins two ideal fluids with equal acoustic impedance. Does the model predict a reflected pressure wave at normal incidence? No. The numerator in the reflection coefficient is zero.",
+    "example": "For impedances Z₂=3Z₁, the pressure reflection coefficient is 0.5 and reflected intensity fraction is 0.25.",
+    "task": "Compute the amplitude coefficient. Square it for reflected intensity fraction. Reverse the media and compare coefficient sign.",
+    "question": "What fraction of incident intensity is reflected in the example?",
+    "options": [
+      "0.5",
+      "0.25",
+      "0.75"
+    ],
+    "answer": 1,
+    "why": "Square the pressure amplitude reflection coefficient of one half.",
+    "objective": "Compute the amplitude coefficient. Reverse the media and compare coefficient sign.",
+    "misconception": "Pressure amplitude fraction and reflected intensity fraction are not the same.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-compton-shift",
+    "title": "Compton scattering and photon momentum",
+    "level": "Research",
+    "body": "Compton scattering describes the change in photon wavelength when a photon scatters from a free electron initially at rest. Conservation of relativistic energy and momentum gives Δλ=(h/mec)(1−cos θ), where θ is the photon scattering angle. The coefficient h/mec is the electron Compton wavelength. The shift vanishes for forward scattering and reaches twice that coefficient for backscattering. This result illustrates photon momentum as well as quantized energy. Bound-electron effects, multiple interactions and detector resolution can complicate real spectra, so the ideal equation describes a specific scattering model.\n\nWorked example: At a scattering angle of ninety degrees, cos θ is zero, making the wavelength shift equal to one electron Compton wavelength.\n\nCase analysis: A virtual scattering model predicts a negative wavelength shift for a photon scattered by a free electron initially at rest. Does the stated Compton formula permit that result? No. Since cos θ≤1, the wavelength shift is nonnegative.",
+    "example": "At a scattering angle of ninety degrees, cos θ is zero, making the wavelength shift equal to one electron Compton wavelength.",
+    "task": "Evaluate the angle factor at zero and ninety degrees. Evaluate it at 180 degrees. Explain the significance of photon momentum.",
+    "question": "What is the shift at 180 degrees?",
+    "options": [
+      "Zero",
+      "One Compton wavelength",
+      "Two Compton wavelengths"
+    ],
+    "answer": 2,
+    "why": "The cosine of 180 degrees is minus one, making the factor two.",
+    "objective": "Evaluate the angle factor at zero and ninety degrees. Explain the significance of photon momentum.",
+    "misconception": "The formula assumes a free target electron initially at rest.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-de-broglie",
+    "title": "De Broglie wavelength and matter-wave scale",
+    "level": "Research",
+    "body": "The de Broglie relation assigns wavelength λ=h/p to a particle of momentum magnitude p, where h is Planck's constant. For nonrelativistic motion with mass m and speed v, this becomes h/(mv). Matter-wave behavior becomes experimentally important when this wavelength is comparable to relevant structural distances and coherence is maintained. The wavelength is not a literal geometric diameter of the particle. For relativistic motion, the momentum must be evaluated using the appropriate relation rather than simply mv. Wave-like interference and particle-like detection can coexist in quantum experiments.\n\nWorked example: For two hypothetical nonrelativistic particles of equal mass, doubling the speed doubles momentum and halves the de Broglie wavelength.\n\nCase analysis: A virtual microscope uses particles with shorter wavelength than before. Does wavelength alone guarantee that the instrument resolves every smaller detail? No. Coherence, optics, interactions and detector limitations also influence resolution.",
+    "example": "For two hypothetical nonrelativistic particles of equal mass, doubling the speed doubles momentum and halves the de Broglie wavelength.",
+    "task": "Write the nonrelativistic wavelength expression. Compare particles of equal speed and different masses. Identify why a relativistic correction can matter.",
+    "question": "What happens to wavelength when momentum triples?",
+    "options": [
+      "It triples",
+      "It becomes one third as large",
+      "It remains unchanged"
+    ],
+    "answer": 1,
+    "why": "Wavelength is inversely proportional to momentum.",
+    "objective": "Write the nonrelativistic wavelength expression. Identify why a relativistic correction can matter.",
+    "misconception": "Matter-wave wavelength is not a particle's physical diameter.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "completion-lorentz-time",
+    "title": "Relativistic proper time and time dilation",
+    "level": "Research",
+    "body": "Special relativity distinguishes proper time measured along a clock's own worldline from coordinate time measured in a chosen inertial reference frame. For constant relative speed v between an inertial moving clock and a laboratory frame, elapsed laboratory coordinate time is γ times the moving clock's elapsed proper time, where γ=1/√(1−v²/c²). The relation compares specified events, not arbitrary simultaneous readings from distant clocks. At small speeds γ is close to one, while at relativistic speeds differences become substantial. Accelerated paths can be analyzed by integrating proper time rather than using a single constant-speed factor.\n\nWorked example: For v=0.6c, γ=1.25. A proper-time interval of four seconds corresponds to five seconds in the laboratory frame.\n\nCase analysis: A fictional analyst uses an everyday speed in the time-dilation formula. Should the difference generally be comparable to the elapsed time itself? No. For speeds much smaller than c, γ is extremely close to one.",
+    "example": "For v=0.6c, γ=1.25. A proper-time interval of four seconds corresponds to five seconds in the laboratory frame.",
+    "task": "Compute γ for 0.6c. Calculate laboratory elapsed time. Explain which clock measures proper time.",
+    "question": "What is laboratory elapsed time in the example?",
+    "options": [
+      "3.2 s",
+      "4 s",
+      "5 s"
+    ],
+    "answer": 2,
+    "why": "Multiply four seconds by the Lorentz factor 1.25.",
+    "objective": "Compute γ for 0.6c. Explain which clock measures proper time.",
+    "misconception": "Proper time refers to the events along the clock's worldline.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "compute": "Advanced data structures, algorithms and consistency",
+  "physical": "Mechanics, fields, waves and modern physics"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
