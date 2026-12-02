@@ -721,3 +721,126 @@ globalThis.ORIGIN_ADVANCED_STORIES={
     "reveal": "Provide input, exact algorithm or code, environment and expected output; reproducibility is not scientific correctness."
   }
 };
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "methods-conditional-proof": {
+    "scene": "A door can unlock with either a code or a key.",
+    "prompt": "Does seeing it unlocked establish that a code was entered?",
+    "reveal": "No. The mechanical key provides a counterexample to that inference."
+  },
+  "methods-likelihood-ratios": {
+    "scene": "Two reports quote the same original measurement.",
+    "prompt": "Should their likelihood ratios be multiplied as independent measurements?",
+    "reveal": "No. The dependency must be accounted for in the evidence model."
+  },
+  "methods-queue-averages": {
+    "scene": "A library averages five visitors in a service area and ten completed visits per hour.",
+    "prompt": "What mean time is consistent with these figures?",
+    "reveal": "Under the stated conditions, five divided by ten is half an hour."
+  },
+  "methods-delayed-feedback": {
+    "scene": "A controller adjusts a fictional room's temperature using a reading one interval old.",
+    "prompt": "Why can the correction overshoot?",
+    "reveal": "It continues to respond to a previous error even after the current state has moved."
+  },
+  "methods-quadrature": {
+    "scene": "A simulated flow rate increases throughout a filling interval.",
+    "prompt": "Is the left sum an upper or lower bound for total inflow?",
+    "reveal": "A lower bound, because the selected rate is no greater than subsequent rates in each subinterval."
+  },
+  "methods-group-weights": {
+    "scene": "Two classes retain their average scores while their enrollments change.",
+    "prompt": "Can the school-wide average change?",
+    "reveal": "Yes. The contribution of each class to the overall average depends on its size."
+  },
+  "methods-decay-kinetics": {
+    "scene": "A fictional sample loses half its remaining marker signal every two hours.",
+    "prompt": "Does it reach zero after four hours in this model?",
+    "reveal": "No. One quarter of the starting amount remains."
+  },
+  "methods-thermal-mixing": {
+    "scene": "A tiny warm object touches a much larger cool object of the same material.",
+    "prompt": "Will their equilibrium temperature necessarily be halfway between their starting temperatures?",
+    "reveal": "No. The larger heat capacity has greater influence."
+  },
+  "methods-tolerance-stacks": {
+    "scene": "A prototype fits nominal parts but jams at their allowed extremes.",
+    "prompt": "What must be checked before approval?",
+    "reveal": "Worst-case functional clearance and the evidence supporting the dimensions."
+  },
+  "methods-conversion-chains": {
+    "scene": "A two-stage device loses one tenth of the energy entering each stage.",
+    "prompt": "Is the total loss exactly 20% of the original?",
+    "reveal": "No. The retained fraction is 0.81; total loss is 19%."
+  },
+  "methods-epistemic-virtue": {
+    "scene": "A respected teacher discovers a numerical error in a public explanation.",
+    "prompt": "How can the teacher strengthen the inquiry?",
+    "reveal": "Acknowledge the error, correct it and make the revised reasoning visible."
+  },
+  "methods-decision-framing": {
+    "scene": "One announcement says 80% succeeded; another says 20% did not.",
+    "prompt": "Are the numbers equivalent for the same binary outcome?",
+    "reveal": "Yes, if the population, interval and definitions are the same."
+  },
+  "methods-hash-collisions": {
+    "scene": "Two fictional registry codes map to the same bucket.",
+    "prompt": "Should one record automatically replace the other?",
+    "reveal": "No. The collision must be handled and the full keys compared."
+  },
+  "methods-threshold-evaluation": {
+    "scene": "A fictional sorting tool misses useful items at a high threshold.",
+    "prompt": "What should be examined when lowering the threshold?",
+    "reveal": "Recovered positives may increase, but false positives may also increase."
+  },
+  "methods-geometric-flux": {
+    "scene": "Two observers view the same ideal luminous source at different distances.",
+    "prompt": "Can measured flux differ despite unchanged source power?",
+    "reveal": "Yes. The power is spread over spheres of different areas."
+  },
+  "methods-phase-interference": {
+    "scene": "Identical fictional waves arrive at one point in opposite phases.",
+    "prompt": "What does the linear model predict there?",
+    "reveal": "The instantaneous displacements cancel at that point."
+  },
+  "methods-saturation-kinetics": {
+    "scene": "A simulated reaction receives increasing substrate while enzyme amount stays constant.",
+    "prompt": "Why does the modeled curve flatten?",
+    "reveal": "The velocity approaches the finite limiting rate Vmax."
+  },
+  "methods-screening-evidence": {
+    "scene": "A toy screening test is applied to populations with different prevalence.",
+    "prompt": "Can positive predictive value differ while sensitivity and specificity stay fixed?",
+    "reveal": "Yes. The relative number of cases and noncases changes."
+  },
+  "methods-residence-scale": {
+    "scene": "A fictional tank's average stock is unchanged while flow increases.",
+    "prompt": "How does S/Q change?",
+    "reveal": "It decreases because the same stock is divided by a larger rate."
+  },
+  "methods-trophic-transfer": {
+    "scene": "A fictional food web contains several alternative routes between levels.",
+    "prompt": "Why is one linear chain insufficient?",
+    "reveal": "Energy may flow through several pathways, each requiring consistent accounting."
+  },
+  "methods-contribution-margin": {
+    "scene": "A fictional workbook project sells more copies but variable cost per unit rises.",
+    "prompt": "What should its planner recalculate?",
+    "reveal": "Contribution margin and the resulting break-even quantity."
+  },
+  "methods-regret-decisions": {
+    "scene": "A community board cannot justify probabilities for two hypothetical budget scenarios.",
+    "prompt": "Can it still compare the largest missed payoff of each action?",
+    "reveal": "Yes, given an explicit payoff table, while stating the rule's limitations."
+  },
+  "methods-calibration-bias": {
+    "scene": "A ruler gives the same incorrect length repeatedly.",
+    "prompt": "Does repeatability establish accuracy?",
+    "reveal": "No. Compare with a suitable reference and investigate the systematic difference."
+  },
+  "methods-causal-graphs": {
+    "scene": "A school compares volunteers in an additional study program with nonvolunteers.",
+    "prompt": "What competing explanation should be investigated?",
+    "reveal": "Prior differences may affect both volunteering and later performance."
+  }
+});
