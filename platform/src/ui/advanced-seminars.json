@@ -1601,6 +1601,258 @@
         "Ethical and feasible proposed design",
         "No fabricated evidence or causal certainty"
       ]
+    },
+    {
+      "id": "research-archive-evidence-project",
+      "anchor": "research-bayesian-evidence",
+      "title": "The contested archive: evidence and uncertainty",
+      "fields": "Logic · History · Statistics · Research",
+      "brief": "Build a reproducible assessment of a fictional archive marker. Distinguish assumptions, repeated evidence and independent corroboration; do not attribute authenticity to a real document.",
+      "links": [
+        "research-bayesian-evidence",
+        "research-power-and-effects",
+        "theory-reconstructive-memory",
+        "research-moral-framing"
+      ],
+      "evidence": [
+        "Class prior 0.10; sensitivity 0.80; false-marker rate 0.20.",
+        "Two reports may describe the same observation; compare one report with two conditionally independent markers.",
+        "An alternative archive has prior 0.50; marker likelihoods are stipulated, not measured."
+      ],
+      "milestones": [
+        [
+          "Evidence audit",
+          "List hypotheses, priors and sources; identify duplicated information."
+        ],
+        [
+          "Quantitative notebook",
+          "Calculate posterior probabilities under both priors and the two evidence scenarios."
+        ],
+        [
+          "Sensitivity analysis",
+          "Vary both likelihood rates and explain where the inference changes."
+        ],
+        [
+          "Research memorandum",
+          "Write a bounded conclusion with provenance, limitations and a plan for independent corroboration."
+        ]
+      ],
+      "rubric": [
+        "Correct conditional probability calculations",
+        "Explicit treatment of dependence",
+        "Reproducible sensitivity table",
+        "No unsupported authenticity finding"
+      ]
+    },
+    {
+      "id": "research-control-system-project",
+      "anchor": "research-fixed-point-stability",
+      "title": "Design a recoverable virtual system",
+      "fields": "Systems · Engineering · Mathematics · Computing",
+      "brief": "Compare three ideal feedback rules and propose a verified response to a specified disturbance. Use only abstract simulated state units.",
+      "links": [
+        "research-fixed-point-stability",
+        "research-design-tolerance-stack",
+        "research-least-squares",
+        "methods-delayed-feedback"
+      ],
+      "evidence": [
+        "Target state 10; starting states 6 and 14.",
+        "Candidate multipliers 0.6, −0.6 and 1.2.",
+        "Acceptance rule: absolute deviation below 0.5 by step 8; no real device safety claim."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Write the recurrence and the acceptance criterion."
+        ],
+        [
+          "Experiment",
+          "Generate eight-step trajectories for all rules and both starts; record pass/fail."
+        ],
+        [
+          "Robustness",
+          "Test a multiplier near one and distinguish local from global stability."
+        ],
+        [
+          "Verification report",
+          "Compare alternatives with computed evidence and document unmodeled delay or saturation."
+        ]
+      ],
+      "rubric": [
+        "Correct recurrence and step count",
+        "Transparent six-trajectory comparison",
+        "Consistent acceptance criterion",
+        "Clear scope of ideal model"
+      ]
+    },
+    {
+      "id": "research-observatory-project",
+      "anchor": "research-standing-wave-modes",
+      "title": "A spectral instrument calibration portfolio",
+      "fields": "Physics · Mathematics · Engineering · Research",
+      "brief": "Analyze fictional mode-frequency readings and compare their fit to an ideal fixed-end model. Propose a calibration plan instead of claiming actual measurements.",
+      "links": [
+        "research-standing-wave-modes",
+        "research-least-squares",
+        "research-design-tolerance-stack",
+        "research-power-and-effects"
+      ],
+      "evidence": [
+        "Modes n=1,2,3,4; fictional readings 6.1,11.9,18.2,23.8 Hz.",
+        "Nominal length 1 m; stipulated ideal speed 12 m/s.",
+        "Instrument display rounds to 0.1 Hz; support stiffness is unknown."
+      ],
+      "milestones": [
+        [
+          "Physical prediction",
+          "Derive ideal frequencies and compute residuals."
+        ],
+        [
+          "Fit",
+          "Estimate slope through the origin, compare with nominal 6 Hz and tabulate residuals."
+        ],
+        [
+          "Measurement plan",
+          "Distinguish rounding, repeatability and support-model uncertainty."
+        ],
+        [
+          "Calibration brief",
+          "Report the model and limits, then propose independent checks using fictional experimental design."
+        ]
+      ],
+      "rubric": [
+        "Correct modal relationship",
+        "Correct slope and residuals",
+        "Separation of model error and measurement uncertainty",
+        "No fabricated observations"
+      ]
+    },
+    {
+      "id": "research-habitat-project",
+      "anchor": "research-population-logistic",
+      "title": "A changing habitat and reservoir model",
+      "fields": "Life sciences · Environmental science · Systems · Research",
+      "brief": "Build a paired analysis of hypothetical population growth and tracer concentration. The two processes are separate models; explore rather than assert a causal coupling.",
+      "links": [
+        "research-population-logistic",
+        "research-reservoir-residence",
+        "research-fixed-point-stability",
+        "carbon-mass-balance"
+      ],
+      "evidence": [
+        "Habitat model r=0.4, K=200; compare N=50,100,150,250.",
+        "Reservoir volume 600 m³; Q=60 m³/day; initial concentration 8 and inlet 2.",
+        "No observed association between population and tracer is supplied."
+      ],
+      "milestones": [
+        [
+          "Model boundaries",
+          "Write both conservation or growth equations and units."
+        ],
+        [
+          "Scenario table",
+          "Compute the four population growth rates and concentrations after 10 and 20 days."
+        ],
+        [
+          "Sensitivity",
+          "Double K and Q separately; distinguish change in equilibrium from time scale."
+        ],
+        [
+          "Research proposal",
+          "Describe observations required to examine a possible relationship; avoid real management recommendations."
+        ]
+      ],
+      "rubric": [
+        "Correct model calculations",
+        "Separation of independent mechanisms",
+        "Sensitivity interpretation",
+        "No unsupported causal or environmental claim"
+      ]
+    },
+    {
+      "id": "research-route-budget-project",
+      "anchor": "research-dynamic-programming",
+      "title": "The constrained learning-route optimizer",
+      "fields": "Computing · Mathematics · Economics · Engineering",
+      "brief": "Develop a documented computational solution for a fictional six-stop route with one- or two-step moves and additive costs. Evaluate rather than assume greedy optimality.",
+      "links": [
+        "research-dynamic-programming",
+        "research-least-squares",
+        "research-design-tolerance-stack",
+        "graph-shortest-path"
+      ],
+      "evidence": [
+        "Arrival costs [3,1,4,2,7,1].",
+        "Allowed moves +1 or +2; start at 0, end at 6.",
+        "Alternative constraint: at most one two-step move."
+      ],
+      "milestones": [
+        [
+          "Formal specification",
+          "Define state, objective, feasible moves and base cases."
+        ],
+        [
+          "Algorithm",
+          "Compute the dynamic program and reconstruct a route; compare to greedy."
+        ],
+        [
+          "Verification",
+          "Enumerate small routes independently and test a counterexample to greedy."
+        ],
+        [
+          "Extended design",
+          "Add a move-allowance state and describe complexity and tests in a reproducible report."
+        ]
+      ],
+      "rubric": [
+        "Correct recurrence and route",
+        "Independent small-case verification",
+        "Valid additional state",
+        "Transparent algorithmic limits"
+      ]
+    },
+    {
+      "id": "research-institution-project",
+      "anchor": "research-game-best-responses",
+      "title": "Fair cooperation and institutional incentives",
+      "fields": "Economics · Ethics · Moral psychology · Research",
+      "brief": "Examine a fictional cooperation dilemma, then distinguish strategic incentives from ethical justification and from a proposed empirical study.",
+      "links": [
+        "research-game-best-responses",
+        "research-moral-framing",
+        "research-power-and-effects",
+        "research-bayesian-evidence"
+      ],
+      "evidence": [
+        "C,C=(4,4); C,W=(1,6); W,C=(6,1); W,W=(2,2).",
+        "Revised payoff for withholding against C is 3.",
+        "Two fictional descriptions emphasize either retained benefits or losses; no observed responses."
+      ],
+      "milestones": [
+        [
+          "Strategic analysis",
+          "Find best responses and pure equilibria before and after the payoff change."
+        ],
+        [
+          "Normative analysis",
+          "Explain why equilibrium is not fairness and state a principle applicable to both descriptions."
+        ],
+        [
+          "Research design",
+          "Propose a consent-respecting hypothetical comparison and define a meaningful effect."
+        ],
+        [
+          "Policy brief",
+          "Distinguish calculated outcomes, ethical judgments and empirical hypotheses; acknowledge disagreement."
+        ]
+      ],
+      "rubric": [
+        "Correct best-response calculations",
+        "Consistent normative argument",
+        "Ethical hypothetical study design",
+        "No claims about actual participants"
+      ]
     }
   ]
 }
