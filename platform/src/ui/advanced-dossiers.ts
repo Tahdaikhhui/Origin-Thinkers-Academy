@@ -572,4 +572,283 @@ export const dossiers = [
     "transfer": "Describe a plausible unmeasured common cause and how it might bias the comparison.",
     "limit": "Synthetic group averages; no actual study participants or causal finding."
   }
+,
+
+  {
+    "id": "research-bayesian-evidence",
+    "field": "Logic & reasoning",
+    "title": "The arithmetic of changing your mind — investigation",
+    "scene": "An archivist sees a marker on a fictional document. The marker is common among rare documents but also occurs on ordinary ones.",
+    "evidence": [
+      "Prior probability of unusual class: 0.10.",
+      "Marker probability given unusual class: 0.80.",
+      "Marker probability given ordinary class: 0.20."
+    ],
+    "tasks": [
+      "Calculate the prior odds and likelihood ratio.",
+      "Calculate posterior odds and convert them to probability.",
+      "Recalculate if the prior is 0.50; explain why this does not establish document authenticity."
+    ],
+    "solution": [
+      "Prior odds are 1:9; likelihood ratio 0.8/0.2=4.",
+      "Posterior odds are 4:9; probability 4/13≈0.308.",
+      "With equal prior odds, posterior odds 4:1 give probability 0.8; the model depends on assumed class rates and marker validity."
+    ],
+    "transfer": "If the marker occurs equally often in both classes, calculate the posterior for the original prior.",
+    "limit": "Fictional probabilities; no actual authenticity determination."
+  },
+  {
+    "id": "research-fixed-point-stability",
+    "field": "Systems thinking",
+    "title": "Why equilibrium does not guarantee recovery — investigation",
+    "scene": "A fictional controller keeps a variable at ten when perfectly initialized, but a small disturbance grows on successive updates.",
+    "evidence": [
+      "F(x)=10+a(x−10).",
+      "Initial state x₀=14.",
+      "Compare a=0.6, −0.6 and 1.2."
+    ],
+    "tasks": [
+      "Verify that ten is a fixed point for all three rules.",
+      "Compute the first two steps for each multiplier.",
+      "Classify the behavior and explain why local linearization cannot settle all nonlinear cases."
+    ],
+    "solution": [
+      "F(10)=10 in each case.",
+      "For 0.6: 12.4,11.44; for −0.6: 7.6,11.44; for 1.2: 14.8,15.76.",
+      "The first two contract, the third expands; nonlinear derivatives may differ away from the fixed point."
+    ],
+    "transfer": "Compare trajectories starting at six with the same multipliers.",
+    "limit": "An ideal scalar discrete model, not a validated controller."
+  },
+  {
+    "id": "research-least-squares",
+    "field": "Mathematics & statistics",
+    "title": "Fitting a line by minimizing a geometric error — investigation",
+    "scene": "A fictional measuring instrument produces two paired readings; a learner must choose a slope rather than draw a line by eye.",
+    "evidence": [
+      "x=(1,2,3), y=(2,3,5).",
+      "Fit y=bx without an intercept.",
+      "Compare b=1.5 and the exact least-squares minimizer."
+    ],
+    "tasks": [
+      "Compute Σxy, Σx² and b.",
+      "Calculate residuals and verify their dot product with x.",
+      "Compare squared error with b=1.5; discuss a possible model limitation."
+    ],
+    "solution": [
+      "Σxy=23, Σx²=14, b=23/14.",
+      "Residuals (5/14,−4/14,1/14); dot product (5−8+3)/14=0.",
+      "Optimal squared error=42/196=3/14; at b=1.5 it is 0.5. A forced origin may be inappropriate."
+    ],
+    "transfer": "Explain what changes if every explanatory value equals zero.",
+    "limit": "Synthetic measurements; no statistical generalization established."
+  },
+  {
+    "id": "research-buffer-equilibrium",
+    "field": "Scientific inquiry",
+    "title": "How an equilibrium resists chemical disturbance — investigation",
+    "scene": "Two hypothetical mixtures have equal acid-to-base ratios but different total amounts.",
+    "evidence": [
+      "Hypothetical pKa=5.0.",
+      "Initial acid 0.10 mol, conjugate base 0.10 mol.",
+      "A stipulated conversion moves 0.02 mol from base to acid."
+    ],
+    "tasks": [
+      "Find the initial ideal pH.",
+      "Calculate the new amounts and pH.",
+      "Compare with a buffer initially containing 0.20 mol of each component under the same conversion."
+    ],
+    "solution": [
+      "Initial ratio=1, pH≈5.",
+      "New ratio=0.08/0.12; pH≈4.824.",
+      "New ratio=0.18/0.22; pH≈4.913. The larger reservoir produces a smaller shift."
+    ],
+    "transfer": "Explain why the formula fails if the conjugate base is fully depleted.",
+    "limit": "Paper-only ideal equilibrium calculation; no chemical handling instructions."
+  },
+  {
+    "id": "research-design-tolerance-stack",
+    "field": "Engineering & design",
+    "title": "Engineering a fit before manufacturing it — investigation",
+    "scene": "A hypothetical prototype fits at nominal dimensions but two allowed extremes overlap.",
+    "evidence": [
+      "Opening 30.0±0.10 mm.",
+      "Insert 29.8±0.15 mm.",
+      "Required clearance at least 0.05 mm."
+    ],
+    "tasks": [
+      "Calculate nominal and worst-case clearance bounds.",
+      "Determine whether the current drawing guarantees the requirement.",
+      "Find the minimum nominal opening if other tolerances and insert dimensions remain unchanged."
+    ],
+    "solution": [
+      "Nominal 0.20; bounds −0.05 to 0.45 mm.",
+      "No, the worst case is below 0.05 mm.",
+      "Require A₀−29.8−0.25≥0.05, so A₀≥30.10 mm."
+    ],
+    "transfer": "Explain how correlated dimensions might change the attainable extreme combinations.",
+    "limit": "Simplified linear geometry, not a certified mechanical design."
+  },
+  {
+    "id": "research-moral-framing",
+    "field": "Philosophy & human inquiry",
+    "title": "From spontaneous judgment to defensible moral reasoning — investigation",
+    "scene": "A fictional academy committee reads equivalent descriptions: eighty learners retain access, or twenty learners lose access.",
+    "evidence": [
+      "Policy X: 80 of 100 learners retain access, 20 lose access.",
+      "Policy Y describes precisely the same outcome using loss wording.",
+      "No differences in costs, affected people or uncertainty are stipulated."
+    ],
+    "tasks": [
+      "Identify what differs and what remains fixed.",
+      "State a principle for assessing the policy and apply it to both frames.",
+      "Construct a changed case with a morally relevant difference and explain why it might alter judgment."
+    ],
+    "solution": [
+      "Only description changes; stipulated outcomes and affected people are identical.",
+      "A principle grounded in access and equal treatment should evaluate the identical facts consistently.",
+      "For example, a disproportionate loss imposed on those with no alternatives could be relevant to fairness; this is a changed case, not mere framing."
+    ],
+    "transfer": "Compare equal-total outcomes with different distributions of benefits and justify your distinction.",
+    "limit": "Hypothetical philosophical exercise; no empirical claim about actual participants."
+  },
+  {
+    "id": "research-dynamic-programming",
+    "field": "Computer science & AI",
+    "title": "From exhaustive search to reusable subproblems — investigation",
+    "scene": "A route planner repeatedly recomputes the cheapest path to the same stop.",
+    "evidence": [
+      "Allowed moves: +1 or +2.",
+      "Arrival costs (2,5,1,4,2).",
+      "D[0]=0; D[1]=2."
+    ],
+    "tasks": [
+      "Derive the recurrence from the two possible predecessors.",
+      "Compute D[2] through D[5] and reconstruct a cheapest route.",
+      "Compare the result with a greedy rule that chooses the cheapest next arrival, and explain why local choices are not a proof of optimality."
+    ],
+    "solution": [
+      "D[i]=c[i]+min(D[i−1],D[i−2]).",
+      "D[2]=5,D[3]=3,D[4]=7,D[5]=5; route 0→1→3→5.",
+      "Greedy also selects 1,3,5 in this example, but agreement in one instance proves nothing. A different cost sequence can make a locally cheap move lead to a costly continuation."
+    ],
+    "transfer": "Add a maximum of one two-step move and describe a suitable expanded state.",
+    "limit": "Abstract route optimization, not a benchmark of any real routing system."
+  },
+  {
+    "id": "research-standing-wave-modes",
+    "field": "Physics & astronomy",
+    "title": "How boundaries select the allowed frequencies — investigation",
+    "scene": "A virtual string with fixed endpoints can vibrate in several distinct patterns.",
+    "evidence": [
+      "Ideal fixed-end string, L=0.5 m.",
+      "Wave speed 12 m/s.",
+      "Compare modes n=1,2,3."
+    ],
+    "tasks": [
+      "Calculate all three wavelengths and frequencies.",
+      "Locate the interior nodes for n=3.",
+      "Calculate frequencies if tension is quadrupled at constant density and length."
+    ],
+    "solution": [
+      "Wavelengths 1,0.5,1/3 m; frequencies 12,24,36 Hz.",
+      "Nodes at L/3 and 2L/3, approximately 0.167 and 0.333 m.",
+      "Speed doubles to 24 m/s; frequencies 24,48,72 Hz."
+    ],
+    "transfer": "Explain why replacing one fixed boundary with a different support changes the allowed modes.",
+    "limit": "Idealized linear wave model; no actual measurements."
+  },
+  {
+    "id": "research-population-logistic",
+    "field": "Life sciences",
+    "title": "The difference between growth and unlimited growth — investigation",
+    "scene": "A hypothetical habitat population grows rapidly at first and more slowly near its modeled capacity.",
+    "evidence": [
+      "r=0.4 per time unit; K=200.",
+      "Examine N=50,100,150 and 250.",
+      "Use dN/dt=rN(1−N/K)."
+    ],
+    "tasks": [
+      "Calculate modeled growth rates at the four states.",
+      "Find the theoretical maximum rate and population.",
+      "Explain what evidence would be needed before treating K as constant for an actual population."
+    ],
+    "solution": [
+      "Rates 15,20,15,−25 per time unit.",
+      "Maximum at N=100; rate 20.",
+      "Repeated observations under comparable conditions, resource measurements and model comparisons would help assess whether the parameter is stable."
+    ],
+    "transfer": "Compare maximum growth when K doubles but r remains fixed.",
+    "limit": "Synthetic ecological model, not advice for managing real populations."
+  },
+  {
+    "id": "research-reservoir-residence",
+    "field": "Earth & environmental systems",
+    "title": "Why a steady reservoir still contains moving material — investigation",
+    "scene": "A fictional reservoir remains at the same water level while clean inflow replaces tracer-containing water.",
+    "evidence": [
+      "V=600 m³, Q=60 m³/day.",
+      "Initial tracer concentration=8 arbitrary units/m³.",
+      "Incoming tracer concentration=2 units/m³."
+    ],
+    "tasks": [
+      "Write the concentration equation and compute τ.",
+      "Calculate concentrations after 10 and 20 days.",
+      "Explain why the final concentration is not zero and identify a mixing limitation."
+    ],
+    "solution": [
+      "dC/dt=(2−C)/10; τ=10 days.",
+      "C(10)=2+6/e≈4.207; C(20)=2+6/e²≈2.812.",
+      "The inlet supplies tracer continuously; imperfect mixing could produce different local concentrations."
+    ],
+    "transfer": "Compute the new time scale if throughflow doubles while volume remains constant.",
+    "limit": "Ideal reservoir simulation, not a real water-quality assessment."
+  },
+  {
+    "id": "research-game-best-responses",
+    "field": "Economics & decision science",
+    "title": "When individually rational choices create collective dilemmas — investigation",
+    "scene": "Two hypothetical teams would both benefit from cooperating, but each can gain by withholding when the other cooperates.",
+    "evidence": [
+      "C,C=(4,4); C,W=(1,6); W,C=(6,1); W,W=(2,2).",
+      "Players choose simultaneously; first payoff belongs to player 1.",
+      "Treat payoffs as stipulated preferences."
+    ],
+    "tasks": [
+      "Find each player's best responses.",
+      "Identify the pure equilibrium and compare it with mutual cooperation.",
+      "Recompute the result if withholding against a cooperator pays 3 instead of 6, and withholding against withholding still pays 2."
+    ],
+    "solution": [
+      "W beats C against either opponent action for both players.",
+      "W,W is unique; each receives 2 rather than 4 at C,C.",
+      "Against C, C now gives 4 rather than 3; against W, W gives 2 rather than 1. Both C,C and W,W are pure equilibria."
+    ],
+    "transfer": "Explain how a credible agreement could change the payoffs or feasible strategies.",
+    "limit": "Fictional strategic model; no claim about real participants' preferences."
+  },
+  {
+    "id": "research-power-and-effects",
+    "field": "Research & knowledge",
+    "title": "Planning an investigation around evidence rather than significance — investigation",
+    "scene": "Two hypothetical investigations estimate the same mean difference, but the smaller study has a much wider uncertainty interval.",
+    "evidence": [
+      "Two independent groups with known σ=12.",
+      "Compare n=36 and n=144 per group.",
+      "Use normal-model interval half-width 1.96×SE."
+    ],
+    "tasks": [
+      "Compute both standard errors.",
+      "Compute corresponding interval half-widths.",
+      "Explain why sample size alone cannot establish a causal effect."
+    ],
+    "solution": [
+      "SE=12√(2/36)≈2.828 and 12√(2/144)≈1.414.",
+      "Half-widths approximately 5.54 and 2.77.",
+      "Selection, confounding, measurement quality and design assumptions still affect causal identification."
+    ],
+    "transfer": "Explain how correlated observations might alter the independent-sample formula.",
+    "limit": "Synthetic planning illustration; not a real study or power guarantee."
+  }
+
 ];

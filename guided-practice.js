@@ -560,3 +560,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Reproducibility is not equivalent to independent replication."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:research-bayesian-evidence": {
+    "goal": "Update prior odds with likelihood ratios and distinguish evidence from certainty.",
+    "steps": [
+      "Calculate the prior odds and likelihood ratio.",
+      "Calculate posterior odds and convert them to probability.",
+      "Recalculate if the prior is 0.50; explain why this does not establish document authenticity."
+    ],
+    "transfer": "If the marker occurs equally often in both classes, calculate the posterior for the original prior.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A high probability of evidence under a hypothesis does not by itself imply a high posterior probability."
+  },
+  "advanced:research-fixed-point-stability": {
+    "goal": "Find fixed points and assess local stability in a one-dimensional discrete system.",
+    "steps": [
+      "Verify that ten is a fixed point for all three rules.",
+      "Compute the first two steps for each multiplier.",
+      "Classify the behavior and explain why local linearization cannot settle all nonlinear cases."
+    ],
+    "transfer": "Compare trajectories starting at six with the same multipliers.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A system at equilibrium need not return there after a disturbance."
+  },
+  "advanced:research-least-squares": {
+    "goal": "Derive a one-parameter least-squares fit and interpret orthogonality of residuals.",
+    "steps": [
+      "Compute Σxy, Σx² and b.",
+      "Calculate residuals and verify their dot product with x.",
+      "Compare squared error with b=1.5; discuss a possible model limitation."
+    ],
+    "transfer": "Explain what changes if every explanatory value equals zero.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A least-squares fit does not establish causal influence or guarantee good prediction."
+  },
+  "advanced:research-buffer-equilibrium": {
+    "goal": "Derive and use the Henderson–Hasselbalch relation under its assumptions.",
+    "steps": [
+      "Find the initial ideal pH.",
+      "Calculate the new amounts and pH.",
+      "Compare with a buffer initially containing 0.20 mol of each component under the same conversion."
+    ],
+    "transfer": "Explain why the formula fails if the conjugate base is fully depleted.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A buffer does not keep pH perfectly constant or absorb unlimited added acid or base."
+  },
+  "advanced:research-design-tolerance-stack": {
+    "goal": "Calculate worst-case dimensional bounds and distinguish them from statistical tolerances.",
+    "steps": [
+      "Calculate nominal and worst-case clearance bounds.",
+      "Determine whether the current drawing guarantees the requirement.",
+      "Find the minimum nominal opening if other tolerances and insert dimensions remain unchanged."
+    ],
+    "transfer": "Explain how correlated dimensions might change the attainable extreme combinations.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "Nominal dimensions alone cannot guarantee assembly clearance."
+  },
+  "advanced:research-moral-framing": {
+    "goal": "Distinguish descriptive judgment from normative justification and test principles across cases.",
+    "steps": [
+      "Identify what differs and what remains fixed.",
+      "State a principle for assessing the policy and apply it to both frames.",
+      "Construct a changed case with a morally relevant difference and explain why it might alter judgment."
+    ],
+    "transfer": "Compare equal-total outcomes with different distributions of benefits and justify your distinction.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A consistent moral judgment is not automatically correct, and popular judgment is not proof of moral truth."
+  },
+  "advanced:research-dynamic-programming": {
+    "goal": "Derive a recurrence for a bounded optimization problem and justify its correctness.",
+    "steps": [
+      "Derive the recurrence from the two possible predecessors.",
+      "Compute D[2] through D[5] and reconstruct a cheapest route.",
+      "Compare the result with a greedy rule that chooses the cheapest next arrival, and explain why local choices are not a proof of optimality."
+    ],
+    "transfer": "Add a maximum of one two-step move and describe a suitable expanded state.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "Memoization cannot make an incorrectly formulated recurrence correct."
+  },
+  "advanced:research-standing-wave-modes": {
+    "goal": "Derive the allowed wavelengths and frequencies for an ideal fixed-end string.",
+    "steps": [
+      "Calculate all three wavelengths and frequencies.",
+      "Locate the interior nodes for n=3.",
+      "Calculate frequencies if tension is quadrupled at constant density and length."
+    ],
+    "transfer": "Explain why replacing one fixed boundary with a different support changes the allowed modes.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "The fundamental frequency is not the only vibration possible on a string."
+  },
+  "advanced:research-population-logistic": {
+    "goal": "Analyze the sign and maximum of the ideal logistic growth rate.",
+    "steps": [
+      "Calculate modeled growth rates at the four states.",
+      "Find the theoretical maximum rate and population.",
+      "Explain what evidence would be needed before treating K as constant for an actual population."
+    ],
+    "transfer": "Compare maximum growth when K doubles but r remains fixed.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "Carrying capacity is a model parameter, not an immutable universal population ceiling."
+  },
+  "advanced:research-reservoir-residence": {
+    "goal": "Derive a first-order well-mixed reservoir balance and interpret its time scale.",
+    "steps": [
+      "Write the concentration equation and compute τ.",
+      "Calculate concentrations after 10 and 20 days.",
+      "Explain why the final concentration is not zero and identify a mixing limitation."
+    ],
+    "transfer": "Compute the new time scale if throughflow doubles while volume remains constant.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "Constant reservoir volume does not mean that no material enters or leaves."
+  },
+  "advanced:research-game-best-responses": {
+    "goal": "Identify best responses, dominant strategies and pure-strategy Nash equilibria.",
+    "steps": [
+      "Find each player's best responses.",
+      "Identify the pure equilibrium and compare it with mutual cooperation.",
+      "Recompute the result if withholding against a cooperator pays 3 instead of 6, and withholding against withholding still pays 2."
+    ],
+    "transfer": "Explain how a credible agreement could change the payoffs or feasible strategies.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A Nash equilibrium need not maximize collective welfare."
+  },
+  "advanced:research-power-and-effects": {
+    "goal": "Distinguish effect magnitude, uncertainty and statistical power; compare standard errors.",
+    "steps": [
+      "Compute both standard errors.",
+      "Compute corresponding interval half-widths.",
+      "Explain why sample size alone cannot establish a causal effect."
+    ],
+    "transfer": "Explain how correlated observations might alter the independent-sample formula.",
+    "criteria": "Show each step of the worked reasoning, state assumptions, and compare your result with the evidence and solution.",
+    "hint": "A nonsignificant result does not prove there is no meaningful effect."
+  }
+});
