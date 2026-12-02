@@ -2444,3 +2444,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A null negative control is not a universal certificate of causal validity."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:constraints-analogical-inference": {
+    "goal": "Identify the source and target in the school analogy. Propose a narrower analogy and state its scope.",
+    "steps": [
+      "Identify the source and target in the school analogy.",
+      "Name two relevant differences for evaluating learning.",
+      "Propose a narrower analogy and state its scope."
+    ],
+    "transfer": "Compare traffic flow and data packet flow, identifying one useful correspondence and one failure of the analogy.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Analogy can guide investigation without proving a conclusion."
+  },
+  "advanced:constraints-betweenness-centrality": {
+    "goal": "Draw the four-vertex path. Compute unnormalized betweenness for B and C.",
+    "steps": [
+      "Draw the four-vertex path.",
+      "List shortest paths between endpoint pairs excluding B.",
+      "Compute unnormalized betweenness for B and C."
+    ],
+    "transfer": "Add edge A—D and recompute B's unnormalized betweenness, accounting for tied paths.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "High centrality does not prove real messages follow shortest paths."
+  },
+  "advanced:constraints-trapezoidal-integration": {
+    "goal": "Write the four-interval trapezoidal formula for the example. Compare its absolute error with the two-interval result.",
+    "steps": [
+      "Write the four-interval trapezoidal formula for the example.",
+      "Evaluate it at x=0,0.5,1,1.5,2.",
+      "Compare its absolute error with the two-interval result."
+    ],
+    "transfer": "Show that the trapezoidal rule integrates an affine function exactly on every subinterval.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Grid refinement is not a substitute for checking regularity and error."
+  },
+  "advanced:constraints-acid-base-titration": {
+    "goal": "Convert both example volumes to litres. Explain the difference between equivalence and endpoint.",
+    "steps": [
+      "Convert both example volumes to litres.",
+      "Compute the delivered moles and analyte concentration.",
+      "Explain the difference between equivalence and endpoint."
+    ],
+    "transfer": "Calculate the concentration of a hypothetical diprotic acid from a complete two-equivalent neutralization.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A one-to-one concentration equation requires one-to-one stoichiometry."
+  },
+  "advanced:constraints-gear-ratio": {
+    "goal": "Draw and label the two meshing gears. Check ideal input and output power using angular speed.",
+    "steps": [
+      "Draw and label the two meshing gears.",
+      "Calculate output torque for an input of 2 N·m.",
+      "Check ideal input and output power using angular speed."
+    ],
+    "transfer": "Compute the total speed ratio of two successive 2:1 reductions.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A gear ratio changes torque and speed, not the available ideal power."
+  },
+  "advanced:constraints-moral-particularism": {
+    "goal": "Identify the reasons for confidentiality in the fictional committee. Compare a strict rule approach with context-sensitive judgment.",
+    "steps": [
+      "Identify the reasons for confidentiality in the fictional committee.",
+      "Explain which facts could change their relevance.",
+      "Compare a strict rule approach with context-sensitive judgment."
+    ],
+    "transfer": "Construct two fictional cases in which the same consideration plausibly has different moral significance.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Context sensitivity is not equivalent to moral arbitrariness."
+  },
+  "advanced:constraints-fenwick-tree": {
+    "goal": "Write binary forms for indices three, four and seven. Trace the prefix query at index six.",
+    "steps": [
+      "Write binary forms for indices three, four and seven.",
+      "Trace a point addition at index five in a tree of length eight.",
+      "Trace the prefix query at index six."
+    ],
+    "transfer": "Use two prefix totals to derive the inclusive range sum from index three to six.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "The stated update loop requires positive one-based indices."
+  },
+  "advanced:constraints-parallel-axis": {
+    "goal": "Calculate the rod's central inertia. Compare the angular acceleration under the same net torque.",
+    "steps": [
+      "Calculate the rod's central inertia.",
+      "Apply the theorem for an offset of half the rod length.",
+      "Compare the angular acceleration under the same net torque."
+    ],
+    "transfer": "Use the theorem to compute inertia for a thin uniform disk about an axis parallel to its central symmetry axis and tangent to its rim.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Moment of inertia depends on the chosen axis."
+  },
+  "advanced:constraints-gene-flow": {
+    "goal": "Calculate the example's frequency change. Explain why selection could counter the mixing effect.",
+    "steps": [
+      "Calculate the example's frequency change.",
+      "Repeat one generation of mixing at the same source frequency.",
+      "Explain why selection could counter the mixing effect."
+    ],
+    "transfer": "Compare two recipient populations with different migration fractions under a common source frequency.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Migration and successful genetic contribution are distinct concepts."
+  },
+  "advanced:constraints-geostrophic-wind": {
+    "goal": "Calculate geostrophic speed for the example. Explain why the formula is unreliable near the equator.",
+    "steps": [
+      "Calculate geostrophic speed for the example.",
+      "Repeat with twice the pressure gradient.",
+      "Explain why the formula is unreliable near the equator."
+    ],
+    "transfer": "Compare the ideal speeds at two nonzero Coriolis parameters under an identical gradient.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "The approximation does not describe all winds or near-surface friction."
+  },
+  "advanced:constraints-purchasing-power-parity": {
+    "goal": "Calculate the example parity and its reciprocal. Explain two reasons the rates could differ.",
+    "steps": [
+      "Calculate the example parity and its reciprocal.",
+      "Compare it with the hypothetical market rate.",
+      "Explain two reasons the rates could differ."
+    ],
+    "transfer": "Construct a two-good basket comparison and test how changing basket weights affects the result.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "A basket-based parity is not a guaranteed market exchange rate."
+  },
+  "advanced:constraints-collider-selection": {
+    "goal": "List all four equally likely binary pairs before selection. Explain the induced association using the graph.",
+    "steps": [
+      "List all four equally likely binary pairs before selection.",
+      "Remove (0,0) and calculate P(Y=1|X=0,C=1) and P(Y=1|X=1,C=1).",
+      "Explain the induced association using the graph."
+    ],
+    "transfer": "Design another fictional selection rule and determine whether conditioning changes an association.",
+    "criteria": "Show the argument or calculation, verify the outcome independently where possible, and state the applicable assumptions.",
+    "hint": "Statistical adjustment can introduce rather than eliminate bias."
+  }
+});

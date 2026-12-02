@@ -1843,3 +1843,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. The control may be insensitive to other bias mechanisms or estimated imprecisely."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "constraints-analogical-inference": {
+    "scene": "A fictional planner compares a school to a factory because both organize schedules and use buildings.",
+    "prompt": "Do those similarities alone establish that factory productivity measures are appropriate for assessing learning?",
+    "reveal": "No. The purposes, measurement conditions and mechanisms of learning must also be considered."
+  },
+  "constraints-betweenness-centrality": {
+    "scene": "A fictional communication network connects two clusters through one intermediary node.",
+    "prompt": "Could that node have high betweenness despite modest degree?",
+    "reveal": "Yes. It can mediate many shortest paths between clusters without having many direct neighbors."
+  },
+  "constraints-trapezoidal-integration": {
+    "scene": "A virtual measurement station estimates cumulative output using readings at equally spaced times.",
+    "prompt": "Does doubling the number of intervals guarantee an exact integral for every function?",
+    "reveal": "No. It can reduce error under smoothness assumptions but cannot guarantee exactness for arbitrary functions."
+  },
+  "constraints-acid-base-titration": {
+    "scene": "A simulated titration of a weak monoprotic acid reaches its stoichiometric equivalence.",
+    "prompt": "Must the resulting solution have pH seven?",
+    "reveal": "No. Conjugate-base hydrolysis can make the equivalence solution basic in a weak-acid strong-base titration."
+  },
+  "constraints-gear-ratio": {
+    "scene": "A fictional mechanism uses a larger driven gear to obtain increased output torque.",
+    "prompt": "Does the gear pair also increase output power above input power?",
+    "reveal": "No. Ideal power is conserved and real losses reduce output power."
+  },
+  "constraints-moral-particularism": {
+    "scene": "A hypothetical decision maker treats every promise as having exactly the same moral force regardless of circumstances.",
+    "prompt": "Would a particularist necessarily accept this approach?",
+    "reveal": "No. Particularism permits the relevance or weight of a consideration to depend on its surrounding context."
+  },
+  "constraints-fenwick-tree": {
+    "scene": "A virtual inventory counter receives frequent single-item quantity changes and asks for cumulative totals.",
+    "prompt": "Must it rebuild an ordinary prefix array after every update?",
+    "reveal": "Not if it uses a Fenwick tree: point additions and prefix queries both require logarithmically many steps."
+  },
+  "constraints-parallel-axis": {
+    "scene": "A fictional rotating rod is moved from a central pivot to an end pivot without changing its mass.",
+    "prompt": "Does its moment of inertia about the perpendicular pivot stay the same?",
+    "reveal": "No. Moving the parallel axis away from the center of mass adds Md²."
+  },
+  "constraints-gene-flow": {
+    "scene": "A fictional population receives newcomers who never reproduce with the resident population.",
+    "prompt": "Does their presence alone establish lasting gene flow into the resident gene pool?",
+    "reveal": "No. Their genetic material must contribute to the recipient gene pool."
+  },
+  "constraints-geostrophic-wind": {
+    "scene": "A virtual weather chart shows straight, parallel pressure contours in the midlatitudes above the frictional boundary layer.",
+    "prompt": "Should ideal geostrophic flow point directly across the contours toward lower pressure?",
+    "reveal": "No. The balanced velocity is parallel to the contours, with its direction dependent on hemisphere."
+  },
+  "constraints-purchasing-power-parity": {
+    "scene": "A fictional trader sees a market rate of five A units per B unit but a basket-based parity of four.",
+    "prompt": "Can the trader automatically exchange currency at the parity rate?",
+    "reveal": "No. Purchasing power parity is a price-comparison measure, not a guaranteed executable currency quotation."
+  },
+  "constraints-collider-selection": {
+    "scene": "A hypothetical study includes only applicants admitted through either of two independent qualifications.",
+    "prompt": "Could the qualifications become associated within the admitted group?",
+    "reveal": "Yes. Selection on admission, a common effect, can induce an association absent in the wider population."
+  }
+});
