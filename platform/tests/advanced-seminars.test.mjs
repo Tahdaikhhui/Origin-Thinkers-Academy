@@ -55,3 +55,10 @@ test("Inquiry inventory links to real lessons and includes matched worked reason
  assert.ok(dossiers.every(d=>ids.has(d.id)&&d.evidence.length>=3&&d.tasks.length===3&&d.solution.length===3&&d.transfer.length>20&&d.limit.length>20));
  assert.equal(new Set(seminars.projects.map(p=>p.id)).size,12);
 });
+
+test("Intellectual development modules have valid unique curriculum links and six balanced skills",()=>{
+ const modules=JSON.parse(readFileSync(new URL("../src/ui/advanced-thinking.json",import.meta.url),"utf8"));
+ assert.equal(modules.length,12);assert.equal(new Set(modules.map(m=>m.lesson)).size,12);assert.equal(new Set(modules.map(m=>m.title)).size,12);
+ const skills=new Set(modules.map(m=>m.skill));assert.equal(skills.size,6);for(const s of skills)assert.equal(modules.filter(m=>m.skill===s).length,2);
+ for(const m of modules){assert.ok(ids.has(m.lesson),m.lesson);assert.equal(m.options.length,3);assert.equal(new Set(m.options).size,3);assert.ok(Number.isInteger(m.answer)&&m.answer>=0&&m.answer<3);assert.ok(m.evidence.length>=2);for(const k of ["scenario","explanation","reason","transfer","criteria"])assert.ok(m[k].length>30,m.lesson+" "+k)}
+});
