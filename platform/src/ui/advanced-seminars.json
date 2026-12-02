@@ -1247,6 +1247,162 @@
       ],
       "exercise": "Calculate private and social quantities. Find triangular welfare loss. Identify a missing institutional or distributional consideration.",
       "answer": "Private 12, social 9. Base 3 and height 6 give loss 9 tokens. Affected groups may bear different damages and policy costs."
+    },
+    {
+      "id": "analysis-mathematical-induction",
+      "field": "Logic & reasoning",
+      "title": "The architecture of an infinite proof",
+      "intro": "An integer identity is not established by a long sequence of successful examples. Construct a proof whose reasoning covers the entire specified domain.",
+      "sections": [
+        {
+          "heading": "A precise proposition and starting point",
+          "text": "Before attempting induction, write the proposition P(n) with its domain and all variables clearly specified. If n ranges over positive integers, the first required case is n=1. A statement about an empty sum might instead begin at n=0, provided the expression is defined there. The base case should be evaluated directly using the definitions, not justified by an unproved identity that is the very subject of the argument."
+        },
+        {
+          "heading": "The conditional step",
+          "text": "Assume P(k) for an arbitrary eligible integer k, solely for the purpose of proving P(k+1). Consider the sum of the first n odd positive integers. The next summand after k terms is 2k+1. If the sum at k is k², adding that summand gives k²+2k+1=(k+1)². Since the argument works for every eligible k and the base case equals one, the proof covers every positive integer."
+        },
+        {
+          "heading": "Generalize the recurrence",
+          "text": "Suppose an arithmetic progression starts at a and increases by two, so the kth term is a+2(k−1). Its first n terms sum to n(a+n−1). At n=1 this equals a. Assuming the expression at k, the next sum is k(a+k−1)+a+2k=(k+1)(a+k). This is exactly the proposed expression at k+1. The proof is valid for any fixed real a; the index n, not the starting term a, is the integer variable."
+        },
+        {
+          "heading": "Proof versus computational checking",
+          "text": "An interactive model can compare direct summation with the closed expression for selected inputs. Agreement makes errors easier to notice but cannot replace the general step, because the model checks only finitely many cases. A failing test can expose a false identity or implementation error. A successful formal proof depends instead on valid premises and deductions. This distinction also matters in verifying loops: establish the initial invariant, show its preservation by each step, and separately reason about termination and the required postcondition."
+        }
+      ],
+      "exercise": "Prove Σ from i=1 to n of (3i−2)=n(3n−1)/2 using induction. State the starting case and derive the step.",
+      "answer": "At n=1 both sides equal 1. Assume the expression at k. Add 3(k+1)−2=3k+1; the numerator becomes 3k²−k+6k+2=3k²+5k+2=(k+1)(3k+2). This is the expression at k+1, completing the proof."
+    },
+    {
+      "id": "analysis-dimensional-similarity",
+      "field": "Engineering & design",
+      "title": "Scaling a physical model without losing its meaning",
+      "intro": "A small model and a large system may obey similar dimensionless relationships without sharing the same numerical speeds or durations.",
+      "sections": [
+        {
+          "heading": "Dimension matching as a linear system",
+          "text": "Represent dimensions with exponents of mass, length and time. If a characteristic duration is proportional to ℓᵃgᵇ, length contributes Lᵃ and acceleration contributes LᵇT⁻²ᵇ. Matching the target dimension T gives two linear equations: a+b=0 and −2b=1. Their solution is a=1/2 and b=−1/2. This yields the scale √(ℓ/g). Neither dimensional reasoning nor algebra alone determines a dimensionless coefficient or whether other quantities influence the duration."
+        },
+        {
+          "heading": "A gravity-based speed scale",
+          "text": "For a speed scale derived from the same variables, the target dimensions are LT⁻¹. The matching equations become a+b=1 and −2b=−1. They give a=b=1/2, so the scale is √(gℓ). Dividing a characteristic speed v by this expression gives a dimensionless ratio. If two ideal gravity-dominated systems share that ratio and g is unchanged, their characteristic speeds scale with the square root of the length ratio."
+        },
+        {
+          "heading": "Compare two hypothetical systems",
+          "text": "Let a reference length be one model unit and a second system have length nine times greater at the same gravitational acceleration. The time scale is three times greater and the speed scale is also three times greater. For example, a normalized speed ratio of one would no longer represent the same dimensionless speed when length increases. To preserve the dimensionless comparison, speed must change with length. All these relationships are conditional on the stipulated model, not measured engineering performance."
+        },
+        {
+          "heading": "Why matching one ratio is insufficient",
+          "text": "Dynamic similarity in a real system requires accounting for the mechanisms that influence its behavior. Fluid viscosity, elastic deformation, surface effects and boundary conditions may introduce additional independent scales. Matching one dimensionless parameter while others differ can produce a misleading extrapolation. Specify the physical mechanisms, derive relevant dimensionless groups, state which are matched and which are omitted, and verify the model against appropriate independent evidence. Dimensional consistency is a valuable screening test, not a safety or quality certification."
+        }
+      ],
+      "exercise": "Scale the length by sixteen while gravity doubles. Find the ratios of √(ℓ/g) and √(gℓ).",
+      "answer": "The duration ratio is √(16/2)=√8≈2.828. The speed ratio is √(16×2)=√32≈5.657. Both follow from matched dimensions, but neither establishes complete physical similarity."
+    },
+    {
+      "id": "analysis-distributive-justice",
+      "field": "Philosophy & human inquiry",
+      "title": "Ethical allocation beyond a single numerical ranking",
+      "intro": "Compare several possible allocations and examine the moral premises that determine what counts as an improvement.",
+      "sections": [
+        {
+          "heading": "Define the comparison carefully",
+          "text": "An allocation exercise assigns hypothetical benefit units to several recipients under specified constraints. Before calculating totals, ask whether the units are meaningfully comparable, whether they describe opportunities or outcomes, and whether minimum entitlements have already been met. Additive welfare treats one additional unit equally regardless of recipient. That is a modeling and normative choice, not an inevitable consequence of arithmetic. A maximum-minimum criterion instead ranks alternatives by the position of the recipient with the lowest modeled benefit."
+        },
+        {
+          "heading": "Equal totals and unequal distributions",
+          "text": "Consider A=(10,4,2) and B=(6,5,5), each with total sixteen. Their minima are two and five respectively. An additive rule is indifferent, while a maximum-minimum rule prefers B. Compare C=(7,7,3), whose total is seventeen and minimum three: the criteria now disagree. Neither calculation shows that the recipients' actual needs or rights have been adequately represented. An ethically defensible ranking requires reasons for the chosen evaluative principle and its application to the specific facts."
+        },
+        {
+          "heading": "Priority and rights as distinct concepts",
+          "text": "A prioritarian principle assigns extra moral weight to benefits for people who are worse off, but may still consider benefits to everyone. It need not be identical to the maximum-minimum rule. Rights-based constraints can exclude some allocations before welfare is compared, for instance when a stipulated minimum entitlement would be violated. These are different normative structures. A simplified equal-total allocation experiment illustrates how minima and dispersion change, but does not resolve which principle should govern actual public institutions."
+        },
+        {
+          "heading": "Make disagreement intellectually accountable",
+          "text": "A research memorandum should identify the feasible alternatives, separate empirical assumptions from normative premises, apply more than one criterion and give a considered counterexample to its preferred position. It should also explain which affected perspectives are absent. If the best allocation changes when basic needs, prior disadvantage or uncertainty is introduced, that may reveal a limitation of the original representation rather than a failure of arithmetic. A reasoned conclusion can acknowledge disagreement without treating every argument as equally well supported."
+        }
+      ],
+      "exercise": "Compare A=(9,5,1), B=(5,5,5), C=(6,6,4) under total, minimum and a stipulated minimum entitlement of four.",
+      "answer": "Totals 15,15,16; minima 1,5,4. A violates the entitlement; C maximizes the total among feasible choices, B maximizes the minimum. The appropriate criterion still needs normative justification."
+    },
+    {
+      "id": "analysis-genetic-linkage",
+      "field": "Life sciences",
+      "title": "From recombinant classes to genetic inference",
+      "intro": "Use a fictional two-locus dataset to distinguish gamete probabilities, observed counts and inferred linkage.",
+      "sections": [
+        {
+          "heading": "Phase and gamete classes",
+          "text": "For a two-locus heterozygote written AB/ab, the alleles A and B are on one homologous chromosome and a and b are on the other. This arrangement is called phase. The parental gametes are AB and ab; Ab and aB are recombinant under that phase definition. The phase must be known or inferred before classifying observations. Changing the arrangement to Ab/aB changes which classes are parental, even though the genotype remains heterozygous at both loci."
+        },
+        {
+          "heading": "Probability and expected counts",
+          "text": "Let r be the recombination fraction in a stipulated symmetric model, between zero and one half. Each parental class has probability (1−r)/2 and each recombinant class r/2. For r=0.2 and one hundred independent observations, the expected counts are forty, forty, ten and ten. These numbers are expectations, not deterministic predictions. Finite samples vary, and viability differences or misclassification can distort the observed proportions in ways the simplified model does not capture."
+        },
+        {
+          "heading": "An estimate and its uncertainty",
+          "text": "If fictional counts are 72 and 68 for parental classes and 18 and 22 for recombinants, the total is 180 and the estimated recombinant proportion is 40/180=2/9. The fitted symmetric expected counts are 70,70,20,20. Under independent Bernoulli observations, the plug-in standard error of the proportion is approximately √[(2/9)(7/9)/180]=0.031. This estimate depends on correct classification and independence; a different sampling design or systematic error requires a different analysis."
+        },
+        {
+          "heading": "Do not identify distance from one number",
+          "text": "Two-locus recombination counts do not directly measure physical distance along a chromosome. Multiple crossover events may restore parental combinations, so a fraction near one half can occur even for linked loci sufficiently far apart. Genetic mapping functions introduce additional assumptions about the crossover process. A defensible analysis records phase, class labels, denominators, sampling assumptions and measurement limitations, and avoids extrapolating from a hypothetical inheritance calculation to real genetic health or an individual's biological characteristics."
+        }
+      ],
+      "exercise": "For fictional counts 82,78,19,21, estimate r, expected symmetric counts and approximate standard error.",
+      "answer": "The total is 200, recombinant total 40, so r̂=0.20. Expected counts are 80,80,20,20. The approximate standard error is √(0.2×0.8/200)≈0.0283 under the stated model."
+    },
+    {
+      "id": "analysis-adiabatic-lapse",
+      "field": "Earth & environmental systems",
+      "title": "The thermodynamics of a displaced air parcel",
+      "intro": "A simple atmospheric stability model compares an ideal dry parcel with a specified surrounding temperature profile.",
+      "sections": [
+        {
+          "heading": "A thermodynamic approximation",
+          "text": "An unsaturated ideal-gas parcel displaced upward expands as its pressure decreases. In an adiabatic displacement it exchanges no heat with the surroundings, so its temperature changes with pressure. Under the usual dry thermodynamic and hydrostatic approximations, the characteristic temperature decrease per unit height is g/cp, about 9.8 K/km for typical terrestrial air. This is a reference for a dry parcel rather than a universal measurement of the atmosphere's environmental temperature gradient."
+        },
+        {
+          "heading": "Compare temperatures at equal height",
+          "text": "If the parcel and environment start at temperature T₀ and the environmental lapse rate is Γe, then the model gives parcel temperature T₀−9.8z and environmental temperature T₀−Γe z for height z in kilometers. The difference is (Γe−9.8)z. Under equal pressure and comparable composition, a positive temperature difference corresponds to lower parcel density and positive buoyancy. A negative difference indicates a restoring tendency for an upward displacement in the dry comparison."
+        },
+        {
+          "heading": "Calculate a stability contrast",
+          "text": "Starting at 25°C and displacing the parcel upward by half a kilometer gives its temperature as 20.1°C. With environmental lapse rate five K/km, the surroundings are 22.5°C, making the parcel 2.4 K cooler. At eleven K/km, surroundings are 19.5°C, and the parcel is 0.6 K warmer. This comparison demonstrates the role of the environmental gradient rather than simply the presence of cooling. An equal gradient gives neutral buoyancy in this simplified model."
+        },
+        {
+          "heading": "Identify atmospheric complications",
+          "text": "Saturated parcels can cool at a different effective rate because condensation releases latent heat, and that rate changes with thermodynamic conditions. Entrainment can mix surrounding air into a parcel; composition, wind shear and nonuniform environmental profiles can also matter. Real instability and weather development require more evidence than a single lapse-rate comparison. State the dry ideal assumptions and the height interval explicitly, and treat numerical outputs as hypothetical model results rather than forecasts or safety decisions."
+        }
+      ],
+      "exercise": "At an initial temperature of 20°C, compare the parcel and environment after 1.5 km for Γe=8 and Γe=12 K/km.",
+      "answer": "Parcel is 5.3°C. Environment temperatures are 8°C and 2°C; differences are −2.7 K and +3.3 K. The first has a restoring and the second a reinforcing dry buoyancy tendency under the assumptions."
+    },
+    {
+      "id": "analysis-randomization-inference",
+      "field": "Research & knowledge",
+      "title": "Exact inference from the assignment mechanism",
+      "intro": "A tiny fictional experiment is enough to illustrate an exact reference distribution, without confusing a tail probability with the probability of a hypothesis.",
+      "sections": [
+        {
+          "heading": "State the sharp null",
+          "text": "A sharp null of no effect for any experimental unit specifies that every unit's outcome would remain the same under either assigned condition. Under this null the observed outcome attached to each unit can be held fixed while assignment labels are changed according to the experimental randomization scheme. This is stronger than asserting a zero average effect, which permits heterogeneous individual effects. The chosen statistic and assignment probabilities determine the reference distribution."
+        },
+        {
+          "heading": "Enumerate all allowed assignments",
+          "text": "With four units having fixed outcomes 1,2,3,4 and exactly two treated, there are six equally likely treatment pairs. The difference of treated and untreated means is −2 for pair 1,2; −1 for 1,3; zero for 1,4 and 2,3; one for 2,4; and two for 3,4. These are hypothetical statistics under the sharp null and specified allocation mechanism, not six separate observations or additional experimental measurements."
+        },
+        {
+          "heading": "Count tails without changing the question",
+          "text": "If pair 3,4 is observed, the statistic is two. The two-sided absolute-tail p-value counts all assignments with an absolute statistic at least two: two of six. A prespecified positive-tail test counts one of six. If a researcher chooses the direction after seeing which difference is larger, that selection must be accounted for. The discreteness of this small distribution prevents arbitrarily small exact p-values, even for the most extreme observed assignment."
+        },
+        {
+          "heading": "What randomization does not establish",
+          "text": "A randomized design can support causal inference under assumptions about assignment, outcomes, interference and protocol adherence. Missing outcomes or changes in the assignment process can undermine a straightforward analysis. A sharp-null test does not estimate every individual treatment effect, and its p-value is not a posterior probability for the null. Report the statistic, assignment rule and tail convention before interpreting the calculation. Also assess effect magnitude and uncertainty, and clearly distinguish a synthetic exercise from real participant research."
+        }
+      ],
+      "exercise": "With outcomes 2,4,6,8 and observed treatment pair 2,6, calculate the statistic and both the absolute two-sided and positive-tail probabilities.",
+      "answer": "Treated mean 4, control mean 6, statistic −2. Distribution −4,−2,0,0,2,4. Absolute-tail count 4/6; positive-tail probability P(T≥−2)=5/6. Tail direction must be prespecified."
     }
   ],
   "projects": [
@@ -2008,6 +2164,252 @@
         "Consistent normative argument",
         "Ethical hypothetical study design",
         "No claims about actual participants"
+      ]
+    },
+    {
+      "id": "analysis-proof-verification-project",
+      "anchor": "analysis-mathematical-induction",
+      "title": "A proof and algorithm verification dossier",
+      "fields": "Logic · Mathematics · Computing",
+      "brief": "Prove an arithmetic identity, implement a finite verification table and distinguish the proof from the test evidence.",
+      "links": [
+        "analysis-mathematical-induction",
+        "research-dynamic-programming",
+        "theory-binary-search-invariant"
+      ],
+      "evidence": [
+        "Claim Sₙ=Σ(3i−2)=n(3n−1)/2, n≥1.",
+        "Test n=1,2,5,10; deliberately compare with n(3n+1)/2.",
+        "All calculations are synthetic."
+      ],
+      "milestones": [
+        [
+          "Formal statement",
+          "Specify domain, base case and conditional step."
+        ],
+        [
+          "Computational audit",
+          "Produce the test table for both expressions and identify counterexamples."
+        ],
+        [
+          "Transfer",
+          "Develop a loop invariant for accumulating the sum and explain termination separately."
+        ],
+        [
+          "Proof report",
+          "Distinguish formal proof, finite checks and implementation assumptions."
+        ]
+      ],
+      "rubric": [
+        "Valid induction",
+        "Traceable finite tests",
+        "Correct invariant reasoning",
+        "No empirical overclaim"
+      ]
+    },
+    {
+      "id": "analysis-similarity-design-project",
+      "anchor": "analysis-dimensional-similarity",
+      "title": "A virtual engineering scale investigation",
+      "fields": "Engineering · Physics · Mathematics",
+      "brief": "Derive dimensionless comparisons for ideal gravity-based systems and identify limits of scaling.",
+      "links": [
+        "analysis-dimensional-similarity",
+        "analysis-escape-energy",
+        "research-design-tolerance-stack"
+      ],
+      "evidence": [
+        "Length ratios 1,4,9,16; gravity ratios 1 and 2.",
+        "Time scale √(ℓ/g); speed scale √(gℓ).",
+        "Additional mechanisms are unspecified."
+      ],
+      "milestones": [
+        [
+          "Dimensional derivation",
+          "Match exponents for both scales."
+        ],
+        [
+          "Model comparison",
+          "Calculate a complete table and verify one result independently."
+        ],
+        [
+          "Scope",
+          "Identify two omitted mechanisms and what additional evidence would be needed."
+        ],
+        [
+          "Verification memorandum",
+          "Report matched ratios and limits without physical certification."
+        ]
+      ],
+      "rubric": [
+        "Correct dimensions",
+        "Verified table",
+        "Plausible omitted mechanisms",
+        "No real design guarantee"
+      ]
+    },
+    {
+      "id": "analysis-allocation-ethics-project",
+      "anchor": "analysis-distributive-justice",
+      "title": "An evidence-based allocation ethics memorandum",
+      "fields": "Ethics · Economics · Research",
+      "brief": "Compare competing normative criteria using explicitly fictional comparable scores.",
+      "links": [
+        "analysis-distributive-justice",
+        "analysis-social-marginal-cost",
+        "research-moral-framing"
+      ],
+      "evidence": [
+        "A=(9,5,1), B=(5,5,5), C=(6,6,4).",
+        "Stipulated minimum entitlement four.",
+        "No evidence about actual individuals or needs."
+      ],
+      "milestones": [
+        [
+          "Define criteria",
+          "Separate additive welfare, maximum-minimum and entitlement constraints."
+        ],
+        [
+          "Compare choices",
+          "Calculate totals, minima and feasible rankings."
+        ],
+        [
+          "Counterexample",
+          "Create an equal-total case with unequal needs and discuss missing information."
+        ],
+        [
+          "Ethical memorandum",
+          "Defend a conditional choice and acknowledge alternative reasonable premises."
+        ]
+      ],
+      "rubric": [
+        "Correct arithmetic",
+        "Explicit normative premises",
+        "Relevant counterexample",
+        "No actual policy or personal ranking"
+      ]
+    },
+    {
+      "id": "analysis-inheritance-inference-project",
+      "anchor": "analysis-genetic-linkage",
+      "title": "A synthetic inheritance analysis portfolio",
+      "fields": "Biology · Statistics · Research",
+      "brief": "Estimate a recombination fraction and examine uncertainty without interpreting real genetic health.",
+      "links": [
+        "analysis-genetic-linkage",
+        "theory-hardy-weinberg",
+        "research-power-and-effects"
+      ],
+      "evidence": [
+        "Fictional parental counts 82,78; recombinant 19,21.",
+        "A second synthetic dataset quadruples each count.",
+        "Assume known phase and independent correctly classified observations."
+      ],
+      "milestones": [
+        [
+          "Model specification",
+          "Define the four classes and denominator."
+        ],
+        [
+          "Estimate",
+          "Calculate proportions, expected counts and approximate standard errors for both datasets."
+        ],
+        [
+          "Independent check",
+          "Verify class sums and the square-root sample-size scaling."
+        ],
+        [
+          "Interpretation",
+          "Discuss multiple crossovers, phase and classification limits."
+        ]
+      ],
+      "rubric": [
+        "Correct counts and denominator",
+        "Uncertainty calculation",
+        "Independent checks",
+        "No clinical or genetic-health inference"
+      ]
+    },
+    {
+      "id": "analysis-atmospheric-profile-project",
+      "anchor": "analysis-adiabatic-lapse",
+      "title": "A bounded atmospheric model comparison",
+      "fields": "Earth science · Physics · Systems",
+      "brief": "Examine dry parcel stability in hypothetical environmental profiles and separate the model from forecasting.",
+      "links": [
+        "analysis-adiabatic-lapse",
+        "research-reservoir-residence",
+        "analysis-dimensional-similarity"
+      ],
+      "evidence": [
+        "Initial temperature 20°C; heights 0.5,1,1.5 km.",
+        "Environmental gradients 6,9.8,12 K/km; dry rate 9.8 K/km.",
+        "No actual weather observations."
+      ],
+      "milestones": [
+        [
+          "Specify model",
+          "Define gradients, sign convention and ideal assumptions."
+        ],
+        [
+          "Scenario table",
+          "Compare parcel and surrounding temperatures for all profiles."
+        ],
+        [
+          "Verification",
+          "Check differences using (Γe−Γd)z and compare with direct subtraction."
+        ],
+        [
+          "Scope report",
+          "Discuss saturated parcels, mixing and missing measurements."
+        ]
+      ],
+      "rubric": [
+        "Correct units and signs",
+        "Complete comparisons",
+        "Independent difference check",
+        "No actual weather forecast"
+      ]
+    },
+    {
+      "id": "analysis-exact-inference-project",
+      "anchor": "analysis-randomization-inference",
+      "title": "A transparent exact-inference notebook",
+      "fields": "Research · Statistics · Logic",
+      "brief": "Prespecify a statistic and enumerate an exact randomization distribution from fictional outcomes.",
+      "links": [
+        "analysis-randomization-inference",
+        "theory-multiple-testing",
+        "preregister-analysis"
+      ],
+      "evidence": [
+        "Outcomes 2,4,6,8; exactly two treated.",
+        "Observed treated pair 6,8; all six pairs equally likely.",
+        "A two-sided absolute tail is the primary analysis."
+      ],
+      "milestones": [
+        [
+          "Protocol",
+          "Define sharp null, assignment scheme and statistic."
+        ],
+        [
+          "Enumeration",
+          "List all six assignments and statistics; compute the inclusive two-sided tail."
+        ],
+        [
+          "Sensitivity",
+          "Compute a prespecified positive-tail comparison and explain why post-hoc selection changes interpretation."
+        ],
+        [
+          "Research note",
+          "State the effect contrast, test limitations and why no real causal finding follows."
+        ]
+      ],
+      "rubric": [
+        "Correct six-assignment enumeration",
+        "Prespecified tail convention",
+        "Correct conditional interpretation",
+        "No fabricated participant data"
       ]
     }
   ]
