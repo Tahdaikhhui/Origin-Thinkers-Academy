@@ -152,5 +152,137 @@
     "activity": "Review preregistration and distinguish planned analysis from exploratory findings.",
     "checked": "2026-12-02",
     "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-15",
+    "domain": "Logic & reasoning",
+    "lesson": "theory-abductive-comparison",
+    "title": "Types of Inferences",
+    "publisher": "OpenStax · Introduction to Philosophy",
+    "url": "https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences",
+    "activity": "Distinguish deduction, induction and abduction; design a discriminating observation for the chapter's competing explanations.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-16",
+    "domain": "Systems thinking",
+    "lesson": "theory-hysteresis",
+    "title": "Feedback Systems",
+    "publisher": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/",
+    "activity": "Use this advanced course as background on feedback; compare continuous feedback models with Origin's discrete state-dependent switching rule.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-17",
+    "domain": "Mathematics & statistics",
+    "lesson": "theory-eigen-directions",
+    "title": "Lecture 21: Eigenvalues and eigenvectors",
+    "publisher": "MIT OpenCourseWare · Linear Algebra",
+    "url": "https://www.ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-21-eigenvalues-and-eigenvectors/",
+    "activity": "Study eigenvalue equations and independently verify both eigenpairs of the symmetric matrix in the chapter.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-18",
+    "domain": "Scientific inquiry",
+    "lesson": "theory-limiting-reactants",
+    "title": "Reaction Yields",
+    "publisher": "OpenStax · Chemistry 2e",
+    "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields",
+    "activity": "Compare theoretical and actual yield; solve the symbolic limiting-reactant example using mole ratios only.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-19",
+    "domain": "Engineering & design",
+    "lesson": "theory-measurement-error-budget",
+    "title": "Law of Propagation of Uncertainty",
+    "publisher": "NIST · Technical Note 1297",
+    "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty",
+    "activity": "Identify covariance terms in uncertainty propagation and compare the chapter's independent and correlated error calculations.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-20",
+    "domain": "Philosophy & human inquiry",
+    "lesson": "theory-reconstructive-memory",
+    "title": "Problems with Memory",
+    "publisher": "OpenStax · Psychology 2e",
+    "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+    "activity": "Compare the treatment of suggestibility with the chapter's fictional evidence-provenance exercise.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-21",
+    "domain": "Computer science & AI",
+    "lesson": "theory-binary-search-invariant",
+    "title": "Lecture 12: Searching and Sorting",
+    "publisher": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-12-searching-and-sorting/",
+    "activity": "Compare linear and bisection search; trace and test the chapter's invariant for successful and unsuccessful lookups.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-22",
+    "domain": "Physics & astronomy",
+    "lesson": "theory-collision-momentum",
+    "title": "Types of Collisions",
+    "publisher": "OpenStax · University Physics Volume 1",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions",
+    "activity": "Compare elastic and inelastic models; calculate momentum and translational energy separately in the linked chapter.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-23",
+    "domain": "Life sciences",
+    "lesson": "theory-hardy-weinberg",
+    "title": "Population Evolution",
+    "publisher": "OpenStax · Biology 2e",
+    "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+    "activity": "Review the equilibrium assumptions and compare expected genotype proportions with the chapter's constructed sample.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-24",
+    "domain": "Earth & environment",
+    "lesson": "theory-darcy-flow",
+    "title": "Groundwater Flows Underground",
+    "publisher": "USGS · Water Science School",
+    "url": "https://www.usgs.gov/water-science-school/science/groundwater-flows-underground",
+    "activity": "Read the context about underground water movement; identify which quantities the ideal gradient calculation requires.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-25",
+    "domain": "Economics & decision science",
+    "lesson": "theory-adverse-selection",
+    "title": "The Problem of Imperfect Information and Asymmetric Information",
+    "publisher": "OpenStax · Principles of Economics 3e",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/16-1-the-problem-of-imperfect-information-and-asymmetric-information",
+    "activity": "Trace the change in seller participation and explain why the initial pooled expected value no longer describes the later pool.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
+  },
+  {
+    "id": "ref-26",
+    "domain": "Research & knowledge",
+    "lesson": "theory-multiple-testing",
+    "title": "Bonferroni's method",
+    "publisher": "NIST · Engineering Statistics Handbook",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+    "activity": "Study simultaneous comparison coverage and derive the chapter's family-wise bound; distinguish its assumptions from the independent-case formula.",
+    "checked": "2026-12-02",
+    "access": "External reading; provider terms apply"
   }
 ]

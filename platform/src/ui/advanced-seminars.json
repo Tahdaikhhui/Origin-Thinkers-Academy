@@ -467,6 +467,318 @@
       ],
       "exercise": "At what substrate concentration, expressed as a multiple of Km, is the model rate 90% of Vmax?",
       "answer": "Solve S/(Km+S)=0.9. Then 0.1S=0.9Km, so S=9Km. The result is conditional on the ideal model."
+    },
+    {
+      "id": "theory-abductive-comparison",
+      "field": "Logic & reasoning",
+      "title": "From observations to rival explanations",
+      "intro": "A plausible explanation is a starting point, not the end of inquiry. Learn to design a comparison that could genuinely distinguish one explanation from another.",
+      "sections": [
+        {
+          "heading": "What does an explanation explain?",
+          "text": "Imagine a digital classroom display that occasionally stops refreshing. One proposed explanation is that its connection drops; another is that its rendering process becomes unresponsive. Both hypotheses fit the initial observation, so that observation alone cannot distinguish them. Begin by separating the phenomenon from its possible causes. Specify the symptom, its time pattern, and conditions under which it appears. A proposed explanation should add a mechanism that accounts for the phenomenon, rather than simply restate it in different language."
+        },
+        {
+          "heading": "Build predictions before inspecting results",
+          "text": "Under the connection hypothesis, a separate record of network availability might show interruption while a local display test continues to function. Under the rendering hypothesis, network access could remain available while the display process stops responding. These are conditional predictions, not guaranteed observations; the hypotheses may overlap or omit other mechanisms. A useful comparison states auxiliary assumptions, such as a reliable clock and an independent connectivity check. A prediction that differs between hypotheses is more informative than one both hypotheses already share."
+        },
+        {
+          "heading": "Evaluate alternatives fairly",
+          "text": "An investigator might find that network interruptions coincide with every observed freeze. This supports the connection explanation relative to a rival that predicted otherwise, but does not rule out a shared upstream cause. A power-management event could affect both network and rendering processes. Compare new explanations against the same evidence standards, and avoid adding exceptions solely to rescue a favorite hypothesis. Simplicity is valuable when it reduces unsupported assumptions while retaining predictive adequacy; it cannot replace a test of an explanation's actual consequences."
+        },
+        {
+          "heading": "Make revision part of the result",
+          "text": "Record the initial hypotheses, their predictions, observations and any changes made after inspecting the results. Distinguish evidence that rules out an explanation under stated assumptions from evidence that merely makes it less persuasive. If observations conflict with all proposed predictions, expand the hypothesis set rather than force a selection. A good report can conclude that the cause remains unresolved. The intellectual achievement is narrowing uncertainty through a transparent investigation, not presenting a premature answer with an impressive degree of confidence."
+        }
+      ],
+      "exercise": "Two hypotheses predict a freeze during a network interruption. A third predicts freezes only when memory usage exceeds a limit. Design one discriminating observation.",
+      "answer": "Record network state, memory usage and display responsiveness on a common clock. A freeze at high memory use with stable connectivity would distinguish some predictions, subject to measurement quality. A shared cause or combined mechanism remains possible."
+    },
+    {
+      "id": "theory-hysteresis",
+      "field": "Systems thinking",
+      "title": "The mathematics of a system with memory",
+      "intro": "A system can have a perfectly defined response rule without its present input uniquely determining its present output. Hysteresis shows why the previous state is part of the model.",
+      "sections": [
+        {
+          "heading": "Describe the state",
+          "text": "Consider an ideal cooling controller with two possible states, on and off. An input temperature of 26°C or greater switches it on, while a temperature of 24°C or less switches it off. Between those values the existing state is retained. To compute its response, one must know both the current temperature and the previous state. A table relating temperature to output is incomplete unless it specifies the rule for the interval between thresholds. The width of that interval is two degrees."
+        },
+        {
+          "heading": "Trace both directions",
+          "text": "Begin with the controller off at 23°C. Move through temperatures 25, 26, 25, 24 and 25°C. The successive states are off, on, on, off and off. Notice that a temperature of 25°C has produced both states during this one sequence. If the system begins on at 25°C instead, it remains on. This is not an ambiguity in the model: the preceding state supplies the missing information. The model can be represented as a state transition diagram with two nodes and threshold-labeled transitions."
+        },
+        {
+          "heading": "Separate hysteresis from delay",
+          "text": "A time delay means a system responds using earlier information or changes output after some elapsed time. A hysteresis rule can respond immediately when a threshold is crossed while still retaining state within a range. Both mechanisms can produce different outputs at apparently similar inputs, but they are mathematically distinct. Hysteresis may reduce repeated switching near a boundary, while delay can alter the dynamics of a feedback loop. A real controller may contain both, so evidence about response time and threshold crossings matters."
+        },
+        {
+          "heading": "Evaluate a switching policy",
+          "text": "Suppose a noisy input fluctuates between 24.8 and 25.2°C. A single threshold at 25°C could lead to repeated mode changes, depending on its exact definition. The two-threshold rule retains its state throughout those fluctuations. Wider thresholds can reduce switching while permitting a larger operating range. Whether that trade-off is acceptable depends on requirements and system dynamics. The example is an abstract controller, not a specification for a physical cooling installation. Real engineering requires appropriate operating limits and testing."
+        }
+      ],
+      "exercise": "Starting on at 25°C, trace 24.5, 24, 25.5, 26 and 25°C.",
+      "answer": "The states are on, off, off, on, on. Values strictly between 24 and 26 retain the preceding state, while equality at either threshold triggers the stipulated transition."
+    },
+    {
+      "id": "theory-eigen-directions",
+      "field": "Mathematics & statistics",
+      "title": "Invariant directions and the structure of transformations",
+      "intro": "Linear algebra reveals patterns that remain recognizable through a transformation. An eigenvector identifies a direction whose image is a scalar multiple of the original vector.",
+      "sections": [
+        {
+          "heading": "Begin with a matrix action",
+          "text": "Let A be the diagonal matrix with entries three and two, and let v have components x and y. Matrix multiplication gives Av=(3x,2y). On a horizontal vector, the transformation triples its component and leaves the vertical component zero. On a vertical vector, the transformation doubles its component. For a vector with both components nonzero, the ratio of the components changes. This geometric observation motivates the algebraic condition that Av must equal λv for some scalar λ and nonzero v."
+        },
+        {
+          "heading": "Solve the eigenvalue equation",
+          "text": "For this matrix, Av=λv becomes (3−λ)x=0 and (2−λ)y=0. If x is nonzero, λ must equal three; if y is nonzero, λ must equal two. Since those values differ, an eigenvector cannot have both components nonzero. The eigenvectors therefore lie on the coordinate axes, excluding the origin. More generally, rearrange to (A−λI)v=0. A nonzero solution requires a singular coefficient matrix, so the characteristic equation is det(A−λI)=0. This gives candidates for eigenvalues, with eigenvectors found by solving the corresponding homogeneous equation."
+        },
+        {
+          "heading": "Use a second transformation",
+          "text": "Consider the matrix with first row (2,1) and second row (1,2). Its characteristic determinant is (2−λ)²−1, which vanishes for λ=3 or λ=1. For λ=3, a nonzero solution has x=y; for λ=1, it has x=−y. Thus the diagonals, not the coordinate axes, are invariant directions for this example. Verify both by multiplying the matrix by vectors (1,1) and (1,−1). Direct substitution is a useful independent check of any calculated eigenpair."
+        },
+        {
+          "heading": "Connect repeated transformations to dynamics",
+          "text": "If Av=λv, applying A twice yields A²v=λ²v. Repeated application scales that component by successive powers of λ. This is useful for studying discrete linear models: components with eigenvalues of magnitude below one decay, while those above one may grow. A negative eigenvalue alternates orientation. These statements concern individual eigen-directions; a general initial vector must be analyzed using the matrix structure, including cases without a complete eigenbasis. A linear model's behavior should not be extrapolated uncritically to a nonlinear physical system."
+        }
+      ],
+      "exercise": "For the matrix with rows (2,1) and (1,2), calculate A(2,−2) and verify its eigenvalue.",
+      "answer": "A(2,−2)=(4−2,2−4)=(2,−2), so the nonzero vector is an eigenvector with eigenvalue one."
+    },
+    {
+      "id": "theory-limiting-reactants",
+      "field": "Scientific inquiry",
+      "title": "Conservation, reaction extent and theoretical yield",
+      "intro": "A balanced equation is a quantitative relationship. The limiting-reactant method translates it into an accounting model without making assumptions about how a real reaction should be performed.",
+      "sections": [
+        {
+          "heading": "The coefficients are a ratio",
+          "text": "In a purely fictional reaction 2A+B→3C, the coefficients describe the molar amounts consumed and formed together. Each mole of reaction extent consumes two moles of A and one mole of B while forming three moles of C. If the initial amounts are nA and nB, a nonnegative extent ξ must satisfy 2ξ≤nA and ξ≤nB. This turns a chemical quantity problem into a pair of mathematical constraints. The equation is a symbolic teaching example, not an identified chemical process."
+        },
+        {
+          "heading": "Find the feasible maximum",
+          "text": "Start with five moles of A and two moles of B. The first constraint permits ξ up to 2.5 moles, while the second permits ξ up to two moles. The maximum feasible extent is the smaller value, two. B is therefore limiting, and six moles of C are predicted by the stipulated complete single-reaction model. A remaining amount of one mole of A follows from subtracting the four moles consumed. Check that every residual amount is nonnegative; a negative result would reveal an inconsistent extent."
+        },
+        {
+          "heading": "Distinguish yield from actual observations",
+          "text": "The theoretical yield follows from the assumed reaction and starting amounts. Actual observations may be affected by incomplete conversion, competing processes, measurement uncertainty or product losses. If the hypothetical theoretical product is six moles and the observed amount is 4.5 moles, the ratio of observed to theoretical yield is 0.75, or 75 percent. That ratio does not by itself identify the reason for the difference. An evidence-led analysis keeps the theoretical calculation separate from any measured result and examines the validity of both."
+        },
+        {
+          "heading": "Extend the accounting method",
+          "text": "For a reaction with several reactants, divide each starting molar amount by its corresponding positive consumption coefficient. The minimum of the resulting ratios bounds the extent. If two constraints share the minimum, both reactants may be exhausted in the stipulated model. The approach requires consistent molar quantities rather than comparing masses directly. It also requires a correctly specified reaction. More complex systems may need equilibrium relations, kinetic models or multiple reaction extents. None of these calculations provides a laboratory protocol or evidence of experimental safety."
+        }
+      ],
+      "exercise": "With four moles of A and three moles of B in the fictional equation, calculate extent, product and leftover amounts.",
+      "answer": "The extent is min(4/2,3)=2 mol. Six mol of C form, A is exhausted and one mol of B remains."
+    },
+    {
+      "id": "theory-measurement-error-budget",
+      "field": "Engineering & design",
+      "title": "Uncertainty is part of an engineering result",
+      "intro": "A number without its measurement assumptions can create an illusion of precision. An uncertainty budget makes the sources and meaning of a numerical result inspectable.",
+      "sections": [
+        {
+          "heading": "Describe the measurement equation",
+          "text": "Suppose a derived length D equals the sum of two measured lengths A and B. A measurement model relates the quantities we observe to the result we want. Uncertainty in either input affects D. Before combining anything, establish consistent units, identify the measurement conditions, and ask whether the stated quantities are standard deviations, deterministic tolerance limits, or another kind of interval. These descriptions answer different questions. A number marked plus or minus cannot be interpreted responsibly without knowing what its interval means."
+        },
+        {
+          "heading": "Derive additive variance",
+          "text": "Let the two additive errors have zero mean and standard deviations σA and σB. The variance of their sum is σA²+σB²+2Cov(A,B), where the covariance refers to the measurement errors. If the errors are independent, the covariance vanishes. The combined standard deviation then equals the square root of the sum of squares. For 0.3 mm and 0.4 mm this gives 0.5 mm. It does not state that all errors must lie within 0.5 mm of the result, nor does it establish a particular confidence level without further assumptions."
+        },
+        {
+          "heading": "Shared sources change the result",
+          "text": "Imagine both measured lengths are affected by the same calibration offset. Their errors may vary together, violating an independence assumption. Express covariance as ρσAσB when both standard deviations are positive and ρ is their correlation. At ρ=1, the combined standard deviation for 0.3 and 0.4 mm is 0.7 mm; at ρ=−1, it is 0.1 mm. Those extremes require perfect correlation or anticorrelation, not merely a vague belief that measurements are related. Use justified estimates or transparent sensitivity scenarios when dependence is uncertain."
+        },
+        {
+          "heading": "Document what a result can support",
+          "text": "A design reviewer should record the measurement equation, reference instruments, repeat measurements, systematic corrections and uncertainty components. For a deterministic tolerance exercise, additive worst-case limits of 0.3 and 0.4 mm combine to 0.7 mm under the stated independent ranges, rather than becoming standard deviations. A probabilistic analysis requires an appropriate distribution and interpretation of coverage. NIST guidance offers a deeper treatment of measurement uncertainty. This teaching calculation does not establish compliance with an actual engineering standard or substitute for an approved verification plan."
+        }
+      ],
+      "exercise": "Independent errors have standard deviations 0.6 and 0.8 mm. Calculate combined standard deviation, then the value for correlation 0.5.",
+      "answer": "Independence gives √(0.36+0.64)=1 mm. With correlation 0.5, variance is 0.36+0.64+2×0.5×0.6×0.8=1.48 mm²; standard deviation is about 1.217 mm."
+    },
+    {
+      "id": "theory-reconstructive-memory",
+      "field": "Philosophy & human inquiry",
+      "title": "Remembering, corroborating and revising a claim",
+      "intro": "A recollection can be sincerely reported and still contain errors. A careful inquiry examines provenance, retrieval conditions and independent evidence without dismissing memory altogether.",
+      "sections": [
+        {
+          "heading": "A record and a recollection differ",
+          "text": "Imagine two learners attending the same discussion. One writes notes immediately afterward; the other provides a recollection several days later. Both sources may be informative, but they were created under different conditions. The notes may omit material, while the later recollection may combine remembered details with interpretation. Neither source is guaranteed to be complete. An investigator should establish when each account was made, which details came from direct observation, and what later information the person encountered before giving the account."
+        },
+        {
+          "heading": "Distinguish shared information from independent support",
+          "text": "Suppose the learners later read one shared summary before writing new accounts. Their descriptions now agree about an example that neither mentioned initially. This agreement could reflect accurate retrieval encouraged by the summary, or it could reflect incorporation of the summary itself. The two later accounts are not independent evidence for that detail merely because they have different authors. A provenance map makes these dependencies visible. Retain the earlier accounts and any independent record rather than silently replacing them with a consensus description."
+        },
+        {
+          "heading": "Confidence needs a separate test",
+          "text": "A vivid memory and a confident statement may be worth investigating, but confidence alone is not an independent measurement of accuracy. A useful comparison asks whether a particular remembered detail agrees with an independently authenticated record. It also distinguishes absence of a detail from a contradictory report: a person may omit something without denying that it occurred. Evaluating an account requires sensitivity to context and the possibility of both correct and incorrect recollection. The educational task is not to diagnose a person or assign a psychological score."
+        },
+        {
+          "heading": "Build a fair evidence record",
+          "text": "For a fictional historical or classroom inquiry, preserve initial accounts, the date and source of each later account, and any relevant independent documents. Mark details as supported, contradicted or unresolved rather than forcing every item into true or false. When presenting an interpretation, explain the sources and whether their agreement is independent. Avoid treating disagreement as evidence of dishonesty without additional grounds. The same intellectual practice applies to research interviews, personal notes and historical documents: respect the speaker while keeping the evidential limits visible."
+        }
+      ],
+      "exercise": "A first account omits a detail. After reading another person's summary, the author includes it. What evidence would help evaluate the detail?",
+      "answer": "An independent contemporaneous record or account not exposed to the shared summary could help. The initial omission does not itself refute the detail, and the later agreement does not independently verify it."
+    },
+    {
+      "id": "theory-binary-search-invariant",
+      "field": "Computer science & AI",
+      "title": "Why binary search deserves a proof",
+      "intro": "An algorithm earns trust through a precise specification and a reason its steps preserve that specification. Binary search is a compact introduction to that discipline.",
+      "sections": [
+        {
+          "heading": "Specify the search problem",
+          "text": "Take a finite array sorted in nondecreasing order and a target value. The task is to return an index containing the target if such an index exists, or to report absence otherwise. With duplicate values, returning any matching index satisfies this specification; returning the first match would require a stronger contract. Use inclusive endpoints lo and hi to represent the interval still under consideration. Initially lo is zero and hi is the final index. An empty array starts with hi less than lo."
+        },
+        {
+          "heading": "Maintain the invariant",
+          "text": "The invariant states that if the target occurs and has not yet been found, at least one occurrence remains between lo and hi. Choose a midpoint within the interval. If the middle value is smaller than the target, ordering shows that every index at or below the midpoint is too small; set lo to mid+1. If the middle value is larger, every index at or above it is too large; set hi to mid−1. If equality holds, return the midpoint. Each branch preserves the invariant or completes the task."
+        },
+        {
+          "heading": "Show that it terminates",
+          "text": "For an unsuccessful comparison, the chosen midpoint and at least one part of the interval are removed, so the number of remaining indices strictly decreases. Since that number is a nonnegative integer before each iteration, it cannot decrease forever. When the interval becomes empty, the invariant implies that no occurrence remains and absence is justified. The number of comparisons is logarithmic in array size because the interval is approximately halved at each step. This does not include the cost of sorting an unordered collection or assume every data structure has efficient indexing."
+        },
+        {
+          "heading": "Turn the proof into tests",
+          "text": "Test an empty array, one matching element, one nonmatching element, both endpoints, an absent value between entries, and duplicate keys. Confirm that any returned index is in bounds and has the required value. If an implementation accepts an unsorted array, the specification must address that input rather than assume the same proof still holds. For a classroom registry, a wrong ordering assumption can silently eliminate the correct record. A trace table of lo, hi, mid and comparison results provides a reproducible diagnostic record when the implementation fails."
+        }
+      ],
+      "exercise": "Trace target 6 in [2,5,8,11,14,17,20] using inclusive endpoints and midpoint rounded down.",
+      "answer": "Start lo=0, hi=6, mid=3 (11), so hi=2. Mid=1 (5), so lo=2. Mid=2 (8), so hi=1. The interval is empty and the target is absent."
+    },
+    {
+      "id": "theory-collision-momentum",
+      "field": "Physics & astronomy",
+      "title": "Momentum, energy and the inelastic limit",
+      "intro": "A collision can conserve momentum while transforming kinetic energy. These two laws describe distinct physical quantities and require distinct accounting boundaries.",
+      "sections": [
+        {
+          "heading": "Choose the system and direction",
+          "text": "Consider two ideal bodies interacting over a short interval. Include both in the system, and suppose the net external impulse is negligible over that interval. Choose a positive direction and express each velocity with its sign. Total momentum is the sum of mass times signed velocity, measured in kilogram meters per second. Internal interaction forces do not create net momentum for this combined system under the assumed mechanics. Momentum conservation cannot automatically be applied to just one body, because the other can exert an external impulse on that smaller system."
+        },
+        {
+          "heading": "Derive the common velocity",
+          "text": "In a perfectly inelastic collision, the two bodies move together afterward. Their final total momentum is (m₁+m₂)v, so conservation yields v=(m₁u₁+m₂u₂)/(m₁+m₂). This is a mass-weighted mean of the initial velocities. With positive masses, the result lies between them. A two-kilogram body moving at three meters per second and a stationary one-kilogram body produce a common velocity of two meters per second. Substituting back confirms initial and final momentum both equal six kilogram meters per second."
+        },
+        {
+          "heading": "Account for kinetic energy separately",
+          "text": "The initial kinetic energy is one half times each mass times the square of its initial velocity, added over the bodies. For the example it is nine joules. The final value is one half times three kilograms times the square of two meters per second, or six joules. Three joules of translational kinetic energy have been transformed into other energy modes under the ideal isolated-system account. Squaring velocities removes the directional sign, so kinetic energy is not canceled simply because momenta oppose one another."
+        },
+        {
+          "heading": "Investigate the relative motion",
+          "text": "Substituting the common velocity into the difference between initial and final kinetic energies simplifies the loss to one half times m₁m₂/(m₁+m₂) times (u₁−u₂)². This is nonnegative for positive masses and vanishes when both bodies already have the same velocity. The calculation describes the translational kinetic-energy change in the sticking model. It does not predict deformation, force histories, contact duration or injury. Real collisions require additional mechanical evidence and appropriate safety methods. A useful classroom investigation varies masses and signed velocities and verifies both momentum balance and the nonnegative energy difference."
+        }
+      ],
+      "exercise": "Two bodies of mass 2 kg each move at +2 and −2 m/s, then stick. Find final velocity and translational kinetic-energy change.",
+      "answer": "The initial total momentum is zero, so final velocity is zero. Initial kinetic energy is 4+4=8 J and final translational kinetic energy is zero; the change is −8 J."
+    },
+    {
+      "id": "theory-hardy-weinberg",
+      "field": "Life sciences",
+      "title": "A population model built from allele combinations",
+      "intro": "Genetic frequencies can be predicted from a simple probability model. Comparing those predictions with observations requires care about population structure, sampling and biological assumptions.",
+      "sections": [
+        {
+          "heading": "Keep gene copies and individuals distinct",
+          "text": "In a diploid two-allele model, each individual has two copies at the locus. Let p denote the fraction of gene copies with allele A and q the fraction with allele a, with p+q=1. If nAA, nAa and naa are genotype counts in N individuals, the observed allele frequency p is (2nAA+nAa)/(2N). The heterozygous genotype contributes one A copy per individual, not two. This counting identity is separate from any claim about random mating or equilibrium."
+        },
+        {
+          "heading": "Derive expected genotype proportions",
+          "text": "Suppose gamete alleles combine independently with probability p for A and q for a. The probability of AA is p multiplied by p, or p². The heterozygous genotype can arise as A followed by a or a followed by A; adding those disjoint possibilities gives 2pq. The probability of aa is q². Their sum is (p+q)²=1. With p=0.7 and q=0.3, the proportions are 0.49, 0.42 and 0.09. These are expected proportions in the stipulated combination model, not exact outcomes of every finite sample."
+        },
+        {
+          "heading": "Separate a null model from a biological conclusion",
+          "text": "The Hardy–Weinberg equilibrium framework relates genotype expectations to ideal population conditions. Stable allele frequencies across generations require assumptions about mechanisms such as selection, mutation, migration and finite-population variation. An observed discrepancy from expected genotype proportions may be caused by several factors, including nonrandom mating, a mixture of populations, sampling variation or measurement errors. A departure does not identify a unique cause. Conversely, a close match to the expected proportions is not proof that all biological mechanisms are absent."
+        },
+        {
+          "heading": "Construct an auditable comparison",
+          "text": "For a synthetic sample, calculate allele frequencies from observed counts, then use them to construct expected genotype counts under the random-combination model. Record the observed and expected counts side by side, including the sample size and assumptions. A formal statistical assessment requires a suitable method, especially with small expected counts or dependent observations. Do not treat a numerical difference alone as a discovery about actual fitness. The value of the model lies in its transparent prediction and the opportunity to investigate competing explanations when that prediction is inadequate."
+        }
+      ],
+      "exercise": "A fictional sample contains 16 AA, 48 Aa and 36 aa individuals. Compute p and the expected counts for 100 individuals.",
+      "answer": "p=(32+48)/200=0.4 and q=0.6. Expected counts are 16,48,36 under the stipulated model. Exact agreement in this constructed example does not prove that all equilibrium assumptions hold in a real population."
+    },
+    {
+      "id": "theory-darcy-flow",
+      "field": "Earth & environment",
+      "title": "Groundwater as a gradient-driven system",
+      "intro": "Water movement underground can be described by a model that combines elevation, pressure and material properties. The resulting flux is not the same as the travel speed of an individual water parcel.",
+      "sections": [
+        {
+          "heading": "Describe hydraulic head",
+          "text": "In a simple saturated-water model, hydraulic head includes elevation and a pressure contribution expressed as an equivalent water-column height. Head has units of length. Water movement is not determined solely by the elevation of an observation point, because pressure can differ as well. For a one-dimensional model, choose a direction x and examine how head changes along that coordinate. A negative gradient means head decreases in the positive direction. A positive conductivity then yields positive modeled flux in that direction."
+        },
+        {
+          "heading": "Calculate specific discharge",
+          "text": "Darcy's law in the simplified homogeneous setting is q=−K dh/dx. If head decreases by 0.2 m over 10 m, the gradient is −0.02. With conductivity 0.01 m/s, the modeled specific discharge is 0.0002 m/s. This is a volumetric flow rate divided by the full cross-sectional area. Multiplying by a five-square-meter cross section gives 0.001 cubic meters per second, equivalent to one liter per second. The sign represents direction, while the magnitude gives the flux under the stated assumptions."
+        },
+        {
+          "heading": "Distinguish area and pore space",
+          "text": "Specific discharge uses the full cross section, including solid material. Water actually travels through connected voids, so a simplified estimate of average pore-water velocity may divide specific discharge by an appropriate effective porosity. For example, with effective porosity 0.25, the preceding flux corresponds to a modeled average velocity of 0.0008 m/s. This requires further assumptions and does not describe every flow path. Fractures, heterogeneous conductivity and poorly connected voids can make transport depart from the simplified calculation."
+        },
+        {
+          "heading": "Limit the claim to the evidence",
+          "text": "A groundwater investigation needs appropriately characterized conditions, hydraulic-head observations, conductivity estimates and a clear spatial boundary. Darcy's relationship can provide a useful accounting model, but the parameter values may vary considerably across locations. Predicting contaminant transport requires additional information about the substance, flow paths and processes affecting it. USGS educational resources provide context about underground water movement and its role in the water cycle. This chapter is a theoretical exercise, not a site assessment, water-quality judgment or practical drilling instruction."
+        }
+      ],
+      "exercise": "At K=0.005 m/s and gradient −0.04, calculate specific discharge and compare with the previous example.",
+      "answer": "q=−0.005×(−0.04)=0.0002 m/s. The same modeled flux results from half the conductivity and twice the gradient magnitude."
+    },
+    {
+      "id": "theory-adverse-selection",
+      "field": "Economics & decision science",
+      "title": "Information, participation and the changing market",
+      "intro": "When participants have unequal information, the population of available transactions can change. A small mathematical example clarifies how a seemingly reasonable pooled price can alter the options buyers encounter.",
+      "sections": [
+        {
+          "heading": "Define the initial choice",
+          "text": "A fictional market offers high-quality and low-quality items. Buyers value them at 100 and 40 tokens respectively, while sellers know which type they offer. Suppose buyers initially believe the two types are equally represented and cannot distinguish them before purchase. The expected value under that belief is one half times 100 plus one half times 40, or 70 tokens. This is an illustrative risk-neutral calculation, not a market price forecast. Participation also depends on sellers' minimum acceptable prices and other available alternatives."
+        },
+        {
+          "heading": "Participation changes the evidence",
+          "text": "Suppose high-quality sellers require at least 90 tokens and low-quality sellers accept 30. A common offer of 70 is insufficient for the high-quality sellers under the stipulated conditions. If they withdraw and no other types enter, the offered pool becomes entirely low-quality. A buyer who correctly updates the composition would now value the available item at 40 tokens. The initial average was not necessarily an arithmetic error: it described a population that changed in response to the proposed transaction conditions."
+        },
+        {
+          "heading": "Compare information mechanisms",
+          "text": "A credible inspection or disclosure mechanism could allow buyers to distinguish quality before making offers. If an inspection perfectly identifies the two types at no cost in the toy model, different prices become possible. Real information mechanisms may have costs, imperfect accuracy, incentives for manipulation or barriers to participation. Evaluate who bears the cost, how reports are checked and whether errors systematically exclude particular participants. Merely adding a quality label does not guarantee credible disclosure. The economic question is whether the mechanism changes information and incentives in the required way."
+        },
+        {
+          "heading": "Separate selection from hidden action",
+          "text": "Adverse selection concerns hidden information that affects which participants or products enter an arrangement. Moral hazard concerns behavior that may change or become difficult to observe after an arrangement is established. The distinction is useful because the proposed interventions target different information problems. In an actual market, both may occur together, and the simple two-type model may omit contracts, reputation and repeated relationships. A responsible analysis states the initial assumptions, traces how participation changes, and identifies evidence that would be needed before transferring the result to a real business decision."
+        }
+      ],
+      "exercise": "If high-quality goods form 75% of the initial pool, calculate the initial expected value. Would it meet a high-quality seller's minimum of 90 tokens?",
+      "answer": "The expected value is 0.75×100+0.25×40=85 tokens. Under the stipulated risk-neutral common-offer model, 85 does not meet the minimum of 90."
+    },
+    {
+      "id": "theory-multiple-testing",
+      "field": "Research & knowledge",
+      "title": "Many opportunities to be accidentally right",
+      "intro": "A research procedure can control false-positive risk for one specified test and still produce misleading evidence when many tests are performed. The family of tests matters.",
+      "sections": [
+        {
+          "heading": "Interpret the error probability",
+          "text": "For a valid statistical test at significance level α, the probability of a false rejection under its null hypothesis is at most α. This is a property of the repeated testing procedure under stated conditions; it is not the probability that an observed null hypothesis is true. When a researcher tests several true null hypotheses, define the family-wise error rate as the probability of making at least one false rejection in that family. The definition specifies the event to be controlled and the group of tests to which it applies."
+        },
+        {
+          "heading": "Derive the independent-case calculation",
+          "text": "Assume ten independent tests of true null hypotheses, each having false rejection probability exactly 0.05. The probability of avoiding a false rejection on one test is 0.95. Independence permits multiplication, so avoiding all ten has probability 0.95¹⁰, about 0.599. Its complement is about 0.401. Even with well-calibrated single-test procedures, there is a substantial chance of at least one false rejection across this constructed family. If the tests are dependent or individually conservative, this precise numerical result no longer follows from the given information."
+        },
+        {
+          "heading": "Obtain a conservative bound",
+          "text": "For events E₁ through Eₘ representing false rejections, the union bound gives P(any Eᵢ)≤ΣP(Eᵢ). This does not require independence. If each test uses threshold α/m and is valid under its null, the probability of any false rejection among the true nulls is bounded by α. At family-wise target 0.05 across ten tests, each threshold is 0.005. This is the Bonferroni principle. It can be conservative, especially when tests are dependent, and other procedures may be appropriate depending on the goals and assumptions of the analysis."
+        },
+        {
+          "heading": "Report the research process",
+          "text": "A report should distinguish prespecified hypotheses from exploratory analyses, identify the testing family, document deviations and explain the error criterion used. An isolated small p-value does not reveal how many other outcomes or analysis choices were examined. Exploratory work remains valuable when described transparently and followed by appropriately designed confirmation. The aim is not to forbid multiple questions, but to match conclusions to the actual research procedure. NIST's discussion of simultaneous comparisons provides further context for applying Bonferroni reasoning to a defined family of contrasts."
+        }
+      ],
+      "exercise": "Under the stipulated independent model, calculate family-wise false-rejection probability for twenty true nulls at 0.05 each, and the Bonferroni threshold for family target 0.05.",
+      "answer": "The independent probability is 1−0.95²⁰≈0.642. The Bonferroni per-test threshold is 0.05/20=0.0025. The bound does not require independence, provided the component tests are valid."
     }
   ],
   "projects": [
