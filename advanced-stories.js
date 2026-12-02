@@ -1531,3 +1531,189 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Yes. A factorial interaction contrast represents that difference on a specified scale."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "frontier-contraposition": {
+    "scene": "A virtual proof checker examines the claim that every multiple of eight is even.",
+    "prompt": "Does every even integer have to be a multiple of eight?",
+    "reveal": "No; six is an even integer not divisible by eight. It is a counterexample to the converse, not to the original claim."
+  },
+  "frontier-exclusive-disjunction": {
+    "scene": "A fictional rule system allows exactly one of two options.",
+    "prompt": "Does selecting both satisfy the rule?",
+    "reveal": "No. Inclusive OR would accept both options, but XOR rejects this combination because both propositions are true."
+  },
+  "frontier-linear-controllability": {
+    "scene": "A virtual controller directly affects only the first of two coordinates.",
+    "prompt": "Can it reach a nonzero second coordinate?",
+    "reveal": "Yes. The swapping update transfers the first input to the second coordinate, producing two independent input directions."
+  },
+  "frontier-graph-diffusion": {
+    "scene": "A virtual two-node network starts with unequal stored amounts.",
+    "prompt": "Does symmetric transfer change their combined amount?",
+    "reveal": "No. The outgoing contribution at one node is exactly the incoming contribution at the other, so their sum remains fixed."
+  },
+  "frontier-integration-by-parts": {
+    "scene": "A virtual symbolic calculator proposes an antiderivative for x cos x.",
+    "prompt": "How can the formula be checked independently?",
+    "reveal": "Differentiate the proposed expression and compare with x cos x; an added constant does not change the derivative."
+  },
+  "frontier-singular-values": {
+    "scene": "A fictional linear map sends a circular input region into a thin ellipse.",
+    "prompt": "What does the short semiaxis indicate?",
+    "reveal": "One direction has a small stretching factor, so recovering variation along that input direction may be sensitive to output errors."
+  },
+  "frontier-arrhenius-model": {
+    "scene": "A fictional kinetics table gives two constants at different temperatures.",
+    "prompt": "What permits their comparison using the stated ratio?",
+    "reveal": "The activation parameter and prefactor must be assumed constant over that interval; a different mechanism could require a different expression."
+  },
+  "frontier-nernst-relation": {
+    "scene": "A fictional electrochemical calculation compares two compositions.",
+    "prompt": "Does the quotient determine the loaded device's current?",
+    "reveal": "No. It gives a reversible potential under the specified assumptions; the current depends on additional electrical and kinetic information."
+  },
+  "frontier-control-charts": {
+    "scene": "A virtual quality dashboard reports a point beyond its reference band.",
+    "prompt": "Does that establish a particular fault?",
+    "reveal": "No. It flags an inconsistency with the baseline that needs investigation, rather than proving a specific failure mechanism."
+  },
+  "frontier-frequency-components": {
+    "scene": "A virtual signal combines a low-frequency cosine and higher-frequency sine.",
+    "prompt": "Is the sum necessarily one sinusoid?",
+    "reveal": "No. Different frequencies generally yield a more complex waveform, although each specified component still contributes through linear addition."
+  },
+  "frontier-hobbes-social-contract": {
+    "scene": "A fictional community has no agreed procedure for settling disputes.",
+    "prompt": "Why might its members support shared adjudication?",
+    "reveal": "An enforceable common procedure may reduce uncertainty and recurring conflict, although the scope of its authority requires further justification."
+  },
+  "frontier-mill-liberty": {
+    "scene": "A fictional study space considers restricting harmless private reading choices.",
+    "prompt": "Does majority disapproval settle the moral justification?",
+    "reveal": "No. Under the harm principle a reason connected to harm to others needs to be defended; disapproval does not establish it."
+  },
+  "frontier-prefix-trie": {
+    "scene": "A fictional dictionary stores art and article.",
+    "prompt": "How can it recognize art as a complete word without ending the longer path?",
+    "reveal": "Place a terminal marker on the art node while retaining its descendants; the complete key and prefix roles can coexist."
+  },
+  "frontier-finite-automata": {
+    "scene": "A fictional validator checks even parity of a binary message.",
+    "prompt": "Must it retain every earlier bit?",
+    "reveal": "No. Its two states summarize the parity of the prefix already read, and each transition preserves that interpretation."
+  },
+  "frontier-photoelectric-effect": {
+    "scene": "A virtual photon-energy model varies frequency while retaining the material.",
+    "prompt": "Why can maximum electron energy change?",
+    "reveal": "The energy per photon changes in proportion to frequency, while the stipulated work function remains fixed in this comparison."
+  },
+  "frontier-faraday-induction": {
+    "scene": "A virtual loop experiences a rising magnetic flux.",
+    "prompt": "What does the negative sign represent?",
+    "reveal": "The induced orientation opposes the specified change in flux; reversing the convention reverses the signed representation consistently."
+  },
+  "frontier-genetic-code-translation": {
+    "scene": "A fictional RNA segment changes between two glycine codons.",
+    "prompt": "Does its amino acid assignment necessarily change?",
+    "reveal": "No. Different codons can specify the same amino acid, although this does not establish identical expression or every other biological property."
+  },
+  "frontier-competitive-inhibition": {
+    "scene": "A virtual enzyme response shifts its half-saturation point but retains its asymptotic maximum.",
+    "prompt": "Is this consistent with the stipulated model?",
+    "reveal": "Yes, but other evidence is necessary to identify a real inhibition mechanism; a matching response shape is not proof."
+  },
+  "frontier-coriolis": {
+    "scene": "A virtual rotating-frame model compares identical horizontal motion at different latitudes.",
+    "prompt": "Why can the modeled horizontal deflection differ?",
+    "reveal": "The local horizontal parameter depends on the sine of latitude, including its sign; the model omits other forces."
+  },
+  "frontier-pressure-scale-height": {
+    "scene": "A fictional planet has a warmer uniform atmosphere.",
+    "prompt": "Why does pressure decline more slowly in this model?",
+    "reveal": "At fixed gravity and molar mass, increasing absolute temperature increases scale height and reduces the magnitude of the exponent."
+  },
+  "frontier-monopsony": {
+    "scene": "A fictional buyer raises its uniform price to obtain an additional unit.",
+    "prompt": "Why can marginal expenditure exceed the new price?",
+    "reveal": "The higher price applies to earlier units too, so the expenditure change includes both the added unit and higher previous payments."
+  },
+  "frontier-lorenz-curve": {
+    "scene": "Two fictional distributions have identical total resources but different individual shares.",
+    "prompt": "Can their inequality coefficients differ?",
+    "reveal": "Yes. Equal aggregate totals do not imply equal distributions, and the Lorenz curve depends on relative cumulative shares."
+  },
+  "frontier-intention-to-treat": {
+    "scene": "A fictional randomized study has some participants switch interfaces.",
+    "prompt": "Why might assignment and as-used estimates differ?",
+    "reveal": "Switching may depend on characteristics associated with outcomes, changing the meaning of the comparison beyond the original randomized allocation."
+  },
+  "frontier-equivalence-testing": {
+    "scene": "A fictional comparison gives a broad interval crossing zero and an equivalence margin.",
+    "prompt": "Does it support equivalence by the stated criterion?",
+    "reveal": "No. The interval is not wholly inside the prespecified range, so insufficient precision can prevent an equivalence conclusion."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "frontier-proof-contradiction": {
+    "scene": "A fictional mathematician asserts that there is a smallest positive rational number.",
+    "prompt": "What construction would contradict the claim?",
+    "reveal": "Half of any positive rational is a smaller positive rational, violating the assumed minimality."
+  },
+  "frontier-phase-locking": {
+    "scene": "A fictional pair of periodic signals maintains a fixed nonzero offset.",
+    "prompt": "Could their phases lock despite unequal natural frequencies?",
+    "reveal": "Yes, the modeled coupling can compensate for a small enough mismatch."
+  },
+  "frontier-generating-functions": {
+    "scene": "A fictional inventory counts choices from two categories by combined size.",
+    "prompt": "Why multiply their counting polynomials?",
+    "reveal": "Each coefficient adds the contributions of all allowable pairs whose sizes sum to its degree."
+  },
+  "frontier-activity-coefficients": {
+    "scene": "A fictional solution table assigns different coefficients at equal normalized concentration.",
+    "prompt": "Must the chemical-potential terms coincide?",
+    "reveal": "No, their logarithmic activity contributions differ under the common standard-state convention."
+  },
+  "frontier-finite-element-approximation": {
+    "scene": "A virtual mesh matches the exact field at its two endpoints.",
+    "prompt": "Is the approximation necessarily exact between nodes?",
+    "reveal": "No. A linear interpolant can differ from a curved function in the interior."
+  },
+  "frontier-existential-choice": {
+    "scene": "A fictional learner faces several difficult options after a setback.",
+    "prompt": "Does recognizing constraints make deliberation meaningless?",
+    "reveal": "No. Available choices and reasons for undertaking them remain relevant."
+  },
+  "frontier-bellman-ford": {
+    "scene": "A fictional route graph includes a negative adjustment on a directed edge.",
+    "prompt": "Can an ordinary finite shortest path still exist?",
+    "reveal": "Yes, unless a reachable negative cycle can reduce the relevant path weight without bound."
+  },
+  "frontier-carnot-bound": {
+    "scene": "A fictional engine model changes the cold temperature while retaining the hot temperature.",
+    "prompt": "What happens as the cold temperature increases?",
+    "reveal": "The reversible bound decreases because the cold-to-hot ratio increases."
+  },
+  "frontier-ecological-succession": {
+    "scene": "A fictional survey compares habitats with different retained soil and seed sources.",
+    "prompt": "Does equal time since disturbance imply equal community composition?",
+    "reveal": "No. Different initial conditions and ecological processes can lead to different trajectories."
+  },
+  "frontier-stratigraphic-order": {
+    "scene": "A fictional fault cuts two strata beneath an uncut upper layer.",
+    "prompt": "What would help establish that the top layer postdates faulting?",
+    "reveal": "A contact showing deposition after faulting, rather than merely an uncut layer above the fault's termination."
+  },
+  "frontier-real-interest-rate": {
+    "scene": "A fictional token balance grows while the basket price increases.",
+    "prompt": "Does its nominal growth establish its purchasing-power change?",
+    "reveal": "No. The price-index change must also be included."
+  },
+  "frontier-direct-standardization": {
+    "scene": "A fictional survey compares groups with different age compositions.",
+    "prompt": "Could their crude difference reflect composition rather than within-stratum rates alone?",
+    "reveal": "Yes. Common weights help isolate the chosen composition adjustment."
+  }
+});

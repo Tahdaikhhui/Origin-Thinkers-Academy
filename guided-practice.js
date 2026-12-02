@@ -1772,3 +1772,405 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "An interaction contrast alone does not provide uncertainty or establish causation."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:frontier-contraposition": {
+    "goal": "Distinguish equivalent and nonequivalent directional implications.",
+    "steps": [
+      "Write the contrapositive of the multiple-of-eight claim.",
+      "Prove it using divisibility.",
+      "Give a counterexample to the converse."
+    ],
+    "transfer": "Use residues modulo three to prove that divisibility of n² by three implies divisibility of n by three.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "The converse is not the contrapositive."
+  },
+  "advanced:frontier-exclusive-disjunction": {
+    "goal": "Compare inclusive and exclusive disjunction with parity.",
+    "steps": [
+      "Construct the two-input XOR truth table.",
+      "Verify the compound Boolean expression in each case.",
+      "Compute parity for 1,0,1,1."
+    ],
+    "transfer": "Construct an exactly-one condition for three propositions and compare it with XOR on all eight assignments.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Repeated XOR over three inputs is not an exactly-one test."
+  },
+  "advanced:frontier-linear-controllability": {
+    "goal": "Check reachability through independent input directions.",
+    "steps": [
+      "Trace the two updates for target (3,5).",
+      "Replace A by the identity.",
+      "Identify the unreachable targets in the second model."
+    ],
+    "transfer": "Find the reachable square in the swapping model when both inputs lie in [−1,1].",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Unconstrained reachability is not a guarantee of physical feasibility."
+  },
+  "advanced:frontier-graph-diffusion": {
+    "goal": "Derive conserved and decaying quantities from coupled updates.",
+    "steps": [
+      "Start with (8,2) and α=0.25.",
+      "Compute two updates and verify total conservation.",
+      "Compare the sign of the difference at α=0.75."
+    ],
+    "transfer": "Derive the common equilibrium value from the initial sum of the two nodes.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Conservation of a total does not imply constant individual values."
+  },
+  "advanced:frontier-integration-by-parts": {
+    "goal": "Apply integration by parts and verify the result.",
+    "steps": [
+      "Choose u=x and dv=cos x dx.",
+      "Find the antiderivative and differentiate it.",
+      "Evaluate the integral from zero to π."
+    ],
+    "transfer": "Compute ∫x²eˣ dx using two applications of integration by parts.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A definite integral requires its boundary terms."
+  },
+  "advanced:frontier-singular-values": {
+    "goal": "Connect singular values with rank and inverse sensitivity.",
+    "steps": [
+      "Compute AᵀA for A=diag(5,0.5).",
+      "Find its singular values and their ratio.",
+      "Set the second entry to zero and interpret the null direction."
+    ],
+    "transfer": "Explain why an orthogonal rotation of the output leaves the singular values unchanged.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Eigenvalues of A and singular values need not coincide."
+  },
+  "advanced:frontier-arrhenius-model": {
+    "goal": "Compute hypothetical rate-constant ratios.",
+    "steps": [
+      "Use E_a/R=1200 K and T=300,400 K.",
+      "Compute the log ratio and its exponential.",
+      "Describe why a mechanism change may invalidate the comparison."
+    ],
+    "transfer": "Explain how curvature in a hypothetical ln k versus inverse-temperature plot challenges the constant-parameter model.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A larger rate constant does not determine equilibrium composition."
+  },
+  "advanced:frontier-nernst-relation": {
+    "goal": "Relate dimensionless reaction quotient to reversible potential.",
+    "steps": [
+      "Set E°=1 and coefficient RT/(nF)=0.025.",
+      "Compute E at Q=1 and Q=e².",
+      "Explain why current cannot be inferred."
+    ],
+    "transfer": "Compare logarithmic potential corrections for Q and its reciprocal.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Reversible potential is not loaded-device performance."
+  },
+  "advanced:frontier-control-charts": {
+    "goal": "Interpret monitoring bands without equating them with acceptance criteria.",
+    "steps": [
+      "Compute limits for μ=50,σ=3.",
+      "Classify 41,50,60 relative to the inclusive band.",
+      "Compare with a specification of [45,55]."
+    ],
+    "transfer": "Describe how serial dependence undermines a chart calibrated to independent observations.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "An in-limit observation need not conform to specifications."
+  },
+  "advanced:frontier-frequency-components": {
+    "goal": "Identify frequencies and reconstruct selected signal values.",
+    "steps": [
+      "Identify frequencies of 3cos(2πt)+sin(4πt).",
+      "Evaluate at 0,0.25 and 0.5.",
+      "Explain how changing a phase alters the sum."
+    ],
+    "transfer": "Construct a two-component periodic signal with frequencies two and five and evaluate it at two times.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Angular frequency is not frequency in cycles per unit."
+  },
+  "advanced:frontier-hobbes-social-contract": {
+    "goal": "Distinguish philosophical justification from a historical origin story.",
+    "steps": [
+      "Identify insecurity in the fictional community.",
+      "Explain the proposed role of common authority.",
+      "State a question about limits of authority that remains unresolved."
+    ],
+    "transfer": "Compare justification of common political authority with justification of one particular rule issued by it.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A hypothetical state of nature is not historical evidence."
+  },
+  "advanced:frontier-mill-liberty": {
+    "goal": "Apply the harm principle and identify contested definitions.",
+    "steps": [
+      "Distinguish private choice from interference with another's access.",
+      "Identify evidence relevant to a claim of harm.",
+      "Compare a targeted response with a broad restriction."
+    ],
+    "transfer": "Explain how uncertainty about indirect harm complicates the justification of a restriction.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Disapproval alone does not establish harm."
+  },
+  "advanced:frontier-prefix-trie": {
+    "goal": "Construct prefix structures and distinguish exact lookup.",
+    "steps": [
+      "Draw the trie for art, article, arc.",
+      "Mark all terminal nodes.",
+      "Trace exact lookup and prefix enumeration for ar."
+    ],
+    "transfer": "Compare node counts for four equal-length words with distinct initials versus four sharing a three-symbol prefix.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A traversable prefix need not be stored as a complete key."
+  },
+  "advanced:frontier-finite-automata": {
+    "goal": "Design a finite-state recognizer and verify its invariant.",
+    "steps": [
+      "Draw transitions on zero and one for both states.",
+      "Trace 0011 and 1110.",
+      "Prove the state parity invariant by induction."
+    ],
+    "transfer": "Design a three-state automaton accepting strings whose number of ones is divisible by three.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Finite automata do not retain unrestricted history."
+  },
+  "advanced:frontier-photoelectric-effect": {
+    "goal": "Apply the energy threshold and distinguish frequency from intensity.",
+    "steps": [
+      "Compare photon energies 1,3,5 at work function 2.",
+      "Identify possible emission and compute maximum energies.",
+      "Explain the distinction between photon count and photon energy."
+    ],
+    "transfer": "Compare threshold frequencies for materials with stipulated work functions in ratio two to one.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "More photons need not increase maximum energy per emitted electron."
+  },
+  "advanced:frontier-faraday-induction": {
+    "goal": "Calculate symbolic emf and explain its orientation.",
+    "steps": [
+      "Use N=2 and flux changing 0.1 to 0.4 Wb in three seconds.",
+      "Calculate the average emf and repeat with constant flux.",
+      "State what information is missing for inferring current."
+    ],
+    "transfer": "Compare signs for flux ramps of equal magnitude but opposite directions.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Strong constant flux need not produce emf."
+  },
+  "advanced:frontier-genetic-code-translation": {
+    "goal": "Interpret a small codon table without inferring phenotype.",
+    "steps": [
+      "Read AUG GGU UAA using Met, Gly and stop assignments.",
+      "Replace GGU with GGC and compare assignments.",
+      "Explain why the table cannot establish expression level."
+    ],
+    "transfer": "Distinguish changing a reading frame from substituting a single nucleotide within an existing codon.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A synonymous substitution does not rule out every biological effect."
+  },
+  "advanced:frontier-competitive-inhibition": {
+    "goal": "Compare ideal enzyme-rate curves and their limits.",
+    "steps": [
+      "Compute fractions at normalized substrate 1 and 4 for α=1.",
+      "Repeat for α=2.",
+      "Compare half-saturation and limiting values."
+    ],
+    "transfer": "Explain how changing V_max would differ from the stipulated competitive model.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A curve fit is not proof of a biochemical mechanism."
+  },
+  "advanced:frontier-coriolis": {
+    "goal": "Interpret the rotation parameter and reference frame.",
+    "steps": [
+      "Calculate f/Ω at 0°,30°,90°.",
+      "Repeat at −30° and compare signs.",
+      "Identify two other influences on real geophysical flows."
+    ],
+    "transfer": "Explain geometrically how perpendicular acceleration changes direction without changing instantaneous speed.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Coriolis alone does not determine actual flow direction or speed."
+  },
+  "advanced:frontier-pressure-scale-height": {
+    "goal": "Derive and interpret the hydrostatic exponential.",
+    "steps": [
+      "Compute pressure fractions at 0,H,2H.",
+      "Compare a fixed altitude when H doubles.",
+      "Explain why temperature varying with height alters the model."
+    ],
+    "transfer": "Compare scale heights of gases with molar masses in ratio two to one at fixed T and g.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A scale height is not the physical top of an atmosphere."
+  },
+  "advanced:frontier-monopsony": {
+    "goal": "Derive marginal expenditure and distinguish it from price.",
+    "steps": [
+      "Use w=6+2q and v=18.",
+      "Find the modeled buyer quantity and price.",
+      "Compare the competitive benchmark and identify omitted institutional factors."
+    ],
+    "transfer": "Compare the two quantities when stipulated marginal benefit increases by four.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "A benchmark does not identify real labor-market conditions."
+  },
+  "advanced:frontier-lorenz-curve": {
+    "goal": "Construct a Lorenz curve and interpret its limitations.",
+    "steps": [
+      "Sort 1,1,4 and compute cumulative shares.",
+      "Draw the piecewise linear Lorenz curve.",
+      "Compare with 2,2,2 and explain what is omitted."
+    ],
+    "transfer": "Prove that multiplying every value by the same positive factor leaves the Lorenz curve unchanged.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Inequality arithmetic alone does not establish fairness."
+  },
+  "advanced:frontier-intention-to-treat": {
+    "goal": "Distinguish assignment effects from receipt effects.",
+    "steps": [
+      "Define hypothetical assignment and receipt estimands.",
+      "Explain where a switcher enters each descriptive comparison.",
+      "Identify evidence needed for causal interpretation of receipt."
+    ],
+    "transfer": "Explain why excluding participants with missing outcomes can compromise an assignment-based analysis.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Original grouping does not resolve missing outcomes."
+  },
+  "advanced:frontier-equivalence-testing": {
+    "goal": "Distinguish evidence of equivalence from absence of evidence of difference.",
+    "steps": [
+      "Use margin ±3 and intervals [−2,2], [−4,1], [0.5,2.5].",
+      "Classify each using strict containment.",
+      "Explain why margin choice needs scientific justification."
+    ],
+    "transfer": "Compare the effect of increased interval width on conventional difference testing and equivalence testing.",
+    "criteria": "Show your reasoning, verify the result independently, and specify the assumptions and limitations.",
+    "hint": "Nonsignificance is not proof of equivalence."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:frontier-proof-contradiction": {
+    "goal": "Identify the negated assumption and derive a contradiction.",
+    "steps": [
+      "Assume a smallest positive rational r.",
+      "Construct r/2 and verify positivity and rationality.",
+      "Identify the contradictory inequality."
+    ],
+    "transfer": "Prove by contradiction that there is no largest negative rational number.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Unlikelihood is not logical inconsistency."
+  },
+  "advanced:frontier-phase-locking": {
+    "goal": "Find locking conditions and compare local stability.",
+    "steps": [
+      "Set Δω=0.5,K=1.",
+      "Find the two solutions on [0,π] and evaluate derivative signs.",
+      "Increase Δω to 1.5 and explain why no fixed point remains."
+    ],
+    "transfer": "Explain why the derivative test is inconclusive at Δω=K.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Synchronization does not require identical phases."
+  },
+  "advanced:frontier-generating-functions": {
+    "goal": "Use coefficient extraction to count additive combinations.",
+    "steps": [
+      "Multiply (1+z+z²)(1+z²).",
+      "Find the coefficient of z² and enumerate the choices.",
+      "Remove the constant term from the first factor and recalculate."
+    ],
+    "transfer": "Use a generating polynomial to count ordered triples of values from zero through two with total three.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "A formal series need not converge for every numerical argument."
+  },
+  "advanced:frontier-activity-coefficients": {
+    "goal": "Calculate stipulated activities and interpret nonideality.",
+    "steps": [
+      "Compare γ=0.5 and 1.2 at c/c°=0.4.",
+      "Calculate both activities and their ratio.",
+      "Explain why one coefficient should not be extrapolated without evidence."
+    ],
+    "transfer": "Find two combinations of positive normalized concentration and coefficient with the same activity.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Equal concentrations need not have equal activities."
+  },
+  "advanced:frontier-finite-element-approximation": {
+    "goal": "Construct linear interpolation and calculate its error.",
+    "steps": [
+      "Interpolate x² on [0,1].",
+      "Find the midpoint error.",
+      "Insert a node at 0.5 and compare interpolation at 0.25."
+    ],
+    "transfer": "Distinguish interpolation error from error caused by an incorrect governing equation.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Mesh refinement alone does not validate a real engineering simulation."
+  },
+  "advanced:frontier-existential-choice": {
+    "goal": "Analyze situated choice without minimizing material constraints.",
+    "steps": [
+      "Identify the constraints in the fictional situation.",
+      "List genuinely available choices.",
+      "Distinguish responsibility for a choice from control of all consequences."
+    ],
+    "transfer": "Compare situated agency with the claim that a person's social role entirely determines their future projects.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Existential freedom is not unlimited practical power."
+  },
+  "advanced:frontier-bellman-ford": {
+    "goal": "Trace edge relaxation and distinguish negative edges from cycles.",
+    "steps": [
+      "Trace relaxation for the given three edges.",
+      "Verify the best route to B by enumeration.",
+      "Add B→A=1 and calculate the resulting cycle weight."
+    ],
+    "transfer": "Explain why an unreachable negative cycle does not affect shortest distances from the chosen source.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "A negative edge does not establish a negative cycle."
+  },
+  "advanced:frontier-carnot-bound": {
+    "goal": "Calculate a reversible bound and distinguish it from performance.",
+    "steps": [
+      "Compute efficiency for hot 600 K and cold 300,400 K.",
+      "Compare the reversible rejected-heat fractions.",
+      "Explain why neither result gives output power."
+    ],
+    "transfer": "Find the hot temperature required for a reversible bound of one third with cold reservoir 300 K.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "An upper bound is not measured engineering efficiency."
+  },
+  "advanced:frontier-ecological-succession": {
+    "goal": "Compare succession trajectories without assuming a fixed endpoint.",
+    "steps": [
+      "Describe the two hypothetical initial substrates.",
+      "Identify two mechanisms influencing colonization.",
+      "Explain why final richness alone cannot establish a causal trajectory."
+    ],
+    "transfer": "Design a fictional observation schedule distinguishing richness from turnover in species identities.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Succession is not a guaranteed progression toward one universal community."
+  },
+  "advanced:frontier-stratigraphic-order": {
+    "goal": "Construct partial event orders and state their assumptions.",
+    "steps": [
+      "Order A and B by undisturbed superposition.",
+      "Place a fault cutting both after deposition.",
+      "Identify evidence needed to order the uncut layer C relative to faulting."
+    ],
+    "transfer": "Construct two plausible event histories having the same relative layer order but different durations.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Relative order does not establish elapsed duration."
+  },
+  "advanced:frontier-real-interest-rate": {
+    "goal": "Compute real changes under a specified index.",
+    "steps": [
+      "Find real growth when nominal growth is 12% and prices rise 8%.",
+      "Compare with the subtraction approximation.",
+      "Explain how a different basket could give a different result."
+    ],
+    "transfer": "Find the nominal growth preserving purchasing power when the stipulated price index rises 15%.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Subtracting price growth is an approximation."
+  },
+  "advanced:frontier-direct-standardization": {
+    "goal": "Calculate standardized rates and interpret their limits.",
+    "steps": [
+      "Use A rates 0.1,0.5 and B rates 0.2,0.4.",
+      "Calculate standardized rates using equal weights.",
+      "Repeat with weights 0.75,0.25 and compare."
+    ],
+    "transfer": "Construct two groups with identical stratum-specific rates but different crude rates solely due to composition.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Standardized and crude rates are different quantities."
+  }
+});
