@@ -701,7 +701,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_label("Discipline")).to_have_value("Ethics & Civilization")
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==384 and len({l["id"] for l in lessons})==384
+            assert len(lessons)==396 and len({l["id"] for l in lessons})==396
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
@@ -949,7 +949,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator("#advanced-pathways")).to_be_focused()
             evidence=isolated.get_by_role("region",name="Curriculum Evidence Map")
             expect(evidence.locator(".evidence-entry")).to_have_count(12)
-            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 384
+            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 396
             isolated.goto(url+"#advanced/home")
             expect(isolated.locator(".thinking-grid button")).to_have_count(12)
             isolated.get_by_role("button",name="Formal reasoning",exact=True).click()

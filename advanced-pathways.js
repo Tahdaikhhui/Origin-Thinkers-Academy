@@ -6894,3 +6894,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Deadweight loss and foregone gains from trade",
   "research": "Differential attrition and missing follow-up outcomes"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-structure-explanation',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original dynamics and decision lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "dynamics-falsifiability",
+    "title": "Falsifiability and discriminating predictions",
+    "level": "Research",
+    "body": "A testable empirical hypothesis constrains what observations would count against it. Falsifiability, associated with Karl Popper's philosophy of science, emphasizes the importance of exposing hypotheses to possible failure instead of accommodating every conceivable result. Actual tests often involve auxiliary assumptions about instruments, background conditions and the connection between theory and observation. Consequently, a surprising result need not uniquely identify which assumption failed. A productive investigation specifies competing explanations, states predictions in advance, and checks measurement reliability. Passing a demanding test may strengthen confidence, but does not logically prove a universal empirical hypothesis. Not every meaningful question is an empirical scientific hypothesis.\n\nWorked example: A fictional cooling model predicts that a specimen's temperature will fall by at least five degrees under specified conditions. A reliable observation of only one degree would conflict with that prediction.\n\nCase analysis: A virtual researcher explains every possible temperature change as confirmation of the same hypothesis. Does this strategy distinguish the hypothesis from its competitors? No. If every possible outcome is treated as confirmation, the stated test has no discriminating power.",
+    "example": "A fictional cooling model predicts that a specimen's temperature will fall by at least five degrees under specified conditions. A reliable observation of only one degree would conflict with that prediction.",
+    "task": "Specify a measurable prediction for the cooling model. Describe an observation that conflicts with it. Identify one instrument assumption that should be checked.",
+    "question": "What improves the empirical testability of a hypothesis?",
+    "options": [
+      "Specifying observations that would count against it",
+      "Treating every result as support",
+      "Eliminating all alternative explanations by definition"
+    ],
+    "answer": 0,
+    "why": "Predictions that exclude possible observations make empirical tests capable of challenging a hypothesis.",
+    "objective": "Specify a measurable prediction for the cooling model. Identify one instrument assumption that should be checked.",
+    "misconception": "An unsuccessful prediction can challenge auxiliary assumptions as well as a focal theory.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "dynamics-saddle-node",
+    "title": "Saddle-node bifurcations and disappearing equilibria",
+    "level": "Research",
+    "body": "A bifurcation is a qualitative change in the dynamics of a system as a parameter varies. In the simple continuous-time model dx/dt=μ−x², equilibria satisfy x²=μ. For positive μ there are two equilibria, at positive and negative square roots of μ. The derivative of the right-hand side with respect to x is −2x, making the positive equilibrium locally attracting and the negative one locally repelling. At μ=0 the two equilibria meet; for negative μ neither remains real. This is a standard local saddle-node model. It illustrates how gradual parameter variation can eliminate an equilibrium, although actual complex systems require additional evidence before identifying such a transition.\n\nWorked example: At μ=4, the equilibria are x=2 and x=−2. The local derivatives are −4 and 4 respectively, so only x=2 is locally attracting.\n\nCase analysis: A simulated system follows its attracting equilibrium as μ decreases through zero. Can it continue following the same real equilibrium branch into negative μ? No. The equilibrium equation has no real solution for negative μ.",
+    "example": "At μ=4, the equilibria are x=2 and x=−2. The local derivatives are −4 and 4 respectively, so only x=2 is locally attracting.",
+    "task": "Solve the equilibrium equation for μ=9. Calculate the derivative at both equilibria. Sketch the equilibrium branches as μ approaches zero.",
+    "question": "Which equilibrium is locally attracting when μ=9?",
+    "options": [
+      "x=−3",
+      "x=3",
+      "Both equilibria"
+    ],
+    "answer": 1,
+    "why": "The derivative at x=3 equals −6, indicating local attraction.",
+    "objective": "Solve the equilibrium equation for μ=9. Sketch the equilibrium branches as μ approaches zero.",
+    "misconception": "Disappearing equilibria are distinct from every kind of instability or tipping behavior.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "dynamics-simpson-rule",
+    "title": "Simpson's rule and quadratic quadrature",
+    "level": "Research",
+    "body": "Simpson's rule approximates a definite integral using a quadratic interpolating polynomial through three equally spaced points. For an interval [a,b] with midpoint m, the rule gives (b−a)[f(a)+4f(m)+f(b)]/6. The composite version applies the rule to consecutive pairs of equal-width subintervals and therefore requires an even number of subintervals. Despite being derived from quadratic interpolation, the rule integrates cubic polynomials exactly because of symmetry. For functions with a continuous bounded fourth derivative, composite Simpson error decreases proportionally to the fourth power of step size under standard assumptions. Discontinuities and singularities require different treatment or careful subdivision.\n\nWorked example: For f(x)=x⁴ on [0,2], one Simpson panel gives (2/6)(0+4×1+16)=20/3, whereas the exact integral is 32/5.\n\nCase analysis: A fictional numerical analyst uses three samples to estimate the integral of a highly irregular function. Does Simpson's rule guarantee exactness merely because three samples are available? No. Exactness depends on the function class; a general irregular integrand can have substantial error.",
+    "example": "For f(x)=x⁴ on [0,2], one Simpson panel gives (2/6)(0+4×1+16)=20/3, whereas the exact integral is 32/5.",
+    "task": "Evaluate f at the three nodes in the example. Compute the exact integral using the power rule. Compare absolute errors with a two-interval trapezoidal estimate.",
+    "question": "What is the Simpson estimate in the worked example?",
+    "options": [
+      "32/5",
+      "20/3",
+      "8"
+    ],
+    "answer": 1,
+    "why": "The weighted sum is twenty, multiplied by one third.",
+    "objective": "Evaluate f at the three nodes in the example. Compare absolute errors with a two-interval trapezoidal estimate.",
+    "misconception": "Composite Simpson quadrature requires an even number of equal subintervals in this formulation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "dynamics-langmuir-adsorption",
+    "title": "Langmuir adsorption and finite surface capacity",
+    "level": "Research",
+    "body": "The ideal Langmuir adsorption model describes occupancy of equivalent independent surface sites by adsorbing particles. At equilibrium the fractional coverage θ can be expressed as KP/(1+KP) for a gas pressure P and a positive adsorption constant K at fixed temperature. The model assumes a single occupied layer, equivalent sites and negligible lateral interactions. At low KP, coverage is approximately proportional to pressure; at high KP, coverage approaches one because available sites become scarce. Half coverage occurs at KP=1. Actual surfaces can contain multiple site types, cooperative interactions or multilayer adsorption, so fitting this simple equation does not establish its microscopic assumptions.\n\nWorked example: If K=2 per bar and P=0.5 bar, KP=1 and predicted surface coverage is one half.\n\nCase analysis: A hypothetical adsorption experiment doubles pressure when a surface is already nearly saturated. Should the occupied fraction necessarily double? No. The ideal occupancy approaches a finite upper limit of one, so additional pressure has diminishing effect.",
+    "example": "If K=2 per bar and P=0.5 bar, KP=1 and predicted surface coverage is one half.",
+    "task": "Calculate coverage for KP=0.1,1 and 10. Compare the changes in coverage across these values. Identify two assumptions that real surfaces might violate.",
+    "question": "What is fractional coverage when KP=3?",
+    "options": [
+      "0.25",
+      "0.75",
+      "3"
+    ],
+    "answer": 1,
+    "why": "Substitute three into KP/(1+KP) to obtain three quarters.",
+    "objective": "Calculate coverage for KP=0.1,1 and 10. Identify two assumptions that real surfaces might violate.",
+    "misconception": "Adsorption capacity is finite in the single-layer model.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "dynamics-cantilever-deflection",
+    "title": "Cantilever beam deflection and bending stiffness",
+    "level": "Research",
+    "body": "In the small-deflection Euler–Bernoulli model, a slender homogeneous cantilever beam fixed at one end and carrying a transverse point load F at its free end has tip deflection FL³/(3EI), where L is length, E is Young's modulus and I is the second moment of cross-sectional area about the bending axis. The cubic length dependence means longer beams can deflect much more under the same load. The result assumes linear elasticity, an ideal fixed support, constant bending stiffness and negligible shear deformation. Short thick beams, large rotations, yielding and imperfect supports can require other models. Deflection alone does not determine whether a component is safe.\n\nWorked example: A fictional cantilever has F=10 N, L=1 m and EI=1000 N·m². Its ideal tip deflection is 10/3000 m, about 3.33 mm.\n\nCase analysis: A virtual designer doubles the length while keeping load and bending stiffness fixed. Does the ideal tip deflection merely double? No. It increases eightfold because length enters the formula cubed.",
+    "example": "A fictional cantilever has F=10 N, L=1 m and EI=1000 N·m². Its ideal tip deflection is 10/3000 m, about 3.33 mm.",
+    "task": "Compute the example deflection in millimetres. Repeat with length 0.5 m. Describe the assumptions behind the comparison.",
+    "question": "By what factor does tip deflection change if length doubles?",
+    "options": [
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "why": "The cubic length dependence gives 2³=8.",
+    "objective": "Compute the example deflection in millimetres. Describe the assumptions behind the comparison.",
+    "misconception": "The beam equation is not a complete structural safety assessment.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "dynamics-higher-order-desires",
+    "title": "Higher-order desires and autonomy",
+    "level": "Research",
+    "body": "In Harry Frankfurt's account of personhood and freedom of the will, a first-order desire concerns performing an action, whereas a second-order desire concerns having a particular first-order desire. A second-order volition is more specific: the person wants a certain first-order desire to become effective in action. This distinction helps describe inner conflicts in which someone has an impulse but does not identify with its governing role. Frankfurt's analysis is influential but contested; critics ask whether higher-order endorsement can itself result from manipulation, social pressures or further unexamined desires. The framework clarifies one dimension of autonomy without settling every question about responsibility or freedom.\n\nWorked example: A fictional learner wants to abandon a difficult study task, yet also wants the desire to understand the material to govern the eventual choice. These desires operate at different levels.\n\nCase analysis: A hypothetical agent experiences an impulse and immediately acts on it, without considering whether it should guide action. Does the impulse alone establish a second-order volition? No. A second-order volition concerns which first-order desire the agent wants to be effective.",
+    "example": "A fictional learner wants to abandon a difficult study task, yet also wants the desire to understand the material to govern the eventual choice. These desires operate at different levels.",
+    "task": "Identify the first-order desires in the learner case. Describe a possible second-order volition. Explain a limitation of treating endorsement alone as autonomy.",
+    "question": "What distinguishes a second-order volition in Frankfurt's account?",
+    "options": [
+      "Wanting a particular desire to govern one's action",
+      "Having no desires",
+      "Acting on every immediate impulse"
+    ],
+    "answer": 0,
+    "why": "The relevant higher-order commitment concerns which desire becomes effective as the will.",
+    "objective": "Identify the first-order desires in the learner case. Explain a limitation of treating endorsement alone as autonomy.",
+    "misconception": "Having a second-order desire is not necessarily the same as forming a second-order volition.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "dynamics-kruskal-mst",
+    "title": "Kruskal's algorithm and minimum spanning trees",
+    "level": "Research",
+    "body": "A minimum spanning tree of a connected undirected weighted graph connects every vertex without cycles while minimizing total edge weight. Kruskal's algorithm sorts edges by nondecreasing weight and adds an edge whenever its endpoints belong to different components of the growing forest. A disjoint-set structure can track these components efficiently. The cut property justifies adding a lightest edge crossing a suitable cut that respects the current forest. Equal weights can produce multiple different minimum spanning trees with the same total weight. For a disconnected graph, the algorithm instead produces a minimum spanning forest. A spanning tree optimizes total connection cost, not necessarily individual shortest paths.\n\nWorked example: For a triangle with edge weights AB=1, BC=2 and AC=4, Kruskal selects AB and BC for total weight three and rejects AC because it would create a cycle.\n\nCase analysis: A virtual network planner adds the cheapest remaining edge even though its endpoints are already connected. Should that edge be accepted by Kruskal's algorithm? No. Its addition would create a cycle in the current forest.",
+    "example": "For a triangle with edge weights AB=1, BC=2 and AC=4, Kruskal selects AB and BC for total weight three and rejects AC because it would create a cycle.",
+    "task": "Sort the triangle edges by weight. Trace the component merges. Explain why the last edge is rejected.",
+    "question": "What is the minimum spanning tree weight in the triangle example?",
+    "options": [
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": 0,
+    "why": "The two smallest edges connect all three vertices without a cycle, giving one plus two.",
+    "objective": "Sort the triangle edges by weight. Explain why the last edge is rejected.",
+    "misconception": "A minimum spanning tree is not a shortest-path tree in general.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "dynamics-lorentz-force",
+    "title": "Magnetic Lorentz force and circular particle motion",
+    "level": "Research",
+    "body": "A charged particle moving in a magnetic field experiences the magnetic part of the Lorentz force q(v×B). The force magnitude is |q|vB sin θ, where θ is the angle between velocity and field. Because the magnetic force is perpendicular to velocity, it does no work on a point charge and cannot change its kinetic energy by itself. For perpendicular entry into a uniform magnetic field, with no other force and nonrelativistic motion, the particle follows a circle of radius mv/(|q|B). A velocity component parallel to the field produces a helical trajectory instead. The sign of the charge reverses the direction of magnetic deflection.\n\nWorked example: For a hypothetical particle with fixed mass and charge, doubling its perpendicular speed while keeping field strength constant doubles the radius of its circular path.\n\nCase analysis: A simulated charged particle moves exactly parallel to a uniform magnetic field. Does the magnetic field exert a nonzero Lorentz force on it? No. The cross product vanishes for parallel vectors.",
+    "example": "For a hypothetical particle with fixed mass and charge, doubling its perpendicular speed while keeping field strength constant doubles the radius of its circular path.",
+    "task": "State the perpendicular-entry force balance. Derive radius from centripetal acceleration. Explain why the magnetic force does no work.",
+    "question": "What happens to the circular radius when field strength doubles at fixed speed?",
+    "options": [
+      "It doubles",
+      "It halves",
+      "It remains constant"
+    ],
+    "answer": 1,
+    "why": "Radius is inversely proportional to magnetic field strength in the stated model.",
+    "objective": "State the perpendicular-entry force balance. Explain why the magnetic force does no work.",
+    "misconception": "Magnetic deflection alone does not accelerate a point charge in the sense of increasing speed.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "dynamics-founder-effect",
+    "title": "Founder effects and sampling of genetic diversity",
+    "level": "Research",
+    "body": "A founder effect occurs when a newly established population begins with a limited subset of the genetic variation in its source population. If founders are a small sample, their allele frequencies can differ from the source simply by chance. For an idealized random independent sample of n allele copies from a source with frequency p, the count of a particular allele follows a binomial distribution. Its expected sampled frequency remains p, but sampling variance is p(1−p)/n. Related founders, nonrandom migration and subsequent selection can violate this ideal model. A founder effect is a demographic sampling mechanism, not evidence that an allele has adaptive value.\n\nWorked example: If the source frequency is 0.25 and four independent allele copies found a population, the probability that none carries the allele is 0.75⁴≈0.316.\n\nCase analysis: A fictional island population has an allele frequency very different from that of its source after a small founding event. Does the difference alone prove natural selection favored the allele? No. Random sampling at founding can produce a frequency difference without selection.",
+    "example": "If the source frequency is 0.25 and four independent allele copies found a population, the probability that none carries the allele is 0.75⁴≈0.316.",
+    "task": "Calculate the illustrative probability of absence. Repeat with eight independent allele copies. Explain how sampling size changes uncertainty.",
+    "question": "What is the probability of missing a frequency-0.25 allele in four independent sampled copies?",
+    "options": [
+      "0.25",
+      "0.316 approximately",
+      "0.75"
+    ],
+    "answer": 1,
+    "why": "Each copy misses the allele with probability 0.75, and independence gives the fourth power.",
+    "objective": "Calculate the illustrative probability of absence. Explain how sampling size changes uncertainty.",
+    "misconception": "A founder effect does not imply that a sampled allele is advantageous.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "dynamics-sediment-settling",
+    "title": "Sediment settling and the Stokes regime",
+    "level": "Research",
+    "body": "A small isolated spherical particle settling slowly in a still Newtonian fluid reaches terminal speed when its submerged weight is balanced by viscous drag. In the creeping-flow Stokes regime, the settling speed is 2(ρp−ρf)gr²/(9μ), where particle and fluid densities are ρp and ρf, radius is r, and dynamic viscosity is μ. This model assumes a sufficiently small particle Reynolds number, a dilute suspension and negligible wall effects. It predicts a quadratic dependence on radius. Natural sediment grains may be irregular, aggregate, encounter turbulence or interact with neighboring particles, limiting the model's direct applicability.\n\nWorked example: Two hypothetical spherical grains with the same density settle in the same fluid under creeping-flow conditions. If one has twice the radius, its predicted terminal speed is four times greater.\n\nCase analysis: A virtual sediment model applies the Stokes formula to much larger grains moving in turbulent flow. Is the same quadratic radius scaling guaranteed? No. Outside the creeping-flow regime, drag behavior differs and the Stokes assumptions fail.",
+    "example": "Two hypothetical spherical grains with the same density settle in the same fluid under creeping-flow conditions. If one has twice the radius, its predicted terminal speed is four times greater.",
+    "task": "Write the balance of buoyancy-adjusted weight and drag. Compare settling speeds for radii r and 3r. Explain how viscosity influences speed.",
+    "question": "By what factor does settling speed change when radius doubles within the model?",
+    "options": [
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "why": "The formula contains r², so doubling radius multiplies speed by four.",
+    "objective": "Write the balance of buoyancy-adjusted weight and drag. Explain how viscosity influences speed.",
+    "misconception": "Stokes settling is not a general law for turbulent or interacting sediment grains.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "dynamics-laspeyres-index",
+    "title": "Laspeyres price indices and fixed-basket weighting",
+    "level": "Research",
+    "body": "A Laspeyres price index compares the cost of a base-period basket at current prices with its cost at base-period prices. Its index value is 100 times the ratio of these two costs, holding base-period quantities fixed. This isolates the price change for that particular basket but does not account directly for consumers substituting away from goods that become relatively expensive. The Paasche index instead weights using current-period quantities, so the two measures can differ. Neither an arbitrary two-good example nor a fixed-basket index alone captures every change in welfare, product quality or availability. Interpretation requires explicit basket definitions and comparable price observations.\n\nWorked example: A fictional base basket has two units of A at price 5 and one unit of B at price 10. At new prices 6 and 12, the basket cost rises from 20 to 24, giving index 120.\n\nCase analysis: A hypothetical household replaces an expensive good with a cheaper substitute after relative prices change. Does a Laspeyres index immediately replace the base quantities with the household's new quantities? No. The Laspeyres calculation holds base-period quantities fixed.",
+    "example": "A fictional base basket has two units of A at price 5 and one unit of B at price 10. At new prices 6 and 12, the basket cost rises from 20 to 24, giving index 120.",
+    "task": "Compute both basket costs in the example. Change the current price of B to eight and recompute. Explain the difference between index points and percent change from the base.",
+    "question": "What is the index in the worked example?",
+    "options": [
+      "100",
+      "120",
+      "24"
+    ],
+    "answer": 1,
+    "why": "Divide the current basket cost twenty-four by the base cost twenty, then multiply by one hundred.",
+    "objective": "Compute both basket costs in the example. Explain the difference between index points and percent change from the base.",
+    "misconception": "Fixed-basket price change is not automatically a complete cost-of-living measure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "dynamics-interrupted-time-series",
+    "title": "Interrupted time series and intervention trends",
+    "level": "Research",
+    "body": "An interrupted time series evaluates whether an outcome's level or trend changes around a specified intervention time. A simple segmented regression models an existing time trend, an indicator for the post-intervention period and a term for elapsed time after intervention. With appropriate coding, the indicator coefficient represents the immediate level change and the elapsed-time coefficient represents a slope change. Serial correlation, seasonality, changes in measurement and concurrent events can undermine naive interpretations. A comparison series may improve the design if its assumptions are plausible. Estimating a discontinuity in time does not alone demonstrate that the intervention caused it.\n\nWorked example: A fictional program has an estimated pre-intervention trend of two units per month, an immediate increase of five and a slope change of minus one. The modeled post-intervention trend becomes one unit per month.\n\nCase analysis: A hypothetical school introduces a new curriculum on the same day that its assessment method changes. Can an observed level shift automatically be attributed solely to the curriculum? No. The assessment change is a competing explanation for the discontinuity.",
+    "example": "A fictional program has an estimated pre-intervention trend of two units per month, an immediate increase of five and a slope change of minus one. The modeled post-intervention trend becomes one unit per month.",
+    "task": "Define the time, post-intervention and elapsed-time variables. Calculate the new trend in the example. Identify one concurrent event and one time-series error concern.",
+    "question": "What is the post-intervention slope in the worked example?",
+    "options": [
+      "−1 unit/month",
+      "1 unit/month",
+      "7 units/month"
+    ],
+    "answer": 1,
+    "why": "The original slope two plus slope change minus one gives one unit per month.",
+    "objective": "Define the time, post-intervention and elapsed-time variables. Identify one concurrent event and one time-series error concern.",
+    "misconception": "A before-and-after trend model is not itself proof of causal identification.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Falsifiability and discriminating predictions",
+  "systems": "Saddle-node bifurcations and disappearing equilibria",
+  "quant": "Simpson's rule and quadratic quadrature",
+  "science": "Langmuir adsorption and finite surface capacity",
+  "build": "Cantilever beam deflection and bending stiffness",
+  "human": "Higher-order desires and autonomy",
+  "compute": "Kruskal's algorithm and minimum spanning trees",
+  "physical": "Magnetic Lorentz force and circular particle motion",
+  "bio": "Founder effects and sampling of genetic diversity",
+  "earth": "Sediment settling and the Stokes regime",
+  "economics": "Laspeyres price indices and fixed-basket weighting",
+  "research": "Interrupted time series and intervention trends"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-dynamics-decision',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
