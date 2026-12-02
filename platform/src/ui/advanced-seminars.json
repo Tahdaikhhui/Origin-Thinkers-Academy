@@ -1715,6 +1715,110 @@
       ],
       "exercise": "For four hypothetical participants and per-person benefit 0.3, calculate private and collective marginal gains. Compare zero and four contributions.",
       "answer": "Private gain is 0.3−1=−0.7. Collective gain per contribution is 4×0.3−1=0.2. Zero contributions yield zero aggregate change, while four produce 0.8 aggregate gain, or 0.2 per participant under equal contribution."
+    },
+    {
+      "id": "inquiry-conditional-independence",
+      "field": "Logic & reasoning",
+      "title": "Conditional independence and evidence factorization: foundations and verification",
+      "intro": "A synthetic archive pools reports from two environments with different event rates. Distinguish conditional from marginal independence through explicit factorization.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Two events A and B are conditionally independent given C with positive probability when P(A∩B|C)=P(A|C)P(B|C). The condition matters: dependence can arise when a population combines distinct subgroups, even when events are independent within every subgroup. Conversely conditioning on a shared consequence can create an association. Independence is a property of the specified probability model and should not be confused with disjointness, which means two events cannot occur together."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Consider two equally common fictional environments. In the first, events A and B independently have probability 0.8 each; in the second they independently have probability 0.2 each. The marginal probabilities of both events are 0.5, but the joint probability is (0.64+0.04)/2=0.34 rather than 0.25. They are conditionally independent within each environment but not marginally independent. Multiplying marginal probabilities would understate the chance of observing both in this mixture."
+        },
+        {
+          "heading": "Conditioning and a common consequence",
+          "text": "Suppose A and B are independent fair binary events and C occurs whenever at least one occurs. Given C, three outcomes remain equally probable: A only, B only and both. Then P(A|C)=P(B|C)=2/3 and P(A∩B|C)=1/3, not 4/9. Conditioning on this common consequence induces dependence even though A and B were originally independent. The direction of a change in association depends on the conditioning structure, not a universal rule."
+        },
+        {
+          "heading": "Audit the proposed evidence model",
+          "text": "A probability calculation must name the events, population and conditioning information. If two sources share an underlying observation, treating them as independent may count the same evidence twice. A common cause can also make two apparently distinct measurements correlated. Conversely, conditioning on a selected subset may introduce a new association. A defensible analysis specifies the proposed dependency structure, compares alternative explanations and checks the assumptions before multiplying likelihoods. The numerical examples establish mathematical possibilities, not the actual dependence of real observations."
+        }
+      ],
+      "exercise": "Compute each marginal probability. Compute the pooled joint probability. Compare with the marginal product and state what can be concluded.",
+      "answer": "P(A)=P(B)=0.4. Joint=(0.36+0.04)/2=0.20. Marginal product=0.16; the events are not marginally independent."
+    },
+    {
+      "id": "inquiry-covariance-correlation",
+      "field": "Mathematics & statistics",
+      "title": "Covariance, correlation and linear dependence: foundations and verification",
+      "intro": "A virtual dataset has perfectly symmetric curved dependence. Calculate and interpret population covariance and correlation, including nonlinear counterexamples.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Covariance measures the average product of two centered deviations. In a finite equally weighted population, cov(X,Y)=Σ(xᵢ−μx)(yᵢ−μy)/n. A positive value means large values tend to occur together in this centered product sense, while a negative value indicates opposite signs tend to occur together. Covariance has units equal to the product of the variables' units. Correlation standardizes it by dividing by both positive standard deviations, producing a dimensionless measure between −1 and 1."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For x=(1,2,3), y=(2,4,6), the centered vectors are (−1,0,1) and (−2,0,2). Their population covariance is 4/3; their standard deviations are √(2/3) and √(8/3), giving correlation one. Adding a constant to a variable does not alter centered deviations. Multiplying one variable by a negative constant reverses the correlation sign. Zero correlation does not imply independence in general, because nonlinear dependence can leave the centered product average equal to zero."
+        },
+        {
+          "heading": "Connect covariance with a geometric angle",
+          "text": "Centered observations can be treated as vectors in Euclidean space. Their dot product divided by the number of observations gives population covariance. Dividing the dot product by the product of their Euclidean lengths gives correlation. This is the cosine of the angle between nonzero centered vectors, explaining both the bound and the possibility of zero correlation between orthogonal centered vectors. A constant variable has a zero centered vector, so its ordinary correlation is undefined."
+        },
+        {
+          "heading": "Interpret before modeling",
+          "text": "The correlation coefficient summarizes linear association and can be affected by extreme observations, restricted ranges, mixtures of groups and measurement errors. A scatterplot and relevant subgroup analysis may reveal patterns hidden by the scalar summary. A strong correlation does not identify a causal mechanism; an underlying common cause or selection process may generate association. A report should specify the denominator convention, units and data-generating assumptions, and distinguish the descriptive statistic from any proposed causal or predictive model."
+        }
+      ],
+      "exercise": "Compute both means. Compute population covariance. Explain why independence does not follow.",
+      "answer": "μx=0; μy=8/3. Products cancel, so covariance=0. Y=X² exactly; knowing X determines Y despite zero correlation."
+    },
+    {
+      "id": "inquiry-prefix-codes",
+      "field": "Computer science & AI",
+      "title": "Prefix codes and uniquely decodable representation: foundations and verification",
+      "intro": "A virtual archive encodes several symbols using variable-length bit strings. Check prefix validity, decode strings and calculate expected code length.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A binary prefix code assigns a finite bit string to each symbol so that no assigned codeword is a prefix of another. This property permits immediate decoding by traversing a binary tree from the root until a leaf is reached, then returning to the root for the next symbol. Without a prefix condition, some codes may still be uniquely decodable, but immediate parsing is not guaranteed. Code validity must be checked separately from expected length and actual implementation overhead."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Consider symbols A,B,C with probabilities 0.5,0.25,0.25 and codewords 0,10,11. Expected length is 0.5×1+0.25×2+0.25×2=1.5 bits. Its entropy is also 1.5 bits for this particular source, so it attains the usual lower bound. Encoding ABC produces 01011, which can be parsed unambiguously as 0|10|11. Changing probabilities can make the same code less efficient; finite encoded files also require information about codebook and framing."
+        },
+        {
+          "heading": "Tree structure and the Kraft condition",
+          "text": "A binary codeword of length ℓ corresponds to a fraction 2⁻ℓ of the leaves at any deeper complete tree level. Prefix-free codewords occupy disjoint subtrees, so their fractions sum to at most one. For lengths one, two, three and three, the sum is one half plus one quarter plus two eighths, exactly one. This is the Kraft inequality for a binary prefix code. It constrains possible length assignments without specifying a particular codebook."
+        },
+        {
+          "heading": "Optimize and verify separately",
+          "text": "An efficient coding procedure can choose shorter words for more probable symbols. Huffman coding repeatedly combines two least-probable items into a new weighted node and yields an optimal prefix tree for the stipulated finite alphabet and weights. A practical implementation still needs an agreed codebook, a way to represent it and a reliable decoding test. Compare the expected bit length with actual storage including overhead. An elegant tree does not prove that every finite input file becomes smaller."
+        }
+      ],
+      "exercise": "Check that the code is prefix-free. Decode the received bits. Calculate expected code length.",
+      "answer": "Each codeword ends at a distinct leaf, and none is a prefix of another. 0|110|111|10 gives ACDB. 0.5+0.5+0.375+0.375=1.75 bits."
+    },
+    {
+      "id": "inquiry-interrater-agreement",
+      "field": "Research & knowledge",
+      "title": "Inter-rater agreement and chance correction: foundations and verification",
+      "intro": "Two fictional coders label the same records and use similar category proportions. Calculate observed and chance-reference agreement and distinguish reliability from validity.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "When two raters classify the same units into categories, observed agreement is the proportion of units receiving the same label. This proportion can be high when a category is overwhelmingly common, even if the raters' classifications provide little independent information. Cohen's kappa compares observed agreement with an expected agreement calculated from the raters' marginal label frequencies under an independent-assignment reference model. For two categories, κ=(pₒ−pₑ)/(1−pₑ), when the denominator is positive."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Suppose two fictional raters classify 100 items: both say positive for 40, both negative for 40, and disagree in each direction for 10. Observed agreement is 0.8. Each rater uses positive and negative labels equally, giving expected agreement 0.5²+0.5²=0.5. Kappa is (0.8−0.5)/(1−0.5)=0.6. Agreement is not validity; both raters may apply the same mistaken rule. Category prevalence, design and ambiguity affect interpretation."
+        },
+        {
+          "heading": "Inspect the whole contingency table",
+          "text": "A single agreement statistic can hide asymmetric disagreements. A two-by-two table reveals which coder tends to use a positive category more frequently and which discrepancies deserve discussion. Calculate both marginal distributions before computing expected agreement. The independent-assignment reference is a mathematical baseline, not a claim that raters actually guess randomly. If expected agreement equals one, the kappa denominator vanishes and the statistic is undefined; report the observed table rather than forcing a numerical result."
+        },
+        {
+          "heading": "Improve the measurement process",
+          "text": "A defensible coding study defines categories and units before review, trains raters using examples, and records how ambiguous cases are handled. Independent initial ratings should be preserved separately from later consensus decisions. Agreement estimates can be sensitive to sample composition and may require uncertainty estimates appropriate to the study design. A review of disagreements can identify improvements to instructions, but it does not establish that the construct is valid. Compare against external criteria where defensible and avoid treating one kappa value as a universal quality threshold."
+        }
+      ],
+      "exercise": "Calculate observed agreement and both marginal positive rates. Compute expected agreement from marginal rates. Calculate kappa and identify a validity limitation.",
+      "answer": "pₒ=0.8; both positive rates=0.4. pₑ=0.4²+0.6²=0.52. κ=0.28/0.48=7/12≈0.583; shared labeling errors could remain."
     }
   ],
   "projects": [
@@ -3050,6 +3154,170 @@
         "All six cases checked",
         "Coherent counterfactual",
         "No empirical or policy overclaim"
+      ]
+    },
+    {
+      "id": "inquiry-dependence-project",
+      "anchor": "inquiry-conditional-independence",
+      "title": "A dependence and evidence-factorization audit",
+      "fields": "Logic · Statistics · Research",
+      "brief": "Compare conditional and marginal probability using synthetic strata, then investigate how selection affects independence.",
+      "links": [
+        "inquiry-conditional-independence",
+        "inquiry-covariance-correlation",
+        "methods-causal-graphs"
+      ],
+      "evidence": [
+        "Two equally frequent strata; conditional event probabilities 0.6 and 0.2, independent within strata.",
+        "A separate example uses independent fair binary events A and B and selects A or B.",
+        "All probabilities stipulated."
+      ],
+      "milestones": [
+        [
+          "Model definitions",
+          "Write conditional and marginal factorization rules."
+        ],
+        [
+          "Probability table",
+          "Calculate stratum and pooled joint and marginal probabilities."
+        ],
+        [
+          "Independent verification",
+          "Construct a four-outcome ledger for the selection example and recompute its conditional distribution."
+        ],
+        [
+          "Evidence memorandum",
+          "Explain why independence assumptions require evidence and distinguish the two mechanisms."
+        ]
+      ],
+      "rubric": [
+        "Correct joint calculations",
+        "Selection example verified",
+        "Conditional and marginal claims separate",
+        "No actual dependence inferred"
+      ]
+    },
+    {
+      "id": "inquiry-reliability-project",
+      "anchor": "inquiry-fault-tree-common-cause",
+      "title": "A shared-dependency reliability dossier",
+      "fields": "Engineering · Systems · Logic",
+      "brief": "Evaluate a fictional redundancy model under independent and shared-event assumptions without making real safety claims.",
+      "links": [
+        "inquiry-fault-tree-common-cause",
+        "reliability-series-parallel",
+        "inquiry-conditional-independence"
+      ],
+      "evidence": [
+        "Conditional module failure rates 0.2 and 0.1.",
+        "Common-cause probabilities 0,0.02,0.05.",
+        "Shared event disables both; otherwise conditional independence."
+      ],
+      "milestones": [
+        [
+          "Fault-tree specification",
+          "Define all events and mission assumptions."
+        ],
+        [
+          "Scenario calculations",
+          "Compute the total failure probability under all three shared-event scenarios."
+        ],
+        [
+          "Verification",
+          "Construct an exhaustive mutually exclusive event table for one scenario."
+        ],
+        [
+          "Model critique",
+          "Describe missing dependence evidence and limitations on real reliability inference."
+        ]
+      ],
+      "rubric": [
+        "Correct conditional probabilities",
+        "Independent event ledger",
+        "All scenarios compared",
+        "No safety certification"
+      ]
+    },
+    {
+      "id": "inquiry-code-project",
+      "anchor": "inquiry-prefix-codes",
+      "title": "A verified lossless encoding notebook",
+      "fields": "Computing · Mathematics · Information theory",
+      "brief": "Construct and audit a small prefix code with a traceable decoder and explicit expected length.",
+      "links": [
+        "inquiry-prefix-codes",
+        "analysis-information-entropy",
+        "depth-topological-order"
+      ],
+      "evidence": [
+        "A=0,B=10,C=110,D=111.",
+        "Probabilities 0.5,0.25,0.125,0.125; compare uniform source.",
+        "Input bits 011011110."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define code tree and valid decoding rule."
+        ],
+        [
+          "Encode and decode",
+          "Trace input and encode a new five-symbol string."
+        ],
+        [
+          "Verification",
+          "Check Kraft sum and compare entropy and expected length in both probability scenarios."
+        ],
+        [
+          "Report",
+          "Distinguish ideal code efficiency from actual storage and overhead."
+        ]
+      ],
+      "rubric": [
+        "Prefix property verified",
+        "Round-trip exact",
+        "Expected length calculated",
+        "No measured compression claim"
+      ]
+    },
+    {
+      "id": "inquiry-coding-review-project",
+      "anchor": "inquiry-interrater-agreement",
+      "title": "A reproducible coding reliability review",
+      "fields": "Research · Statistics · Ethics",
+      "brief": "Calculate agreement from fictional coding tables and design a transparent review protocol.",
+      "links": [
+        "inquiry-interrater-agreement",
+        "measurement-validity",
+        "research-power-and-effects"
+      ],
+      "evidence": [
+        "Table 1: both positive 30, both negative 50, disagreements 10 each.",
+        "Table 2: both positive 90, both negative 0, disagreements 5 each.",
+        "No real participant records."
+      ],
+      "milestones": [
+        [
+          "Protocol",
+          "Define categories and distinguish agreement from validity."
+        ],
+        [
+          "Comparison",
+          "Calculate observed agreement, marginal rates, expected agreement and kappa for both tables."
+        ],
+        [
+          "Verification",
+          "Reconstruct each table total and independently check the denominator."
+        ],
+        [
+          "Review proposal",
+          "Describe how independent ratings and later consensus should be recorded without inventing validity evidence."
+        ]
+      ],
+      "rubric": [
+        "Correct table arithmetic",
+        "Chance reference explicit",
+        "Reliability distinguished from validity",
+        "No real-person evaluation"
       ]
     }
   ]

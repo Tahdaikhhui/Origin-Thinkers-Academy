@@ -3587,3 +3587,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Collective provision and institutional economics",
   "research": "Quasi-experimental causal reasoning"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-disciplinary-depth',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original inquiry methods expansion; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "inquiry-conditional-independence",
+    "title": "Conditional independence and evidence factorization",
+    "level": "Research",
+    "body": "Two events A and B are conditionally independent given C with positive probability when P(A∩B|C)=P(A|C)P(B|C). The condition matters: dependence can arise when a population combines distinct subgroups, even when events are independent within every subgroup. Conversely conditioning on a shared consequence can create an association. Independence is a property of the specified probability model and should not be confused with disjointness, which means two events cannot occur together. Consider two equally common fictional environments. In the first, events A and B independently have probability 0.8 each; in the second they independently have probability 0.2 each. The marginal probabilities of both events are 0.5, but the joint probability is (0.64+0.04)/2=0.34 rather than 0.25. They are conditionally independent within each environment but not marginally independent. Multiplying marginal probabilities would understate the chance of observing both in this mixture.",
+    "example": "Marginal P(A)=P(B)=0.5, joint 0.34.",
+    "task": "Compute each marginal probability. Compute the pooled joint probability. Compare with the marginal product and state what can be concluded.",
+    "question": "What is P(A∩B|C) under conditional independence?",
+    "options": [
+      "P(A|C)+P(B|C)",
+      "P(A|C)P(B|C)",
+      "Always zero"
+    ],
+    "answer": 1,
+    "why": "Conditional independence factorizes the conditional joint probability.",
+    "objective": "Distinguish conditional from marginal independence through explicit factorization.",
+    "misconception": "Independence within groups does not imply independence after pooling groups.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "inquiry-competing-time-scales",
+    "title": "Competing time scales and coupled relaxation",
+    "level": "Research",
+    "body": "A system can approach equilibrium through several mechanisms operating at different characteristic rates. Consider two independent deviations x and y satisfying dx/dt=−ax and dy/dt=−by, where both rates are positive and have units of inverse time. Each deviation decays exponentially, x(t)=x₀e^(−at) and y(t)=y₀e^(−bt). The time constants are 1/a and 1/b. A single measured total can conceal these different contributions, so interpreting one observed decay rate requires a model of the components. Take x₀=y₀=1, a=2 and b=0.2 per time unit. At t=1, x≈0.1353 while y≈0.8187. Their sum is about 0.954, not the result of simply averaging the two rate constants. At late times the slower component dominates this particular positive sum. If initial amplitudes or measurement signs differ, cancellation or different apparent behavior can occur. Time-scale separation is an approximation with a stated range of validity, not a guarantee that fast components are always irrelevant.",
+    "example": "Rates 2 and 0.2 give time constants 0.5 and 5.",
+    "task": "Calculate time constants. Calculate x,y and total at t=4. Identify the dominant component and state why the approximation is conditional.",
+    "question": "Which rate has the larger time constant?",
+    "options": [
+      "2 per unit time",
+      "0.2 per unit time",
+      "Both equal"
+    ],
+    "answer": 1,
+    "why": "Time constant is the reciprocal of the positive decay rate.",
+    "objective": "Compare exponential time constants and explain when a slow component dominates.",
+    "misconception": "A sum of exponentials is generally not one exponential with the average rate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "inquiry-covariance-correlation",
+    "title": "Covariance, correlation and linear dependence",
+    "level": "Research",
+    "body": "Covariance measures the average product of two centered deviations. In a finite equally weighted population, cov(X,Y)=Σ(xᵢ−μx)(yᵢ−μy)/n. A positive value means large values tend to occur together in this centered product sense, while a negative value indicates opposite signs tend to occur together. Covariance has units equal to the product of the variables' units. Correlation standardizes it by dividing by both positive standard deviations, producing a dimensionless measure between −1 and 1. For x=(1,2,3), y=(2,4,6), the centered vectors are (−1,0,1) and (−2,0,2). Their population covariance is 4/3; their standard deviations are √(2/3) and √(8/3), giving correlation one. Adding a constant to a variable does not alter centered deviations. Multiplying one variable by a negative constant reverses the correlation sign. Zero correlation does not imply independence in general, because nonlinear dependence can leave the centered product average equal to zero.",
+    "example": "x=(−1,0,1), y=x² gives covariance zero.",
+    "task": "Compute both means. Compute population covariance. Explain why independence does not follow.",
+    "question": "What happens to correlation when one nonconstant variable is multiplied by −2?",
+    "options": [
+      "Its sign reverses",
+      "It doubles",
+      "It becomes zero"
+    ],
+    "answer": 0,
+    "why": "Standardization removes magnitude scaling, while the negative multiplier reverses the sign.",
+    "objective": "Calculate and interpret population covariance and correlation, including nonlinear counterexamples.",
+    "misconception": "Zero correlation does not generally establish independence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "inquiry-gibbs-equilibrium",
+    "title": "Gibbs energy and reaction equilibrium",
+    "level": "Research",
+    "body": "At fixed temperature and pressure, the Gibbs energy G=H−TS is a thermodynamic potential. For a specified chemical reaction, the reaction Gibbs energy describes how the system Gibbs energy changes with reaction extent under the relevant conditions. In a simple model it is ΔrG=ΔrG°+RT ln Q, where Q is the dimensionless reaction quotient built from activities. The standard change and actual change are distinct: actual composition influences the thermodynamic driving force. At equilibrium under the stated assumptions, ΔrG=0 and Q=K, so ΔrG°=−RT ln K. Substituting gives ΔrG=RT ln(Q/K). With positive absolute temperature, Q<K implies negative reaction Gibbs energy for the forward direction, while Q>K implies positive. This predicts thermodynamic tendency in the represented model, not speed, practical yield under every condition or safety. Activities and reaction definitions must be consistent; this is a paper-only calculation.",
+    "example": "Q/K=0.5 gives ΔrG/(RT)=ln(0.5)≈−0.693.",
+    "task": "Calculate the three normalized Gibbs energy changes. Classify forward, equilibrium and reverse tendencies. Explain why the result does not specify reaction speed.",
+    "question": "What is ΔrG when Q=K?",
+    "options": [
+      "RT",
+      "Zero",
+      "Always positive"
+    ],
+    "answer": 1,
+    "why": "The logarithm of one is zero.",
+    "objective": "Relate a reaction quotient to equilibrium through the sign of Gibbs energy.",
+    "misconception": "Thermodynamic favorability is not a guarantee of rapid reaction or safe operation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "inquiry-fault-tree-common-cause",
+    "title": "Fault trees and common-cause failure",
+    "level": "Research",
+    "body": "A fault tree describes combinations of modeled events that lead to an undesired system condition. An OR gate means at least one input event suffices, while an AND gate requires all its inputs. For independent events with probabilities p and q over the same specified mission, the probability of their AND is pq and their OR is p+q−pq. These formulas are not valid substitutions for dependence analysis: common environmental or shared resource failures can affect several components simultaneously. Suppose two redundant virtual modules fail independently with conditional probability 0.1 when a shared resource is available. A separate common-cause event with probability 0.02 disables both modules. If that event does not occur, redundancy fails only when both modules independently fail, giving total failure probability 0.02+0.98×0.01=0.0298. The naive value 0.01 omits the shared dependency. This is a stipulated mission model, not a real reliability certification, and the assumptions must be documented.",
+    "example": "Common-cause probability 0.02 yields total modeled failure 0.0298.",
+    "task": "Calculate the conditional redundant failure probability. Combine with the shared event. Compare with ignoring the shared event and explain the limitation.",
+    "question": "For independent p=0.1 and q=0.2, what is their AND probability?",
+    "options": [
+      "0.3",
+      "0.02",
+      "0.28"
+    ],
+    "answer": 1,
+    "why": "The joint probability is the product under independence.",
+    "objective": "Calculate fault-tree event probabilities with an explicit common-cause term.",
+    "misconception": "Redundancy does not automatically eliminate shared failure mechanisms.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "inquiry-virtue-practical-wisdom",
+    "title": "Virtue ethics and practical wisdom",
+    "level": "Research",
+    "body": "Virtue ethics evaluates action partly through the qualities of character and judgment involved in living well. In an Aristotelian framework, practical wisdom concerns deliberating well about what to do in particular circumstances. It is not merely technical skill at selecting effective means, because the worth of the ends and the morally relevant features of a situation also matter. Virtues are cultivated dispositions rather than single isolated performances, and their application cannot always be reduced to a mechanical rule. Consider a fictional team member who discovers an error in a shared report. Honesty supports acknowledging it; courage may be needed when disclosure is uncomfortable; care suggests explaining the error without needless humiliation. A virtuous response is not simply the arithmetic midpoint between silence and maximal disclosure. It requires attention to responsibilities, foreseeable effects and the people involved. Other ethical frameworks may justify similar actions through duties or consequences, but their reasoning need not be identical.",
+    "example": "Correction can be honest, responsible and considerate without concealing the error.",
+    "task": "Identify relevant virtues and competing considerations. Compare private correction before publication with knowingly leaving the error. Describe a changed circumstance that could require a different response.",
+    "question": "What is practical wisdom chiefly concerned with?",
+    "options": [
+      "Deliberating well about action in concrete circumstances",
+      "Maximizing a numerical score only",
+      "Following every impulse"
+    ],
+    "answer": 0,
+    "why": "Practical wisdom concerns good judgment about action and ends.",
+    "objective": "Explain how practical wisdom integrates character, circumstances and ethical reasons.",
+    "misconception": "Virtue is not a fixed numerical midpoint or a single successful act.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "inquiry-prefix-codes",
+    "title": "Prefix codes and uniquely decodable representation",
+    "level": "Research",
+    "body": "A binary prefix code assigns a finite bit string to each symbol so that no assigned codeword is a prefix of another. This property permits immediate decoding by traversing a binary tree from the root until a leaf is reached, then returning to the root for the next symbol. Without a prefix condition, some codes may still be uniquely decodable, but immediate parsing is not guaranteed. Code validity must be checked separately from expected length and actual implementation overhead. Consider symbols A,B,C with probabilities 0.5,0.25,0.25 and codewords 0,10,11. Expected length is 0.5×1+0.25×2+0.25×2=1.5 bits. Its entropy is also 1.5 bits for this particular source, so it attains the usual lower bound. Encoding ABC produces 01011, which can be parsed unambiguously as 0|10|11. Changing probabilities can make the same code less efficient; finite encoded files also require information about codebook and framing.",
+    "example": "A=0,B=10,C=11 gives ABC=01011.",
+    "task": "Check that the code is prefix-free. Decode the received bits. Calculate expected code length.",
+    "question": "Which proposed code is prefix-free?",
+    "options": [
+      "0,01,1",
+      "0,10,11",
+      "1,11,111"
+    ],
+    "answer": 1,
+    "why": "No member of the second set begins another member.",
+    "objective": "Check prefix validity, decode strings and calculate expected code length.",
+    "misconception": "A code with short individual words is not automatically prefix-free.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "inquiry-polarization-intensity",
+    "title": "Polarization and Malus's law",
+    "level": "Research",
+    "body": "Linear polarization describes a transverse electromagnetic wave whose electric field oscillates along a fixed direction in an ideal description. An ideal linear polarizer transmits the electric-field component along its transmission axis. For linearly polarized incident light at angle θ to that axis, the transmitted field amplitude is proportional to cos θ. Intensity is proportional to squared amplitude under the same propagation conditions, leading to Malus's law I=I₀ cos²θ for an ideal analyzer. At θ=0 degrees, ideal transmission equals incident intensity; at 90 degrees it is zero. At 60 degrees, cos θ=0.5, so transmitted intensity is one quarter of the incident value, not one half. An ideal first polarizer applied to unpolarized light transmits half on average under the standard isotropic polarization assumption. Subsequent polarizers act on the newly polarized transmitted light. Actual components have imperfect extinction and losses, so this mathematical law is a reference model.",
+    "example": "At 60°, I/I₀=cos²60°=1/4.",
+    "task": "Calculate all four transmitted intensities. Explain the difference between amplitude and intensity. Insert an ideal 45° polarizer between aligned input and a 90° analyzer; calculate final intensity.",
+    "question": "At 45°, what is the ideal transmitted intensity fraction?",
+    "options": [
+      "0.5",
+      "√2/2",
+      "0.25"
+    ],
+    "answer": 0,
+    "why": "Squaring cos 45° gives one half.",
+    "objective": "Compute ideal polarization intensity and distinguish field amplitude from intensity.",
+    "misconception": "Intensity does not generally scale linearly with the projected electric-field amplitude.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "inquiry-osmotic-potential",
+    "title": "Osmosis and water potential",
+    "level": "Research",
+    "body": "Osmosis describes net movement of solvent across a selectively permeable boundary in response to differences in solvent chemical potential. For dilute aqueous systems, an idealized water potential combines a pressure contribution and a negative solute contribution. At the same temperature, adding impermeant dissolved solute can lower water potential relative to pure water. Water tends to move from higher to lower water potential through a suitable membrane, while pressure differences can oppose that tendency. In a simple ideal dilute model with negligible gravitational terms, the solute contribution is approximately −iCRT, where i describes the effective number of dissolved particles per formula unit, C is concentration and T absolute temperature. The pressure contribution can offset this term. A fictional pair of compartments has water potentials −0.2 and −0.5 in the same units; the initial tendency is from −0.2 toward −0.5 if the membrane permits water and the assumptions hold. This is not a description of every biological membrane.",
+    "example": "Water potential −0.2 is higher than −0.5.",
+    "task": "Calculate both total potentials. Determine the modeled initial direction. Find the pressure contribution in A that equalizes potentials.",
+    "question": "When total water potentials are equal, what is the ideal net tendency?",
+    "options": [
+      "Always toward the more concentrated side",
+      "No net water flow under the stated model",
+      "Always outward from both compartments"
+    ],
+    "answer": 1,
+    "why": "Equal water potentials remove the modeled driving gradient.",
+    "objective": "Determine the direction of ideal water movement from combined pressure and solute contributions.",
+    "misconception": "Water movement cannot always be predicted from solute concentration alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "inquiry-radiative-forcing-response",
+    "title": "Radiative imbalance and climate response time",
+    "level": "Research",
+    "body": "A global energy-balance model represents temperature response through a simplified energy budget. Let T be a temperature anomaly, F a prescribed radiative forcing, λ a positive restoring coefficient and C an effective heat capacity per unit area. The linear model C dT/dt=F−λT describes storage of energy when forcing exceeds the modeled increase in outgoing flux. Its parameters summarize processes rather than resolve geographical variation, atmospheric circulation or ocean layers. For constant F and initial T=0, the model solution is T(t)=F/λ[1−exp(−λt/C)]. The equilibrium anomaly is F/λ and the characteristic time is C/λ. A hypothetical forcing of 2 W/m² and restoring coefficient 1 W/(m² K) give equilibrium 2 K. After one time constant the model reaches about 1.264 K. Increasing effective heat capacity delays the approach without changing equilibrium in this model, whereas changing λ alters both quantities.",
+    "example": "F=2,λ=1 gives equilibrium 2 K; at one τ the anomaly is ≈1.264 K.",
+    "task": "Find equilibrium anomaly for both. Calculate time constants. Compare anomalies at t=2 in each model.",
+    "question": "Which parameter determines equilibrium together with F in this model?",
+    "options": [
+      "C only",
+      "λ",
+      "Time alone"
+    ],
+    "answer": 1,
+    "why": "The stationary condition is F=λT.",
+    "objective": "Distinguish modeled equilibrium warming from transient response and effective heat capacity.",
+    "misconception": "A slower initial response does not necessarily imply a smaller modeled equilibrium change.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "inquiry-monopoly-markup",
+    "title": "Monopoly output and marginal revenue",
+    "level": "Research",
+    "body": "A simple single-price monopoly model represents a seller facing a downward-sloping demand curve. Revenue is price times quantity, so increasing quantity can lower the price received on earlier units. Marginal revenue is the derivative of total revenue with respect to quantity, not generally the demand price. If price is P(q)=a−bq with b positive, total revenue is aq−bq² and marginal revenue is a−2bq. With constant marginal cost c and no additional binding constraint, an interior profit maximum satisfies a−2bq=c, giving q=(a−c)/(2b) when a>c. The competitive benchmark under the same simplified assumptions satisfies price equal to marginal cost, q=(a−c)/b. For a=20,b=1,c=4, monopoly output is 8 with price 12, while the benchmark quantity is 16 with price 4. These are stipulated model outcomes, not a forecast for actual firms or an assessment of market legality.",
+    "example": "P=20−q implies MR=20−2q.",
+    "task": "Calculate monopoly output and price. Calculate the competitive benchmark quantity. Find the triangular modeled welfare loss.",
+    "question": "For P=30−2q, what is marginal revenue?",
+    "options": [
+      "30−4q",
+      "30−2q",
+      "30q−2q²"
+    ],
+    "answer": 0,
+    "why": "Differentiate total revenue 30q−2q².",
+    "objective": "Derive linear-demand marginal revenue and compare ideal output benchmarks.",
+    "misconception": "Marginal revenue is not equal to price for a downward-sloping single-price demand curve.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "inquiry-interrater-agreement",
+    "title": "Inter-rater agreement and chance correction",
+    "level": "Research",
+    "body": "When two raters classify the same units into categories, observed agreement is the proportion of units receiving the same label. This proportion can be high when a category is overwhelmingly common, even if the raters' classifications provide little independent information. Cohen's kappa compares observed agreement with an expected agreement calculated from the raters' marginal label frequencies under an independent-assignment reference model. For two categories, κ=(pₒ−pₑ)/(1−pₑ), when the denominator is positive. Suppose two fictional raters classify 100 items: both say positive for 40, both negative for 40, and disagree in each direction for 10. Observed agreement is 0.8. Each rater uses positive and negative labels equally, giving expected agreement 0.5²+0.5²=0.5. Kappa is (0.8−0.5)/(1−0.5)=0.6. Agreement is not validity; both raters may apply the same mistaken rule. Category prevalence, design and ambiguity affect interpretation.",
+    "example": "80% observed, 50% chance-reference agreement gives κ=0.6.",
+    "task": "Calculate observed agreement and both marginal positive rates. Compute expected agreement from marginal rates. Calculate kappa and identify a validity limitation.",
+    "question": "When pₒ equals pₑ and pₑ<1, what is kappa?",
+    "options": [
+      "1",
+      "0",
+      "Undefined in all cases"
+    ],
+    "answer": 1,
+    "why": "The numerator is zero and the denominator is positive.",
+    "objective": "Calculate observed and chance-reference agreement and distinguish reliability from validity.",
+    "misconception": "High agreement between raters does not prove accurate classification.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Dependence and probabilistic inference",
+  "systems": "Dynamic response and model reduction",
+  "quant": "Multivariate statistical structure",
+  "science": "Thermodynamic driving forces",
+  "build": "Reliability logic and dependency auditing",
+  "human": "Character, judgment and ethical deliberation",
+  "compute": "Algorithms and information representation",
+  "physical": "Wave orientation and optical measurement",
+  "bio": "Membrane transport and thermodynamic gradients",
+  "earth": "Climate dynamics and energy storage",
+  "economics": "Market structure and welfare benchmarks",
+  "research": "Measurement reliability and coding protocols"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-inquiry-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

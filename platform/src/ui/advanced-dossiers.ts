@@ -1409,4 +1409,283 @@ export const dossiers = [
     "limit": "Synthetic group means; no actual causal finding."
   }
 
+,
+
+  {
+    "id": "inquiry-conditional-independence",
+    "field": "Logic & reasoning",
+    "title": "Conditional independence and evidence factorization — evidence investigation",
+    "scene": "A synthetic archive pools reports from two environments with different event rates.",
+    "evidence": [
+      "Two equally likely strata.",
+      "Within first stratum A and B are independent with probability 0.6 each.",
+      "Within second stratum each has probability 0.2 and they are independent."
+    ],
+    "tasks": [
+      "Compute each marginal probability.",
+      "Compute the pooled joint probability.",
+      "Compare with the marginal product and state what can be concluded."
+    ],
+    "solution": [
+      "P(A)=P(B)=0.4.",
+      "Joint=(0.36+0.04)/2=0.20.",
+      "Marginal product=0.16; the events are not marginally independent."
+    ],
+    "transfer": "Repeat when both strata have event probability 0.6 and explain the difference.",
+    "limit": "Stipulated probabilities, not evidence about real reports."
+  },
+  {
+    "id": "inquiry-competing-time-scales",
+    "field": "Systems thinking",
+    "title": "Competing time scales and coupled relaxation — evidence investigation",
+    "scene": "A fictional sensor combines fast and slow relaxing signals.",
+    "evidence": [
+      "x₀=2,y₀=1; rates a=1,b=0.25.",
+      "Measure x+y at t=0 and t=4.",
+      "Both deviations are positive and independent."
+    ],
+    "tasks": [
+      "Calculate time constants.",
+      "Calculate x,y and total at t=4.",
+      "Identify the dominant component and state why the approximation is conditional."
+    ],
+    "solution": [
+      "1 and 4 time units.",
+      "x=2e⁻⁴≈0.0366,y=e⁻¹≈0.3679,total≈0.4045.",
+      "The slow term dominates at this time; different amplitudes or coupling may change the comparison."
+    ],
+    "transfer": "Find the time at which x and y become equal for these initial values and rates.",
+    "limit": "Ideal uncoupled mathematical relaxation, not a real system forecast."
+  },
+  {
+    "id": "inquiry-covariance-correlation",
+    "field": "Mathematics & statistics",
+    "title": "Covariance, correlation and linear dependence — evidence investigation",
+    "scene": "A virtual dataset has perfectly symmetric curved dependence.",
+    "evidence": [
+      "x=(−2,0,2), y=(4,0,4).",
+      "Use population means and denominator 3.",
+      "Both variables are nonconstant."
+    ],
+    "tasks": [
+      "Compute both means.",
+      "Compute population covariance.",
+      "Explain why independence does not follow."
+    ],
+    "solution": [
+      "μx=0; μy=8/3.",
+      "Products cancel, so covariance=0.",
+      "Y=X² exactly; knowing X determines Y despite zero correlation."
+    ],
+    "transfer": "Replace y with −3x+5 and compute the resulting correlation.",
+    "limit": "Synthetic finite-population statistics; not a causal inference."
+  },
+  {
+    "id": "inquiry-gibbs-equilibrium",
+    "field": "Scientific inquiry",
+    "title": "Gibbs energy and reaction equilibrium — evidence investigation",
+    "scene": "A fictional reversible reaction has a quotient below its equilibrium constant.",
+    "evidence": [
+      "Dimensionless K=4.",
+      "Compare Q=1,4,16.",
+      "Compute ΔrG/(RT)=ln(Q/K)."
+    ],
+    "tasks": [
+      "Calculate the three normalized Gibbs energy changes.",
+      "Classify forward, equilibrium and reverse tendencies.",
+      "Explain why the result does not specify reaction speed."
+    ],
+    "solution": [
+      "−ln4,0,+ln4.",
+      "Forward, equilibrium, reverse respectively.",
+      "Rates depend on kinetic mechanisms and barriers absent from the model."
+    ],
+    "transfer": "Compare the magnitude of normalized Gibbs energy for reciprocal Q/K ratios.",
+    "limit": "Paper-only thermodynamics; no chemical handling or procedure."
+  },
+  {
+    "id": "inquiry-fault-tree-common-cause",
+    "field": "Engineering & design",
+    "title": "Fault trees and common-cause failure — evidence investigation",
+    "scene": "A virtual redundant service relies on a single common resource.",
+    "evidence": [
+      "Shared event probability c=0.05.",
+      "Conditional individual module failure probabilities 0.2 and 0.1.",
+      "When the shared event occurs both fail; otherwise conditional failures are independent."
+    ],
+    "tasks": [
+      "Calculate the conditional redundant failure probability.",
+      "Combine with the shared event.",
+      "Compare with ignoring the shared event and explain the limitation."
+    ],
+    "solution": [
+      "0.2×0.1=0.02.",
+      "0.05+0.95×0.02=0.069.",
+      "Ignoring the shared event gives 0.02; the model needs defensible event probabilities and dependencies."
+    ],
+    "transfer": "Set the independent module probabilities to zero while preserving the shared event and interpret.",
+    "limit": "Abstract reliability exercise; no actual safety guarantee."
+  },
+  {
+    "id": "inquiry-virtue-practical-wisdom",
+    "field": "Philosophy & human inquiry",
+    "title": "Virtue ethics and practical wisdom — evidence investigation",
+    "scene": "A fictional student discovers a collaborator's mistake shortly before a presentation.",
+    "evidence": [
+      "Fictional group report contains a consequential factual error.",
+      "The collaborator can be contacted before publication.",
+      "Correction is possible without hiding who is responsible."
+    ],
+    "tasks": [
+      "Identify relevant virtues and competing considerations.",
+      "Compare private correction before publication with knowingly leaving the error.",
+      "Describe a changed circumstance that could require a different response."
+    ],
+    "solution": [
+      "Honesty, courage, responsibility and care are relevant.",
+      "Private correction can address the error while avoiding unnecessary humiliation; knowingly leaving it undermines accuracy.",
+      "If immediate harm or a failed correction process changes the situation, broader escalation may be justified; explain why."
+    ],
+    "transfer": "Compare a virtue-based justification with a duty-based justification for correcting the same report.",
+    "limit": "Hypothetical philosophical exercise; no universal prescription for actual conflicts."
+  },
+  {
+    "id": "inquiry-prefix-codes",
+    "field": "Computer science & AI",
+    "title": "Prefix codes and uniquely decodable representation — evidence investigation",
+    "scene": "A virtual archive encodes several symbols using variable-length bit strings.",
+    "evidence": [
+      "A=0, B=10, C=110, D=111.",
+      "Probabilities 0.5,0.25,0.125,0.125.",
+      "Received bits 011011110."
+    ],
+    "tasks": [
+      "Check that the code is prefix-free.",
+      "Decode the received bits.",
+      "Calculate expected code length."
+    ],
+    "solution": [
+      "Each codeword ends at a distinct leaf, and none is a prefix of another.",
+      "0|110|111|10 gives ACDB.",
+      "0.5+0.5+0.375+0.375=1.75 bits."
+    ],
+    "transfer": "Compute expected length when the four symbols instead have equal probability; compare with fixed two-bit coding.",
+    "limit": "Abstract coding model, not a measured compression ratio."
+  },
+  {
+    "id": "inquiry-polarization-intensity",
+    "field": "Physics & astronomy",
+    "title": "Polarization and Malus's law — evidence investigation",
+    "scene": "A virtual optical analyzer rotates relative to a linearly polarized incident wave.",
+    "evidence": [
+      "Linearly polarized input intensity 100 arbitrary units.",
+      "Ideal analyzer angles 0°,45°,60°,90°.",
+      "Assume identical propagation medium and ideal polarizers."
+    ],
+    "tasks": [
+      "Calculate all four transmitted intensities.",
+      "Explain the difference between amplitude and intensity.",
+      "Insert an ideal 45° polarizer between aligned input and a 90° analyzer; calculate final intensity."
+    ],
+    "solution": [
+      "100,50,25,0.",
+      "The field component scales as cos θ, intensity as its square.",
+      "First transmits 50; the next is 45° relative to it and transmits 25."
+    ],
+    "transfer": "Calculate ideal final intensity for unpolarized input through two ideal polarizers at a relative angle of 60°.",
+    "limit": "Ideal optical model, not instructions for physical apparatus."
+  },
+  {
+    "id": "inquiry-osmotic-potential",
+    "field": "Life sciences",
+    "title": "Osmosis and water potential — evidence investigation",
+    "scene": "A virtual membrane separates two compartments with different solute and pressure contributions.",
+    "evidence": [
+      "Compartment A: solute contribution −0.6, pressure +0.4.",
+      "Compartment B: solute contribution −0.3, pressure zero.",
+      "Use identical hypothetical potential units."
+    ],
+    "tasks": [
+      "Calculate both total potentials.",
+      "Determine the modeled initial direction.",
+      "Find the pressure contribution in A that equalizes potentials."
+    ],
+    "solution": [
+      "A=−0.2; B=−0.3.",
+      "A toward B, from higher to lower potential.",
+      "A pressure +0.3 gives −0.3, equal to B."
+    ],
+    "transfer": "Explain how permeability to a solute could change the long-run comparison.",
+    "limit": "Synthetic membrane model; not health or clinical guidance."
+  },
+  {
+    "id": "inquiry-radiative-forcing-response",
+    "field": "Earth & environmental systems",
+    "title": "Radiative imbalance and climate response time — evidence investigation",
+    "scene": "A fictional climate model doubles effective heat capacity at unchanged forcing and restoring coefficient.",
+    "evidence": [
+      "Hypothetical F=3, λ=1.5 in consistent units.",
+      "Two models have C=3 and C=6.",
+      "Both start at T=0."
+    ],
+    "tasks": [
+      "Find equilibrium anomaly for both.",
+      "Calculate time constants.",
+      "Compare anomalies at t=2 in each model."
+    ],
+    "solution": [
+      "Both equilibrium anomalies are 2 K.",
+      "τ=2 and 4 time units.",
+      "At t=2: 2(1−e⁻¹)≈1.264 and 2(1−e⁻⁰⋅⁵)≈0.787 K."
+    ],
+    "transfer": "Explain how doubling λ at fixed C and F changes equilibrium and time constant.",
+    "limit": "Ideal linear energy-balance illustration, not a regional climate prediction."
+  },
+  {
+    "id": "inquiry-monopoly-markup",
+    "field": "Economics & decision science",
+    "title": "Monopoly output and marginal revenue — evidence investigation",
+    "scene": "A fictional single-price seller lowers price to increase sales.",
+    "evidence": [
+      "Hypothetical demand P=30−2q.",
+      "Constant marginal cost 6; no fixed costs.",
+      "Assume nonnegative continuous quantity and single price."
+    ],
+    "tasks": [
+      "Calculate monopoly output and price.",
+      "Calculate the competitive benchmark quantity.",
+      "Find the triangular modeled welfare loss."
+    ],
+    "solution": [
+      "MR=30−4q=6 gives q=6,P=18.",
+      "P=6 gives q=12.",
+      "Base 6 and height 12 give loss 36 tokens."
+    ],
+    "transfer": "Compare benchmark outcomes when marginal cost rises to 10.",
+    "limit": "Synthetic partial-equilibrium model, not actual market or investment advice."
+  },
+  {
+    "id": "inquiry-interrater-agreement",
+    "field": "Research & knowledge",
+    "title": "Inter-rater agreement and chance correction — evidence investigation",
+    "scene": "Two fictional coders label the same records and use similar category proportions.",
+    "evidence": [
+      "Synthetic agreement table: both positive 30, both negative 50.",
+      "Rater A positive/B negative 10; A negative/B positive 10.",
+      "Total 100."
+    ],
+    "tasks": [
+      "Calculate observed agreement and both marginal positive rates.",
+      "Compute expected agreement from marginal rates.",
+      "Calculate kappa and identify a validity limitation."
+    ],
+    "solution": [
+      "pₒ=0.8; both positive rates=0.4.",
+      "pₑ=0.4²+0.6²=0.52.",
+      "κ=0.28/0.48=7/12≈0.583; shared labeling errors could remain."
+    ],
+    "transfer": "Explain why kappa is undefined when both raters classify every item into the same single category.",
+    "limit": "Synthetic classification audit; no evaluation of actual people."
+  }
+
 ];
