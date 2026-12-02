@@ -6380,3 +6380,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Present value of level payment streams",
   "research": "Negative controls and diagnostic bias checks"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-models-argument',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original constraints and evidence lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "constraints-analogical-inference",
+    "title": "Analogical inference and relevant similarity",
+    "level": "Research",
+    "body": "An analogical argument projects a feature from a familiar source case to a target case because of relevant similarities. Its strength depends not on the raw number of shared features but on whether those features support the projected conclusion through an appropriate mechanism or relation. A single relevant difference can defeat an otherwise attractive analogy. Unlike deductive entailment, analogy generally supplies defeasible support rather than certainty. A useful evaluation identifies the source, the target, the proposed correspondence, and the differences that matter to the inference. Competing analogies can help reveal assumptions hidden by a particularly persuasive comparison.\n\nWorked example: A water network can illustrate electrical current conservation at a junction, but a water reservoir is not automatically a valid model of every electrical component.\n\nCase analysis: A fictional planner compares a school to a factory because both organize schedules and use buildings. Do those similarities alone establish that factory productivity measures are appropriate for assessing learning? No. The purposes, measurement conditions and mechanisms of learning must also be considered.",
+    "example": "A water network can illustrate electrical current conservation at a junction, but a water reservoir is not automatically a valid model of every electrical component.",
+    "task": "Identify the source and target in the school analogy. Name two relevant differences for evaluating learning. Propose a narrower analogy and state its scope.",
+    "question": "Which similarity most strengthens an analogical argument?",
+    "options": [
+      "A similarity relevant to the projected mechanism",
+      "Any visual resemblance",
+      "An unrelated shared label"
+    ],
+    "answer": 0,
+    "why": "Relevant similarities support the proposed projection; superficial resemblance need not.",
+    "objective": "Identify the source and target in the school analogy. Propose a narrower analogy and state its scope.",
+    "misconception": "Analogy can guide investigation without proving a conclusion.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "constraints-betweenness-centrality",
+    "title": "Betweenness centrality and network mediation",
+    "level": "Research",
+    "body": "Betweenness centrality measures the extent to which a vertex lies on shortest paths between other vertices. For each pair of distinct endpoints excluding the focal vertex, count the fraction of their shortest paths that pass through it, then sum those fractions. A vertex connecting otherwise separated communities can have high betweenness even if it has relatively few incident edges. The measure depends on whether the network is directed, how edge lengths are defined and how unreachable pairs are handled. Normalization conventions also differ. High betweenness in an abstract shortest-path model does not by itself establish actual traffic, influence or vulnerability.\n\nWorked example: In the undirected path A—B—C—D, B lies on the unique shortest paths from A to C and A to D, giving unnormalized betweenness two with unordered pairs.\n\nCase analysis: A fictional communication network connects two clusters through one intermediary node. Could that node have high betweenness despite modest degree? Yes. It can mediate many shortest paths between clusters without having many direct neighbors.",
+    "example": "In the undirected path A—B—C—D, B lies on the unique shortest paths from A to C and A to D, giving unnormalized betweenness two with unordered pairs.",
+    "task": "Draw the four-vertex path. List shortest paths between endpoint pairs excluding B. Compute unnormalized betweenness for B and C.",
+    "question": "What is counted in standard vertex betweenness?",
+    "options": [
+      "Incident edges only",
+      "Fractions of shortest paths through the vertex",
+      "All possible walks including repetitions"
+    ],
+    "answer": 1,
+    "why": "The measure sums shortest-path fractions, not raw degree or unrestricted walks.",
+    "objective": "Draw the four-vertex path. Compute unnormalized betweenness for B and C.",
+    "misconception": "High centrality does not prove real messages follow shortest paths.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "constraints-trapezoidal-integration",
+    "title": "Composite trapezoidal integration and discretization",
+    "level": "Research",
+    "body": "Numerical quadrature estimates a definite integral using sampled function values. The trapezoidal rule approximates the graph on each subinterval by a straight line, giving area equal to interval width times the mean of its endpoint heights. For n equal intervals of width h, the composite rule sums h times the interior values plus half-weighted endpoints. Refining the grid can improve the estimate for sufficiently smooth functions. For a twice continuously differentiable function, a bound on the second derivative provides a standard error bound proportional to h². This guarantee does not directly apply to arbitrary discontinuous or singular integrands.\n\nWorked example: For f(x)=x² on [0,2], two unit-width trapezoids give (0+1)/2+(1+4)/2=3, while the exact integral is 8/3.\n\nCase analysis: A virtual measurement station estimates cumulative output using readings at equally spaced times. Does doubling the number of intervals guarantee an exact integral for every function? No. It can reduce error under smoothness assumptions but cannot guarantee exactness for arbitrary functions.",
+    "example": "For f(x)=x² on [0,2], two unit-width trapezoids give (0+1)/2+(1+4)/2=3, while the exact integral is 8/3.",
+    "task": "Write the four-interval trapezoidal formula for the example. Evaluate it at x=0,0.5,1,1.5,2. Compare its absolute error with the two-interval result.",
+    "question": "What is the two-interval trapezoidal estimate in the example?",
+    "options": [
+      "8/3",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "why": "The two trapezoid areas are 0.5 and 2.5, summing to three.",
+    "objective": "Write the four-interval trapezoidal formula for the example. Compare its absolute error with the two-interval result.",
+    "misconception": "Grid refinement is not a substitute for checking regularity and error.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "constraints-acid-base-titration",
+    "title": "Acid-base titration and equivalence accounting",
+    "level": "Research",
+    "body": "An acid-base titration uses a solution of known concentration to estimate the amount of an acid or base through a balanced neutralization reaction. At equivalence, the supplied titrant amount matches the stoichiometric requirement of the analyte. For a monoprotic acid and monovalent strong base reacting one to one, equality of reacting moles gives CaVa=CbVb. Other stoichiometries require the balanced equation rather than this special formula. The equivalence point is a chemical accounting condition, whereas an observed endpoint is an experimental indication that may differ slightly. Equivalence pH is not always seven; weak acid or base equilibria influence it.\n\nWorked example: Twenty millilitres of a fictional monoprotic acid require twenty-five millilitres of 0.10 mol/L base at equivalence, giving acid concentration 0.125 mol/L.\n\nCase analysis: A simulated titration of a weak monoprotic acid reaches its stoichiometric equivalence. Must the resulting solution have pH seven? No. Conjugate-base hydrolysis can make the equivalence solution basic in a weak-acid strong-base titration.",
+    "example": "Twenty millilitres of a fictional monoprotic acid require twenty-five millilitres of 0.10 mol/L base at equivalence, giving acid concentration 0.125 mol/L.",
+    "task": "Convert both example volumes to litres. Compute the delivered moles and analyte concentration. Explain the difference between equivalence and endpoint.",
+    "question": "How many moles of base are delivered in 25 mL at 0.10 mol/L?",
+    "options": [
+      "0.025",
+      "0.0025",
+      "0.25"
+    ],
+    "answer": 1,
+    "why": "Convert 25 mL to 0.025 L and multiply by 0.10 mol/L.",
+    "objective": "Convert both example volumes to litres. Explain the difference between equivalence and endpoint.",
+    "misconception": "A one-to-one concentration equation requires one-to-one stoichiometry.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "constraints-gear-ratio",
+    "title": "Gear ratios, speed and ideal torque transfer",
+    "level": "Research",
+    "body": "A pair of meshing external gears transmits rotational motion through contacting teeth. In a simple ideal gear pair, tooth counts N₁ and N₂ give the magnitude of output angular speed relative to input speed as N₁/N₂. The gears rotate in opposite directions. Under lossless steady power transfer, torque magnitude changes inversely with angular speed, so output torque scales by N₂/N₁. This model neglects friction, backlash, tooth deformation and limits of material strength. A gear reduction trades speed for torque rather than creating energy. Real efficiency, duty cycle and loading constraints matter when choosing a transmission.\n\nWorked example: A twenty-tooth input gear drives a sixty-tooth output gear at 900 input revolutions per minute. The output speed is 300 rpm and ideal output torque is three times input torque.\n\nCase analysis: A fictional mechanism uses a larger driven gear to obtain increased output torque. Does the gear pair also increase output power above input power? No. Ideal power is conserved and real losses reduce output power.",
+    "example": "A twenty-tooth input gear drives a sixty-tooth output gear at 900 input revolutions per minute. The output speed is 300 rpm and ideal output torque is three times input torque.",
+    "task": "Draw and label the two meshing gears. Calculate output torque for an input of 2 N·m. Check ideal input and output power using angular speed.",
+    "question": "What is output speed for the example gear pair?",
+    "options": [
+      "2700 rpm",
+      "900 rpm",
+      "300 rpm"
+    ],
+    "answer": 2,
+    "why": "The speed ratio is twenty divided by sixty, so 900/3=300 rpm.",
+    "objective": "Draw and label the two meshing gears. Check ideal input and output power using angular speed.",
+    "misconception": "A gear ratio changes torque and speed, not the available ideal power.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "constraints-moral-particularism",
+    "title": "Moral particularism and context-sensitive reasons",
+    "level": "Research",
+    "body": "Moral particularism challenges the view that competent moral judgment always consists in applying a fixed set of universal moral principles. In a prominent formulation associated with Jonathan Dancy, a consideration that counts in favor of an action in one context may count differently or cease to count in another. For example, keeping a confidence may normally favor silence, yet the surrounding circumstances can alter its moral significance. Particularists need not claim that every action is permissible or that moral reasons are arbitrary. Critics ask how reliable judgment, public accountability and consistent treatment can be maintained without sufficiently general principles.\n\nWorked example: In a fictional committee, disclosing a colleague's private remark might normally be wrong, but a credible serious danger changes the reasons that bear on disclosure.\n\nCase analysis: A hypothetical decision maker treats every promise as having exactly the same moral force regardless of circumstances. Would a particularist necessarily accept this approach? No. Particularism permits the relevance or weight of a consideration to depend on its surrounding context.",
+    "example": "In a fictional committee, disclosing a colleague's private remark might normally be wrong, but a credible serious danger changes the reasons that bear on disclosure.",
+    "task": "Identify the reasons for confidentiality in the fictional committee. Explain which facts could change their relevance. Compare a strict rule approach with context-sensitive judgment.",
+    "question": "Which claim is characteristic of moral particularism?",
+    "options": [
+      "No moral reasons exist",
+      "Context can change the contribution of a moral reason",
+      "All moral choices are equally justified"
+    ],
+    "answer": 1,
+    "why": "Particularism allows the moral significance of considerations to vary with context.",
+    "objective": "Identify the reasons for confidentiality in the fictional committee. Compare a strict rule approach with context-sensitive judgment.",
+    "misconception": "Context sensitivity is not equivalent to moral arbitrariness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "constraints-fenwick-tree",
+    "title": "Fenwick trees and dynamic prefix totals",
+    "level": "Research",
+    "body": "A Fenwick tree, also called a binary indexed tree, stores overlapping partial sums so prefix queries and point additions take logarithmic time. In a one-indexed implementation, lowbit(i)=i & −i gives the length of the interval represented by tree[i], ending at index i. A prefix query adds tree[i] and repeatedly subtracts lowbit(i) until reaching zero. A point addition updates tree[i] and advances by lowbit(i) until exceeding the array length. The structure uses linear storage and is particularly useful for dynamic cumulative frequencies and range sums. Indexing conventions matter because updating index zero in this implementation would never advance.\n\nWorked example: For an eight-element array, an addition at index three updates tree entries three, four and eight; a prefix query at seven reads seven, six and four.\n\nCase analysis: A virtual inventory counter receives frequent single-item quantity changes and asks for cumulative totals. Must it rebuild an ordinary prefix array after every update? Not if it uses a Fenwick tree: point additions and prefix queries both require logarithmically many steps.",
+    "example": "For an eight-element array, an addition at index three updates tree entries three, four and eight; a prefix query at seven reads seven, six and four.",
+    "task": "Write binary forms for indices three, four and seven. Trace a point addition at index five in a tree of length eight. Trace the prefix query at index six.",
+    "question": "Which index follows three during a one-indexed point update?",
+    "options": [
+      "Two",
+      "Four",
+      "Six"
+    ],
+    "answer": 1,
+    "why": "Lowbit(3)=1, so the update advances to index four.",
+    "objective": "Write binary forms for indices three, four and seven. Trace the prefix query at index six.",
+    "misconception": "The stated update loop requires positive one-based indices.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "constraints-parallel-axis",
+    "title": "Parallel-axis theorem and rotational inertia",
+    "level": "Research",
+    "body": "Moment of inertia describes a rigid body's resistance to changes in angular velocity about a specified axis. For discrete masses it is the sum of each mass multiplied by squared perpendicular distance from the axis. The parallel-axis theorem relates inertia about an axis through the center of mass to inertia about a parallel axis a distance d away: I=Icm+Md², where M is total mass. It follows from expanding squared distances and using the vanishing first mass moment about the center of mass. The theorem requires parallel axes and does not directly compare axes with different orientations.\n\nWorked example: A uniform thin rod of mass 3 kg and length 2 m has central perpendicular inertia ML²/12=1 kg·m². The parallel perpendicular axis at its end gives 1+3×1²=4 kg·m².\n\nCase analysis: A fictional rotating rod is moved from a central pivot to an end pivot without changing its mass. Does its moment of inertia about the perpendicular pivot stay the same? No. Moving the parallel axis away from the center of mass adds Md².",
+    "example": "A uniform thin rod of mass 3 kg and length 2 m has central perpendicular inertia ML²/12=1 kg·m². The parallel perpendicular axis at its end gives 1+3×1²=4 kg·m².",
+    "task": "Calculate the rod's central inertia. Apply the theorem for an offset of half the rod length. Compare the angular acceleration under the same net torque.",
+    "question": "What is end-pivot inertia in the example?",
+    "options": [
+      "1 kg·m²",
+      "4 kg·m²",
+      "3 kg·m²"
+    ],
+    "answer": 1,
+    "why": "Add the central value one to the shift contribution three.",
+    "objective": "Calculate the rod's central inertia. Compare the angular acceleration under the same net torque.",
+    "misconception": "Moment of inertia depends on the chosen axis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "constraints-gene-flow",
+    "title": "Gene flow and changing allele frequencies",
+    "level": "Research",
+    "body": "Gene flow occurs when genetic variants move between populations through successful migration and reproduction or through other genetic exchange mechanisms. A simple migration model assumes that a fraction m of the recipient gene pool comes from a source population with allele frequency psource. If the recipient previously has frequency p, its mixed frequency is p′=(1−m)p+m psource. This deterministic expression isolates mixing and does not include selection, drift or mutation. Continued exchange can reduce frequency differences, but natural selection and other processes can maintain divergence. Migration of individuals is not identical to gene flow unless their genetic material contributes to later populations.\n\nWorked example: A recipient allele frequency of 0.2 mixed with a source frequency of 0.8 at m=0.1 becomes 0.9×0.2+0.1×0.8=0.26.\n\nCase analysis: A fictional population receives newcomers who never reproduce with the resident population. Does their presence alone establish lasting gene flow into the resident gene pool? No. Their genetic material must contribute to the recipient gene pool.",
+    "example": "A recipient allele frequency of 0.2 mixed with a source frequency of 0.8 at m=0.1 becomes 0.9×0.2+0.1×0.8=0.26.",
+    "task": "Calculate the example's frequency change. Repeat one generation of mixing at the same source frequency. Explain why selection could counter the mixing effect.",
+    "question": "What is the new frequency in the example?",
+    "options": [
+      "0.26",
+      "0.8",
+      "0.1"
+    ],
+    "answer": 0,
+    "why": "The weighted average is 0.18+0.08=0.26.",
+    "objective": "Calculate the example's frequency change. Explain why selection could counter the mixing effect.",
+    "misconception": "Migration and successful genetic contribution are distinct concepts.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "constraints-geostrophic-wind",
+    "title": "Geostrophic balance and ideal large-scale winds",
+    "level": "Research",
+    "body": "Geostrophic balance approximates large-scale horizontal atmospheric flow when pressure-gradient acceleration and Coriolis acceleration balance, with friction and other accelerations small. On a local constant-f plane, the geostrophic velocity is perpendicular to the horizontal pressure gradient and its magnitude is |∇p|/(ρ|f|), where ρ is air density and f=2Ω sin(latitude). The resulting flow follows pressure contours in this ideal model. Near the equator f approaches zero, so the approximation becomes unsuitable. Near the ground, friction and other forces can substantially alter direction and speed. Real atmospheric flows may also curve, accelerate or vary with height.\n\nWorked example: For a fictional horizontal pressure gradient magnitude 0.001 Pa/m, density 1 kg/m³ and |f|=0.0001 s⁻¹, the ideal geostrophic speed is 10 m/s.\n\nCase analysis: A virtual weather chart shows straight, parallel pressure contours in the midlatitudes above the frictional boundary layer. Should ideal geostrophic flow point directly across the contours toward lower pressure? No. The balanced velocity is parallel to the contours, with its direction dependent on hemisphere.",
+    "example": "For a fictional horizontal pressure gradient magnitude 0.001 Pa/m, density 1 kg/m³ and |f|=0.0001 s⁻¹, the ideal geostrophic speed is 10 m/s.",
+    "task": "Calculate geostrophic speed for the example. Repeat with twice the pressure gradient. Explain why the formula is unreliable near the equator.",
+    "question": "What is the ideal speed for the stated example?",
+    "options": [
+      "1 m/s",
+      "10 m/s",
+      "100 m/s"
+    ],
+    "answer": 1,
+    "why": "Divide 0.001 by the product 1×0.0001 to obtain ten metres per second.",
+    "objective": "Calculate geostrophic speed for the example. Explain why the formula is unreliable near the equator.",
+    "misconception": "The approximation does not describe all winds or near-surface friction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "constraints-purchasing-power-parity",
+    "title": "Purchasing power parity and basket-based comparisons",
+    "level": "Research",
+    "body": "Purchasing power parity compares currencies using the local prices of a common basket of goods and services. If the same basket costs A units of currency A and B units of currency B, the implied basket-based parity is A/B units of A per unit of B. This ratio can differ substantially from a market exchange rate because of nontraded goods, transport costs, taxes, trade barriers and capital flows. Broad international comparisons use much more extensive statistical price and expenditure data than a single basket. PPP-based measures are useful for comparing real purchasing power but do not establish how much foreign currency someone can obtain at a bank.\n\nWorked example: A hypothetical identical basket costs 120 currency units in country A and 30 in country B, giving an implied parity of four A units per B unit.\n\nCase analysis: A fictional trader sees a market rate of five A units per B unit but a basket-based parity of four. Can the trader automatically exchange currency at the parity rate? No. Purchasing power parity is a price-comparison measure, not a guaranteed executable currency quotation.",
+    "example": "A hypothetical identical basket costs 120 currency units in country A and 30 in country B, giving an implied parity of four A units per B unit.",
+    "task": "Calculate the example parity and its reciprocal. Compare it with the hypothetical market rate. Explain two reasons the rates could differ.",
+    "question": "What is the implied parity in the example?",
+    "options": [
+      "Four A per B",
+      "One quarter A per B",
+      "Ninety A per B"
+    ],
+    "answer": 0,
+    "why": "Divide the A-denominated basket price by the B-denominated price.",
+    "objective": "Calculate the example parity and its reciprocal. Explain two reasons the rates could differ.",
+    "misconception": "A basket-based parity is not a guaranteed market exchange rate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "constraints-collider-selection",
+    "title": "Collider bias and conditioning on common effects",
+    "level": "Research",
+    "body": "A collider is a variable that receives causal arrows from two other variables in a directed acyclic graph, as in X→C←Y. If X and Y have no other connecting path, this path is closed without conditioning on C. Conditioning on C, or on an appropriate descendant, can open the path and create a statistical association even when the causes are otherwise independent. Selection into a dataset is one common way such conditioning occurs. Adjusting for more variables is therefore not always beneficial in causal analysis. A defensible adjustment strategy depends on the assumed causal graph and the estimand, not only on predictive correlations.\n\nWorked example: Let independent fair binary variables X and Y both influence inclusion C, where C=1 exactly when at least one equals one. Among included cases, (1,0),(0,1),(1,1) are equally likely, so X and Y are negatively associated.\n\nCase analysis: A hypothetical study includes only applicants admitted through either of two independent qualifications. Could the qualifications become associated within the admitted group? Yes. Selection on admission, a common effect, can induce an association absent in the wider population.",
+    "example": "Let independent fair binary variables X and Y both influence inclusion C, where C=1 exactly when at least one equals one. Among included cases, (1,0),(0,1),(1,1) are equally likely, so X and Y are negatively associated.",
+    "task": "List all four equally likely binary pairs before selection. Remove (0,0) and calculate P(Y=1|X=0,C=1) and P(Y=1|X=1,C=1). Explain the induced association using the graph.",
+    "question": "Which graph contains a collider at C?",
+    "options": [
+      "X←C→Y",
+      "X→C→Y",
+      "X→C←Y"
+    ],
+    "answer": 2,
+    "why": "Both causal arrows point into C, defining the collider configuration.",
+    "objective": "List all four equally likely binary pairs before selection. Explain the induced association using the graph.",
+    "misconception": "Statistical adjustment can introduce rather than eliminate bias.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Analogical inference and relevant similarity",
+  "systems": "Betweenness centrality and network mediation",
+  "quant": "Composite trapezoidal integration and discretization",
+  "science": "Acid-base titration and equivalence accounting",
+  "build": "Gear ratios, speed and ideal torque transfer",
+  "human": "Moral particularism and context-sensitive reasons",
+  "compute": "Fenwick trees and dynamic prefix totals",
+  "physical": "Parallel-axis theorem and rotational inertia",
+  "bio": "Gene flow and changing allele frequencies",
+  "earth": "Geostrophic balance and ideal large-scale winds",
+  "economics": "Purchasing power parity and basket-based comparisons",
+  "research": "Collider bias and conditioning on common effects"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-constraints-evidence',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
