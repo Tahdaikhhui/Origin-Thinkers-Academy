@@ -50,8 +50,8 @@ test("Inquiry inventory links to real lessons and includes matched worked reason
  const source=readFileSync(new URL("../src/ui/advanced-dossiers.ts",import.meta.url),"utf8");
  const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
  const {dossiers}=await import("data:text/javascript;base64,"+Buffer.from(js).toString("base64"));
- assert.equal(dossiers.length,72);assert.equal(new Set(dossiers.map(d=>d.id)).size,72);
- assert.equal(new Set(dossiers.map(d=>d.title)).size,72);
+ assert.equal(dossiers.length,88);assert.equal(new Set(dossiers.map(d=>d.id)).size,88);
+ assert.equal(new Set(dossiers.map(d=>d.title)).size,88);
  assert.ok(dossiers.every(d=>ids.has(d.id)&&d.evidence.length>=3&&d.tasks.length===3&&d.solution.length===3&&d.transfer.length>20&&d.limit.length>20));
  assert.equal(new Set(seminars.projects.map(p=>p.id)).size,50);
 });

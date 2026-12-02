@@ -4,7 +4,7 @@
 
 - 240 academic lessons; 114 pathways across 12 disciplines.
 - 78 extended chapters; 50 seminar models with observation ledgers.
-- 72 evidence investigations; 50 interdisciplinary capstones.
+- 88 evidence investigations; 50 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
 - 12 research apprenticeship assignments with 60 structured notebook prompts, 36 verification benchmarks and 36 self-review criteria. Separate local research drafts and portable JSON exports. Self-review is not an independently assessed competency.
 - Curriculum Evidence Map counts existing lesson checks and notes; not a competency assessment.
@@ -20,7 +20,7 @@ Each candidate must pass both release workflows, both static export targets, liv
 | Academic lessons | 240 | 500 | 260 |
 | Extended chapters | 78 | 100 | 22 |
 | Seminar models | 50 | 50 | 0 |
-| Evidence investigations | 72 | 100 | 28 |
+| Evidence investigations | 88 | 100 | 12 |
 | Interdisciplinary capstones | 50 | 50 | 0 |
 
 Next increment: original lessons, extended chapters, evidence investigations and capstones. The 50-model inventory target is reached in this candidate; scientific review and hosted verification remain required. Origin Advanced is the learning source; do not add an external academic resource directory or count generated variants as authored courses. The numeric register tracks candidate inventory, not publication or institutional accreditation.

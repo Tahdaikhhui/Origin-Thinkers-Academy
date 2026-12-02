@@ -736,7 +736,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator(".as-visual-value")).to_contain_text("80 %")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/home")
-            expect(isolated.locator(".dossier-grid button")).to_have_count(72)
+            expect(isolated.locator(".dossier-grid button")).to_have_count(88)
             isolated.locator(".dossier-grid button").filter(has_text="The reading lamp acceptance review").click()
             expect(isolated.get_by_role("region",name="Extended investigation")).to_be_visible()
             dossier=isolated.locator(".advanced-dossier")

@@ -1688,4 +1688,375 @@ export const dossiers = [
     "limit": "Synthetic classification audit; no evaluation of actual people."
   }
 
+,
+
+  {
+    "id": "reliability-series-parallel",
+    "field": "Engineering & design",
+    "title": "Shared supply and a redundancy comparison",
+    "scene": "A virtual display requires one shared supply and at least one working module.",
+    "evidence": [
+      "Supply success c=0.85; each module success r=0.8.",
+      "Assume mutually independent supply and module events.",
+      "Compare one, two and three modules over the same stipulated mission."
+    ],
+    "tasks": [
+      "Compute success with one module.",
+      "Find success with two and three modules.",
+      "Find the limit as module count increases and explain why it is conditional."
+    ],
+    "solution": [
+      "0.85×0.8=0.68.",
+      "0.85(1−0.2²)=0.816; 0.85(1−0.2³)=0.8432.",
+      "Limit 0.85; a different dependency model could change the result."
+    ],
+    "transfer": "Find success for two modules at supply probability 0.95.",
+    "limit": "Synthetic reliability calculation, not a safety certification."
+  },
+  {
+    "id": "methods-quadrature",
+    "field": "Mathematics",
+    "title": "A bounded integration error audit",
+    "scene": "A fictional integrator approximates the area under x².",
+    "evidence": [
+      "Integrand x² from 0 to 3.",
+      "Use n=3 and n=6 equal-width rectangles.",
+      "Left/right gap is 27/n."
+    ],
+    "tasks": [
+      "Compute left and right sums at n=3.",
+      "Compute exact integral and compare n=6 gap.",
+      "Find n needed for gap at most 0.05."
+    ],
+    "solution": [
+      "Widths 1: left=0+1+4=5, right=1+4+9=14.",
+      "Exact=9; gap at n=6 is 4.5.",
+      "27/n≤0.05 requires n≥540."
+    ],
+    "transfer": "Determine the gap bound if interval ends at 1 instead.",
+    "limit": "Exact mathematical benchmark for the stated monotone integrand."
+  },
+  {
+    "id": "methods-delayed-feedback",
+    "field": "Systems thinking",
+    "title": "A delayed correction that amplifies errors",
+    "scene": "A simulated controller uses either current or previous error.",
+    "evidence": [
+      "Immediate: zₙ₊₁=(1−g)zₙ, z₀=1.",
+      "Delayed: eₙ₊₁=eₙ−geₙ₋₁, e₋₁=e₀=1.",
+      "Set g=1.25."
+    ],
+    "tasks": [
+      "Compute first three immediate updates.",
+      "Compute first three delayed updates.",
+      "Compare multiplier magnitude and delayed root modulus."
+    ],
+    "solution": [
+      "−0.25,0.0625,−0.015625.",
+      "−0.25,−1.5,−1.1875.",
+      "Immediate magnitude 0.25; delayed complex roots have modulus √1.25>1, so modes grow."
+    ],
+    "transfer": "Repeat the root-modulus comparison for gain 0.8.",
+    "limit": "Ideal recurrence comparison, not a real control-system design."
+  },
+  {
+    "id": "methods-decay-kinetics",
+    "field": "Scientific inquiry",
+    "title": "Decay curves and conserved bookkeeping",
+    "scene": "A synthetic signal loses a fixed fraction per unit time.",
+    "evidence": [
+      "Initial amount 96 arbitrary units.",
+      "Half-life three time units; no additional source.",
+      "Compare t=0,3,6,9."
+    ],
+    "tasks": [
+      "Find the four remaining amounts.",
+      "Find cumulative losses and verify conservation.",
+      "Find the natural-log slope of the ideal positive signal."
+    ],
+    "solution": [
+      "96,48,24,12.",
+      "0,48,72,84; amount plus loss always 96.",
+      "Slope −ln2/3 per time unit."
+    ],
+    "transfer": "Compare a six-unit half-life at t=9.",
+    "limit": "Stipulated mathematical decay model; no physical experimental instructions."
+  },
+  {
+    "id": "methods-phase-interference",
+    "field": "Physics",
+    "title": "An independent phase-amplitude benchmark",
+    "scene": "Two equal-amplitude sinusoidal virtual signals combine.",
+    "evidence": [
+      "Each amplitude 4 units.",
+      "Phase differences 0°,60°,120°,180°.",
+      "Use 2A|cos(φ/2)|."
+    ],
+    "tasks": [
+      "Calculate all four combined amplitudes.",
+      "Verify the 120° case using the trigonometric sum identity.",
+      "Explain why zero local amplitude does not establish zero total system energy."
+    ],
+    "solution": [
+      "8,4√3≈6.928,4,0.",
+      "Coefficient 8 cos60°=4.",
+      "Spatial redistribution and source interactions are outside this local displacement model."
+    ],
+    "transfer": "Compare phase differences 90° and 270°.",
+    "limit": "Ideal equal-frequency superposition, not an energy-flux measurement."
+  },
+  {
+    "id": "methods-saturation-kinetics",
+    "field": "Life sciences",
+    "title": "Saturation and parameter sensitivity",
+    "scene": "Two fictional kinetic curves have identical maximum rates.",
+    "evidence": [
+      "Vmax=12 relative units.",
+      "Compare Km=2 and Km=4.",
+      "Evaluate S=0,2,4,8 in consistent units."
+    ],
+    "tasks": [
+      "Compute both rate tables.",
+      "Find S giving 75 percent of Vmax for each model.",
+      "Explain why equal limiting rates do not establish equal mechanisms."
+    ],
+    "solution": [
+      "Km=2: 0,6,8,9.6; Km=4: 0,4,6,8.",
+      "S=3Km, so 6 and 12.",
+      "Distinct mechanisms or parameter assumptions may yield similar curves."
+    ],
+    "transfer": "Find the substrate multiple for 80 percent of the limit.",
+    "limit": "Synthetic kinetic model, no biological or medical experiment."
+  },
+  {
+    "id": "theory-abductive-comparison",
+    "field": "Logic & reasoning",
+    "title": "Discriminating observations for rival explanations",
+    "scene": "A virtual application freezes under two overlapping conditions.",
+    "evidence": [
+      "H1 predicts freezes whenever network interruption occurs.",
+      "H2 predicts freezes only when memory exceeds a stipulated threshold.",
+      "Observed freeze occurred when both conditions held."
+    ],
+    "tasks": [
+      "Explain why the observation cannot discriminate H1 from H2.",
+      "Design two contrasting synthetic test cases.",
+      "Describe what results would challenge both hypotheses."
+    ],
+    "solution": [
+      "Both predict the observed freeze.",
+      "Test interruption with low memory; then high memory without interruption.",
+      "A freeze with neither condition, or failure to freeze in both predicted cases, challenges the deterministic hypotheses."
+    ],
+    "transfer": "Add a third hypothesis requiring both conditions and design a discriminating case.",
+    "limit": "Fictional troubleshooting reasoning, not an actual diagnostic conclusion."
+  },
+  {
+    "id": "theory-hysteresis",
+    "field": "Systems thinking",
+    "title": "State retention under a two-threshold rule",
+    "scene": "An ideal virtual switch retains its state inside a temperature band.",
+    "evidence": [
+      "Switch on at ≥26°C; off at ≤24°C.",
+      "Start off at 23°C.",
+      "Sequence 25,26,25,24.5,24,25,27,25°C."
+    ],
+    "tasks": [
+      "Trace all eight states.",
+      "Identify every temperature value observed with both states.",
+      "Contrast the model with a single threshold at 25°C."
+    ],
+    "solution": [
+      "Off,on,on,on,off,off,on,on.",
+      "25°C appears with both states.",
+      "A single threshold has no state-retention band; exact behavior depends on its boundary convention."
+    ],
+    "transfer": "Repeat with the same sequence but start on at 25°C.",
+    "limit": "Abstract state machine, not real equipment instructions."
+  },
+  {
+    "id": "theory-eigen-directions",
+    "field": "Mathematics",
+    "title": "Verify invariant directions of a symmetric matrix",
+    "scene": "A virtual transformation stretches two distinct vector directions.",
+    "evidence": [
+      "Matrix rows (3,1) and (1,3).",
+      "Vectors u=(1,1), v=(1,−1).",
+      "Test w=(2,0)."
+    ],
+    "tasks": [
+      "Compute Au and Av and their eigenvalues.",
+      "Write w as a sum of u and v.",
+      "Use the decomposition to calculate Aw and check directly."
+    ],
+    "solution": [
+      "Au=4u; Av=2v.",
+      "w=u+v.",
+      "Aw=4u+2v=(6,2), matching direct multiplication."
+    ],
+    "transfer": "Use the decomposition to calculate A²w.",
+    "limit": "Exact linear-algebra exercise; no empirical claim."
+  },
+  {
+    "id": "theory-limiting-reactants",
+    "field": "Scientific inquiry",
+    "title": "Reaction extent and a symbolic mass ledger",
+    "scene": "A purely fictional equation sets molar consumption ratios.",
+    "evidence": [
+      "Symbolic equation 2A+B→3C.",
+      "Initial A=7 mol, B=4 mol, C=0.",
+      "Assume complete single-reaction conversion within the model."
+    ],
+    "tasks": [
+      "Determine maximum feasible extent.",
+      "Calculate leftover amounts and theoretical product.",
+      "If stipulated product is 8.4 mol, calculate relative yield and identify one limitation."
+    ],
+    "solution": [
+      "min(7/2,4)=3.5 mol.",
+      "A=0, B=0.5, C=10.5 mol.",
+      "8.4/10.5=0.8; the ratio alone cannot identify why yield differs."
+    ],
+    "transfer": "Repeat with initial A=10 and B=2.",
+    "limit": "Paper-only symbolic stoichiometry, no chemical handling."
+  },
+  {
+    "id": "theory-measurement-error-budget",
+    "field": "Engineering & design",
+    "title": "Correlated uncertainties in a sum",
+    "scene": "Two virtual dimensional measurements enter the same derived total.",
+    "evidence": [
+      "Standard uncertainties 0.6 and 0.8 mm.",
+      "For sum A+B use variance σA²+σB²+2ρσAσB.",
+      "Compare ρ=−0.5,0,+0.5."
+    ],
+    "tasks": [
+      "Calculate each total variance.",
+      "Find the three standard uncertainties.",
+      "Explain why tolerances cannot automatically be substituted for standard deviations."
+    ],
+    "solution": [
+      "0.52,1,1.48 mm².",
+      "Approximately 0.721,1,1.217 mm.",
+      "Tolerance limits and probabilistic standard deviations have distinct definitions."
+    ],
+    "transfer": "Find the standard uncertainty of the difference at ρ=0.5.",
+    "limit": "Stipulated uncertainty model, not a certified measurement."
+  },
+  {
+    "id": "theory-reconstructive-memory",
+    "field": "Philosophy & human inquiry",
+    "title": "Corroboration after a shared account",
+    "scene": "A fictional archival record changes after its author reads another summary.",
+    "evidence": [
+      "Initial account records events A and B.",
+      "A later account adds C after exposure to a second summary containing C.",
+      "No independent contemporaneous record of C is supplied."
+    ],
+    "tasks": [
+      "Distinguish independent and potentially dependent evidence.",
+      "Name two kinds of evidence that could test C.",
+      "Explain why the change alone does not establish deliberate deception."
+    ],
+    "solution": [
+      "The later account may depend on the second summary.",
+      "A dated contemporaneous record or an independent witness account obtained without exposure could help.",
+      "Memory reconstruction, misunderstanding or other mechanisms are possible; intent is not established."
+    ],
+    "transfer": "Construct a different case with independent corroboration and compare its evidential value.",
+    "limit": "Fictional archival reasoning, not a judgment of an actual person's memory."
+  },
+  {
+    "id": "theory-binary-search-invariant",
+    "field": "Computer science & AI",
+    "title": "An absent-target binary-search trace",
+    "scene": "A virtual search uses an ordered list and inclusive bounds.",
+    "evidence": [
+      "Array [2,5,8,11,14,17,20].",
+      "Search target 13; indices 0 through 6.",
+      "Midpoint floor((low+high)/2)."
+    ],
+    "tasks": [
+      "Trace midpoint values and revised intervals.",
+      "State the invariant before each comparison.",
+      "Explain termination when low exceeds high."
+    ],
+    "solution": [
+      "mid=3 (11), interval 4..6; mid=5 (17), interval 4..4; mid=4 (14), interval 4..3.",
+      "If target exists, its index remains within the active interval.",
+      "Empty interval excludes all possible indices under sorted-input assumptions."
+    ],
+    "transfer": "Trace target 2 and compare number of comparisons.",
+    "limit": "Abstract algorithm trace, not performance on a real dataset."
+  },
+  {
+    "id": "theory-collision-momentum",
+    "field": "Physics",
+    "title": "Momentum and translational energy accounting",
+    "scene": "Two virtual masses undergo a perfectly inelastic collision.",
+    "evidence": [
+      "m₁=3 kg,v₁=+2 m/s.",
+      "m₂=1 kg,v₂=−2 m/s.",
+      "Assume isolated one-dimensional system and final sticking."
+    ],
+    "tasks": [
+      "Calculate initial total momentum and final velocity.",
+      "Compute initial and final translational kinetic energy.",
+      "Explain why reduced translational energy does not violate energy conservation."
+    ],
+    "solution": [
+      "Momentum 4 kg m/s; final velocity 1 m/s.",
+      "Initial 8 J; final 2 J; reduction 6 J.",
+      "Energy can transfer into internal energy or other modes not tracked by translational kinetic energy."
+    ],
+    "transfer": "Compare final velocity when the second object's mass increases to 3 kg.",
+    "limit": "Ideal virtual collision only, not a physical test procedure."
+  },
+  {
+    "id": "theory-hardy-weinberg",
+    "field": "Life sciences",
+    "title": "Genotype expectations from a synthetic sample",
+    "scene": "A fictional population has three genotype categories.",
+    "evidence": [
+      "AA=36,Aa=48,aa=16; total 100.",
+      "Use p=(2AA+Aa)/(2n).",
+      "Assume random union for expected proportions."
+    ],
+    "tasks": [
+      "Calculate p and q.",
+      "Find expected genotype counts.",
+      "Compare observed and expected counts and state what agreement does not prove."
+    ],
+    "solution": [
+      "p=120/200=0.6,q=0.4.",
+      "36,48,16.",
+      "They match exactly, but one sample does not establish absence of selection or other evolutionary processes."
+    ],
+    "transfer": "Compare sample counts 40,40,20 and calculate expectations using its own allele frequencies.",
+    "limit": "Synthetic genetic statistics, no real genetic or health inference."
+  },
+  {
+    "id": "theory-darcy-flow",
+    "field": "Earth & environment",
+    "title": "Signed groundwater flux and pore velocity",
+    "scene": "A hypothetical homogeneous saturated medium has a specified head gradient.",
+    "evidence": [
+      "Head decreases 0.3 m along positive x over 15 m.",
+      "K=0.004 m/s; area 4 m².",
+      "Effective porosity 0.2 under additional ideal assumptions."
+    ],
+    "tasks": [
+      "Compute gradient and signed specific discharge.",
+      "Compute volumetric flow and convert to liters per second.",
+      "Estimate average pore velocity and explain the approximation."
+    ],
+    "solution": [
+      "Gradient −0.02; q=+0.00008 m/s.",
+      "0.00032 m³/s=0.32 L/s.",
+      "q/0.2=0.0004 m/s; heterogeneous pathways may differ."
+    ],
+    "transfer": "Reverse the head gradient and compare sign and magnitude.",
+    "limit": "Fictional homogeneous Darcy model, not site-specific water engineering."
+  }
+
 ];
