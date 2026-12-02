@@ -3073,3 +3073,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Strategic interaction and institutional design",
   "research": "Research design and statistical inference"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-research-foundations',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original analytic methods; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "analysis-mathematical-induction",
+    "title": "Mathematical induction and recursive proof",
+    "level": "Research",
+    "body": "Mathematical induction proves a proposition P(n) for all integers at or above a stated starting point. A base case establishes the initial statement; an inductive step shows that P(k) implies P(k+1) for an arbitrary eligible k. Both components are essential. Verifying thousands of cases does not supply the general implication. The principle applies to integer-indexed propositions, not to arbitrary empirical patterns observed in an experiment. To prove 1+2+⋯+n=n(n+1)/2 for n≥1, first substitute n=1. Both sides equal one. Assume the formula holds for k. Adding k+1 yields k(k+1)/2+k+1=(k+1)(k+2)/2, exactly the next case. The assumption is used within the conditional argument, not to assert the result in advance. A proof beginning at n=3 would establish only n≥3 unless the earlier cases are proved separately.",
+    "example": "Adding 2k+1 to k² gives (k+1)².",
+    "task": "Verify the base case. Prove the conditional step algebraically. Explain the scope of a base case at n=3.",
+    "question": "Which ingredient initiates the inductive chain?",
+    "options": [
+      "A verified base case",
+      "A large sample",
+      "A conclusion assumed true"
+    ],
+    "answer": 0,
+    "why": "The base case establishes the first proposition.",
+    "objective": "Construct and audit a proof with a base case and general transition.",
+    "misconception": "Checking finitely many examples is not a proof of an unrestricted integer claim.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "analysis-markov-states",
+    "title": "Markov transitions and stationary distributions",
+    "level": "Research",
+    "body": "A discrete-time Markov chain describes random transitions whose conditional next-state distribution depends only on the current state under the specified model. For two states A and B, let a denote the probability of A→B and b the probability of B→A during one step. Staying in the respective states has probabilities 1−a and 1−b. Distinguish the probability distribution of the population from the uncertain path of one individual. If pₙ is the probability of state A, then pₙ₊₁=(1−a)pₙ+b(1−pₙ)=b+(1−a−b)pₙ. Stationarity means p*=b+(1−a−b)p*, giving p*=b/(a+b) when a+b>0. Subtracting p* yields the exact recurrence pₙ−p*=(1−a−b)ⁿ(p₀−p*). This expression separates the equilibrium distribution from its rate of approach. It depends on fixed transition probabilities and does not mean individual states stop changing.",
+    "example": "a=0.2,b=0.3,p₀=1 gives p*=0.6,p₁=0.8,p₂=0.7.",
+    "task": "Calculate stationary probability. Calculate the first two updates. Explain whether stationarity fixes individual states.",
+    "question": "For a=0.2,b=0.3, what is p*?",
+    "options": [
+      "0.2",
+      "0.6",
+      "0.5"
+    ],
+    "answer": 1,
+    "why": "b/(a+b)=0.3/0.5.",
+    "objective": "Derive stationary proportions and a convergence rate for a two-state model.",
+    "misconception": "An aggregate stationary distribution does not mean individuals stop transitioning.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "analysis-constrained-optimization",
+    "title": "Constrained optimization and feasible boundaries",
+    "level": "Research",
+    "body": "Optimization requires both an objective and a feasible set. Suppose a virtual rectangle has perimeter 20 units, with nonnegative sides x and y. The resource constraint 2x+2y=20 gives y=10−x and x in the interval from zero to ten. Area becomes A(x)=x(10−x), a one-variable objective. The constraint defines which choices are allowed; changing it can change the optimum even if the objective remains the same. Differentiating gives A′=10−2x, whose zero occurs at x=5. The second derivative is −2, and both endpoints give zero area. Completing the square independently gives A=25−(x−5)², proving the maximum is 25. A stationary point alone does not prove optimality for an arbitrary function; it must be feasible and compared with relevant boundaries. If integer choices or further restrictions apply, the continuous result may cease to be feasible.",
+    "example": "Under 2x+y=12, A=12x−2x² is maximized at x=3,y=6.",
+    "task": "Substitute and differentiate. Find the optimum and endpoint values. Verify by completing the square.",
+    "question": "Under x+y=12, what maximizes xy?",
+    "options": [
+      "x=0,y=12",
+      "x=2,y=10",
+      "x=6,y=6"
+    ],
+    "answer": 2,
+    "why": "xy=36−(x−6)².",
+    "objective": "Reduce a constrained problem to one variable and verify the global maximum.",
+    "misconception": "A zero derivative is not by itself proof of a feasible maximum.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "analysis-hess-enthalpy",
+    "title": "Hess's law and thermochemical cycles",
+    "level": "Research",
+    "body": "Enthalpy is a thermodynamic state function H=U+pV, where U is internal energy. Its change depends on the specified initial and final states, rather than the route used to connect them. Under suitable constant-pressure conditions with only pressure-volume work, transferred heat equals the change in enthalpy. Heat itself is not generally a state function. A thermochemical cycle combines changes with consistent endpoint states, quantities, phases and reference conditions. If A→B has stipulated enthalpy change ΔH₁ and B→C has ΔH₂, then A→C has change ΔH₁+ΔH₂ when the intermediate states match. Reversing a transformation reverses its change, and multiplying a balanced reaction by a factor multiplies its enthalpy change by that factor. These rules follow from differences of a state function. A negative change does not establish rapid reaction, spontaneity in every condition, or safety; mechanism and additional thermodynamic quantities matter.",
+    "example": "A→B +40 kJ and B→C −90 kJ give A→C −50 kJ.",
+    "task": "Calculate A→C. Calculate D→C. Explain why reaction rate is undetermined.",
+    "question": "What happens to ΔH when a balanced reaction is reversed?",
+    "options": [
+      "It becomes zero",
+      "Its sign reverses",
+      "It is squared"
+    ],
+    "answer": 1,
+    "why": "The state-function difference reverses sign.",
+    "objective": "Combine stipulated enthalpy changes in a consistent cycle.",
+    "misconception": "Exothermic enthalpy alone does not determine reaction rate or safety.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "analysis-dimensional-similarity",
+    "title": "Dimensional analysis and physical similarity",
+    "level": "Research",
+    "body": "Physical dimensions provide constraints on equations before numbers are introduced. Force has dimension ML/T² and speed has L/T. Terms added together must have compatible dimensions, and both sides of an equality must have the same dimension. These checks can expose missing factors, mistaken conversions and impossible expressions. Dimensional consistency is necessary but not sufficient: a formula may have the right units while omitting a relevant variable or containing a wrong numerical multiplier. Suppose an ideal pendulum's characteristic time is assumed to depend only on length ℓ and gravitational acceleration g. Try Cℓᵃgᵇ, with C dimensionless. Matching length exponents gives a+b=0; matching time gives −2b=1. Thus b=−1/2 and a=1/2, giving √(ℓ/g). Dimensional analysis cannot determine C; small-angle pendulum mechanics gives 2π under its own assumptions. Other mechanisms can introduce additional scales, and physical validation remains necessary.",
+    "example": "Scaling length from 1 to 4 multiplies √(ℓ/g) by two.",
+    "task": "Match exponents in ℓᵃgᵇ. Find the time-scale ratio. Explain why dimensions cannot determine C.",
+    "question": "Which expression has dimension of time?",
+    "options": [
+      "ℓg",
+      "√(ℓ/g)",
+      "g/ℓ"
+    ],
+    "answer": 1,
+    "why": "ℓ/g has dimension T².",
+    "objective": "Derive a characteristic scale by matching dimensions.",
+    "misconception": "Correct dimensions do not prove a physical model is accurate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "analysis-distributive-justice",
+    "title": "Distributive justice and competing welfare criteria",
+    "level": "Research",
+    "body": "Distributive justice examines how benefits, burdens and opportunities should be allocated. A numerical example can clarify who receives what, but the choice of evaluative criterion is a normative judgment. Maximizing total benefit, improving the position of the least advantaged, respecting rights and prioritizing urgent needs may produce different recommendations. Specify eligible recipients and the meaning of comparable benefit units before using a quantitative model; do not treat a score as a complete measure of a person's moral standing. Compare fictional allocations A=(8,8,2) and B=(5,5,5). Their totals are eighteen and fifteen, while their minimum values are two and five. The additive criterion favors A; the maximum-minimum criterion favors B. Neither calculation settles the philosophical disagreement. Priority for worse-off individuals can take other forms, and a rights-based approach may forbid a choice despite its total. A defensible memorandum names its normative premises and examines relevant omitted needs, rights and uncertainties.",
+    "example": "A totals 18 with minimum 2; B totals 15 with minimum 5.",
+    "task": "Calculate each total and minimum. Rank the choices under both criteria. Identify a relevant omitted consideration.",
+    "question": "Which statement is a normative criterion?",
+    "options": [
+      "A totals 18",
+      "Choose the greatest minimum benefit",
+      "B has three entries"
+    ],
+    "answer": 1,
+    "why": "It specifies how outcomes ought to be evaluated.",
+    "objective": "Compare allocation criteria and articulate a defensible normative premise.",
+    "misconception": "A larger total does not automatically imply a fairer allocation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "analysis-information-entropy",
+    "title": "Shannon entropy and expected information",
+    "level": "Research",
+    "body": "Shannon entropy measures uncertainty in a discrete random variable with specified probabilities. An outcome of probability p>0 has surprise −log₂p bits. The expected surprise over all outcomes is H=−Σpᵢlog₂pᵢ, treating zero-probability terms as zero by continuity. A certain outcome has zero surprise in this mathematical sense; a rare outcome has larger surprise. Entropy describes a probability distribution rather than the semantic importance or moral value of an encoded message. For a binary source H(p)=−p log₂p−(1−p)log₂(1−p). At p=0.5, entropy equals one bit; at p=0.25 it is approximately 0.811 bits. Deterministic endpoints have zero entropy. The derivative inside the interval is log₂[(1−p)/p], so the maximum occurs at equal probabilities. For independent symbols, joint entropy adds across draws, whereas duplicated symbols do not provide independent information. Finite code lengths and overhead need separate examination.",
+    "example": "H(0.25)≈0.811; H(0.5)=1 bit.",
+    "task": "Calculate both entropies. Compare joint entropy of two independent draws and two copies. Explain why actual code length can differ.",
+    "question": "What is entropy for a deterministic source?",
+    "options": [
+      "1 bit",
+      "Infinite bits",
+      "0 bits"
+    ],
+    "answer": 2,
+    "why": "A certain outcome has zero surprise.",
+    "objective": "Compute source entropy and distinguish it from actual encoded length.",
+    "misconception": "A lower source entropy does not guarantee compression of every finite file.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "analysis-escape-energy",
+    "title": "Gravitational potential and escape energy",
+    "level": "Research",
+    "body": "In an ideal Newtonian field outside a spherical body of mass M, a test mass m has gravitational potential energy U=−GMm/r when the zero is chosen at infinite separation. Here r is distance from the center and G is the gravitational constant. Negative potential energy under this convention indicates that separating a bound object to infinity requires energy. The near-surface expression mgh approximates a change over small height differences, not large radial changes. With no drag or further propulsion, mechanical energy is E=mv²/2−GMm/r. Zero total energy gives the ideal escape threshold v=√(2GM/r). The test mass cancels. Circular motion at the same radius instead satisfies v_c=√(GM/r) from centripetal acceleration balance. Thus the ratio of ideal escape speed to circular speed is √2. The energy threshold does not specify a complete trajectory, and the assumptions exclude other bodies, atmospheric effects and relativistic gravity.",
+    "example": "Normalized GM=18, r=4 gives escape speed 3.",
+    "task": "Compute circular and escape speeds at radius 4. Compute escape speed at radius 8. Explain why energy alone does not specify a trajectory.",
+    "question": "Escape speed at a given radius is how many times circular speed?",
+    "options": [
+      "√2",
+      "2",
+      "1/2"
+    ],
+    "answer": 0,
+    "why": "Their squared values differ by two.",
+    "objective": "Derive escape energy and compare circular and escape speed scales.",
+    "misconception": "Escape speed is not a full flight plan or the same as circular orbital speed.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "analysis-genetic-linkage",
+    "title": "Genetic linkage and recombination frequencies",
+    "level": "Research",
+    "body": "Genetic linkage concerns loci on the same chromosome that may be inherited together more frequently than independent assortment predicts. In a simple two-locus heterozygote with arrangement AB/ab, the parental haplotypes are AB and ab, while Ab and aB are recombinant classes. Meiosis can produce new combinations through recombination. The recombination fraction is the probability of a recombinant gamete under the model; it is not directly a physical chromosome distance or an exact outcome for each offspring. Under a symmetric model with recombination fraction r between zero and one half, each parental class has probability (1−r)/2 and each recombinant class r/2. A hypothetical informative testcross may reveal these gamete categories if classification and other assumptions hold. Counts 42,38,11,9 imply an estimated fraction (11+9)/100=0.20. Under an independent Bernoulli approximation the standard error is √[r(1−r)/n]=0.04 using the estimate. Multiple crossovers can restore parental combinations, so distant linked loci may approach a fraction of one half.",
+    "example": "42,38,11,9 give 20/100=0.20.",
+    "task": "Estimate recombination fraction. Calculate expected class counts under fitted symmetry. Calculate approximate binomial standard error.",
+    "question": "For r=0.10, each recombinant class has probability?",
+    "options": [
+      "0.45",
+      "0.05",
+      "0.10"
+    ],
+    "answer": 1,
+    "why": "The total recombinant probability is split equally.",
+    "objective": "Estimate recombination probability and discuss inference limits.",
+    "misconception": "A recombination fraction of one half does not establish that loci lie on separate chromosomes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "analysis-adiabatic-lapse",
+    "title": "Adiabatic cooling and atmospheric stability",
+    "level": "Research",
+    "body": "A displaced dry unsaturated air parcel can be compared with its environment at the same pressure. Rising air expands as pressure falls; when the ideal parcel exchanges no heat, its temperature decreases. Under the usual dry ideal-gas and hydrostatic approximations, the dry adiabatic lapse rate is g/cp, about 9.8 kelvin per kilometer for typical terrestrial conditions. This provides a reference temperature change, rather than a universal measured environmental lapse rate. Define the environmental lapse rate Γe as positive cooling with height and the dry rate Γd≈9.8 K/km. A parcel displaced upward by z from an initially equal temperature has difference approximately (Γe−Γd)z relative to its environment. At equal pressure and comparable composition, a warmer parcel tends to be less dense and buoyant; a cooler parcel tends to experience restoring buoyancy. Humidity, condensation, entrainment, variable layers and other influences limit the dry approximation; it is not a complete weather prediction.",
+    "example": "From 20°C, the parcel reaches 10.2°C and environment 14°C.",
+    "task": "Find the parcel temperature. Find both environmental temperatures and differences. Classify the dry restoring or reinforcing tendency.",
+    "question": "If Γe=12 K/km, a rising dry parcel is what relative to its surroundings?",
+    "options": [
+      "Warmer",
+      "Always equal",
+      "Cooler"
+    ],
+    "answer": 0,
+    "why": "It cools more slowly than the environment.",
+    "objective": "Compare a stipulated dry parcel with its environmental profile.",
+    "misconception": "One lapse rate does not describe every atmospheric layer or moisture condition.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "analysis-social-marginal-cost",
+    "title": "Marginal social cost and external effects",
+    "level": "Research",
+    "body": "A market activity may create costs for people outside the transaction. A simplified welfare model distinguishes marginal private cost from marginal social cost, which adds the stipulated marginal external damage. Marginal benefit measures the additional modeled benefit of one more unit. Under a competitive benchmark with no other distortions, private equilibrium equates marginal benefit with private marginal cost. A social benchmark equates benefit with social marginal cost, subject to feasibility and the chosen welfare accounting assumptions. For fictional MB(q)=20−q, MPC(q)=4+q and external damage four per unit, the private benchmark is q=8 and social benchmark q=6. The social marginal benefit minus cost is 12−2q, negative above six. Moving from six to eight therefore creates a modeled triangular welfare loss of 4 tokens. These calculations reveal the effect of omitting an external cost, but do not establish real-world damages, equitable outcomes or a universally appropriate policy.",
+    "example": "MB=20−q, MPC=4+q, damage=4 gives private 8 and social 6.",
+    "task": "Calculate private and social quantities. Find triangular welfare loss. Identify a missing institutional or distributional consideration.",
+    "question": "What is MSC in the additive model?",
+    "options": [
+      "MPC minus damage",
+      "MPC plus damage",
+      "Total revenue"
+    ],
+    "answer": 1,
+    "why": "The social accounting boundary includes the external cost.",
+    "objective": "Derive private and social benchmark quantities and welfare loss.",
+    "misconception": "A modeled efficient quantity does not automatically establish fairness or feasibility.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "analysis-randomization-inference",
+    "title": "Randomization inference and sharp null hypotheses",
+    "level": "Research",
+    "body": "Randomization inference uses the known assignment mechanism of an experiment to construct a reference distribution for a chosen statistic under a specified sharp null. The sharp null of no treatment effect for every unit means each observed outcome remains fixed when hypothetical assignments vary. This differs from a null about only an average effect. The exact calculation depends on the assignment rule, statistic and hypothesis, rather than requiring a normal sampling distribution. For four fictional outcomes 1,2,3,4, assign exactly two units to treatment with all six pairs equally likely. Under the sharp null the treated-minus-control mean differences are −2,−1,0,0,1,2. If the observed treated pair is 3 and 4, the difference is two; two assignments are at least as extreme in absolute value, so the prespecified two-sided p-value is 2/6. The one-sided positive tail is 1/6. These probabilities condition on the null and assignment mechanism, not on the probability that the null is true.",
+    "example": "Outcomes 1,2,3,4 with treated pair 3,4 give two-sided p=1/3.",
+    "task": "Enumerate the six statistic values. Calculate the observed difference and exact p-value. Explain why the result does not give the probability of the null.",
+    "question": "Under the sharp null, what remains fixed?",
+    "options": [
+      "The treatment labels",
+      "Outcomes attached to units",
+      "Every possible test statistic"
+    ],
+    "answer": 1,
+    "why": "No individual treatment effect means the outcomes are unchanged across assignments.",
+    "objective": "Enumerate exact assignments and interpret a sharp-null randomization p-value.",
+    "misconception": "A p-value is not the posterior probability that the null hypothesis holds.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Formal proof and recursion",
+  "systems": "Stochastic dynamics and equilibrium",
+  "quant": "Optimization under explicit constraints",
+  "science": "Thermodynamic states and energy accounting",
+  "build": "Scaling and engineering verification",
+  "human": "Ethical allocation and plural values",
+  "compute": "Information theory and representation",
+  "physical": "Orbital mechanics and conservation",
+  "bio": "Genetic inference and chromosome structure",
+  "earth": "Atmospheric thermodynamics",
+  "economics": "Quantitative welfare analysis",
+  "research": "Experimental design and exact inference"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-analytic-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

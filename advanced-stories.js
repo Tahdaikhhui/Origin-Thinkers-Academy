@@ -1030,3 +1030,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Its uncertainty may be compatible with both negligible and important effects."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "analysis-mathematical-induction": {
+    "scene": "A student checks the first hundred sums of odd numbers and claims the identity is proved.",
+    "prompt": "What is missing?",
+    "reveal": "The implication from an arbitrary valid case to its successor, with a valid base case."
+  },
+  "analysis-markov-states": {
+    "scene": "A fictional activity system switches between two states at stipulated fixed probabilities.",
+    "prompt": "Can aggregate fractions stay constant while individual states keep changing?",
+    "reveal": "Yes. Balanced probability flows can preserve the aggregate distribution."
+  },
+  "analysis-constrained-optimization": {
+    "scene": "A virtual designer must maximize an area using a weighted resource budget.",
+    "prompt": "Does the optimum always have equal dimensions?",
+    "reveal": "No; unequal resource weights can change optimal proportions."
+  },
+  "analysis-hess-enthalpy": {
+    "scene": "A paper-only thermochemical table lists two routes between identical endpoint states.",
+    "prompt": "Should identical endpoints give different net enthalpy changes?",
+    "reveal": "No, if amounts and states match."
+  },
+  "analysis-dimensional-similarity": {
+    "scene": "A virtual gravity-based prototype scales length fourfold at fixed acceleration.",
+    "prompt": "How does its characteristic time scale change?",
+    "reveal": "It doubles because time scales as √(ℓ/g)."
+  },
+  "analysis-distributive-justice": {
+    "scene": "A fictional committee must distribute learning opportunities among three recipients.",
+    "prompt": "Can distinct evaluative criteria rank the same allocations differently?",
+    "reveal": "Yes; total benefit and the minimum individual benefit can favor different choices."
+  },
+  "analysis-information-entropy": {
+    "scene": "A virtual symbol stream favors one of two possible symbols.",
+    "prompt": "Does the biased distribution have less entropy than an equally likely pair?",
+    "reveal": "Yes; binary entropy peaks at p=0.5."
+  },
+  "analysis-escape-energy": {
+    "scene": "A virtual planetary model doubles radial distance from the same central mass.",
+    "prompt": "What happens to its ideal escape threshold?",
+    "reveal": "It is divided by √2."
+  },
+  "analysis-genetic-linkage": {
+    "scene": "A fictional cross yields frequent parental classes and less frequent recombinant classes.",
+    "prompt": "Which counts enter the recombination estimate?",
+    "reveal": "Sum the recombinant classes and divide by all observations."
+  },
+  "analysis-adiabatic-lapse": {
+    "scene": "A virtual dry parcel rises one kilometer where the environment cools 6 K/km.",
+    "prompt": "Is the parcel warmer or cooler?",
+    "reveal": "It is approximately 3.8 K cooler in the ideal model."
+  },
+  "analysis-social-marginal-cost": {
+    "scene": "A fictional activity creates a marginal cost borne by third parties.",
+    "prompt": "Why can privately optimal quantity exceed the social benchmark?",
+    "reveal": "The private decision omits the stipulated external marginal damage."
+  },
+  "analysis-randomization-inference": {
+    "scene": "A miniature fictional trial allocates exactly two of four units to treatment.",
+    "prompt": "Why can the assignment scheme define a comparison distribution?",
+    "reveal": "Under the sharp null, outcomes remain fixed while assignment labels vary."
+  }
+});

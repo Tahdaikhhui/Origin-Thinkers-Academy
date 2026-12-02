@@ -695,3 +695,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A nonsignificant result does not prove there is no meaningful effect."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:analysis-mathematical-induction": {
+    "goal": "Construct and audit a proof with a base case and general transition.",
+    "steps": [
+      "Verify the base case.",
+      "Prove the conditional step algebraically.",
+      "Explain the scope of a base case at n=3."
+    ],
+    "transfer": "Prove that the sum of the first n positive even integers is n(n+1).",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "Checking finitely many examples is not a proof of an unrestricted integer claim."
+  },
+  "advanced:analysis-markov-states": {
+    "goal": "Derive stationary proportions and a convergence rate for a two-state model.",
+    "steps": [
+      "Calculate stationary probability.",
+      "Calculate the first two updates.",
+      "Explain whether stationarity fixes individual states."
+    ],
+    "transfer": "Analyze a=b=1 and describe why a stationary distribution need not attract every initial distribution.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "An aggregate stationary distribution does not mean individuals stop transitioning."
+  },
+  "advanced:analysis-constrained-optimization": {
+    "goal": "Reduce a constrained problem to one variable and verify the global maximum.",
+    "steps": [
+      "Substitute and differentiate.",
+      "Find the optimum and endpoint values.",
+      "Verify by completing the square."
+    ],
+    "transfer": "Impose x≤2 and determine the new maximizing values.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "A zero derivative is not by itself proof of a feasible maximum."
+  },
+  "advanced:analysis-hess-enthalpy": {
+    "goal": "Combine stipulated enthalpy changes in a consistent cycle.",
+    "steps": [
+      "Calculate A→C.",
+      "Calculate D→C.",
+      "Explain why reaction rate is undetermined."
+    ],
+    "transfer": "Calculate the enthalpy change of twice the stipulated C→A reaction.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "Exothermic enthalpy alone does not determine reaction rate or safety."
+  },
+  "advanced:analysis-dimensional-similarity": {
+    "goal": "Derive a characteristic scale by matching dimensions.",
+    "steps": [
+      "Match exponents in ℓᵃgᵇ.",
+      "Find the time-scale ratio.",
+      "Explain why dimensions cannot determine C."
+    ],
+    "transfer": "Derive a characteristic speed scale using only ℓ and g.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "Correct dimensions do not prove a physical model is accurate."
+  },
+  "advanced:analysis-distributive-justice": {
+    "goal": "Compare allocation criteria and articulate a defensible normative premise.",
+    "steps": [
+      "Calculate each total and minimum.",
+      "Rank the choices under both criteria.",
+      "Identify a relevant omitted consideration."
+    ],
+    "transfer": "Construct equal-total allocations with unequal minima and justify a choice.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "A larger total does not automatically imply a fairer allocation."
+  },
+  "advanced:analysis-information-entropy": {
+    "goal": "Compute source entropy and distinguish it from actual encoded length.",
+    "steps": [
+      "Calculate both entropies.",
+      "Compare joint entropy of two independent draws and two copies.",
+      "Explain why actual code length can differ."
+    ],
+    "transfer": "Calculate entropy for four equally probable outcomes and compare with two.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "A lower source entropy does not guarantee compression of every finite file."
+  },
+  "advanced:analysis-escape-energy": {
+    "goal": "Derive escape energy and compare circular and escape speed scales.",
+    "steps": [
+      "Compute circular and escape speeds at radius 4.",
+      "Compute escape speed at radius 8.",
+      "Explain why energy alone does not specify a trajectory."
+    ],
+    "transfer": "Double both GM and r and calculate the new speed ratio.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "Escape speed is not a full flight plan or the same as circular orbital speed."
+  },
+  "advanced:analysis-genetic-linkage": {
+    "goal": "Estimate recombination probability and discuss inference limits.",
+    "steps": [
+      "Estimate recombination fraction.",
+      "Calculate expected class counts under fitted symmetry.",
+      "Calculate approximate binomial standard error."
+    ],
+    "transfer": "Compare the standard error with four times as many observations at the same fraction.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "A recombination fraction of one half does not establish that loci lie on separate chromosomes."
+  },
+  "advanced:analysis-adiabatic-lapse": {
+    "goal": "Compare a stipulated dry parcel with its environmental profile.",
+    "steps": [
+      "Find the parcel temperature.",
+      "Find both environmental temperatures and differences.",
+      "Classify the dry restoring or reinforcing tendency."
+    ],
+    "transfer": "Explain why using the dry lapse rate for saturated rising air can mislead.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "One lapse rate does not describe every atmospheric layer or moisture condition."
+  },
+  "advanced:analysis-social-marginal-cost": {
+    "goal": "Derive private and social benchmark quantities and welfare loss.",
+    "steps": [
+      "Calculate private and social quantities.",
+      "Find triangular welfare loss.",
+      "Identify a missing institutional or distributional consideration."
+    ],
+    "transfer": "Set external marginal damage to zero and compare both quantities.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "A modeled efficient quantity does not automatically establish fairness or feasibility."
+  },
+  "advanced:analysis-randomization-inference": {
+    "goal": "Enumerate exact assignments and interpret a sharp-null randomization p-value.",
+    "steps": [
+      "Enumerate the six statistic values.",
+      "Calculate the observed difference and exact p-value.",
+      "Explain why the result does not give the probability of the null."
+    ],
+    "transfer": "Compare the prespecified one-sided positive tail with the two-sided result.",
+    "criteria": "Show each calculation or argument, verify the result against the supplied evidence, and identify the assumptions limiting your conclusion.",
+    "hint": "A p-value is not the posterior probability that the null hypothesis holds."
+  }
+});
