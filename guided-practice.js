@@ -2039,3 +2039,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Nonsignificance is not proof of equivalence."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:frontier-proof-contradiction": {
+    "goal": "Identify the negated assumption and derive a contradiction.",
+    "steps": [
+      "Assume a smallest positive rational r.",
+      "Construct r/2 and verify positivity and rationality.",
+      "Identify the contradictory inequality."
+    ],
+    "transfer": "Prove by contradiction that there is no largest negative rational number.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Unlikelihood is not logical inconsistency."
+  },
+  "advanced:frontier-phase-locking": {
+    "goal": "Find locking conditions and compare local stability.",
+    "steps": [
+      "Set Δω=0.5,K=1.",
+      "Find the two solutions on [0,π] and evaluate derivative signs.",
+      "Increase Δω to 1.5 and explain why no fixed point remains."
+    ],
+    "transfer": "Explain why the derivative test is inconclusive at Δω=K.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Synchronization does not require identical phases."
+  },
+  "advanced:frontier-generating-functions": {
+    "goal": "Use coefficient extraction to count additive combinations.",
+    "steps": [
+      "Multiply (1+z+z²)(1+z²).",
+      "Find the coefficient of z² and enumerate the choices.",
+      "Remove the constant term from the first factor and recalculate."
+    ],
+    "transfer": "Use a generating polynomial to count ordered triples of values from zero through two with total three.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "A formal series need not converge for every numerical argument."
+  },
+  "advanced:frontier-activity-coefficients": {
+    "goal": "Calculate stipulated activities and interpret nonideality.",
+    "steps": [
+      "Compare γ=0.5 and 1.2 at c/c°=0.4.",
+      "Calculate both activities and their ratio.",
+      "Explain why one coefficient should not be extrapolated without evidence."
+    ],
+    "transfer": "Find two combinations of positive normalized concentration and coefficient with the same activity.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Equal concentrations need not have equal activities."
+  },
+  "advanced:frontier-finite-element-approximation": {
+    "goal": "Construct linear interpolation and calculate its error.",
+    "steps": [
+      "Interpolate x² on [0,1].",
+      "Find the midpoint error.",
+      "Insert a node at 0.5 and compare interpolation at 0.25."
+    ],
+    "transfer": "Distinguish interpolation error from error caused by an incorrect governing equation.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Mesh refinement alone does not validate a real engineering simulation."
+  },
+  "advanced:frontier-existential-choice": {
+    "goal": "Analyze situated choice without minimizing material constraints.",
+    "steps": [
+      "Identify the constraints in the fictional situation.",
+      "List genuinely available choices.",
+      "Distinguish responsibility for a choice from control of all consequences."
+    ],
+    "transfer": "Compare situated agency with the claim that a person's social role entirely determines their future projects.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Existential freedom is not unlimited practical power."
+  },
+  "advanced:frontier-bellman-ford": {
+    "goal": "Trace edge relaxation and distinguish negative edges from cycles.",
+    "steps": [
+      "Trace relaxation for the given three edges.",
+      "Verify the best route to B by enumeration.",
+      "Add B→A=1 and calculate the resulting cycle weight."
+    ],
+    "transfer": "Explain why an unreachable negative cycle does not affect shortest distances from the chosen source.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "A negative edge does not establish a negative cycle."
+  },
+  "advanced:frontier-carnot-bound": {
+    "goal": "Calculate a reversible bound and distinguish it from performance.",
+    "steps": [
+      "Compute efficiency for hot 600 K and cold 300,400 K.",
+      "Compare the reversible rejected-heat fractions.",
+      "Explain why neither result gives output power."
+    ],
+    "transfer": "Find the hot temperature required for a reversible bound of one third with cold reservoir 300 K.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "An upper bound is not measured engineering efficiency."
+  },
+  "advanced:frontier-ecological-succession": {
+    "goal": "Compare succession trajectories without assuming a fixed endpoint.",
+    "steps": [
+      "Describe the two hypothetical initial substrates.",
+      "Identify two mechanisms influencing colonization.",
+      "Explain why final richness alone cannot establish a causal trajectory."
+    ],
+    "transfer": "Design a fictional observation schedule distinguishing richness from turnover in species identities.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Succession is not a guaranteed progression toward one universal community."
+  },
+  "advanced:frontier-stratigraphic-order": {
+    "goal": "Construct partial event orders and state their assumptions.",
+    "steps": [
+      "Order A and B by undisturbed superposition.",
+      "Place a fault cutting both after deposition.",
+      "Identify evidence needed to order the uncut layer C relative to faulting."
+    ],
+    "transfer": "Construct two plausible event histories having the same relative layer order but different durations.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Relative order does not establish elapsed duration."
+  },
+  "advanced:frontier-real-interest-rate": {
+    "goal": "Compute real changes under a specified index.",
+    "steps": [
+      "Find real growth when nominal growth is 12% and prices rise 8%.",
+      "Compare with the subtraction approximation.",
+      "Explain how a different basket could give a different result."
+    ],
+    "transfer": "Find the nominal growth preserving purchasing power when the stipulated price index rises 15%.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Subtracting price growth is an approximation."
+  },
+  "advanced:frontier-direct-standardization": {
+    "goal": "Calculate standardized rates and interpret their limits.",
+    "steps": [
+      "Use A rates 0.1,0.5 and B rates 0.2,0.4.",
+      "Calculate standardized rates using equal weights.",
+      "Repeat with weights 0.75,0.25 and compare."
+    ],
+    "transfer": "Construct two groups with identical stratum-specific rates but different crude rates solely due to composition.",
+    "criteria": "Show the reasoning, check the result independently, and explain the assumptions and scope.",
+    "hint": "Standardized and crude rates are different quantities."
+  }
+});

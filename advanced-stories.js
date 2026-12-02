@@ -1654,3 +1654,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. The interval is not wholly inside the prespecified range, so insufficient precision can prevent an equivalence conclusion."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "frontier-proof-contradiction": {
+    "scene": "A fictional mathematician asserts that there is a smallest positive rational number.",
+    "prompt": "What construction would contradict the claim?",
+    "reveal": "Half of any positive rational is a smaller positive rational, violating the assumed minimality."
+  },
+  "frontier-phase-locking": {
+    "scene": "A fictional pair of periodic signals maintains a fixed nonzero offset.",
+    "prompt": "Could their phases lock despite unequal natural frequencies?",
+    "reveal": "Yes, the modeled coupling can compensate for a small enough mismatch."
+  },
+  "frontier-generating-functions": {
+    "scene": "A fictional inventory counts choices from two categories by combined size.",
+    "prompt": "Why multiply their counting polynomials?",
+    "reveal": "Each coefficient adds the contributions of all allowable pairs whose sizes sum to its degree."
+  },
+  "frontier-activity-coefficients": {
+    "scene": "A fictional solution table assigns different coefficients at equal normalized concentration.",
+    "prompt": "Must the chemical-potential terms coincide?",
+    "reveal": "No, their logarithmic activity contributions differ under the common standard-state convention."
+  },
+  "frontier-finite-element-approximation": {
+    "scene": "A virtual mesh matches the exact field at its two endpoints.",
+    "prompt": "Is the approximation necessarily exact between nodes?",
+    "reveal": "No. A linear interpolant can differ from a curved function in the interior."
+  },
+  "frontier-existential-choice": {
+    "scene": "A fictional learner faces several difficult options after a setback.",
+    "prompt": "Does recognizing constraints make deliberation meaningless?",
+    "reveal": "No. Available choices and reasons for undertaking them remain relevant."
+  },
+  "frontier-bellman-ford": {
+    "scene": "A fictional route graph includes a negative adjustment on a directed edge.",
+    "prompt": "Can an ordinary finite shortest path still exist?",
+    "reveal": "Yes, unless a reachable negative cycle can reduce the relevant path weight without bound."
+  },
+  "frontier-carnot-bound": {
+    "scene": "A fictional engine model changes the cold temperature while retaining the hot temperature.",
+    "prompt": "What happens as the cold temperature increases?",
+    "reveal": "The reversible bound decreases because the cold-to-hot ratio increases."
+  },
+  "frontier-ecological-succession": {
+    "scene": "A fictional survey compares habitats with different retained soil and seed sources.",
+    "prompt": "Does equal time since disturbance imply equal community composition?",
+    "reveal": "No. Different initial conditions and ecological processes can lead to different trajectories."
+  },
+  "frontier-stratigraphic-order": {
+    "scene": "A fictional fault cuts two strata beneath an uncut upper layer.",
+    "prompt": "What would help establish that the top layer postdates faulting?",
+    "reveal": "A contact showing deposition after faulting, rather than merely an uncut layer above the fault's termination."
+  },
+  "frontier-real-interest-rate": {
+    "scene": "A fictional token balance grows while the basket price increases.",
+    "prompt": "Does its nominal growth establish its purchasing-power change?",
+    "reveal": "No. The price-index change must also be included."
+  },
+  "frontier-direct-standardization": {
+    "scene": "A fictional survey compares groups with different age compositions.",
+    "prompt": "Could their crude difference reflect composition rather than within-stratum rates alone?",
+    "reveal": "Yes. Common weights help isolate the chosen composition adjustment."
+  }
+});

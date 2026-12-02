@@ -5609,3 +5609,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Market power and distribution",
   "research": "Study estimands and equivalence"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-disciplinary-frontier',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Further original disciplinary frontier lessons. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "frontier-proof-contradiction",
+    "title": "Proof by contradiction and inconsistent assumptions",
+    "level": "Research",
+    "body": "A classical proof by contradiction establishes P by assuming its negation and deriving an inconsistency using accepted premises. A surprising outcome or a low estimated probability is not a contradiction. The inconsistent consequence must actually follow from the assumptions through valid deductions. For an implication P→Q one can assume P and ¬Q and show they cannot coexist. This method is especially useful for impossibility results because a hypothetical counterexample supplies a starting point for reasoning.\n\nWorked example: Suppose there is a largest positive integer N. Then N+1 is positive and larger than N, contradicting the assumed maximality. No largest positive integer exists.\n\nCase analysis: A fictional mathematician asserts that there is a smallest positive rational number. What construction would contradict the claim? Half of any positive rational is a smaller positive rational, violating the assumed minimality.",
+    "example": "Suppose there is a largest positive integer N. Then N+1 is positive and larger than N, contradicting the assumed maximality. No largest positive integer exists.",
+    "task": "Assume a smallest positive rational r. Construct r/2 and verify positivity and rationality. Identify the contradictory inequality.",
+    "question": "What is necessary for a contradiction proof?",
+    "options": [
+      "An unexpected observation",
+      "An inconsistency derived from the negated claim and premises",
+      "A numerical approximation"
+    ],
+    "answer": 1,
+    "why": "An inconsistency rules out the assumed negation in classical logic.",
+    "objective": "Identify the negated assumption and derive a contradiction.",
+    "misconception": "Unlikelihood is not logical inconsistency.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "frontier-phase-locking",
+    "title": "Phase difference and ideal synchronization",
+    "level": "Research",
+    "body": "The equation dφ/dt=Δω−K sinφ represents the phase difference of two ideal coupled oscillatory processes, with positive K and stipulated frequency mismatch Δω. A constant phase difference requires sinφ=Δω/K, which has a real solution only when |Δω|≤K. At a solution with positive cosine, the derivative of the right-hand side is negative and sufficiently small perturbations tend to decay. At the limiting equality the linear stability test is inconclusive. A fixed phase offset is compatible with synchronization; it need not equal zero. The scalar model does not encompass all real coupled oscillators.\n\nWorked example: For Δω=1 and K=2, φ=π/6 is a fixed point with derivative −√3; φ=5π/6 has derivative +√3 and different local stability.\n\nCase analysis: A fictional pair of periodic signals maintains a fixed nonzero offset. Could their phases lock despite unequal natural frequencies? Yes, the modeled coupling can compensate for a small enough mismatch.",
+    "example": "For Δω=1 and K=2, φ=π/6 is a fixed point with derivative −√3; φ=5π/6 has derivative +√3 and different local stability.",
+    "task": "Set Δω=0.5,K=1. Find the two solutions on [0,π] and evaluate derivative signs. Increase Δω to 1.5 and explain why no fixed point remains.",
+    "question": "What is required for a fixed phase in this model?",
+    "options": [
+      "|Δω|≤K",
+      "K=0",
+      "Δω must equal zero"
+    ],
+    "answer": 0,
+    "why": "A real sine has magnitude at most one.",
+    "objective": "Find locking conditions and compare local stability.",
+    "misconception": "Synchronization does not require identical phases.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "frontier-generating-functions",
+    "title": "Generating functions and coefficient extraction",
+    "level": "Research",
+    "body": "An ordinary generating function encodes a sequence aₙ as a formal series Σaₙzⁿ. Formal power series can be manipulated by coefficients without first claiming convergence for every numerical z. Multiplying two such series gives a coefficient at degree n equal to the sum of a_k b_(n−k) over k from zero to n. When coefficients count independently selectable objects with additive sizes, this convolution counts the combinations having a specified total size. Restrictions must be included in the factors rather than ignored. A finite polynomial provides an accessible way to verify the relationship by expanding each product term.\n\nWorked example: In (1+z+z²)(1+z), coefficient two at z² counts the exponent pairs (1,1) and (2,0), one choice from each factor.\n\nCase analysis: A fictional inventory counts choices from two categories by combined size. Why multiply their counting polynomials? Each coefficient adds the contributions of all allowable pairs whose sizes sum to its degree.",
+    "example": "In (1+z+z²)(1+z), coefficient two at z² counts the exponent pairs (1,1) and (2,0), one choice from each factor.",
+    "task": "Multiply (1+z+z²)(1+z²). Find the coefficient of z² and enumerate the choices. Remove the constant term from the first factor and recalculate.",
+    "question": "What is the coefficient of z² in (1+z)³?",
+    "options": [
+      "3",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "why": "There are three ways to select two of three distinguishable objects.",
+    "objective": "Use coefficient extraction to count additive combinations.",
+    "misconception": "A formal series need not converge for every numerical argument.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "frontier-activity-coefficients",
+    "title": "Activities and nonideal solution models",
+    "level": "Research",
+    "body": "Equilibrium relations commonly use activities to account for effects of interactions on chemical potential. In a specified concentration-based standard-state convention, a_i=γ_i c_i/c°, with dimensionless activity coefficient γ_i and reference concentration c°. Under an appropriate ideal dilute limit the coefficient approaches one. In nonideal systems it may differ from one and depend on composition. Equal concentration does not necessarily imply equal activity. A single fitted coefficient cannot establish the underlying molecular mechanism, and comparisons across standard-state conventions require careful definitions. This exercise uses stipulated numerical quantities rather than actual chemical preparations or experiments.\n\nWorked example: For normalized concentration 0.2 and coefficient 0.8, activity is 0.16. With coefficient one the same concentration gives activity 0.2.\n\nCase analysis: A fictional solution table assigns different coefficients at equal normalized concentration. Must the chemical-potential terms coincide? No, their logarithmic activity contributions differ under the common standard-state convention.",
+    "example": "For normalized concentration 0.2 and coefficient 0.8, activity is 0.16. With coefficient one the same concentration gives activity 0.2.",
+    "task": "Compare γ=0.5 and 1.2 at c/c°=0.4. Calculate both activities and their ratio. Explain why one coefficient should not be extrapolated without evidence.",
+    "question": "Why is the activity dimensionless?",
+    "options": [
+      "Concentration is divided by a reference concentration",
+      "Concentration has no units in general",
+      "The coefficient has temperature units"
+    ],
+    "answer": 0,
+    "why": "Both the concentration ratio and coefficient are dimensionless.",
+    "objective": "Calculate stipulated activities and interpret nonideality.",
+    "misconception": "Equal concentrations need not have equal activities.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "frontier-finite-element-approximation",
+    "title": "Finite element interpolation and mesh approximation",
+    "level": "Research",
+    "body": "Finite element models approximate spatial fields on subregions of a domain with simpler basis functions. On a unit interval, linear shape functions N₁=1−x and N₂=x interpolate nodal values through u_h=N₁u₁+N₂u₂. Their sum equals one and they reproduce constant and linear fields exactly. A curved exact field need not agree with the interpolant between nodes. Subdividing the interval can improve approximation of smooth functions, but actual numerical solutions also depend on equations, boundary conditions and element selection. Matching values at selected nodes alone is therefore not a validation of a physical simulation or a design safety assessment.\n\nWorked example: For u=x², endpoint values zero and one give u_h=x. At x=0.5 the exact value is 0.25 and the interpolation is 0.5.\n\nCase analysis: A virtual mesh matches the exact field at its two endpoints. Is the approximation necessarily exact between nodes? No. A linear interpolant can differ from a curved function in the interior.",
+    "example": "For u=x², endpoint values zero and one give u_h=x. At x=0.5 the exact value is 0.25 and the interpolation is 0.5.",
+    "task": "Interpolate x² on [0,1]. Find the midpoint error. Insert a node at 0.5 and compare interpolation at 0.25.",
+    "question": "What lets the two shape functions reproduce constant data?",
+    "options": [
+      "Their sum equals one",
+      "Both always vanish",
+      "Their derivatives coincide"
+    ],
+    "answer": 0,
+    "why": "Equal nodal values factor out of the interpolation sum.",
+    "objective": "Construct linear interpolation and calculate its error.",
+    "misconception": "Mesh refinement alone does not validate a real engineering simulation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "frontier-existential-choice",
+    "title": "Existential freedom, situation and responsibility",
+    "level": "Research",
+    "body": "Existentialist philosophy examines relationships between human existence, choice and meaning. In Sartre's account, persons are not simply defined by a predetermined essence that removes responsibility for their projects. Their choices occur within situations involving social conditions, bodily limits, commitments and circumstances not selected by them. Recognizing situated agency does not imply equal opportunity or unlimited power to produce outcomes. Other existential thinkers develop distinct accounts of embodiment, freedom and responsibility. A philosophical analysis should identify which choices actually remain available rather than treating material constraints as imaginary or assuming that a person's social role settles every question about their future.\n\nWorked example: A fictional graduate choosing between employment and further study faces financial constraints while still considering the reasons for each genuinely available option.\n\nCase analysis: A fictional learner faces several difficult options after a setback. Does recognizing constraints make deliberation meaningless? No. Available choices and reasons for undertaking them remain relevant.",
+    "example": "A fictional graduate choosing between employment and further study faces financial constraints while still considering the reasons for each genuinely available option.",
+    "task": "Identify the constraints in the fictional situation. List genuinely available choices. Distinguish responsibility for a choice from control of all consequences.",
+    "question": "Which claim fits situated agency?",
+    "options": [
+      "Every outcome is controllable",
+      "Choices occur within constraints without being reducible to labels",
+      "Circumstances never matter"
+    ],
+    "answer": 1,
+    "why": "Agency and constraints can coexist.",
+    "objective": "Analyze situated choice without minimizing material constraints.",
+    "misconception": "Existential freedom is not unlimited practical power.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "frontier-bellman-ford",
+    "title": "Bellman–Ford relaxation and negative edge weights",
+    "level": "Research",
+    "body": "A directed weighted graph may have negative edges without a reachable negative-weight cycle. Bellman–Ford initializes the source distance to zero and others to infinity. It repeatedly relaxes each edge u→v with weight w by considering d[u]+w as a candidate distance to v. Without a reachable negative cycle, a shortest simple path has at most V−1 edges, making V−1 complete rounds sufficient. An additional successful relaxation from a reachable vertex signals a reachable negative cycle under the standard algorithm. A negative edge alone does not imply such a cycle. The ordinary edge-list implementation takes O(VE) time.\n\nWorked example: Edges S→A=4, S→B=5 and A→B=−2 give a best route to B of weight two through A.\n\nCase analysis: A fictional route graph includes a negative adjustment on a directed edge. Can an ordinary finite shortest path still exist? Yes, unless a reachable negative cycle can reduce the relevant path weight without bound.",
+    "example": "Edges S→A=4, S→B=5 and A→B=−2 give a best route to B of weight two through A.",
+    "task": "Trace relaxation for the given three edges. Verify the best route to B by enumeration. Add B→A=1 and calculate the resulting cycle weight.",
+    "question": "Why perform a further relaxation round?",
+    "options": [
+      "Detect a reachable negative cycle",
+      "Make all weights positive",
+      "Remove direction"
+    ],
+    "answer": 0,
+    "why": "Further reachable improvement indicates a negative cycle.",
+    "objective": "Trace edge relaxation and distinguish negative edges from cycles.",
+    "misconception": "A negative edge does not establish a negative cycle.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "frontier-carnot-bound",
+    "title": "Carnot efficiency and thermodynamic temperature",
+    "level": "Research",
+    "body": "A reversible cyclic heat engine between reservoirs at absolute temperatures T_h>T_c>0 has Carnot efficiency η=1−T_c/T_h. Under standard thermodynamic assumptions this provides an upper bound for ordinary heat engines operating between those reservoirs. It does not guarantee that real machinery reaches the bound at finite power. Temperature ratios must use an absolute scale; Celsius numbers cannot directly replace kelvin values. Increasing the cold temperature at fixed hot temperature decreases the reversible limit. An efficiency alone cannot give output power, because the rate of energy supplied and the actual operating characteristics are additional information.\n\nWorked example: With reservoirs at 600 K and 300 K, reversible efficiency is 0.5; raising the cold reservoir to 400 K gives one third.\n\nCase analysis: A fictional engine model changes the cold temperature while retaining the hot temperature. What happens as the cold temperature increases? The reversible bound decreases because the cold-to-hot ratio increases.",
+    "example": "With reservoirs at 600 K and 300 K, reversible efficiency is 0.5; raising the cold reservoir to 400 K gives one third.",
+    "task": "Compute efficiency for hot 600 K and cold 300,400 K. Compare the reversible rejected-heat fractions. Explain why neither result gives output power.",
+    "question": "Which temperature scale belongs in the Carnot ratio?",
+    "options": [
+      "Absolute temperature",
+      "Unconverted Celsius",
+      "Temperature differences alone"
+    ],
+    "answer": 0,
+    "why": "The formula uses absolute thermodynamic temperature.",
+    "objective": "Calculate a reversible bound and distinguish it from performance.",
+    "misconception": "An upper bound is not measured engineering efficiency.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "frontier-ecological-succession",
+    "title": "Ecological succession and changing communities",
+    "level": "Research",
+    "body": "Ecological succession describes changes in community composition after habitat creation or disturbance. Primary succession begins on newly available substrate with little developed soil; secondary succession occurs where some soil and biological legacies remain. These descriptions do not imply a universal inevitable progression to a fixed endpoint. Colonization, environmental filtering, competition, facilitation, chance and further disturbances may influence the trajectory. Comparing communities requires understanding their starting conditions and observation methods rather than assuming that elapsed time alone determines composition. Species richness is also distinct from species identity, so equal counts need not indicate equal community structure.\n\nWorked example: Two fictional plots disturbed on the same date may follow different trajectories if one retains soil and seeds while the other starts on bare substrate.\n\nCase analysis: A fictional survey compares habitats with different retained soil and seed sources. Does equal time since disturbance imply equal community composition? No. Different initial conditions and ecological processes can lead to different trajectories.",
+    "example": "Two fictional plots disturbed on the same date may follow different trajectories if one retains soil and seeds while the other starts on bare substrate.",
+    "task": "Describe the two hypothetical initial substrates. Identify two mechanisms influencing colonization. Explain why final richness alone cannot establish a causal trajectory.",
+    "question": "Which distinction helps separate primary and secondary succession?",
+    "options": [
+      "Retained soil or biological legacies",
+      "Number of observers",
+      "All species are identical"
+    ],
+    "answer": 0,
+    "why": "Their starting substrates and legacies differ.",
+    "objective": "Compare succession trajectories without assuming a fixed endpoint.",
+    "misconception": "Succession is not a guaranteed progression toward one universal community.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "frontier-stratigraphic-order",
+    "title": "Stratigraphic superposition and relative geological time",
+    "level": "Research",
+    "body": "Superposition states that in an undisturbed deposited sequence, lower strata generally formed before higher strata. A cross-cutting feature is younger than the material it cuts in the relevant event sequence. These principles constrain relative order rather than numerical age. Folding, overturning, erosion, redeposition and deformation complicate inference. An uncut overlying layer does not by itself establish that the earlier event predated its deposition: an appropriate contact and structural interpretation are needed. Multiple histories may fit partial evidence, so a geological account should distinguish established order constraints from events that remain unplaced.\n\nWorked example: In an ideal horizontal stack A below B below C, deposition follows A,B,C. An intrusion cutting A and B postdates both but needs more evidence to place it relative to C.\n\nCase analysis: A fictional fault cuts two strata beneath an uncut upper layer. What would help establish that the top layer postdates faulting? A contact showing deposition after faulting, rather than merely an uncut layer above the fault's termination.",
+    "example": "In an ideal horizontal stack A below B below C, deposition follows A,B,C. An intrusion cutting A and B postdates both but needs more evidence to place it relative to C.",
+    "task": "Order A and B by undisturbed superposition. Place a fault cutting both after deposition. Identify evidence needed to order the uncut layer C relative to faulting.",
+    "question": "What can a suitable cross-cutting relation establish?",
+    "options": [
+      "Relative event order",
+      "Exact age automatically",
+      "Composition of all strata"
+    ],
+    "answer": 0,
+    "why": "The cut feature must exist when the cutting event occurs.",
+    "objective": "Construct partial event orders and state their assumptions.",
+    "misconception": "Relative order does not establish elapsed duration.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "frontier-real-interest-rate",
+    "title": "Real and nominal rates under changing prices",
+    "level": "Research",
+    "body": "Nominal growth describes change in a monetary amount, whereas real growth adjusts that change for a specified price index. If nominal growth is i and price growth π, the exact purchasing-power factor is (1+i)/(1+π); the real rate equals that ratio minus one. Subtraction i−π approximates it when rates are small but can differ materially when rates are large. A price index represents a particular basket and need not match every household's consumption. Real changes must therefore identify the relevant index and interval. This lesson uses fictional arithmetic rather than recommendations about an investment or actual account.\n\nWorked example: With nominal growth 20% and price growth 10%, the exact real growth is 1.2/1.1−1≈9.09%, not the approximate ten percent.\n\nCase analysis: A fictional token balance grows while the basket price increases. Does its nominal growth establish its purchasing-power change? No. The price-index change must also be included.",
+    "example": "With nominal growth 20% and price growth 10%, the exact real growth is 1.2/1.1−1≈9.09%, not the approximate ten percent.",
+    "task": "Find real growth when nominal growth is 12% and prices rise 8%. Compare with the subtraction approximation. Explain how a different basket could give a different result.",
+    "question": "Which expression gives the exact real growth factor?",
+    "options": [
+      "(1+i)/(1+π)",
+      "1+i+π",
+      "i/π"
+    ],
+    "answer": 0,
+    "why": "Money growth is divided by the price-level growth factor.",
+    "objective": "Compute real changes under a specified index.",
+    "misconception": "Subtracting price growth is an approximation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "frontier-direct-standardization",
+    "title": "Direct standardization and composition-adjusted comparisons",
+    "level": "Research",
+    "body": "Direct standardization combines stratum-specific rates using common reference weights to compare populations under the same specified composition. For two strata, the standardized rate is w₁r₁+w₂r₂, with nonnegative weights summing to one. A crude rate instead uses the population's actual composition. Standardized comparisons depend on the chosen reference distribution and strata; they do not automatically establish a causal effect or eliminate all confounding. Reporting the reference weights and stratum-specific rates makes the calculation reproducible. Changing the weights can change the standardized contrast even when the underlying rates are unchanged.\n\nWorked example: Fictional rates A=(0.1,0.4) and B=(0.2,0.3) give 0.25 each with equal weights. Their crude rates may differ if actual stratum proportions differ.\n\nCase analysis: A fictional survey compares groups with different age compositions. Could their crude difference reflect composition rather than within-stratum rates alone? Yes. Common weights help isolate the chosen composition adjustment.",
+    "example": "Fictional rates A=(0.1,0.4) and B=(0.2,0.3) give 0.25 each with equal weights. Their crude rates may differ if actual stratum proportions differ.",
+    "task": "Use A rates 0.1,0.5 and B rates 0.2,0.4. Calculate standardized rates using equal weights. Repeat with weights 0.75,0.25 and compare.",
+    "question": "Why use the same reference weights?",
+    "options": [
+      "Compare under common composition",
+      "Force equality",
+      "Eliminate all uncertainty"
+    ],
+    "answer": 0,
+    "why": "Common weights hold represented composition fixed.",
+    "objective": "Calculate standardized rates and interpret their limits.",
+    "misconception": "Standardized and crude rates are different quantities.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Proof strategies and impossibility",
+  "systems": "Coupling and phase dynamics",
+  "quant": "Combinatorial algebra",
+  "science": "Nonideal solution thermodynamics",
+  "build": "Numerical field approximations",
+  "human": "Existence and agency",
+  "compute": "Weighted graph verification",
+  "physical": "Thermodynamic bounds",
+  "bio": "Community change and ecological history",
+  "earth": "Relative geological event ordering",
+  "economics": "Price-level adjustment",
+  "research": "Composition-adjusted inference"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-frontier-completion',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

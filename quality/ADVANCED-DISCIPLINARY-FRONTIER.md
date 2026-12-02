@@ -1,6 +1,6 @@
 # Disciplinary frontier candidate
 
-24 individually authored research-level lessons, two per discipline, 3465 words of explanation, examples and case analysis, 24 narrative cases, knowledge checks and guided investigations, twelve pathways. Candidate inventory: 324 lessons, 174 pathways, 100 chapters, 50 laboratories, 100 evidence investigations, 50 capstones, 12 apprenticeships. Examples hypothetical; independent review and full validation outstanding. Existing identifiers, storage, routes and Junior preserved.
+36 individually authored research-level lessons, three per discipline, 5244 words of explanation, examples and case analysis, 36 narrative cases, knowledge checks and guided investigations, 24 pathways. Candidate inventory: 336 lessons, 186 pathways, 100 chapters, 50 laboratories, 100 evidence investigations, 50 capstones, 12 apprenticeships. Examples hypothetical; independent review and full validation outstanding. Existing identifiers, storage, routes and Junior preserved.
 
 - reason: Contraposition and directional implication
 - reason: Exclusive disjunction and parity
@@ -26,3 +26,16 @@
 - economics: Lorenz curves and the Gini coefficient
 - research: Intention-to-treat analysis and assignment effects
 - research: Equivalence testing and meaningful effect margins
+
+- reason: Proof by contradiction and inconsistent assumptions
+- systems: Phase difference and ideal synchronization
+- quant: Generating functions and coefficient extraction
+- science: Activities and nonideal solution models
+- build: Finite element interpolation and mesh approximation
+- human: Existential freedom, situation and responsibility
+- compute: Bellman–Ford relaxation and negative edge weights
+- physical: Carnot efficiency and thermodynamic temperature
+- bio: Ecological succession and changing communities
+- earth: Stratigraphic superposition and relative geological time
+- economics: Real and nominal rates under changing prices
+- research: Direct standardization and composition-adjusted comparisons

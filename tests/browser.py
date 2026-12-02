@@ -293,7 +293,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="88 activities attempted")).to_be_visible()
             with page.expect_download():page.get_by_role("button",name="Download my work").click()
             page.goto(url+"#learn")
-            expect(page.locator(".lesson-card")).to_have_count(324)
+            expect(page.locator(".lesson-card")).to_have_count(336)
             lessons=page.evaluate("LESSONS")
             for l in lessons:
                 page.goto(url+"#lesson/"+l["id"])
@@ -303,7 +303,7 @@ with TemporaryDirectory() as temp:
                 expect(page.locator(".good")).to_contain_text("Correct.")
             page.goto(url+"#journey")
             expect(page.get_by_role("heading",name="Learning command centre")).to_be_visible()
-            expect(page.get_by_role("heading",name="324 of 324 checks correct")).to_be_visible()
+            expect(page.get_by_role("heading",name="336 of 336 checks correct")).to_be_visible()
             page.goto(url+"#learn")
             page.get_by_label("Progress",exact=True).select_option("new")
             expect(page.locator(".lesson-card")).to_have_count(0)
