@@ -1235,3 +1235,270 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A large number of observations does not automatically mean a large amount of independent information."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:mastery-de-morgan": {
+    "goal": "Transform compound negations and verify logical equivalence.",
+    "steps": [
+      "Construct the four truth assignments.",
+      "Compare ¬(A∧B) with ¬A∨¬B in each row.",
+      "Explain why ¬A∧¬B is too restrictive."
+    ],
+    "transfer": "Negate a condition with three inclusive alternatives.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Negating a conjunction does not require both constituents to be false."
+  },
+  "advanced:mastery-validity-soundness": {
+    "goal": "Separate logical validity from the truth of premises.",
+    "steps": [
+      "Write the form of modus ponens.",
+      "Construct a valid argument with a false premise.",
+      "Construct an invalid argument with a true conclusion."
+    ],
+    "transfer": "Give a counterexample to the inference from P→Q and Q to P.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A correct conclusion alone does not make an inference valid."
+  },
+  "advanced:mastery-renewal-reward": {
+    "goal": "Compute a time-weighted long-run reward rate.",
+    "steps": [
+      "Compute mean reward and duration for equally likely cycles (4,1) and (8,5).",
+      "Find their long-run rate.",
+      "Compare with the average of the two individual rates."
+    ],
+    "transfer": "Recalculate when the shorter cycle occurs three quarters of the time.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "An unweighted mean of rates can differ from the rate per elapsed time."
+  },
+  "advanced:mastery-conservation-network": {
+    "goal": "Construct and audit conservation equations at junctions.",
+    "steps": [
+      "Draw inputs 6 and 9 and outputs 4 and x.",
+      "Solve for x under steady conditions.",
+      "Explain how a storage increase of 2 per time unit changes the result."
+    ],
+    "transfer": "Combine the balances for two linked junctions and cancel the shared internal flow.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A conservation residual does not identify a particular cause automatically."
+  },
+  "advanced:mastery-determinant-area": {
+    "goal": "Relate determinants to signed area and invertibility.",
+    "steps": [
+      "Compute determinant for rows (3,2),(1,4).",
+      "Find the image area of a unit square.",
+      "Swap the columns and compare the signed and absolute results."
+    ],
+    "transfer": "Find a nonzero two-by-two matrix with determinant zero and describe its image.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Area scaling is not uniform length scaling."
+  },
+  "advanced:mastery-partial-derivatives": {
+    "goal": "Compute local sensitivities and distinguish partial and total change.",
+    "steps": [
+      "Find both partial derivatives at (2,1).",
+      "Approximate change for Δx=0.1 and Δy=−0.1.",
+      "Compute the exact change and compare it with the linear estimate."
+    ],
+    "transfer": "Differentiate f(x,y) after substituting y=3x.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A partial derivative does not automatically describe a constrained path."
+  },
+  "advanced:mastery-colligative-model": {
+    "goal": "Calculate ideal colligative shifts with consistent units.",
+    "steps": [
+      "Use K_f=2.5, m=0.2, i=1.",
+      "Repeat with i=2 and compare the values.",
+      "Explain why the dilute approximation may fail."
+    ],
+    "transfer": "Compare two fictional products i×m that are equal despite different factors.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Molality and molarity are distinct concentration measures."
+  },
+  "advanced:mastery-phase-rule": {
+    "goal": "Interpret the equilibrium phase-rule count.",
+    "steps": [
+      "Calculate F for C=1 and P=1,2,3.",
+      "Calculate F for C=2 and P=2.",
+      "Distinguish an intensive variable from the quantity of a phase."
+    ],
+    "transfer": "Interpret the phase-rule count for two components and three phases.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Degrees of freedom do not determine the amount of each phase."
+  },
+  "advanced:mastery-buckling-scaling": {
+    "goal": "Analyze a normalized stability scaling relation.",
+    "steps": [
+      "Compare normalized lengths 1,2,3 with EI fixed.",
+      "Compute the relative critical scales.",
+      "Identify three omitted influences relevant to real model validity."
+    ],
+    "transfer": "Compare cases where EI and effective length both double.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "An ideal buckling equation does not certify an actual structure."
+  },
+  "advanced:mastery-stress-concentration": {
+    "goal": "Distinguish nominal averages and local stresses.",
+    "steps": [
+      "Calculate peaks for nominal 3 and factors 1,2,3.",
+      "Compare the amplification ratios.",
+      "Explain why no actual safety judgment follows."
+    ],
+    "transfer": "Explain how changing the nominal reference area could change a reported factor.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A nominal stress value does not guarantee a uniform stress field."
+  },
+  "advanced:mastery-rawls-original-position": {
+    "goal": "Explain impartial justification and the role of a thought experiment.",
+    "steps": [
+      "Identify information withheld in the thought experiment.",
+      "Compare two rules assuming each affected position could be your own.",
+      "Explain why hypothetical agreement is not observed consensus."
+    ],
+    "transfer": "Compare impartial rule selection with aggregate welfare maximization.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Rawls's theory is not merely a maximum-minimum numerical rule."
+  },
+  "advanced:mastery-kant-universalization": {
+    "goal": "Analyze a maxim through universalization and respect for agency.",
+    "steps": [
+      "Formulate the proposed maxim.",
+      "Consider its universal adoption.",
+      "Explain the consequences of concealment for informed agency."
+    ],
+    "transfer": "Compare the reasoning with an outcome-focused evaluation of reporting the error.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Respecting persons does not prohibit mutually agreed cooperation."
+  },
+  "advanced:mastery-merge-sort": {
+    "goal": "Trace stable merging and explain its complexity.",
+    "steps": [
+      "Split [5,2,4,1] and sort both halves.",
+      "Trace the merge through successive front selections.",
+      "State the invariant and check preservation of every element."
+    ],
+    "transfer": "Trace a stable merge with records that have equal keys but distinct labels.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "O(n log n) time does not imply O(1) auxiliary memory."
+  },
+  "advanced:mastery-heap-priority": {
+    "goal": "Verify a heap invariant and trace priority operations.",
+    "steps": [
+      "Verify [1,4,3,8,5] against the parent–child rule.",
+      "Insert key 2 and trace the upward swaps.",
+      "Remove the minimum and trace the downward restoration."
+    ],
+    "transfer": "Explain why finding an arbitrary non-minimum key need not be logarithmic.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A heap is not a globally sorted sequence."
+  },
+  "advanced:mastery-angular-momentum": {
+    "goal": "Compute rotational scaling and distinguish momentum from energy.",
+    "steps": [
+      "Find L for I=6 and ω=2.",
+      "Find ω after I changes to 3.",
+      "Compare kinetic energies using Iω²/2."
+    ],
+    "transfer": "Find the speed ratio when moment of inertia triples.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Conserved angular momentum does not automatically conserve rotational kinetic energy."
+  },
+  "advanced:mastery-snell-refraction": {
+    "goal": "Compute refraction and identify the critical-angle domain.",
+    "steps": [
+      "Use n₁=1.5,n₂=1 and incidence 30° to find sin θ₂.",
+      "Find θ₂ and the critical angle.",
+      "Compare with incidence 50° and interpret the boundary."
+    ],
+    "transfer": "Reverse the media and explain why the earlier critical-angle condition no longer applies.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "The stated critical-angle condition requires higher incident index."
+  },
+  "advanced:mastery-photosynthetic-limits": {
+    "goal": "Interpret a saturating response and state its limits.",
+    "steps": [
+      "Calculate normalized response at I/K=0.5,1,2.",
+      "Compare the rate increase per unit index over both intervals.",
+      "List other factors absent from the curve."
+    ],
+    "transfer": "Compare fictional curves with the same maximum but different half-saturation indices.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Doubling light does not necessarily double photosynthetic rate."
+  },
+  "advanced:mastery-predator-prey-model": {
+    "goal": "Find positive equilibrium and assess coupled rate signs.",
+    "steps": [
+      "Derive positive equilibrium with a=2,b=0.5,c=0.25,d=1.",
+      "Evaluate both rates at X=8,Y=2.",
+      "Interpret the signs without forecasting an actual ecosystem."
+    ],
+    "transfer": "Compare the positive equilibrium when the predator mortality coefficient doubles.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A mathematical equilibrium is not necessarily an attracting state."
+  },
+  "advanced:mastery-porosity-saturation": {
+    "goal": "Calculate stored water from two distinct fractions.",
+    "steps": [
+      "Use V=200,n=0.25,S_w=0.6 to find pore volume.",
+      "Compute water and unfilled pore volumes.",
+      "Explain why storage alone does not give flow rate."
+    ],
+    "transfer": "Compare water storage of samples with different porosity and saturation.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Porosity and permeability are not interchangeable."
+  },
+  "advanced:mastery-isostatic-balance": {
+    "goal": "Derive a compensation relation from equal modeled column mass.",
+    "steps": [
+      "Use normalized densities 2.8 and 3.4 with h=1.",
+      "Compute r and verify the mass balance.",
+      "Name two mechanisms absent from the simple compensation model."
+    ],
+    "transfer": "Compare root scales at two stipulated positive density contrasts.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Elevation alone does not uniquely establish crustal structure."
+  },
+  "advanced:mastery-consumer-producer-surplus": {
+    "goal": "Derive surplus areas and distinguish producer surplus from profit.",
+    "steps": [
+      "Solve equilibrium for demand 30−q and supply 6+q.",
+      "Calculate both surplus triangles.",
+      "Explain the relevance of fixed costs to producer profit."
+    ],
+    "transfer": "Add a stipulated external cost and explain why the original surplus calculation omits a term.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A larger total surplus does not automatically establish fairness."
+  },
+  "advanced:mastery-price-discrimination-model": {
+    "goal": "Derive segmented-demand benchmarks and explain their scope.",
+    "steps": [
+      "Use demand A=18−q,B=10−q,c=2.",
+      "Calculate the modeled segment quantities and prices.",
+      "Explain missing ethical, legal and competitive information."
+    ],
+    "transfer": "Compare the result when both segment demand functions become identical.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Revenue arithmetic alone cannot establish the appropriateness of segmentation."
+  },
+  "advanced:mastery-blinding-protocol": {
+    "goal": "Distinguish blinding roles and allocation concealment.",
+    "steps": [
+      "List participants, providers, assessors and analysts separately.",
+      "Propose a hypothetical role-specific blinded scoring workflow.",
+      "Identify possible clues that could reveal assignment."
+    ],
+    "transfer": "Explain why pre-assignment allocation concealment addresses a different research stage.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "A blinded assessor does not guarantee blinded participants or absence of bias."
+  },
+  "advanced:mastery-measurement-scales": {
+    "goal": "Identify scale assumptions before making arithmetic comparisons.",
+    "steps": [
+      "Classify category labels, ranks, Celsius temperature and length.",
+      "Explain permissible transformations for each.",
+      "Describe one limitation of averaging ordered category codes."
+    ],
+    "transfer": "Construct two increasing codings of the same ordinal responses and compare their means.",
+    "criteria": "Show a traceable calculation or argument, verify it independently, and identify the assumptions limiting your conclusion.",
+    "hint": "Numerical labels do not automatically define equal measurement intervals."
+  }
+});

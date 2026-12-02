@@ -1282,3 +1282,126 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Within-cluster correlation increases the variance of the mean relative to independent sampling."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "mastery-de-morgan": {
+    "scene": "A fictional document filter includes records that are complete and approved.",
+    "prompt": "Which records are excluded by this rule?",
+    "reveal": "Any incomplete or unapproved record, including both failures."
+  },
+  "mastery-validity-soundness": {
+    "scene": "A fictional debate reaches a correct conclusion through faulty reasoning.",
+    "prompt": "Does this establish that the argument is sound?",
+    "reveal": "No. Validity and factual premises require separate examination."
+  },
+  "mastery-renewal-reward": {
+    "scene": "A fictional machine completes short and long production cycles.",
+    "prompt": "Why can an average of cycle-level rates be misleading?",
+    "reveal": "Longer cycles occupy a larger fraction of elapsed time."
+  },
+  "mastery-conservation-network": {
+    "scene": "A virtual distribution network reports inconsistent input and output totals.",
+    "prompt": "Does the mismatch identify a specific missing edge?",
+    "reveal": "No. Missing flows, storage or measurement errors may explain it."
+  },
+  "mastery-determinant-area": {
+    "scene": "A fictional coordinate transformation stretches one direction and shears another.",
+    "prompt": "Can the area ratio be calculated without tracing every point?",
+    "reveal": "Yes, the absolute determinant gives the planar area ratio."
+  },
+  "mastery-partial-derivatives": {
+    "scene": "A fictional cost model has two independently adjustable inputs.",
+    "prompt": "How can their separate local effects be compared?",
+    "reveal": "Differentiate each input while holding the other fixed."
+  },
+  "mastery-colligative-model": {
+    "scene": "A hypothetical property table compares solutes with different effective particle counts.",
+    "prompt": "Can equal molality give different modeled freezing shifts?",
+    "reveal": "Yes, the effective particle factor may differ."
+  },
+  "mastery-phase-rule": {
+    "scene": "A fictional pure substance has a two-phase coexistence curve.",
+    "prompt": "Can pressure and temperature vary independently while staying on that curve?",
+    "reveal": "No; the ordinary rule gives one degree of freedom."
+  },
+  "mastery-buckling-scaling": {
+    "scene": "Two virtual columns differ only in effective length.",
+    "prompt": "Why has the longer model a lower ideal stability scale?",
+    "reveal": "The ideal relationship contains inverse squared effective length."
+  },
+  "mastery-stress-concentration": {
+    "scene": "A virtual geometric transition amplifies a locally modeled stress.",
+    "prompt": "Does the average alone reveal the peak?",
+    "reveal": "No; the distribution or a stipulated concentration factor is needed."
+  },
+  "mastery-rawls-original-position": {
+    "scene": "A fictional committee designs school access before learning members' eventual roles.",
+    "prompt": "Why might that uncertainty alter the committee's reasoning?",
+    "reveal": "It encourages rules not tailored to a known personal advantage."
+  },
+  "mastery-kant-universalization": {
+    "scene": "A fictional researcher conceals unfavorable findings while claiming transparency.",
+    "prompt": "Why might this be criticized independently of short-term benefits?",
+    "reveal": "It relies on an assurance of honesty that the researcher does not honor."
+  },
+  "mastery-merge-sort": {
+    "scene": "A fictional archive sorts records that can share equal dates.",
+    "prompt": "How can original order among equal dates be preserved?",
+    "reveal": "Select the left sorted subsequence first on equal keys."
+  },
+  "mastery-heap-priority": {
+    "scene": "A simulated task queue retrieves the smallest priority repeatedly.",
+    "prompt": "Must every key be sorted before the smallest is available?",
+    "reveal": "No. The root-minimum property follows from the local invariant."
+  },
+  "mastery-angular-momentum": {
+    "scene": "A virtual rotating system changes moment of inertia without external torque.",
+    "prompt": "What happens to speed when inertia decreases?",
+    "reveal": "Angular speed increases in the stipulated constant-momentum model."
+  },
+  "mastery-snell-refraction": {
+    "scene": "A fictional ray approaches a boundary between two stipulated optical media.",
+    "prompt": "What does an inferred sine above one indicate?",
+    "reveal": "There is no real transmitted propagating angle under the ideal angular model."
+  },
+  "mastery-photosynthetic-limits": {
+    "scene": "A fictional plant model responds strongly at low light but less at higher light.",
+    "prompt": "Why does incremental response shrink?",
+    "reveal": "The stipulated saturating curve approaches its maximum asymptotically."
+  },
+  "mastery-predator-prey-model": {
+    "scene": "A virtual ecosystem has populations above or below modeled thresholds.",
+    "prompt": "Must both populations increase simultaneously?",
+    "reveal": "No. Their derivatives have different sign conditions."
+  },
+  "mastery-porosity-saturation": {
+    "scene": "A virtual porous material has many isolated voids.",
+    "prompt": "Does a large void volume ensure easy water movement?",
+    "reveal": "No. Flow depends on connectivity and pore geometry."
+  },
+  "mastery-isostatic-balance": {
+    "scene": "A virtual crustal column has elevation and a low-density root.",
+    "prompt": "Why can the root compensate added surface mass?",
+    "reveal": "It replaces denser modeled mantle with lower-density crust."
+  },
+  "mastery-consumer-producer-surplus": {
+    "scene": "A virtual market has buyers with varying willingness to pay.",
+    "prompt": "Is expenditure equal to consumer surplus?",
+    "reveal": "No. Surplus measures the excess of modeled willingness to pay over expenditure."
+  },
+  "mastery-price-discrimination-model": {
+    "scene": "A fictional seller faces two different stipulated demand schedules.",
+    "prompt": "Must the model yield equal prices across segments?",
+    "reveal": "No, distinct demand intercepts may give distinct benchmark prices."
+  },
+  "mastery-blinding-protocol": {
+    "scene": "A fictional interface comparison uses independent reviewers.",
+    "prompt": "Which information may be withheld during scoring?",
+    "reveal": "The condition label, when scoring does not require it."
+  },
+  "mastery-measurement-scales": {
+    "scene": "A fictional questionnaire uses ordered satisfaction labels numbered one to five.",
+    "prompt": "Do equal numerical steps establish equal differences in satisfaction?",
+    "reveal": "No. Ordering alone is insufficient."
+  }
+});

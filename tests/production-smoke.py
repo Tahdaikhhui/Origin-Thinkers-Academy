@@ -165,6 +165,8 @@ with sync_playwright() as p:
     expect(page.locator("main h1")).to_have_text("Clustered observations and the design effect")
     expect(page.get_by_role("article",name="Academic chapter")).to_be_visible()
     expect(page.locator(".dossier-task")).to_have_count(3)
+    page.goto(url+"#advanced/lesson/advanced%3Amastery-merge-sort")
+    expect(page.locator("main h1")).to_have_text("Merge sort and divide-and-conquer verification")
     page.goto(url+"#advanced/research")
     expect(page.locator(".research-card")).to_have_count(12)
     page.get_by_label("Search research assignments").fill("Evidence under competing")
