@@ -11,8 +11,8 @@ const ids=new Set(catalog.map(l=>l.legacyId));
 const model=id=>models.find(m=>m.id===id);
 const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,actual+" != "+expected);
 test("Seminar inventory and all links are present in actual Advanced catalog",()=>{
- assert.equal(seminars.chapters.length,78);assert.equal(models.length,50);assert.equal(seminars.projects.length,50);
- assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,78);assert.equal(new Set(models.map(m=>m.id)).size,50);
+ assert.equal(seminars.chapters.length,85);assert.equal(models.length,50);assert.equal(seminars.projects.length,50);
+ assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,85);assert.equal(new Set(models.map(m=>m.id)).size,50);
  assert.ok(seminars.chapters.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));
  assert.ok(models.every(m=>ids.has(m.id)&&m.derivation.length===4));
  assert.ok(seminars.projects.every(p=>ids.has(p.anchor)&&p.links.every(id=>ids.has(id))&&p.milestones.length===4&&p.rubric.length===4));
@@ -50,8 +50,8 @@ test("Inquiry inventory links to real lessons and includes matched worked reason
  const source=readFileSync(new URL("../src/ui/advanced-dossiers.ts",import.meta.url),"utf8");
  const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
  const {dossiers}=await import("data:text/javascript;base64,"+Buffer.from(js).toString("base64"));
- assert.equal(dossiers.length,88);assert.equal(new Set(dossiers.map(d=>d.id)).size,88);
- assert.equal(new Set(dossiers.map(d=>d.title)).size,88);
+ assert.equal(dossiers.length,100);assert.equal(new Set(dossiers.map(d=>d.id)).size,100);
+ assert.equal(new Set(dossiers.map(d=>d.title)).size,100);
  assert.ok(dossiers.every(d=>ids.has(d.id)&&d.evidence.length>=3&&d.tasks.length===3&&d.solution.length===3&&d.transfer.length>20&&d.limit.length>20));
  assert.equal(new Set(seminars.projects.map(p=>p.id)).size,50);
 });
@@ -96,3 +96,5 @@ test("Disciplinary-depth chapters and capstones use actual catalog anchors",()=>
 test("Inquiry-methods chapters and capstones link to actual curriculum",()=>{const chapters=seminars.chapters.filter(c=>c.id.startsWith("inquiry-"));assert.equal(chapters.length,12);assert.ok(chapters.every(c=>ids.has(c.id)&&c.sections.every(s=>s.text.split(/\s+/).length>55)));const projects=seminars.projects.filter(p=>p.id.startsWith("inquiry-"));assert.equal(projects.length,4);assert.ok(projects.every(p=>ids.has(p.anchor)&&p.links.every(l=>ids.has(l))));});
 
 test("Consolidation capstones have fourteen distinct existing anchors",()=>{const p=seminars.projects.filter(p=>p.id.startsWith("consolidation-"));assert.equal(p.length,14);assert.equal(new Set(seminars.projects.map(p=>p.anchor)).size,50);for(const x of p)assert.ok(ids.has(x.anchor)&&x.links.every(l=>ids.has(l)));});
+
+test("Research rigor chapters and twelve evidence dossiers have actual catalog anchors",async()=>{const ch=seminars.chapters.filter(c=>c.id.startsWith("rigor-"));assert.equal(ch.length,7);assert.ok(ch.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));const source=readFileSync(new URL("../src/ui/advanced-dossiers.ts",import.meta.url),"utf8");const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;const {dossiers}=await import("data:text/javascript;base64,"+Buffer.from(js).toString("base64"));const added=dossiers.filter(d=>d.id.startsWith("rigor-"));assert.equal(added.length,12);assert.ok(added.every(d=>ids.has(d.id)));});

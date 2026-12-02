@@ -2,9 +2,9 @@
 
 ## Current candidate inventory
 
-- 240 academic lessons; 114 pathways across 12 disciplines.
-- 78 extended chapters; 50 seminar models with observation ledgers.
-- 88 evidence investigations; 50 interdisciplinary capstones.
+- 252 academic lessons; 126 pathways across 12 disciplines.
+- 85 extended chapters; 50 seminar models with observation ledgers.
+- 100 evidence investigations; 50 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
 - 12 research apprenticeship assignments with 60 structured notebook prompts, 36 verification benchmarks and 36 self-review criteria. Separate local research drafts and portable JSON exports. Self-review is not an independently assessed competency.
 - Curriculum Evidence Map counts existing lesson checks and notes; not a competency assessment.
@@ -17,13 +17,13 @@ Each candidate must pass both release workflows, both static export targets, liv
 
 | Inventory | Candidate | Target | Remaining |
 |---|---:|---:|---:|
-| Academic lessons | 240 | 500 | 260 |
-| Extended chapters | 78 | 100 | 22 |
+| Academic lessons | 252 | 500 | 248 |
+| Extended chapters | 85 | 100 | 15 |
 | Seminar models | 50 | 50 | 0 |
-| Evidence investigations | 88 | 100 | 12 |
+| Evidence investigations | 100 | 100 | 0 |
 | Interdisciplinary capstones | 50 | 50 | 0 |
 
-Next increment: original lessons, extended chapters, evidence investigations and capstones. The 50-model inventory target is reached in this candidate; scientific review and hosted verification remain required. Origin Advanced is the learning source; do not add an external academic resource directory or count generated variants as authored courses. The numeric register tracks candidate inventory, not publication or institutional accreditation.
+Next increment: original lessons and extended chapters. The 50-model, 100-investigation and 50-capstone inventory targets are reached in this candidate; scientific review and hosted verification remain required. Origin Advanced is the learning source; do not add an external academic resource directory or count generated variants as authored courses. The numeric register tracks candidate inventory, not publication or institutional accreditation.
 
 - Expand to the aspirational 500 lessons, 100 chapters, 50 seminar models, 100 extended investigations and 50 capstones with substantive authored content, not generated variants counted as courses.
 - Research apprenticeship: further guided studies, reproducibility packets, ethical review and feedback.

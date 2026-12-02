@@ -1100,3 +1100,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "High agreement between raters does not prove accurate classification."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:rigor-pigeonhole-bounds": {
+    "goal": "Derive a sharp occupancy lower bound and distinguish guarantees from predictions.",
+    "steps": [
+      "Compute the guaranteed largest occupancy.",
+      "Give a distribution achieving that bound.",
+      "Explain why one cannot name the largest category from the total alone."
+    ],
+    "transfer": "Find the smallest total guaranteeing at least nine entries in one of seven categories.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "An existence guarantee does not identify the particular category or require uniform random assignments."
+  },
+  "advanced:rigor-branching-expectation": {
+    "goal": "Compute expected generation sizes and distinguish mean growth from survival.",
+    "steps": [
+      "Find the mean offspring count.",
+      "Calculate expected size at generations one and three.",
+      "Find the probability of immediate extinction."
+    ],
+    "transfer": "Compare expected growth for two offspring distributions with equal means but different probabilities of zero descendants.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A mean offspring count above one does not guarantee persistence."
+  },
+  "advanced:rigor-taylor-approximation": {
+    "goal": "Construct a Taylor approximation and calculate a justified remainder bound.",
+    "steps": [
+      "Compute the polynomial value.",
+      "Compute the upper bound on absolute error.",
+      "Explain why the bound is conditional on the interval."
+    ],
+    "transfer": "Compare first- and second-order error bounds for e^0.1 using the corresponding derivatives.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A polynomial matching several derivatives at one point need not be accurate everywhere."
+  },
+  "advanced:rigor-partition-equilibrium": {
+    "goal": "Combine equilibrium concentration ratios with total material conservation.",
+    "steps": [
+      "Calculate equilibrium concentration in each phase.",
+      "Calculate both phase amounts and verify conservation.",
+      "Find the fraction of total amount in phase two."
+    ],
+    "transfer": "Compare the phase-two amount fraction for V₂=2 while holding K and V₁ fixed.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "The phase concentration ratio alone does not determine the amount ratio unless volumes are known."
+  },
+  "advanced:rigor-cumulative-fatigue": {
+    "goal": "Compute a cumulative index and explain why it is not a physical safety guarantee.",
+    "steps": [
+      "Calculate both linear damage indices.",
+      "Compare the histories under this stipulated rule.",
+      "Explain why the calculation cannot determine actual safety."
+    ],
+    "transfer": "Find the change in the modeled index when every exposure count doubles while references stay fixed.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "Equal linear damage indices do not establish equal real-world remaining life."
+  },
+  "advanced:rigor-agency-judgment": {
+    "goal": "Separate chosen conduct, partial influence and uncertain outcomes in a philosophical case.",
+    "steps": [
+      "Separate choices, influence and uncertain outcomes.",
+      "Explain how accepting uncertainty can coexist with corrective action.",
+      "Identify a circumstance in which the team would still bear responsibility."
+    ],
+    "transfer": "Compare this analysis with an outcome-focused ethical evaluation of the same fictional case.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "Acceptance of uncertain outcomes is not a reason to neglect responsibility or social action."
+  },
+  "advanced:rigor-disjoint-set-forests": {
+    "goal": "Trace union and find operations and distinguish connectivity from representative identity.",
+    "steps": [
+      "List partitions after each union.",
+      "Answer both connectivity queries.",
+      "Explain whether removing the B–C edge can be handled by ordinary union–find alone."
+    ],
+    "transfer": "Trace a forest implementation with union by size and path compression for the same operations.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A representative can change after a union even though connected components are preserved."
+  },
+  "advanced:rigor-diffraction-grating": {
+    "goal": "Calculate allowed ideal diffraction orders and distinguish path difference from measured intensity.",
+    "steps": [
+      "Calculate the four sine values.",
+      "Identify orders with a real angular solution.",
+      "Explain why the condition does not specify intensity or detectability."
+    ],
+    "transfer": "Compare first-order angle for a smaller wavelength at the same spacing.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A larger integer order is not automatically possible or experimentally observable."
+  },
+  "advanced:rigor-cooperative-binding": {
+    "goal": "Compare normalized response curves and interpret the role of the Hill exponent.",
+    "steps": [
+      "Calculate the three responses for h=1.",
+      "Calculate the three responses for h=2.",
+      "Compare midpoint and steepness without inferring a microscopic mechanism."
+    ],
+    "transfer": "Explain what happens to the modeled midpoint if K doubles while h stays fixed.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A fitted Hill exponent is not automatically the number of molecular binding sites."
+  },
+  "advanced:rigor-isotope-mixing": {
+    "goal": "Use a conserved isotope fraction to estimate a two-source mixing weight.",
+    "steps": [
+      "Calculate the modeled share from A.",
+      "Calculate the share from B and reconstruct the mixture fraction.",
+      "Explain why a third source could make the inference underdetermined."
+    ],
+    "transfer": "Calculate the mixture fraction if the element amount from A equals that from B.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A tracer-derived element fraction is not automatically a bulk material fraction."
+  },
+  "advanced:rigor-risk-pooling": {
+    "goal": "Calculate the mean and variance of pooled losses under stated dependence assumptions.",
+    "steps": [
+      "Find the expected average loss.",
+      "Calculate its variance under independence.",
+      "Compare with perfectly correlated losses and state a limitation."
+    ],
+    "transfer": "Calculate the average-loss variance for two losses of variance 16 and correlation 0.5.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "Pooling does not necessarily reduce expected loss or eliminate common shocks."
+  },
+  "advanced:rigor-cluster-design-effect": {
+    "goal": "Calculate a simple cluster design effect and distinguish recorded from variance-equivalent sample size.",
+    "steps": [
+      "Calculate the design effect.",
+      "Calculate the variance-equivalent independent count.",
+      "Find the standard error multiplier and explain one scope limitation."
+    ],
+    "transfer": "Compare the design effect at cluster sizes 6 and 12 with fixed correlation 0.1.",
+    "criteria": "Show the calculation or argument, check it independently against the stipulated evidence, and state the scope and limitations.",
+    "hint": "A large number of observations does not automatically mean a large amount of independent information."
+  }
+});

@@ -3844,3 +3844,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Market structure and welfare benchmarks",
   "research": "Measurement reliability and coding protocols"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-inquiry-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original research rigor expansion; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "rigor-pigeonhole-bounds",
+    "title": "The pigeonhole principle and unavoidable coincidences",
+    "level": "Research",
+    "body": "The pigeonhole principle states that if more objects are assigned to fewer boxes, at least one box contains at least two objects. It establishes existence without identifying which box is crowded. A generalized form says that assigning N objects among k nonempty or empty categories with k positive requires at least one category containing at least the ceiling of N/k objects. The result follows from a contradiction: if every category contained fewer than that integer, their total could not reach N. Imagine 37 fictional records classified into six mutually exclusive categories. At least one category contains seven or more records, since six categories with at most six each can hold only 36. The argument does not require uniform or random assignments. A distribution of 7,6,6,6,6,6 realizes the lower bound, so a guarantee of eight cannot be inferred from these totals alone. The bound relies on complete classification and exactly one assignment per object, not on any measured frequency model.",
+    "example": "37/6 exceeds six, so the ceiling is seven.",
+    "task": "Compute the guaranteed largest occupancy. Give a distribution achieving that bound. Explain why one cannot name the largest category from the total alone.",
+    "question": "What is the guaranteed minimum for the most populated category among five categories containing 23 objects?",
+    "options": [
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "why": "The ceiling of 23/5 is five.",
+    "objective": "Derive a sharp occupancy lower bound and distinguish guarantees from predictions.",
+    "misconception": "An existence guarantee does not identify the particular category or require uniform random assignments.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "rigor-branching-expectation",
+    "title": "Branching processes and expected growth",
+    "level": "Research",
+    "body": "A simple branching process begins with a population of individuals, each of which independently produces a random number of descendants for the next generation according to the same stipulated distribution. If the mean number of descendants is m, the conditional expected size of the next generation given current size z is mz. Taking expectations gives expected generation size E[Zₙ]=Z₀mⁿ when the initial size is fixed. This is a statement about an ensemble mean, not a deterministic trajectory for any individual realization. Consider a hypothetical lineage in which each individual has either zero descendants with probability 0.4 or two with probability 0.6. The mean is 1.2. Starting with ten individuals, the expected size after two generations is 10×1.2²=14.4, even though realized sizes must be whole numbers. Starting with one individual, extinction in the very first generation has probability 0.4. Thus expected growth can coexist with a substantial chance of extinction; a mean above one does not guarantee survival.",
+    "example": "Mean 1.2 and initial size ten give expected generation two size 14.4.",
+    "task": "Find the mean offspring count. Calculate expected size at generations one and three. Find the probability of immediate extinction.",
+    "question": "If m=0.5 and Z₀=16, what is E[Z₃]?",
+    "options": [
+      "2",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "why": "16×0.5³=2.",
+    "objective": "Compute expected generation sizes and distinguish mean growth from survival.",
+    "misconception": "A mean offspring count above one does not guarantee persistence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "rigor-taylor-approximation",
+    "title": "Taylor polynomials and approximation error",
+    "level": "Research",
+    "body": "A Taylor polynomial approximates a sufficiently differentiable function near a chosen expansion point using the function's value and derivatives there. For expansion around a, the first-order polynomial is f(a)+f′(a)(x−a); the second-order polynomial adds f″(a)(x−a)²/2. Higher powers describe progressively finer local variation when the required derivatives exist. Agreement at the expansion point does not establish accuracy far away, and Taylor series convergence to the function is a stronger property than the existence of derivatives. For f(x)=eˣ expanded at zero, the quadratic polynomial is 1+x+x²/2. At x=0.2 it gives 1.22, while the true value is about 1.22140. Taylor's theorem with a Lagrange remainder bounds the absolute error by M|x−a|³/6 if the third derivative has absolute value at most M on the interval between a and x, under the usual smoothness assumptions. Here M=e^0.2 is suitable; the bound is approximately 0.00163. It is a bound rather than an assertion that error equals that value.",
+    "example": "For e^0.2, 1+0.2+0.02=1.22.",
+    "task": "Compute the polynomial value. Compute the upper bound on absolute error. Explain why the bound is conditional on the interval.",
+    "question": "What is the quadratic Taylor polynomial of eˣ at zero?",
+    "options": [
+      "1+x",
+      "1+x+x²/2",
+      "x²"
+    ],
+    "answer": 1,
+    "why": "All derivatives of eˣ at zero equal one.",
+    "objective": "Construct a Taylor approximation and calculate a justified remainder bound.",
+    "misconception": "A polynomial matching several derivatives at one point need not be accurate everywhere.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "rigor-partition-equilibrium",
+    "title": "Partition equilibrium and material distribution",
+    "level": "Research",
+    "body": "A partition coefficient describes the equilibrium distribution of a specified dissolved chemical form between two phases under stated conditions. In a simple idealized dilute model, K=C₂/C₁, where concentrations use compatible units. The total amount in the two phases is N=C₁V₁+C₂V₂, where V₁ and V₂ are their volumes. If no material is created or destroyed, substitution of the partition relation gives C₁=N/(V₁+KV₂). The equation is an accounting model for stipulated phases, not a procedure for carrying out a chemical separation. Suppose a fictional solute has total amount 12 units, equal phase volumes of two volume units each, and K=2. The concentrations are C₁=2 and C₂=4, so the phase amounts are four and eight. A concentration ratio of two is not a general amount ratio: different volumes change how the mass is distributed. Actual distribution can depend on temperature, ionization, activity effects and the chemical forms present, so the simplified constant coefficient has a limited domain.",
+    "example": "K=2 and equal volumes yield twice the amount in phase two.",
+    "task": "Calculate equilibrium concentration in each phase. Calculate both phase amounts and verify conservation. Find the fraction of total amount in phase two.",
+    "question": "If K=3 and V₂=V₁/3, what is the phase-two to phase-one amount ratio?",
+    "options": [
+      "3",
+      "1",
+      "1/3"
+    ],
+    "answer": 1,
+    "why": "Amount ratio is KV₂/V₁=1.",
+    "objective": "Combine equilibrium concentration ratios with total material conservation.",
+    "misconception": "The phase concentration ratio alone does not determine the amount ratio unless volumes are known.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "rigor-cumulative-fatigue",
+    "title": "Cumulative fatigue damage as an ideal model",
+    "level": "Research",
+    "body": "Materials subjected to repeated loading may degrade even when a single loading event does not cause immediate failure. In one simplified cumulative damage model, a hypothetical reference cycle count Nᵢ is assigned to each load regime i, and nᵢ is the number of cycles experienced at that regime. The linear damage index is D=Σnᵢ/Nᵢ. Each ratio is dimensionless and represents a modeled fraction of the reference cycle count, not a directly measured crack size or a universal physical state variable. For two fictional regimes with reference counts 1000 and 5000 and stipulated exposure counts 200 and 1000, the index is 0.2+0.2=0.4. The linear rule ignores load sequence, interactions, environment and uncertainty in the reference values. A mathematical threshold of one in this toy model is not an actual component safety criterion. The index can be used to compare hypothetical histories when all assumptions are fixed, but it cannot certify an allowable load, remaining service life or physical design.",
+    "example": "200/1000+1000/5000=0.4.",
+    "task": "Calculate both linear damage indices. Compare the histories under this stipulated rule. Explain why the calculation cannot determine actual safety.",
+    "question": "Which quantity is dimensionless?",
+    "options": [
+      "Reference cycle count divided by stress",
+      "The sum of exposure/reference cycle ratios",
+      "A force per area"
+    ],
+    "answer": 1,
+    "why": "Each term compares counts in the same unit.",
+    "objective": "Compute a cumulative index and explain why it is not a physical safety guarantee.",
+    "misconception": "Equal linear damage indices do not establish equal real-world remaining life.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "rigor-agency-judgment",
+    "title": "Stoic agency, judgment and responsibility",
+    "level": "Research",
+    "body": "A central theme of Stoic ethical practice is the distinction between the judgments and choices for which a person can exercise agency and outcomes that depend partly on circumstances beyond that person's command. This distinction does not require indifference to other people or abandonment of practical action. A person can pursue a worthwhile outcome, consider consequences and fulfill responsibilities without treating the outcome as fully determined by personal intention. Ethical evaluation therefore includes how a judgment is formed and how an action is chosen. Consider a fictional learner who prepares carefully for a collaborative presentation but faces an unexpected interruption. Preparation, honest communication and the decision to adapt are matters of agency, while the interruption and other people's reactions cannot be guaranteed. The distinction is not always binary in everyday planning: one may influence a circumstance without controlling it completely. Responsible practical reasoning identifies what can be chosen now, what can be influenced through cooperation, and what must be accepted as uncertain.",
+    "example": "Preparation and response are assessable choices; audience reaction is not guaranteed.",
+    "task": "Separate choices, influence and uncertain outcomes. Explain how accepting uncertainty can coexist with corrective action. Identify a circumstance in which the team would still bear responsibility.",
+    "question": "Which response best represents responsible agency?",
+    "options": [
+      "Ignore every external problem",
+      "Act on available choices while recognizing uncertain outcomes",
+      "Assume intention guarantees success"
+    ],
+    "answer": 1,
+    "why": "The distinction supports action without claiming complete command over events.",
+    "objective": "Separate chosen conduct, partial influence and uncertain outcomes in a philosophical case.",
+    "misconception": "Acceptance of uncertain outcomes is not a reason to neglect responsibility or social action.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "rigor-disjoint-set-forests",
+    "title": "Disjoint-set forests and connectivity queries",
+    "level": "Research",
+    "body": "A disjoint-set data structure maintains a partition of elements into nonoverlapping groups. Initially each element can belong to its own singleton group. A find operation returns a representative of an element's current group, while union merges two groups when their representatives differ. A common implementation stores parent pointers in a forest of rooted trees, with each root serving as a representative. Representatives are implementation details; two elements are connected exactly when their roots coincide under the modeled undirected connectivity relation. Path compression shortens a traversed chain by redirecting its members toward the root. Union by size or rank attaches one representative tree to another in a way that limits growth of depth. Together these heuristics achieve near-constant amortized operation cost in the standard analysis, expressed using an inverse-Ackermann factor. This does not mean every operation is literally constant-time. A simple disjoint-set structure supports merging and connectivity queries but does not directly support arbitrary edge deletions without additional techniques.",
+    "example": "Union(A,B), union(C,D), union(B,C) connect A,B,C,D.",
+    "task": "List partitions after each union. Answer both connectivity queries. Explain whether removing the B–C edge can be handled by ordinary union–find alone.",
+    "question": "When are two elements in the same group?",
+    "options": [
+      "Their parent pointers are always identical",
+      "Their find representatives coincide",
+      "They were inserted at the same time"
+    ],
+    "answer": 1,
+    "why": "A root represents the whole group, even when immediate parents differ.",
+    "objective": "Trace union and find operations and distinguish connectivity from representative identity.",
+    "misconception": "A representative can change after a union even though connected components are preserved.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "rigor-diffraction-grating",
+    "title": "Diffraction gratings and angular interference",
+    "level": "Research",
+    "body": "A diffraction grating consists of regularly spaced transmitting or reflecting features that produce interference. For ideal normally incident monochromatic light and a far-field observation geometry, adjacent features separated by distance d contribute a path difference d sin θ in direction θ measured from the normal. Constructive interference occurs at integer multiples of the wavelength, giving d sin θ=mλ. The integer m is the diffraction order. The condition locates ideal principal maxima rather than describing their full widths, intensities or the efficiency of an actual grating. For a hypothetical spacing d=2 micrometers and wavelength λ=0.5 micrometers, the first-order sine is 0.25 and the second-order sine is 0.5, giving angles about 14.48 and 30 degrees. A proposed order with |mλ/d| greater than one cannot produce a real angle in this ideal geometry. An order exactly at one corresponds to a grazing boundary direction, not necessarily an observable practical peak. Real observations also depend on finite aperture, alignment and spectral resolution.",
+    "example": "d=2 μm and λ=0.5 μm give sin θ=0.25 for first order.",
+    "task": "Calculate the four sine values. Identify orders with a real angular solution. Explain why the condition does not specify intensity or detectability.",
+    "question": "If d=3λ, what is sin θ for second order?",
+    "options": [
+      "1/3",
+      "2/3",
+      "3/2"
+    ],
+    "answer": 1,
+    "why": "mλ/d=2/3.",
+    "objective": "Calculate allowed ideal diffraction orders and distinguish path difference from measured intensity.",
+    "misconception": "A larger integer order is not automatically possible or experimentally observable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "rigor-cooperative-binding",
+    "title": "Cooperative binding and saturation curves",
+    "level": "Research",
+    "body": "Binding curves describe how occupancy of a modeled molecular system changes with ligand availability. A simple phenomenological Hill expression is θ=Lʰ/(Kʰ+Lʰ), with positive K and exponent h, where L is a nonnegative ligand concentration and θ is a fractional response between zero and one. When L=K, the response is one half regardless of h. The exponent changes the steepness around that midpoint; it is not generally equal to the number of binding sites or a complete microscopic description of a molecule. For h=1 the expression reduces to L/(K+L), a simple saturating form. For h=2 and L=K/2, the fraction is 0.2 rather than the h=1 value of one third; at L=2K the corresponding fractions are 0.8 and two thirds. The steeper modeled response can represent an effective cooperative transition, but fitting the formula alone does not identify a mechanism. The comparison uses dimensionless concentration ratios and fictional parameters, without inferring actual physiological status or medical outcomes.",
+    "example": "For h=2 and L=2K, θ=4/5.",
+    "task": "Calculate the three responses for h=1. Calculate the three responses for h=2. Compare midpoint and steepness without inferring a microscopic mechanism.",
+    "question": "At L=K, what is θ for h=3?",
+    "options": [
+      "1/3",
+      "1/2",
+      "3/4"
+    ],
+    "answer": 1,
+    "why": "The equal powers in the denominator give one half.",
+    "objective": "Compare normalized response curves and interpret the role of the Hill exponent.",
+    "misconception": "A fitted Hill exponent is not automatically the number of molecular binding sites.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "rigor-isotope-mixing",
+    "title": "Isotope fraction mixing and source accounting",
+    "level": "Research",
+    "body": "An ideal two-source tracer mixture can be analyzed by conserving the amount of an isotope rather than averaging source labels. Let f be the fraction of the total element amount supplied by source A, and let xA and xB be the isotope fractions in the two sources. If no isotope fractionation or other inputs occur, the mixture fraction is xM=fxA+(1−f)xB. The weight f refers to the amount of the relevant element, which need not equal the fraction of total water, rock or bulk material. For fictional isotope fractions xA=0.10 and xB=0.30, a mixture fraction of 0.25 gives f=(0.25−0.30)/(0.10−0.30)=0.25. Thus one quarter of the modeled element amount comes from A under the two-source assumptions. If both source fractions are equal, the denominator is zero and this tracer cannot distinguish their contributions. Real isotope work may use isotope ratios or delta notation, unequal concentrations and fractionation corrections; the simplified fraction equation should not be substituted uncritically for those models.",
+    "example": "xA=0.10,xB=0.30,xM=0.25 implies f=0.25.",
+    "task": "Calculate the modeled share from A. Calculate the share from B and reconstruct the mixture fraction. Explain why a third source could make the inference underdetermined.",
+    "question": "If source fractions are identical, what can one tracer establish about their shares?",
+    "options": [
+      "A unique 50–50 mixture",
+      "No unique source fraction",
+      "Always all material came from A"
+    ],
+    "answer": 1,
+    "why": "The mixing equation is independent of f when source fractions coincide.",
+    "objective": "Use a conserved isotope fraction to estimate a two-source mixing weight.",
+    "misconception": "A tracer-derived element fraction is not automatically a bulk material fraction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "rigor-risk-pooling",
+    "title": "Risk pooling and correlated losses",
+    "level": "Research",
+    "body": "Risk pooling combines uncertain losses across participants so that individual exposure can be redistributed under a specified agreement. For independent identically distributed losses with finite variance σ², the average loss of n participants has variance σ²/n. Its expected value equals the individual expected loss. Pooling can therefore reduce variability per participant under the model without eliminating the underlying expected resource cost. Correlated losses alter the result because simultaneous losses do not cancel across members as effectively as independent ones. Suppose two fictional participants each have a loss of ten tokens with probability one tenth, otherwise zero. Expected individual loss is one token, with variance nine. Under independence the variance of their average is 4.5, while under perfect positive dependence it remains nine. If the two participants have equal variance and correlation ρ, the variance of their average is σ²(1+ρ)/2. This comparison isolates a mathematical diversification mechanism, not an evaluation of any real insurance product or financial decision.",
+    "example": "Two independent losses of variance nine give average-loss variance 4.5.",
+    "task": "Find the expected average loss. Calculate its variance under independence. Compare with perfectly correlated losses and state a limitation.",
+    "question": "For independent equal-variance losses, what is average-loss variance for n participants?",
+    "options": [
+      "nσ²",
+      "σ²/n",
+      "σ²+n"
+    ],
+    "answer": 1,
+    "why": "Variance of the sum is nσ², divided by n² for the average.",
+    "objective": "Calculate the mean and variance of pooled losses under stated dependence assumptions.",
+    "misconception": "Pooling does not necessarily reduce expected loss or eliminate common shocks.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "rigor-cluster-design-effect",
+    "title": "Clustered observations and the design effect",
+    "level": "Research",
+    "body": "Observations collected within the same school, household or other cluster may resemble one another more than observations from different clusters. Treating all recorded units as independent can then underestimate uncertainty. In a simplified equal-size cluster model with cluster size m, common variance σ² and within-cluster correlation ρ, observations from different clusters are assumed independent. The variance of the mean is multiplied relative to independent sampling by the design effect 1+(m−1)ρ under these assumptions. For a fictional sample of 200 observations in equal clusters of ten with within-cluster correlation 0.2, the design effect is 2.8. A heuristic independent-equivalent count is 200/2.8≈71.4 for the variance of the mean in this particular model. This does not mean observations should be discarded or that every analysis has an effective sample size of 71.4. Different estimands, unequal cluster sizes, weights and correlation structures require suitable variance methods. Design effects quantify uncertainty under assumptions, not the number of people actually observed.",
+    "example": "m=10 and ρ=0.2 give design effect 2.8.",
+    "task": "Calculate the design effect. Calculate the variance-equivalent independent count. Find the standard error multiplier and explain one scope limitation.",
+    "question": "What is the design effect for m=5 and ρ=0.25?",
+    "options": [
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "why": "1+4×0.25=2.",
+    "objective": "Calculate a simple cluster design effect and distinguish recorded from variance-equivalent sample size.",
+    "misconception": "A large number of observations does not automatically mean a large amount of independent information.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Combinatorial guarantees",
+  "systems": "Stochastic propagation and extinction",
+  "quant": "Local approximation and analytic bounds",
+  "science": "Equilibrium models across phases",
+  "build": "Repeated loading and model uncertainty",
+  "human": "Philosophy of action and practical judgment",
+  "compute": "Data structures and amortized reasoning",
+  "physical": "Optical wave interference and measurement",
+  "bio": "Quantitative biochemical response",
+  "earth": "Environmental tracers and conservation",
+  "economics": "Uncertainty, insurance and collective risk",
+  "research": "Sampling design and uncertainty"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-research-rigor',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

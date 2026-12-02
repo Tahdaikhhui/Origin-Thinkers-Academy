@@ -2027,6 +2027,188 @@
       ],
       "exercise": "For a=24,b=2,c=8 compute monopoly output and price, marginal-cost output and welfare loss.",
       "answer": "Monopoly q=4, P=16; benchmark q=8. Triangle area=½×4×8=16 tokens."
+    },
+    {
+      "id": "rigor-pigeonhole-bounds",
+      "field": "Logic & reasoning",
+      "title": "The pigeonhole principle and unavoidable coincidences: foundations and verification",
+      "intro": "A fictional archive assigns 37 distinct records to six exhaustive, mutually exclusive categories. Derive a sharp occupancy lower bound and distinguish guarantees from predictions.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "The pigeonhole principle states that if more objects are assigned to fewer boxes, at least one box contains at least two objects. It establishes existence without identifying which box is crowded. A generalized form says that assigning N objects among k nonempty or empty categories with k positive requires at least one category containing at least the ceiling of N/k objects. The result follows from a contradiction: if every category contained fewer than that integer, their total could not reach N."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Imagine 37 fictional records classified into six mutually exclusive categories. At least one category contains seven or more records, since six categories with at most six each can hold only 36. The argument does not require uniform or random assignments. A distribution of 7,6,6,6,6,6 realizes the lower bound, so a guarantee of eight cannot be inferred from these totals alone. The bound relies on complete classification and exactly one assignment per object, not on any measured frequency model."
+        },
+        {
+          "heading": "Prove the threshold in both directions",
+          "text": "To guarantee at least m objects in one of k categories, more than k(m−1) objects are sufficient. Otherwise it would be possible for every category to contain at most m−1. This yields the smallest guaranteed total k(m−1)+1. The threshold is sharp: when the total equals k(m−1), placing exactly m−1 objects in each category avoids the desired conclusion. The construction establishes that a stronger threshold cannot be justified by totals alone."
+        },
+        {
+          "heading": "Convert a vague claim into a testable bound",
+          "text": "Suppose a learner claims that among thirty records, some two must have the same label. This is true if the available label set has fewer than thirty distinct labels and each record receives exactly one. It need not hold when thirty or more labels are available. If records can be unlabeled, duplicated, or assigned to multiple overlapping categories, the counting premise changes. A rigorous report records the universe, category rule and threshold, then separates the mathematical guarantee from any probability or empirical interpretation."
+        }
+      ],
+      "exercise": "Compute the guaranteed largest occupancy. Give a distribution achieving that bound. Explain why one cannot name the largest category from the total alone.",
+      "answer": "Ceiling(53/7)=8. For example, four categories of eight and three of seven total 53. The assignments are unspecified; a guarantee of existence does not identify a category."
+    },
+    {
+      "id": "rigor-branching-expectation",
+      "field": "Systems thinking",
+      "title": "Branching processes and expected growth: foundations and verification",
+      "intro": "A fictional branching system has many independent possible descendant counts. Compute expected generation sizes and distinguish mean growth from survival.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A simple branching process begins with a population of individuals, each of which independently produces a random number of descendants for the next generation according to the same stipulated distribution. If the mean number of descendants is m, the conditional expected size of the next generation given current size z is mz. Taking expectations gives expected generation size E[Zₙ]=Z₀mⁿ when the initial size is fixed. This is a statement about an ensemble mean, not a deterministic trajectory for any individual realization."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Consider a hypothetical lineage in which each individual has either zero descendants with probability 0.4 or two with probability 0.6. The mean is 1.2. Starting with ten individuals, the expected size after two generations is 10×1.2²=14.4, even though realized sizes must be whole numbers. Starting with one individual, extinction in the very first generation has probability 0.4. Thus expected growth can coexist with a substantial chance of extinction; a mean above one does not guarantee survival."
+        },
+        {
+          "heading": "Derive the expectation recursively",
+          "text": "Condition on the current population Zₙ=z. The next size is the sum of z independent offspring counts. Linearity of expectation gives the conditional mean zm; taking the expectation over possible values of Zₙ gives mE[Zₙ]. Repeating from a fixed initial value produces the geometric expression. Independence is particularly important for other distributional properties; linearity alone does not determine variance or extinction probability. A fractional expectation represents an average across possible realizations rather than a possible fractional individual."
+        },
+        {
+          "heading": "Analyze eventual extinction carefully",
+          "text": "For the illustrative zero-or-two process with probability p of zero, the eventual extinction probability q starting from one individual solves q=p+(1−p)q² and is the smallest solution in the interval from zero to one. When p=0.4, the solutions are 2/3 and 1, and the extinction probability is 2/3 under the standard infinite-generation model. Expected growth and extinction thus describe different features of the distribution. A bounded simulation can estimate finite-generation outcomes, but cannot alone establish an infinite-horizon probability."
+        }
+      ],
+      "exercise": "Find the mean offspring count. Calculate expected size at generations one and three. Find the probability of immediate extinction.",
+      "answer": "m=1.5. E[Z₁]=6; E[Z₃]=13.5. All four must produce zero: 0.25⁴=1/256."
+    },
+    {
+      "id": "rigor-taylor-approximation",
+      "field": "Mathematics & statistics",
+      "title": "Taylor polynomials and approximation error: foundations and verification",
+      "intro": "A virtual calculator approximates a smooth function using three local coefficients. Construct a Taylor approximation and calculate a justified remainder bound.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A Taylor polynomial approximates a sufficiently differentiable function near a chosen expansion point using the function's value and derivatives there. For expansion around a, the first-order polynomial is f(a)+f′(a)(x−a); the second-order polynomial adds f″(a)(x−a)²/2. Higher powers describe progressively finer local variation when the required derivatives exist. Agreement at the expansion point does not establish accuracy far away, and Taylor series convergence to the function is a stronger property than the existence of derivatives."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For f(x)=eˣ expanded at zero, the quadratic polynomial is 1+x+x²/2. At x=0.2 it gives 1.22, while the true value is about 1.22140. Taylor's theorem with a Lagrange remainder bounds the absolute error by M|x−a|³/6 if the third derivative has absolute value at most M on the interval between a and x, under the usual smoothness assumptions. Here M=e^0.2 is suitable; the bound is approximately 0.00163. It is a bound rather than an assertion that error equals that value."
+        },
+        {
+          "heading": "Construct coefficients from derivatives",
+          "text": "If a polynomial P has degree at most two and must satisfy P(a)=f(a), P′(a)=f′(a), and P″(a)=f″(a), write P(x)=c₀+c₁(x−a)+c₂(x−a)². Substitution and differentiation give c₀=f(a), c₁=f′(a), and 2c₂=f″(a). The factorial in the general Taylor formula comes from repeated differentiation of powers. This is a local matching construction, independent of whether an infinite series converges away from the expansion point."
+        },
+        {
+          "heading": "Use bounds as part of numerical decisions",
+          "text": "A calculation should choose the expansion point and order in light of a required tolerance, then estimate a valid derivative bound across the entire interval of interest. If the error bound is larger than the tolerance, a higher order or closer expansion point may help, but neither should be accepted without checking the new bound. Floating-point arithmetic introduces a separate source of numerical error. A useful verification report distinguishes analytic truncation error, roundoff, and observed difference from an independently calculated reference."
+        }
+      ],
+      "exercise": "Compute the polynomial value. Compute the upper bound on absolute error. Explain why the bound is conditional on the interval.",
+      "answer": "1+0.1+0.005=1.105. e^0.1×0.001/6≈0.0001842. The derivative bound must hold throughout the interval; it may not apply farther away."
+    },
+    {
+      "id": "rigor-partition-equilibrium",
+      "field": "Scientific inquiry",
+      "title": "Partition equilibrium and material distribution: foundations and verification",
+      "intro": "A fictional equilibrium system contains a dissolved substance in two different-sized phases. Combine equilibrium concentration ratios with total material conservation.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A partition coefficient describes the equilibrium distribution of a specified dissolved chemical form between two phases under stated conditions. In a simple idealized dilute model, K=C₂/C₁, where concentrations use compatible units. The total amount in the two phases is N=C₁V₁+C₂V₂, where V₁ and V₂ are their volumes. If no material is created or destroyed, substitution of the partition relation gives C₁=N/(V₁+KV₂). The equation is an accounting model for stipulated phases, not a procedure for carrying out a chemical separation."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Suppose a fictional solute has total amount 12 units, equal phase volumes of two volume units each, and K=2. The concentrations are C₁=2 and C₂=4, so the phase amounts are four and eight. A concentration ratio of two is not a general amount ratio: different volumes change how the mass is distributed. Actual distribution can depend on temperature, ionization, activity effects and the chemical forms present, so the simplified constant coefficient has a limited domain."
+        },
+        {
+          "heading": "Derive the amount fraction",
+          "text": "Using C₂=KC₁ and N=C₁(V₁+KV₂), the phase-two amount is N₂=KC₁V₂. Dividing by N yields N₂/N=KV₂/(V₁+KV₂). For positive phase volumes and positive K, this fraction lies strictly between zero and one. In the limiting mathematical case where K approaches zero, almost all of the represented amount lies in phase one; as K becomes very large, phase two dominates. These limits are consistency checks on the conservation model."
+        },
+        {
+          "heading": "Distinguish a model from physical evidence",
+          "text": "An observed ratio may represent an effective distribution across several chemical species rather than the partition coefficient of one defined form. The relation can change when concentration is no longer dilute or when phase volumes and chemical equilibria vary. A numerical investigation should record the definition of K, consistent units, the volume assumptions and the mass-balance residual. Compare independent stipulated data rather than treating the exact toy equations as a laboratory result. No preparation or physical handling is part of this exercise."
+        }
+      ],
+      "exercise": "Calculate equilibrium concentration in each phase. Calculate both phase amounts and verify conservation. Find the fraction of total amount in phase two.",
+      "answer": "C₁=18/(2+4)=3; C₂=12. Amounts are 6 and 12, totaling 18. Fraction is 12/18=2/3."
+    },
+    {
+      "id": "rigor-disjoint-set-forests",
+      "field": "Computer science & AI",
+      "title": "Disjoint-set forests and connectivity queries: foundations and verification",
+      "intro": "A virtual undirected network adds links between previously separate groups. Trace union and find operations and distinguish connectivity from representative identity.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A disjoint-set data structure maintains a partition of elements into nonoverlapping groups. Initially each element can belong to its own singleton group. A find operation returns a representative of an element's current group, while union merges two groups when their representatives differ. A common implementation stores parent pointers in a forest of rooted trees, with each root serving as a representative. Representatives are implementation details; two elements are connected exactly when their roots coincide under the modeled undirected connectivity relation."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "Path compression shortens a traversed chain by redirecting its members toward the root. Union by size or rank attaches one representative tree to another in a way that limits growth of depth. Together these heuristics achieve near-constant amortized operation cost in the standard analysis, expressed using an inverse-Ackermann factor. This does not mean every operation is literally constant-time. A simple disjoint-set structure supports merging and connectivity queries but does not directly support arbitrary edge deletions without additional techniques."
+        },
+        {
+          "heading": "Verify the representation invariant",
+          "text": "A correct forest has parent pointers that eventually lead to a root, and each element belongs to exactly one rooted component. Find follows those pointers until it reaches the representative. Union only links distinct roots, so it cannot create a directed parent cycle when the invariant already holds. Path compression changes parent pointers within a component without moving an element to a different group. These properties explain why the optimized implementation preserves the abstract partition despite changing the internal tree structure."
+        },
+        {
+          "heading": "Measure complexity against the actual operations",
+          "text": "A naive implementation can create a long chain and make an individual find expensive. The size heuristic attaches the smaller tree to the larger one, so an element's depth increases only when its component at least doubles in size. Path compression reduces repeated traversal. The strongest amortized bounds concern a sequence of operations under specified implementation assumptions, rather than a guarantee about one timed call. Test singleton sets, repeated unions, disconnected elements and representative changes independently before reporting a correct implementation."
+        }
+      ],
+      "exercise": "List partitions after each union. Answer both connectivity queries. Explain whether removing the B–C edge can be handled by ordinary union–find alone.",
+      "answer": "After first: AB,C,D,E; second: AB,CD,E; third: ABCD,E. A,D connected; A,E not connected. Ordinary union–find merges groups but has no general split operation for deletions."
+    },
+    {
+      "id": "rigor-diffraction-grating",
+      "field": "Physics & astronomy",
+      "title": "Diffraction gratings and angular interference: foundations and verification",
+      "intro": "A fictional optical spectrum has regularly spaced grating features. Calculate allowed ideal diffraction orders and distinguish path difference from measured intensity.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A diffraction grating consists of regularly spaced transmitting or reflecting features that produce interference. For ideal normally incident monochromatic light and a far-field observation geometry, adjacent features separated by distance d contribute a path difference d sin θ in direction θ measured from the normal. Constructive interference occurs at integer multiples of the wavelength, giving d sin θ=mλ. The integer m is the diffraction order. The condition locates ideal principal maxima rather than describing their full widths, intensities or the efficiency of an actual grating."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For a hypothetical spacing d=2 micrometers and wavelength λ=0.5 micrometers, the first-order sine is 0.25 and the second-order sine is 0.5, giving angles about 14.48 and 30 degrees. A proposed order with |mλ/d| greater than one cannot produce a real angle in this ideal geometry. An order exactly at one corresponds to a grazing boundary direction, not necessarily an observable practical peak. Real observations also depend on finite aperture, alignment and spectral resolution."
+        },
+        {
+          "heading": "Derive the angular condition",
+          "text": "For distant observation, rays from neighboring grating features are approximately parallel. Projecting their separation onto the observation direction gives a path difference d sin θ. A path difference of one wavelength corresponds to one complete phase cycle; an integer multiple therefore aligns the ideal contributions. If the spacing is fixed and the wavelength changes, the angular location of an order changes. This dependence underlies a simplified model of spectral separation, not an assertion about a particular instrument."
+        },
+        {
+          "heading": "Audit spectral inference",
+          "text": "Inferring wavelength from a measured angle requires knowing the spacing, order and geometric convention. Misidentifying the order can produce a different wavelength that satisfies the same equation. Several spectral lines can overlap in angle across different orders, while calibration and finite resolution introduce uncertainty. A responsible calculation states the normal-incidence approximation and reports angle units explicitly. It also distinguishes the predicted location of a maximum from resolving adjacent features or determining the absolute intensity of a real light source."
+        }
+      ],
+      "exercise": "Calculate the four sine values. Identify orders with a real angular solution. Explain why the condition does not specify intensity or detectability.",
+      "answer": "1/3,2/3,1,4/3. Orders 1 and 2 have interior angles; 3 lies at the grazing boundary; 4 is impossible. Finite geometry, illumination and instrument response affect actual peaks."
+    },
+    {
+      "id": "rigor-cluster-design-effect",
+      "field": "Research & knowledge",
+      "title": "Clustered observations and the design effect: foundations and verification",
+      "intro": "A fictional educational survey records ten responses per classroom. Calculate a simple cluster design effect and distinguish recorded from variance-equivalent sample size.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Observations collected within the same school, household or other cluster may resemble one another more than observations from different clusters. Treating all recorded units as independent can then underestimate uncertainty. In a simplified equal-size cluster model with cluster size m, common variance σ² and within-cluster correlation ρ, observations from different clusters are assumed independent. The variance of the mean is multiplied relative to independent sampling by the design effect 1+(m−1)ρ under these assumptions."
+        },
+        {
+          "heading": "Worked reasoning",
+          "text": "For a fictional sample of 200 observations in equal clusters of ten with within-cluster correlation 0.2, the design effect is 2.8. A heuristic independent-equivalent count is 200/2.8≈71.4 for the variance of the mean in this particular model. This does not mean observations should be discarded or that every analysis has an effective sample size of 71.4. Different estimands, unequal cluster sizes, weights and correlation structures require suitable variance methods. Design effects quantify uncertainty under assumptions, not the number of people actually observed."
+        },
+        {
+          "heading": "Derive the variance inflation",
+          "text": "For a cluster of m observations with common variance σ² and pairwise covariance ρσ², the variance of its sum is mσ²+m(m−1)ρσ². The first term comes from individual variances and the second from all ordered distinct pairs. With k independent equal clusters and n=km, the overall mean has variance σ²[1+(m−1)ρ]/n. Dividing by the independent-observation variance σ²/n gives the design effect. Standard errors scale with the square root of that ratio, not the ratio itself."
+        },
+        {
+          "heading": "Design studies around independent information",
+          "text": "Adding more observations to an existing cluster can be less informative for the mean than sampling additional independent clusters when within-cluster correlation is positive. The actual trade-off depends on recruitment cost, variation between clusters and the target estimand. Unequal weights, complex sampling and small numbers of clusters require additional methods and assumptions. A transparent analysis records the cluster definition, count, sizes and correlation model, and does not treat an illustrative effective count as a complete uncertainty analysis."
+        }
+      ],
+      "exercise": "Calculate the design effect. Calculate the variance-equivalent independent count. Find the standard error multiplier and explain one scope limitation.",
+      "answer": "1+11×0.1=2.1. 240/2.1≈114.29. Multiply independent SE by √2.1≈1.449; unequal clusters or different estimands may need other methods."
     }
   ],
   "projects": [

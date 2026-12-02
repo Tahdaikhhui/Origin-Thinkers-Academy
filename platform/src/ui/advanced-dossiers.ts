@@ -2059,4 +2059,283 @@ export const dossiers = [
     "limit": "Fictional homogeneous Darcy model, not site-specific water engineering."
   }
 
+,
+
+  {
+    "id": "rigor-pigeonhole-bounds",
+    "field": "Logic & reasoning",
+    "title": "The pigeonhole principle and unavoidable coincidences — evidence investigation",
+    "scene": "A fictional archive assigns 37 distinct records to six exhaustive, mutually exclusive categories.",
+    "evidence": [
+      "53 fictional entries, seven categories.",
+      "Each entry belongs to exactly one category.",
+      "No restriction on category occupancy beyond the total."
+    ],
+    "tasks": [
+      "Compute the guaranteed largest occupancy.",
+      "Give a distribution achieving that bound.",
+      "Explain why one cannot name the largest category from the total alone."
+    ],
+    "solution": [
+      "Ceiling(53/7)=8.",
+      "For example, four categories of eight and three of seven total 53.",
+      "The assignments are unspecified; a guarantee of existence does not identify a category."
+    ],
+    "transfer": "Find the smallest total guaranteeing at least nine entries in one of seven categories.",
+    "limit": "Exact finite counting under stipulated exclusive assignment."
+  },
+  {
+    "id": "rigor-branching-expectation",
+    "field": "Systems thinking",
+    "title": "Branching processes and expected growth — evidence investigation",
+    "scene": "A fictional branching system has many independent possible descendant counts.",
+    "evidence": [
+      "Each individual produces zero descendants with probability 0.25 or two with probability 0.75.",
+      "Initial population four.",
+      "All draws independent and identically distributed."
+    ],
+    "tasks": [
+      "Find the mean offspring count.",
+      "Calculate expected size at generations one and three.",
+      "Find the probability of immediate extinction."
+    ],
+    "solution": [
+      "m=1.5.",
+      "E[Z₁]=6; E[Z₃]=13.5.",
+      "All four must produce zero: 0.25⁴=1/256."
+    ],
+    "transfer": "Compare expected growth for two offspring distributions with equal means but different probabilities of zero descendants.",
+    "limit": "Ideal independent branching model, not a real population or outbreak prediction."
+  },
+  {
+    "id": "rigor-taylor-approximation",
+    "field": "Mathematics & statistics",
+    "title": "Taylor polynomials and approximation error — evidence investigation",
+    "scene": "A virtual calculator approximates a smooth function using three local coefficients.",
+    "evidence": [
+      "Approximate e^0.1 around zero.",
+      "Use a second-order polynomial.",
+      "The third derivative is at most e^0.1 on [0,0.1]."
+    ],
+    "tasks": [
+      "Compute the polynomial value.",
+      "Compute the upper bound on absolute error.",
+      "Explain why the bound is conditional on the interval."
+    ],
+    "solution": [
+      "1+0.1+0.005=1.105.",
+      "e^0.1×0.001/6≈0.0001842.",
+      "The derivative bound must hold throughout the interval; it may not apply farther away."
+    ],
+    "transfer": "Compare first- and second-order error bounds for e^0.1 using the corresponding derivatives.",
+    "limit": "Exact analytic approximation under stated differentiability assumptions."
+  },
+  {
+    "id": "rigor-partition-equilibrium",
+    "field": "Scientific inquiry",
+    "title": "Partition equilibrium and material distribution — evidence investigation",
+    "scene": "A fictional equilibrium system contains a dissolved substance in two different-sized phases.",
+    "evidence": [
+      "Stipulated total amount 18 units.",
+      "V₁=2,V₂=1 volume units; K=4.",
+      "Assume constant volumes, one chemical form and ideal dilute partition."
+    ],
+    "tasks": [
+      "Calculate equilibrium concentration in each phase.",
+      "Calculate both phase amounts and verify conservation.",
+      "Find the fraction of total amount in phase two."
+    ],
+    "solution": [
+      "C₁=18/(2+4)=3; C₂=12.",
+      "Amounts are 6 and 12, totaling 18.",
+      "Fraction is 12/18=2/3."
+    ],
+    "transfer": "Compare the phase-two amount fraction for V₂=2 while holding K and V₁ fixed.",
+    "limit": "Paper-only equilibrium accounting; no chemical handling or separation instructions."
+  },
+  {
+    "id": "rigor-cumulative-fatigue",
+    "field": "Engineering & design",
+    "title": "Cumulative fatigue damage as an ideal model — evidence investigation",
+    "scene": "A virtual component has two stipulated cycle regimes.",
+    "evidence": [
+      "Fictional reference counts 2000 and 10000.",
+      "History A exposure 400 and 3000.",
+      "History B exposure 800 and 1000."
+    ],
+    "tasks": [
+      "Calculate both linear damage indices.",
+      "Compare the histories under this stipulated rule.",
+      "Explain why the calculation cannot determine actual safety."
+    ],
+    "solution": [
+      "A=0.2+0.3=0.5; B=0.4+0.1=0.5.",
+      "The indices are equal under the model.",
+      "Real response may depend on sequence, material variability, flaws and loading conditions."
+    ],
+    "transfer": "Find the change in the modeled index when every exposure count doubles while references stay fixed.",
+    "limit": "Synthetic engineering accounting, not component design, inspection or operating guidance."
+  },
+  {
+    "id": "rigor-agency-judgment",
+    "field": "Philosophy & human inquiry",
+    "title": "Stoic agency, judgment and responsibility — evidence investigation",
+    "scene": "A fictional presentation is interrupted despite careful preparation.",
+    "evidence": [
+      "A fictional team misses a deadline after an unforeseeable infrastructure failure.",
+      "The team can communicate accurately, reorganize and request assistance.",
+      "It cannot guarantee the recipient's response."
+    ],
+    "tasks": [
+      "Separate choices, influence and uncertain outcomes.",
+      "Explain how accepting uncertainty can coexist with corrective action.",
+      "Identify a circumstance in which the team would still bear responsibility."
+    ],
+    "solution": [
+      "Communication and replanning are choices; cooperation is influence; the recipient's response is uncertain.",
+      "Acknowledging the failure does not prevent efforts to remedy it.",
+      "Ignoring known risks or misleading others would remain relevant to evaluation of the team's conduct."
+    ],
+    "transfer": "Compare this analysis with an outcome-focused ethical evaluation of the same fictional case.",
+    "limit": "Original philosophical interpretation, not mental-health advice or a universal prescription."
+  },
+  {
+    "id": "rigor-disjoint-set-forests",
+    "field": "Computer science & AI",
+    "title": "Disjoint-set forests and connectivity queries — evidence investigation",
+    "scene": "A virtual undirected network adds links between previously separate groups.",
+    "evidence": [
+      "Elements A,B,C,D,E initially separate.",
+      "Union(A,B), union(C,D), union(B,C).",
+      "Then query A,D and A,E."
+    ],
+    "tasks": [
+      "List partitions after each union.",
+      "Answer both connectivity queries.",
+      "Explain whether removing the B–C edge can be handled by ordinary union–find alone."
+    ],
+    "solution": [
+      "After first: AB,C,D,E; second: AB,CD,E; third: ABCD,E.",
+      "A,D connected; A,E not connected.",
+      "Ordinary union–find merges groups but has no general split operation for deletions."
+    ],
+    "transfer": "Trace a forest implementation with union by size and path compression for the same operations.",
+    "limit": "Abstract algorithm exercise; not a performance benchmark."
+  },
+  {
+    "id": "rigor-diffraction-grating",
+    "field": "Physics & astronomy",
+    "title": "Diffraction gratings and angular interference — evidence investigation",
+    "scene": "A fictional optical spectrum has regularly spaced grating features.",
+    "evidence": [
+      "Ideal normal incidence, d=1.5 μm, λ=0.5 μm.",
+      "Consider positive orders m=1,2,3,4.",
+      "Use d sin θ=mλ."
+    ],
+    "tasks": [
+      "Calculate the four sine values.",
+      "Identify orders with a real angular solution.",
+      "Explain why the condition does not specify intensity or detectability."
+    ],
+    "solution": [
+      "1/3,2/3,1,4/3.",
+      "Orders 1 and 2 have interior angles; 3 lies at the grazing boundary; 4 is impossible.",
+      "Finite geometry, illumination and instrument response affect actual peaks."
+    ],
+    "transfer": "Compare first-order angle for a smaller wavelength at the same spacing.",
+    "limit": "Ideal symbolic optics, not an apparatus or laser-safety procedure."
+  },
+  {
+    "id": "rigor-cooperative-binding",
+    "field": "Life sciences",
+    "title": "Cooperative binding and saturation curves — evidence investigation",
+    "scene": "A fictional binding system exhibits a steeper response near its half-saturation concentration.",
+    "evidence": [
+      "Use normalized concentration L/K=0.5,1,2.",
+      "Compare h=1 and h=2.",
+      "All values are hypothetical fractional responses."
+    ],
+    "tasks": [
+      "Calculate the three responses for h=1.",
+      "Calculate the three responses for h=2.",
+      "Compare midpoint and steepness without inferring a microscopic mechanism."
+    ],
+    "solution": [
+      "1/3,1/2,2/3.",
+      "1/5,1/2,4/5.",
+      "Both share midpoint one half; h=2 gives a sharper transition in this range."
+    ],
+    "transfer": "Explain what happens to the modeled midpoint if K doubles while h stays fixed.",
+    "limit": "Synthetic biochemical curve comparison, not clinical or treatment guidance."
+  },
+  {
+    "id": "rigor-isotope-mixing",
+    "field": "Earth & environmental systems",
+    "title": "Isotope fraction mixing and source accounting — evidence investigation",
+    "scene": "A fictional environmental mixture has an isotope fraction between those of two stipulated sources.",
+    "evidence": [
+      "Fictional source fractions A=0.20,B=0.50.",
+      "Observed mixture fraction is stipulated as 0.32.",
+      "No fractionation, other sources or measurement error in the model."
+    ],
+    "tasks": [
+      "Calculate the modeled share from A.",
+      "Calculate the share from B and reconstruct the mixture fraction.",
+      "Explain why a third source could make the inference underdetermined."
+    ],
+    "solution": [
+      "f=(0.32−0.50)/(0.20−0.50)=0.60.",
+      "B=0.40; 0.60×0.20+0.40×0.50=0.32.",
+      "One tracer and a sum constraint generally do not identify three independent source shares."
+    ],
+    "transfer": "Calculate the mixture fraction if the element amount from A equals that from B.",
+    "limit": "Synthetic isotope-fraction accounting, not actual environmental source attribution."
+  },
+  {
+    "id": "rigor-risk-pooling",
+    "field": "Economics & decision science",
+    "title": "Risk pooling and correlated losses — evidence investigation",
+    "scene": "A virtual mutual-aid group combines identical uncertain losses.",
+    "evidence": [
+      "Each of four fictional independent losses has mean 2 and variance 16.",
+      "Compare individual loss and the four-person average.",
+      "Also consider perfectly positively correlated identical losses."
+    ],
+    "tasks": [
+      "Find the expected average loss.",
+      "Calculate its variance under independence.",
+      "Compare with perfectly correlated losses and state a limitation."
+    ],
+    "solution": [
+      "Expected average=2.",
+      "Variance=16/4=4.",
+      "Perfect positive correlation gives variance 16; actual contracts, dependence and costs are unspecified."
+    ],
+    "transfer": "Calculate the average-loss variance for two losses of variance 16 and correlation 0.5.",
+    "limit": "Synthetic economic probability exercise, not insurance or investment advice."
+  },
+  {
+    "id": "rigor-cluster-design-effect",
+    "field": "Research & knowledge",
+    "title": "Clustered observations and the design effect — evidence investigation",
+    "scene": "A fictional educational survey records ten responses per classroom.",
+    "evidence": [
+      "Fictional 240 observations in equal clusters of 12.",
+      "Within-cluster correlation ρ=0.1; across clusters independent.",
+      "Compare with the independent model."
+    ],
+    "tasks": [
+      "Calculate the design effect.",
+      "Calculate the variance-equivalent independent count.",
+      "Find the standard error multiplier and explain one scope limitation."
+    ],
+    "solution": [
+      "1+11×0.1=2.1.",
+      "240/2.1≈114.29.",
+      "Multiply independent SE by √2.1≈1.449; unequal clusters or different estimands may need other methods."
+    ],
+    "transfer": "Compare the design effect at cluster sizes 6 and 12 with fixed correlation 0.1.",
+    "limit": "Synthetic equal-cluster calculation, not an analysis of real participants."
+  }
+
 ];

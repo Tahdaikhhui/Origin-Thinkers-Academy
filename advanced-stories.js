@@ -1219,3 +1219,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Shared errors or unclear definitions can produce agreement without validity."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "rigor-pigeonhole-bounds": {
+    "scene": "A fictional archive assigns 37 distinct records to six exhaustive, mutually exclusive categories.",
+    "prompt": "What occupancy is unavoidable regardless of the assignment?",
+    "reveal": "At least one category has seven records or more."
+  },
+  "rigor-branching-expectation": {
+    "scene": "A fictional branching system has many independent possible descendant counts.",
+    "prompt": "Does increasing expected population rule out eventual extinction?",
+    "reveal": "No; extinction is possible whenever a lineage can have no descendants."
+  },
+  "rigor-taylor-approximation": {
+    "scene": "A virtual calculator approximates a smooth function using three local coefficients.",
+    "prompt": "How can accuracy be assessed without assuming the approximation is exact?",
+    "reveal": "Use a derivative bound on the relevant interval and Taylor's remainder formula."
+  },
+  "rigor-partition-equilibrium": {
+    "scene": "A fictional equilibrium system contains a dissolved substance in two different-sized phases.",
+    "prompt": "Can the phase with higher concentration contain less total material?",
+    "reveal": "Yes. Total amount depends on concentration multiplied by phase volume."
+  },
+  "rigor-cumulative-fatigue": {
+    "scene": "A virtual component has two stipulated cycle regimes.",
+    "prompt": "Can a single dimensionless sum fully represent actual material degradation?",
+    "reveal": "No. Sequence effects and many physical mechanisms are absent from the simplified model."
+  },
+  "rigor-agency-judgment": {
+    "scene": "A fictional presentation is interrupted despite careful preparation.",
+    "prompt": "Does an unwanted outcome by itself demonstrate that the learner acted badly?",
+    "reveal": "No. Evaluate the learner's reasons and conduct as well as consequences and available alternatives."
+  },
+  "rigor-disjoint-set-forests": {
+    "scene": "A virtual undirected network adds links between previously separate groups.",
+    "prompt": "How can membership queries avoid repeatedly traversing the entire graph?",
+    "reveal": "Maintain a disjoint-set forest whose roots identify connected components."
+  },
+  "rigor-diffraction-grating": {
+    "scene": "A fictional optical spectrum has regularly spaced grating features.",
+    "prompt": "Why can only a finite set of orders satisfy the ideal angular condition?",
+    "reveal": "The magnitude of sine cannot exceed one."
+  },
+  "rigor-cooperative-binding": {
+    "scene": "A fictional binding system exhibits a steeper response near its half-saturation concentration.",
+    "prompt": "Does a steeper curve imply a different midpoint when K stays fixed?",
+    "reveal": "No. Every positive exponent gives a half response at L=K."
+  },
+  "rigor-isotope-mixing": {
+    "scene": "A fictional environmental mixture has an isotope fraction between those of two stipulated sources.",
+    "prompt": "Can the source shares always be recovered from one tracer?",
+    "reveal": "Only under the two-source assumptions with distinct source fractions and compatible weights."
+  },
+  "rigor-risk-pooling": {
+    "scene": "A virtual mutual-aid group combines identical uncertain losses.",
+    "prompt": "Will pooling remove the variability of losses when everyone is affected simultaneously?",
+    "reveal": "No. Perfectly correlated losses retain the same variability per participant."
+  },
+  "rigor-cluster-design-effect": {
+    "scene": "A fictional educational survey records ten responses per classroom.",
+    "prompt": "Why may responses from many learners contain less independent information than the raw count suggests?",
+    "reveal": "Within-cluster correlation increases the variance of the mean relative to independent sampling."
+  }
+});
