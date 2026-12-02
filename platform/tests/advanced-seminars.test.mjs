@@ -11,8 +11,8 @@ const ids=new Set(catalog.map(l=>l.legacyId));
 const model=id=>models.find(m=>m.id===id);
 const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,actual+" != "+expected);
 test("Seminar inventory and all links are present in actual Advanced catalog",()=>{
- assert.equal(seminars.chapters.length,18);assert.equal(models.length,14);assert.equal(seminars.projects.length,12);
- assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,18);assert.equal(new Set(models.map(m=>m.id)).size,14);
+ assert.equal(seminars.chapters.length,18);assert.equal(models.length,22);assert.equal(seminars.projects.length,12);
+ assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,18);assert.equal(new Set(models.map(m=>m.id)).size,22);
  assert.ok(seminars.chapters.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));
  assert.ok(models.every(m=>ids.has(m.id)&&m.derivation.length===4));
  assert.ok(seminars.projects.every(p=>ids.has(p.anchor)&&p.links.every(id=>ids.has(id))&&p.milestones.length===4&&p.rubric.length===4));
@@ -64,3 +64,14 @@ test("Intellectual development modules have valid unique curriculum links and si
 });
 
 test("Academic resource pilot has 14 distinct HTTPS links mapped to lessons in twelve disciplines",()=>{const rows=JSON.parse(readFileSync(new URL("../src/ui/advanced-resources.json",import.meta.url),"utf8"));assert.equal(rows.length,14);assert.equal(new Set(rows.map(r=>r.url)).size,14);assert.equal(new Set(rows.map(r=>r.domain)).size,12);for(const r of rows){assert.ok(ids.has(r.lesson),r.lesson);assert.equal(new URL(r.url).protocol,"https:");assert.ok(r.publisher&&r.activity&&r.checked&&r.access)}});
+
+test("Eight new laboratory formulas match independent benchmarks",()=>{
+ const l=model("methods-likelihood-ratios");close(l.evaluate(20,4)[0],50);close(l.evaluate(20,1)[0],20);
+ close(model("methods-queue-averages").evaluate(12,6)[0],30);
+ const w=model("methods-group-weights");close(w.evaluate(30,80)[0],65);close(w.evaluate(10,80)[0],75);close(w.evaluate(40,80)[0],60);
+ const e=model("methods-conversion-chains");close(e.evaluate(80,75)[0],60);close(e.evaluate(80,75)[1],40);close(e.evaluate(100,100)[0],100);
+ close(model("methods-geometric-flux").evaluate(2,1)[0],.25);
+ close(model("methods-residence-scale").evaluate(100,1200)[0],12);
+ const t=model("methods-trophic-transfer");close(t.evaluate(20,10)[0],200);close(t.evaluate(20,10)[1],20);
+ const b=model("methods-contribution-margin");close(b.evaluate(20,4)[0],200);close(b.evaluate(20,4)[1],200);assert.ok(b.evaluate(60,10)[0]<b.evaluate(60,10)[1]);
+});
