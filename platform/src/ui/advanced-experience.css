@@ -56,3 +56,19 @@
 .app-shell.advanced .advanced-return-bar a{padding:4px;text-decoration:underline;background:none;display:inline;color:var(--ink);font-size:13px}
 .app-shell.advanced .virtual-scroll{scrollbar-color:#67819b #132136}.app-shell.advanced .sidebar{scrollbar-color:#67819b #132136;scrollbar-width:thin}
 @media(max-width:620px){.app-shell.advanced .lesson-card{grid-template-columns:48px minmax(0,1fr) 12px;gap:8px;padding:12px}.app-shell.advanced .lesson-card .discipline-mark{width:48px;height:48px}.app-shell.advanced .advanced-lesson-heading>.discipline-mark{float:none}.app-shell.advanced .advanced-return-bar{gap:5px 8px}.app-shell.advanced .advanced-return-bar button{width:100%;justify-content:flex-start}}
+
+.app-shell.advanced .discipline-mark[data-discipline=reason]{--discipline:#8cdbff}
+.app-shell.advanced .discipline-mark[data-discipline=systems]{--discipline:#c1adff}
+.app-shell.advanced .discipline-mark[data-discipline=quant]{--discipline:#ffd38c}
+.app-shell.advanced .discipline-mark[data-discipline=science]{--discipline:#a3f3c7}
+.app-shell.advanced .discipline-mark[data-discipline=build]{--discipline:#ffab92}
+.app-shell.advanced .discipline-mark[data-discipline=human]{--discipline:#f4c7ee}
+.app-shell.advanced .discipline-mark[data-discipline=compute]{--discipline:#95baff}
+.app-shell.advanced .discipline-mark[data-discipline=physical]{--discipline:#9ee9f1}
+.app-shell.advanced .discipline-mark[data-discipline=bio]{--discipline:#aee69f}
+.app-shell.advanced .discipline-mark[data-discipline=earth]{--discipline:#8ce2ce}
+.app-shell.advanced .discipline-mark[data-discipline=economics]{--discipline:#e9bf85}
+.app-shell.advanced .discipline-mark[data-discipline=research]{--discipline:#cbbcf9}
+.app-shell.advanced .discipline-mark[data-discipline]{background:radial-gradient(ellipse at 45% 25%,color-mix(in srgb,var(--discipline,#a1e7f2) 26%,#192942),#142339 76%);border-color:color-mix(in srgb,var(--discipline,#a1e7f2) 44%,#435873)}
+.app-shell.advanced .discipline-mark svg{filter:drop-shadow(0 4px 3px #050d1888)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.app-shell.advanced :is(.lesson-card,.advanced-domain,.seminar-grid button,.dossier-grid button,.thinking-grid button,.orbit-links button):hover .discipline-mark svg{transform:translateY(-2px) scale(1.04);transition:transform .18s ease}.app-shell.advanced :is(.lesson-card,.advanced-domain,.seminar-grid button,.dossier-grid button,.thinking-grid button):hover{border-color:#a1e7f2}}

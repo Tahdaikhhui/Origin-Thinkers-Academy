@@ -682,6 +682,19 @@ with TemporaryDirectory() as temp:
             page.get_by_role("button",name="Back to previous page").click()
             expect(page.locator(".advanced-ordered li")).to_have_count(4)
             expect(page.locator(".advanced-ordered .discipline-mark[data-discipline=compute]")).to_have_count(4)
+            page.get_by_role("button",name="Back to previous page").click()
+            expect(page.locator(".advanced-domain").filter(has_text="Representation & algorithms")).to_be_visible()
+            page.get_by_role("button",name="Back to previous page").click()
+            expect(page.locator(".advanced-domain")).to_have_count(12)
+            page.get_by_role("link",name="Library",exact=True).click()
+            page.get_by_label("Discipline").select_option("Ethics & Civilization")
+            page.get_by_label("Search lessons").fill("cognitive")
+            expect(page.locator(".lesson-card .discipline-mark[data-discipline=human]").first).to_be_visible()
+            page.locator(".lesson-card").first.click()
+            expect(page.locator(".advanced-lesson-heading .discipline-mark[data-discipline=human]")).to_be_visible()
+            page.get_by_role("button",name="Back to previous page").click()
+            expect(page.get_by_label("Search lessons")).to_have_value("cognitive")
+            expect(page.get_by_label("Discipline")).to_have_value("Ethics & Civilization")
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
             assert len(lessons)==192 and len({l["id"] for l in lessons})==192
