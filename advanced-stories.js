@@ -844,3 +844,126 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Prior differences may affect both volunteering and later performance."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "theory-disjunction-elimination": {
+    "scene": "A technician argues that a failure must be either a hardware fault or a software fault, but has not considered loss of external power.",
+    "prompt": "What assumption needs examination before the proof by cases can be accepted?",
+    "reveal": "The proposed alternatives must cover all allowed failures; external power loss could be an omitted case."
+  },
+  "theory-abductive-comparison": {
+    "scene": "A greenhouse record shows slower plant growth after cloudy weather, but soil moisture changed at the same time.",
+    "prompt": "Does the record establish that reduced light caused the change?",
+    "reveal": "No. Compare competing explanations and seek observations that distinguish their predictions."
+  },
+  "theory-hysteresis": {
+    "scene": "A fictional ventilation system changes its output at two different thresholds depending on its current mode.",
+    "prompt": "Why can the same temperature correspond to two different modes?",
+    "reveal": "The state retains the effect of the preceding threshold crossing."
+  },
+  "theory-dependency-cascades": {
+    "scene": "Two study-room displays have independent screens but share one network switch.",
+    "prompt": "Why might both displays stop showing new information simultaneously?",
+    "reveal": "A common dependency can fail, making independent screens insufficient for the defined service."
+  },
+  "theory-eigen-directions": {
+    "scene": "A transformation stretches a drawing threefold horizontally and twofold vertically.",
+    "prompt": "Which axes retain their direction after the transformation?",
+    "reveal": "Both coordinate axes; each is scaled without rotating into another direction."
+  },
+  "theory-finite-difference-derivatives": {
+    "scene": "A sensor reports nearly identical values at very short time intervals because of its limited resolution.",
+    "prompt": "Why could dividing their difference by a tiny time step be misleading?",
+    "reveal": "Quantization and measurement error can dominate the estimated rate."
+  },
+  "theory-limiting-reactants": {
+    "scene": "A model reaction needs twice as much A as B per unit extent. Equal initial amounts of A and B are supplied.",
+    "prompt": "Can both reactants be completely consumed in the stipulated single reaction?",
+    "reveal": "No. A is limiting and some B remains."
+  },
+  "theory-ideal-gas-state": {
+    "scene": "Two hypothetical gas states have the same volume and number of molecules but different absolute temperatures.",
+    "prompt": "Which state has greater ideal pressure?",
+    "reveal": "The higher-temperature state, assuming the ideal equilibrium equation applies."
+  },
+  "theory-safety-factor-models": {
+    "scene": "A prototype supports one expected load in a simplified simulation but has never been evaluated under repeated loading.",
+    "prompt": "Does the one simulation demonstrate fatigue resistance?",
+    "reveal": "No. The relevant failure mode and repeated-load evidence need separate evaluation."
+  },
+  "theory-measurement-error-budget": {
+    "scene": "Two readings share a calibration reference that may shift both readings in the same direction.",
+    "prompt": "Is it justified to assume independent measurement errors automatically?",
+    "reveal": "No. Shared calibration can induce correlated errors; examine the covariance or an appropriate conservative bound."
+  },
+  "theory-moral-luck": {
+    "scene": "Two learners make the same unjustified assumption; one happens to obtain a correct answer.",
+    "prompt": "Should correctness alone establish that their reasoning differed in quality?",
+    "reveal": "No. Examine the reasoning independently of the lucky or unlucky result."
+  },
+  "theory-reconstructive-memory": {
+    "scene": "A group remembers a meeting after reading one person's detailed summary.",
+    "prompt": "Why are their later matching accounts not automatically independent corroboration?",
+    "reveal": "They may share information introduced by the summary rather than independently recalled details."
+  },
+  "theory-binary-search-invariant": {
+    "scene": "A lookup uses binary search on newly appended records that have not been kept in order.",
+    "prompt": "Why might an existing record be missed?",
+    "reveal": "The algorithm's ordering assumption fails, so a discarded interval could contain the target."
+  },
+  "theory-lost-update": {
+    "scene": "Two fictional inventory updates independently read the same starting count and then write their revised values.",
+    "prompt": "What could go wrong if their reads overlap?",
+    "reveal": "One update may be overwritten unless the operation is coordinated by a suitable atomic or transactional mechanism."
+  },
+  "theory-collision-momentum": {
+    "scene": "Two fictional carts stick together after moving toward one another with equal opposite momenta.",
+    "prompt": "Can their final combined momentum be zero even when each initially moved?",
+    "reveal": "Yes. Opposite momenta add to zero, while kinetic energy can be transformed into other forms."
+  },
+  "theory-rc-time-constant": {
+    "scene": "A hypothetical sensor filter has twice the capacitance but unchanged resistance.",
+    "prompt": "How does its ideal response time scale change?",
+    "reveal": "The time constant doubles, under the stated ideal circuit model."
+  },
+  "theory-hardy-weinberg": {
+    "scene": "A fictional genotype sample differs from the random-mating expectation.",
+    "prompt": "Can the difference alone prove that one allele improves fitness?",
+    "reveal": "No. Several biological and measurement explanations remain possible and must be evaluated."
+  },
+  "theory-homeostatic-regulation": {
+    "scene": "A theoretical organism experiences a disturbance that lowers its regulated internal variable.",
+    "prompt": "What would a negative-feedback response tend to do?",
+    "reveal": "Oppose the decrease, tending to restore the variable toward its regulated range."
+  },
+  "theory-darcy-flow": {
+    "scene": "Two fictional observation points have different elevations and pressures.",
+    "prompt": "Which combined quantity determines the flow direction in this simple model?",
+    "reveal": "Hydraulic head, not either elevation or pressure by itself."
+  },
+  "theory-mixed-surface-albedo": {
+    "scene": "A fictional landscape replaces a reflective patch with a darker surface while incoming radiation stays the same.",
+    "prompt": "What can the simplified shortwave calculation establish?",
+    "reveal": "The darker patch absorbs more shortwave energy, but further modeling is needed to predict temperature."
+  },
+  "theory-sunk-costs": {
+    "scene": "A fictional team wants to finish a poor project solely because months of work have already been invested.",
+    "prompt": "Which comparison should guide its next decision?",
+    "reveal": "Compare future feasible consequences, including recoverable assets and relevant obligations, rather than treating past effort as a reason by itself."
+  },
+  "theory-adverse-selection": {
+    "scene": "Buyers cannot distinguish two quality levels and offer one common price.",
+    "prompt": "Why might the better-quality goods disappear from the offer pool?",
+    "reveal": "The pooled price may be too low for their sellers, changing the distribution of available goods."
+  },
+  "theory-multiple-testing": {
+    "scene": "A fictional research team tests many unrelated outcomes and reports only the smallest p-value.",
+    "prompt": "What important analysis information is missing?",
+    "reveal": "The full testing family, planned hypotheses and handling of multiplicity are needed to interpret the result."
+  },
+  "theory-missing-data-mechanisms": {
+    "scene": "A fictional feedback form is returned mostly by learners who finished every task.",
+    "prompt": "Why might the average satisfaction score be unrepresentative?",
+    "reveal": "Completion may influence response and satisfaction, creating selection that needs examination."
+  }
+});

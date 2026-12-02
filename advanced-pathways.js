@@ -2330,3 +2330,489 @@ globalThis.ORIGIN_ADVANCED_PATHS=plans.map(d=>({track:d.track,title:TRACKS.find(
 ];
 const names={"reason":"Proof and evidence updating","systems":"Queueing and delayed feedback","quant":"Numerical methods and aggregation","science":"Kinetics and thermal balance","build":"Tolerances and energy conversion","human":"Intellectual judgment and framing","compute":"Data structures and classifier evaluation","physical":"Radiation and interference","bio":"Enzyme kinetics and screening evidence","earth":"Reservoirs and ecological energy","economics":"Viability and scenario decisions","research":"Measurement and causal inference"};
 LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Authored theoretical foundations and advanced inquiry. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "theory-disjunction-elimination",
+    "title": "Disjunction elimination and case analysis",
+    "level": "Applied",
+    "body": "A proof by cases starts from alternatives known to cover the relevant possibilities. If each alternative separately implies the same conclusion, the conclusion follows without identifying which alternative actually holds. In propositional logic, P or Q, P implies R, and Q implies R together entail R. The alternatives need not be mutually exclusive, but they must cover every permitted case. A common mistake is to prove a claim for several examples and overlook another allowed case. For an empirical decision, also ask whether the classification itself is supported by observations.",
+    "example": "An integer is even or odd. Squaring an even integer gives an even result, while squaring an odd integer gives an odd result. Each case proves that parity is preserved.",
+    "task": "Prove that the product of any two consecutive integers is even. Divide into cases according to the parity of the first integer.",
+    "question": "What property must the alternatives have in a proof by cases?",
+    "options": [
+      "They must be equally probable",
+      "They must cover all permitted cases",
+      "They must have identical premises"
+    ],
+    "answer": 1,
+    "why": "Coverage is essential; the conclusion must follow in every allowed case.",
+    "objective": "Construct an exhaustive proof by cases.",
+    "misconception": "A collection of examples need not exhaust the possible cases.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "theory-abductive-comparison",
+    "title": "Abductive inference and competing explanations",
+    "level": "Research",
+    "body": "Abductive reasoning compares candidate explanations for observations. Unlike deductive entailment, the selection of an explanation generally remains revisable as evidence and alternatives change. A useful comparison asks what each hypothesis predicts, which observations it explains, how much unsupported structure it adds, and whether a new test can distinguish it from rivals. Simplicity is a defeasible consideration rather than an automatic guarantee of truth. A hypothesis that accommodates every outcome after the fact may offer little predictive discrimination. Keep the hypothesis space explicit, and avoid treating the best explanation considered so far as necessarily the true explanation.",
+    "example": "A clock stops. A depleted battery and a damaged mechanism both explain the observation. A suitable independent power test could help distinguish them.",
+    "task": "Construct two competing explanations for unexpectedly slow fictional software. State a prediction unique to each and identify a discriminating measurement.",
+    "question": "Why is an explanation that fits an observation not necessarily established?",
+    "options": [
+      "Other explanations may fit the same observation",
+      "Observations never support explanations",
+      "The simplest explanation is always false"
+    ],
+    "answer": 0,
+    "why": "Shared predictions leave alternatives unresolved.",
+    "objective": "Compare explanations using distinct testable predictions.",
+    "misconception": "Inference to a plausible explanation is not deductive proof.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "theory-hysteresis",
+    "title": "Hysteresis and history-dependent systems",
+    "level": "Applied",
+    "body": "Some systems respond differently to the same input depending on their previous state. Hysteresis occurs when transitions depend on the direction or history of change, so a single instantaneous input-output function cannot describe the full behavior. Consider a thermostat with separate switch-on and switch-off thresholds. Between those thresholds, the output retains its previous state. This can reduce rapid switching caused by small fluctuations around a target. The appropriate model includes a state variable and an update rule. Hysteresis is not merely a time delay: it represents distinct switching conditions, although real systems may exhibit both.",
+    "example": "A cooling device switches on at 26°C or higher, switches off at 24°C or lower, and otherwise retains its state. At 25°C it may be on or off.",
+    "task": "Starting off, trace the controller at 23, 25, 26, 25, 24 and 25°C. Compare with a single-threshold controller.",
+    "question": "At 25°C after cooling from 27°C, what is the device state?",
+    "options": [
+      "Off",
+      "Undefined in the stipulated model",
+      "On"
+    ],
+    "answer": 2,
+    "why": "After switching on above 26°C, it stays on until reaching 24°C or below.",
+    "objective": "Trace a state-dependent switching rule.",
+    "misconception": "The current input alone may not determine the output.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "theory-dependency-cascades",
+    "title": "Dependency graphs and cascading failures",
+    "level": "Research",
+    "body": "A dependency graph represents which components require other components to provide a defined function. If a service depends on a database and a shared power source, failure of either required dependency can disable the service even if its own software remains intact. Multiple services may fail together because they share a dependency. Counting affected nodes without tracing the failure logic can misidentify the initiating fault. Model each node's required inputs, distinguish AND dependencies from redundant OR alternatives, and inspect the consequences of removing a node. This graph is an idealization; actual recovery, capacity, timing and correlated failures require further evidence.",
+    "example": "A and B both require P; C requires either A or B. Removing A alone leaves C available, but removing P disables both A and B and therefore C.",
+    "task": "Draw the dependency graph. Compare removal of P, A and B; propose an independent alternative for P and identify a remaining shared dependency.",
+    "question": "Which failure disables both A and B in the example?",
+    "options": [
+      "Failure of A alone",
+      "Failure of P",
+      "Failure of C"
+    ],
+    "answer": 1,
+    "why": "P is a necessary common dependency of A and B.",
+    "objective": "Trace conditional availability through a dependency graph.",
+    "misconception": "Two alternatives are not independent merely because they have different names.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "theory-eigen-directions",
+    "title": "Eigenvectors and invariant directions",
+    "level": "Applied",
+    "body": "A linear transformation represented by a square matrix may have directions in which a nonzero vector is mapped to a scalar multiple of itself. Such a vector is an eigenvector and the scalar is its eigenvalue: Av=λv. The zero vector is excluded because it would satisfy the equation for every scalar without identifying a direction. An eigenvalue can be negative, reversing orientation, or zero, collapsing the vector to zero. Eigenvectors describe special behavior of a transformation, not necessarily all directions. A matrix need not have a full set of independent real eigenvectors; its algebraic structure matters.",
+    "example": "For the diagonal matrix with entries 3 and 2, vector (1,0) maps to (3,0), while (0,1) maps to (0,2). Their eigenvalues are 3 and 2.",
+    "task": "Apply that matrix to (1,1) and determine whether it is an eigenvector. Explain geometrically why the result differs from the coordinate directions.",
+    "question": "For diag(3,2), what eigenvalue belongs to (0,1)?",
+    "options": [
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "why": "Multiplication gives (0,2)=2(0,1).",
+    "objective": "Recognize invariant directions and verify eigenpairs directly.",
+    "misconception": "Not every vector is an eigenvector of a given matrix.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "theory-finite-difference-derivatives",
+    "title": "Finite differences and derivative approximation",
+    "level": "Research",
+    "body": "A derivative describes the local rate of change of a differentiable function. A forward difference uses [f(x+h)−f(x)]/h to estimate that rate at x. A central difference uses [f(x+h)−f(x−h)]/(2h). For sufficiently smooth functions, Taylor expansion shows a leading truncation error typically proportional to h for the forward rule and h squared for the central rule. These statements require the corresponding derivative bounds near x. In finite-precision arithmetic, very small h can amplify rounding or measurement error. Numerical differentiation therefore involves a balance rather than a universal command to choose the smallest available step.",
+    "example": "For f(x)=x² at x=2 with h=0.1, the forward estimate is 4.1 and the central estimate is exactly 4 in exact arithmetic.",
+    "task": "For f(x)=x³ at x=1, calculate forward and central differences for h=0.1 and compare them with the exact derivative 3.",
+    "question": "What is the forward difference for x² at x=2 with h=0.5?",
+    "options": [
+      "4",
+      "5",
+      "4.5"
+    ],
+    "answer": 2,
+    "why": "(2.5²−2²)/0.5=4.5.",
+    "objective": "Compare numerical derivative estimates and distinguish truncation from roundoff.",
+    "misconception": "Smaller h does not guarantee smaller total numerical error.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "theory-limiting-reactants",
+    "title": "Stoichiometry and limiting reactants",
+    "level": "Applied",
+    "body": "A balanced chemical equation specifies relative amounts of reactants consumed and products formed under the stated reaction model. Convert each initial amount into moles, then divide by its stoichiometric coefficient to find the maximum reaction extent that each reactant could support. The smallest value determines the limiting reactant or jointly limiting reactants. The theoretical product amount is its coefficient multiplied by that extent. This calculation assumes the reaction proceeds to the specified completion without competing reactions or losses. The actual yield can be lower, and the equation alone does not establish a practical procedure or its safety.",
+    "example": "For the fictional reaction 2A+B→3C, starting with 5 mol A and 2 mol B gives maximum extent 2 mol; theoretical C is 6 mol and 1 mol A remains.",
+    "task": "Repeat the calculation for 4 mol A and 3 mol B. Find theoretical product and unused reactant.",
+    "question": "For 2A+B→3C, with 2 mol A and 2 mol B, theoretical C is?",
+    "options": [
+      "6 mol",
+      "3 mol",
+      "2 mol"
+    ],
+    "answer": 1,
+    "why": "A permits extent one mole and limits the formation of three moles C.",
+    "objective": "Use balanced coefficients to calculate theoretical reaction extent.",
+    "misconception": "The smaller initial mole amount is not always the limiting reactant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "theory-ideal-gas-state",
+    "title": "Ideal gas states and proportional relationships",
+    "level": "Applied",
+    "body": "The ideal gas equation PV=nRT connects pressure, volume, amount of substance and absolute temperature in an equilibrium state. For a fixed amount of ideal gas at constant temperature, pressure is inversely proportional to volume. At constant volume, pressure scales with absolute temperature. These relationships compare states and do not determine the energy transferred along an unspecified process. Use consistent units and kelvin for temperature ratios. Real gases can depart from ideal behavior, especially when interactions and molecular volume become important. This mathematical exercise neither establishes a real container's pressure rating nor supplies an experimental procedure.",
+    "example": "At fixed amount and temperature, halving volume doubles ideal pressure. At fixed volume, increasing temperature from 300 K to 450 K multiplies pressure by 1.5.",
+    "task": "Compare two ideal states in which volume doubles and absolute temperature triples while amount stays fixed. Compute the pressure ratio.",
+    "question": "At fixed amount and volume, temperature changes from 300 K to 600 K. Pressure becomes?",
+    "options": [
+      "Half",
+      "Four times",
+      "Twice"
+    ],
+    "answer": 2,
+    "why": "P is proportional to absolute temperature when n and V are fixed.",
+    "objective": "Apply state-variable ratios under specified constraints.",
+    "misconception": "Celsius temperature ratios cannot be substituted for absolute-temperature ratios.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "theory-safety-factor-models",
+    "title": "Design margins and simplified safety factors",
+    "level": "Applied",
+    "body": "A safety factor is a ratio used in some engineering design methods to compare a specified capacity with a corresponding demand. In a simple static teaching model, a member with capacity C and anticipated load L has ratio C/L. This arithmetic alone cannot establish a safe design. Capacity and load must be defined for compatible failure modes, conditions and units, and an applicable design standard may instead require partial factors, load combinations or other criteria. Fatigue, impact, variability, deterioration and uncertainty can invalidate a single static comparison. A responsible design review identifies the governing failure modes and independent verification requirements.",
+    "example": "A fictional component has stipulated capacity 900 N and demand 300 N, giving a capacity-to-demand ratio of 3.",
+    "task": "Compare stipulated ratios for 900 N capacity under 300, 450 and 600 N demand. Explain why these numbers cannot certify a real structure.",
+    "question": "For a stipulated capacity of 800 N and demand of 400 N, the simple ratio is?",
+    "options": [
+      "2",
+      "0.5",
+      "400"
+    ],
+    "answer": 0,
+    "why": "Capacity divided by demand equals two.",
+    "objective": "Calculate a simplified margin and identify its limits.",
+    "misconception": "A positive design margin is not a certification of actual safety.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "theory-measurement-error-budget",
+    "title": "Measurement uncertainty and error budgets",
+    "level": "Research",
+    "body": "An error budget documents the sources contributing to uncertainty in a derived measurement. Suppose D=A+B, and the two inputs have independent zero-mean measurement errors with standard deviations σA and σB. Under the additive model, the variance of the sum is σA²+σB², giving standard deviation equal to the square root of that sum. If errors are correlated, covariance contributes twice to the variance. Worst-case tolerance bounds answer a different question and cannot be replaced automatically by a standard deviation. Report the measurement model, assumptions, units, calibration evidence and meaning of uncertainty before interpreting the result.",
+    "example": "Independent standard deviations 0.3 mm and 0.4 mm give a sum standard deviation of 0.5 mm; deterministic bounds of ±0.3 and ±0.4 mm instead permit a worst-case sum deviation of ±0.7 mm.",
+    "task": "Calculate the independent uncertainty for 0.6 and 0.8 mm. Compare with worst-case additive bounds of those magnitudes.",
+    "question": "Which extra quantity matters when additive measurement errors are correlated?",
+    "options": [
+      "Number of decimal places only",
+      "Covariance of the errors",
+      "The measurement's display color"
+    ],
+    "answer": 1,
+    "why": "Variance of a sum includes twice the covariance.",
+    "objective": "Distinguish independent variance propagation from deterministic tolerances.",
+    "misconception": "Root-sum-square is not a universal worst-case bound.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "theory-moral-luck",
+    "title": "Moral luck and outcome-sensitive judgment",
+    "level": "Research",
+    "body": "The problem of moral luck arises when people judge an agent partly by consequences or circumstances outside that agent's control. Imagine two people making equally careless choices, with one encountering a harmful outcome and the other avoiding harm through chance. A control-oriented view emphasizes the choices and information available to each person. Outcome-sensitive views may also consider actual harm, obligations of repair or the consequences of the action. These approaches need not assign identical meaning to blame, responsibility and remedy. A defensible analysis separates the decision, the foreseeable risk, the actual result and the principle used to judge each.",
+    "example": "Two fictional organizers ignore the same warning about a scheduling conflict. Chance causes one event to exclude learners while the other runs without disruption.",
+    "task": "Explain how a control-based view and an outcome-sensitive view might assess the organizers. Distinguish prevention duties from obligations of repair.",
+    "question": "Which distinction is central to this philosophical problem?",
+    "options": [
+      "All consequences are intentionally chosen",
+      "Luck eliminates every responsibility",
+      "Chosen conduct and consequences partly outside control"
+    ],
+    "answer": 2,
+    "why": "The tension concerns evaluation of conduct and outcomes when luck influences the latter.",
+    "objective": "Compare philosophical judgments under uncertain outcomes.",
+    "misconception": "Equal outcomes need not imply equal conduct, and unequal outcomes need not imply unequal foresight.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "theory-reconstructive-memory",
+    "title": "Memory as reconstruction and evidence",
+    "level": "Applied",
+    "body": "Human remembering is not necessarily a literal recording of an event. Recall can involve reconstructing information from stored traces, expectations and later information. A confident report can be accurate or inaccurate; confidence alone is not an independent verification of its content. A useful evidence practice records an account before presenting potentially influencing information, distinguishes contemporaneous records from later recollections, and compares accounts with independent observations when available. The possibility of reconstruction does not mean every memory is false. It means that the conditions of retrieval and corroborating evidence matter when evaluating a specific recollection.",
+    "example": "Two witnesses independently write accounts of a fictional classroom event. After discussing it together, their later accounts become more similar, which does not establish that the shared details are accurate.",
+    "task": "Design a paper-based comparison of initial and later fictional accounts. Identify evidence that could distinguish corroboration from shared influence.",
+    "question": "Does high confidence alone prove that a recalled detail is accurate?",
+    "options": [
+      "No",
+      "Yes, always",
+      "Only when two people discuss it"
+    ],
+    "answer": 0,
+    "why": "Confidence is not a guarantee of accuracy; independent evidence matters.",
+    "objective": "Evaluate recollection and distinguish independent corroboration from shared influence.",
+    "misconception": "Memory reconstruction does not imply that all memories are unreliable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "theory-binary-search-invariant",
+    "title": "Binary search and loop invariants",
+    "level": "Applied",
+    "body": "Binary search finds a target in an ordered collection by repeatedly comparing the target with the middle item of a remaining search interval. For an ascending array, a comparison smaller than the target eliminates the middle item and all earlier items; a larger comparison eliminates the middle and later items. The invariant is that if the target occurs, at least one occurrence remains inside the current interval until success. Each unsuccessful comparison strictly shrinks the interval, guaranteeing termination for finite arrays. Its logarithmic comparison count depends on the ordering assumption and efficient indexed access. Duplicate keys require a specified policy if a particular occurrence is needed.",
+    "example": "In sorted values [2,5,8,11,14,17,20], searching for 17 first compares 11, then 17.",
+    "task": "Trace successful and unsuccessful searches for targets 14 and 6 using inclusive interval endpoints. State the invariant after each comparison.",
+    "question": "What prerequisite makes the eliminated half safe to discard?",
+    "options": [
+      "Distinct values only",
+      "Consistent ordering",
+      "A fixed array size of seven"
+    ],
+    "answer": 1,
+    "why": "Ordering connects each comparison to every item on the eliminated side.",
+    "objective": "Explain binary search correctness using an invariant and termination.",
+    "misconception": "Binary search is not valid on an arbitrarily unordered array.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "theory-lost-update",
+    "title": "Concurrent operations and lost updates",
+    "level": "Research",
+    "body": "A concurrent program can produce different results when operations from separate tasks interleave. Consider an increment implemented as read, add one, and write. If two tasks read the same initial value before either writes, both may calculate the same next value and one increment can be lost. The intended high-level operation is not necessarily atomic merely because it appears as one statement in source code. Synchronization, appropriately isolated transactions, atomic primitives or another justified coordination mechanism may prevent this anomaly. Correctness depends on the actual memory and storage model. Test interleavings and state invariants rather than assuming sequential examples prove concurrent behavior.",
+    "example": "Starting counter 10, both tasks read 10 and both write 11. The intended result of two increments is 12.",
+    "task": "Write an interleaving that loses an update and one that preserves both. Explain what an atomic increment must guarantee.",
+    "question": "If both tasks read 10 then independently write 11, final counter is?",
+    "options": [
+      "12",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "why": "The later write overwrites the same value rather than applying a second increment.",
+    "objective": "Trace a concurrency anomaly and specify an invariant.",
+    "misconception": "A successful single-task test does not establish concurrent correctness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "theory-collision-momentum",
+    "title": "Momentum conservation and inelastic collisions",
+    "level": "Applied",
+    "body": "For an isolated system, total momentum is conserved when the net external impulse is zero. In one dimension, assign a consistent positive direction and use signed velocities. If two objects stick together after a collision, their common velocity follows from m₁u₁+m₂u₂=(m₁+m₂)v. Kinetic energy need not be conserved in an inelastic collision; some mechanical energy is transferred to deformation, internal energy or other modes. Total energy is conserved for an adequately defined isolated system. This calculation is an idealized point-mass model, not a design method for actual crash safety.",
+    "example": "A 2 kg body moving at 3 m/s sticks to a stationary 1 kg body. Common speed is 2 m/s. Initial kinetic energy is 9 J and final kinetic energy is 6 J.",
+    "task": "Calculate common velocity and kinetic energy change when a 2 kg body moves at +2 m/s and a 2 kg body moves at −2 m/s before sticking.",
+    "question": "In the example with equal masses and opposite equal velocities, final velocity is?",
+    "options": [
+      "0 m/s",
+      "2 m/s",
+      "4 m/s"
+    ],
+    "answer": 0,
+    "why": "The two signed momenta cancel; the joined mass has zero total momentum.",
+    "objective": "Use signed momentum balance and distinguish kinetic energy conservation.",
+    "misconception": "Momentum conservation does not require kinetic energy conservation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "theory-rc-time-constant",
+    "title": "RC charging and electrical time constants",
+    "level": "Research",
+    "body": "An ideal resistor-capacitor circuit driven by a constant voltage source has a characteristic charging time τ=RC. For an initially uncharged capacitor, the ideal voltage is V(t)=Vs[1−exp(−t/RC)]. The time constant has units of seconds because ohms times farads have that dimension. At one time constant, the voltage is approximately 63.2 percent of the source voltage, not fully charged. The charging current decays as the voltage difference across the resistor decreases. Actual components have tolerances, leakage and other departures from this simplified model. This lesson is theoretical and does not instruct work on energized circuits.",
+    "example": "For stipulated R=1000 Ω and C=0.001 F, τ=1 s. With a hypothetical 5 V source, the ideal capacitor voltage after one second is about 3.16 V.",
+    "task": "Find voltage fractions at t=0, τ, 2τ and 5τ. Explain why the ideal curve approaches the source value asymptotically.",
+    "question": "What happens to τ if R doubles and C is unchanged?",
+    "options": [
+      "It halves",
+      "It doubles",
+      "It stays constant"
+    ],
+    "answer": 1,
+    "why": "τ is directly proportional to resistance for fixed capacitance.",
+    "objective": "Interpret the RC time constant and exponential charging.",
+    "misconception": "One time constant is not a complete charging duration.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "theory-hardy-weinberg",
+    "title": "Allele frequencies and Hardy–Weinberg expectations",
+    "level": "Applied",
+    "body": "For a simple two-allele diploid population model, let p and q be allele frequencies with p+q=1. Under random union of gametes with those frequencies, expected genotype frequencies are p², 2pq and q². The Hardy–Weinberg framework connects these expectations to population assumptions, including absence of forces that systematically change allele frequencies in the ideal equilibrium model. Genotype frequencies are not automatically phenotype frequencies; dominance and expression matter. Observed deviations can have several explanations, including population structure, sampling variation, genotyping errors or nonrandom mating. A discrepancy alone does not identify a specific evolutionary mechanism.",
+    "example": "With p=0.7 and q=0.3, expected AA, Aa and aa frequencies are 0.49, 0.42 and 0.09.",
+    "task": "Compute expectations for p=0.4 and q=0.6. For 1000 hypothetical individuals, convert proportions to expected counts and check their sum.",
+    "question": "At p=q=0.5, expected heterozygote frequency is?",
+    "options": [
+      "0.25",
+      "0.75",
+      "0.5"
+    ],
+    "answer": 2,
+    "why": "2pq=2×0.5×0.5=0.5.",
+    "objective": "Calculate genotype expectations and discuss model assumptions.",
+    "misconception": "A Hardy–Weinberg discrepancy does not uniquely establish natural selection.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "theory-homeostatic-regulation",
+    "title": "Homeostasis and regulated biological variables",
+    "level": "Applied",
+    "body": "Homeostasis refers to processes that maintain physiological variables within ranges compatible with function despite changing conditions. A negative feedback mechanism detects a deviation and produces a response that tends to oppose it. The target need not be an exact constant, and delays, multiple regulatory signals and external conditions can affect the response. Positive feedback instead amplifies a change and can contribute to bounded biological events when terminated by another mechanism. A diagram should identify the regulated variable, sensing process, response and environmental disturbance. This conceptual model is not a diagnosis or a recommendation for manipulating physiological processes.",
+    "example": "In a simplified thermoregulation model, rising body temperature can trigger mechanisms increasing heat loss, tending to oppose the deviation.",
+    "task": "Draw a feedback diagram for a fictional organism regulating an internal variable. Identify the negative feedback path and one limitation.",
+    "question": "What makes a feedback pathway negative?",
+    "options": [
+      "Its response tends to oppose the initial deviation",
+      "It always lowers the variable",
+      "It has no sensing step"
+    ],
+    "answer": 0,
+    "why": "Negative feedback is defined by opposition to the deviation, not by whether a variable increases or decreases.",
+    "objective": "Represent biological regulation as a feedback system.",
+    "misconception": "Homeostasis does not mean every physiological measurement remains constant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "theory-darcy-flow",
+    "title": "Groundwater flux and hydraulic gradients",
+    "level": "Applied",
+    "body": "In an ideal saturated porous medium, Darcy's law relates volumetric flux per cross-sectional area to hydraulic conductivity and hydraulic-head gradient. In a one-dimensional homogeneous model, specific discharge is q=−K dh/dx, where the negative sign indicates flow toward lower hydraulic head. Hydraulic head combines elevation and pressure contributions under the usual water-flow assumptions. Specific discharge is not generally the actual average pore-water velocity; a porosity correction may be needed under further assumptions. Conductivity varies with material and conditions, and fractured or heterogeneous media can complicate the model. This is a theoretical calculation, not a site-specific groundwater assessment.",
+    "example": "With K=0.01 m/s and head decreasing 0.2 m across 10 m in the positive direction, the ideal specific discharge is 0.0002 m/s.",
+    "task": "Calculate discharge through a hypothetical 5 m² cross section using the example flux. Compare the result when the gradient doubles.",
+    "question": "Which direction does the model predict?",
+    "options": [
+      "Toward higher hydraulic head",
+      "Toward lower hydraulic head",
+      "Always vertically downward"
+    ],
+    "answer": 1,
+    "why": "The negative sign in Darcy's law directs flow down the hydraulic-head gradient.",
+    "objective": "Interpret hydraulic gradient and distinguish flux from pore velocity.",
+    "misconception": "Groundwater direction is not determined by elevation alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "theory-mixed-surface-albedo",
+    "title": "Surface albedo and absorbed shortwave energy",
+    "level": "Applied",
+    "body": "Albedo is the fraction of incident shortwave radiation reflected by a specified surface under stated conditions. An ideal surface receiving incoming flux S and having albedo α absorbs (1−α)S if transmission is neglected. For a patchwork of surfaces receiving equal incident flux, area-weighted albedo gives a simple aggregate reflection fraction. When illumination varies between patches, weighting must account for incident energy as well as area. This shortwave balance does not by itself determine surface temperature: longwave emission, convection, evaporation, heat storage and atmospheric interactions also matter. State the illumination and boundary assumptions before comparing scenarios.",
+    "example": "Equal areas with albedos 0.2 and 0.6 give mean albedo 0.4 under equal illumination. With incident flux 200 W/m², mean absorbed shortwave flux is 120 W/m².",
+    "task": "Compare absorption when the lower-albedo surface covers 25%, 50% and 75% of the area under equal illumination.",
+    "question": "At albedo 0.25 and incoming 200 W/m², ideal absorption is?",
+    "options": [
+      "50 W/m²",
+      "200 W/m²",
+      "150 W/m²"
+    ],
+    "answer": 2,
+    "why": "(1−0.25)×200=150 W/m².",
+    "objective": "Calculate shortwave absorption and separate it from temperature prediction.",
+    "misconception": "A change in albedo alone does not specify the complete energy balance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "theory-sunk-costs",
+    "title": "Sunk costs and forward-looking decisions",
+    "level": "Applied",
+    "body": "A sunk cost is an expenditure already incurred that cannot be recovered through the available choice. In a forward-looking comparison, the same unavoidable past cost appears under each feasible alternative and cancels when their future net consequences are compared. This does not imply that past expenditure is always irrelevant to accounting, contractual duties, learning or emotional commitments. It means that an irrecoverable amount alone does not improve a future option's incremental benefits. Include avoidable future costs, opportunity costs, recoverable value and nonfinancial obligations in the decision. State the objective and assumptions rather than treating a simple monetary comparison as a universal rule.",
+    "example": "A project has already spent 100 tokens. Completing it costs 40 more and yields 30 future tokens; stopping incurs no further cost. Under the toy monetary objective, stopping has the higher incremental value.",
+    "task": "Compare completion and stopping if unused materials could be sold for 15 tokens only when stopping. Identify which amounts are relevant.",
+    "question": "Which cost is sunk in the original example?",
+    "options": [
+      "The unrecoverable 100 already spent",
+      "The 40 required to complete",
+      "A future alternative's benefit"
+    ],
+    "answer": 0,
+    "why": "The past 100 cannot be changed by either decision.",
+    "objective": "Separate irrecoverable past costs from future incremental alternatives.",
+    "misconception": "Money already spent does not by itself justify continuation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "theory-adverse-selection",
+    "title": "Asymmetric information and adverse selection",
+    "level": "Research",
+    "body": "Adverse selection describes a problem in which hidden information before a transaction affects who participates or which goods are offered. Consider a market where sellers know quality but buyers cannot distinguish high- and low-quality items. Buyers may offer a price based on expected quality; if that price is insufficient for high-quality sellers, their withdrawal changes the composition of the offered goods. This can lower expected quality further. Such dynamics depend on valuations, available information and market institutions; they are not inevitable in every market. Credible disclosure, inspection or other information mechanisms may change incentives and improve selection.",
+    "example": "Two equally common fictional item types are valued by buyers at 100 and 40 tokens. A pooled expected value is 70. High-quality sellers require 90, so they may withdraw if only 70 is offered.",
+    "task": "Calculate the remaining buyers' expected value if every high-quality seller exits. Propose an informative quality disclosure mechanism and a possible limitation.",
+    "question": "What distinguishes adverse selection from moral hazard in the toy setting?",
+    "options": [
+      "It requires illegal conduct",
+      "Hidden information affects participation before the transaction",
+      "It concerns only changes after agreement"
+    ],
+    "answer": 1,
+    "why": "Selection concerns hidden pre-contract characteristics or information; moral hazard concerns hidden actions under an arrangement.",
+    "objective": "Explain how hidden information changes market composition.",
+    "misconception": "Information asymmetry does not prove that every market will collapse.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "theory-multiple-testing",
+    "title": "Multiple comparisons and false-positive opportunities",
+    "level": "Research",
+    "body": "A statistical testing procedure with a type-I error probability of α for one true null hypothesis can have a larger probability of at least one false rejection when many hypotheses are tested. Under independence and when all m null hypotheses are true, the probability of no false rejection is (1−α)^m, so the complement is 1−(1−α)^m. Dependence changes this exact formula. Bonferroni's inequality instead gives an upper bound on the probability of any false rejection by the sum of individual error probabilities, without requiring independence. Prespecification, appropriate correction and transparent reporting help distinguish confirmatory inference from exploration.",
+    "example": "For ten independent true nulls tested at 0.05 each, the chance of at least one false rejection is 1−0.95^10, about 0.401.",
+    "task": "Compare the independent family-wise probability for two and twenty tests. Find the Bonferroni per-test threshold for ten tests and family-wise target 0.05.",
+    "question": "For ten tests, the Bonferroni threshold for a family-wise level of 0.05 is?",
+    "options": [
+      "0.05",
+      "0.5",
+      "0.005"
+    ],
+    "answer": 2,
+    "why": "Divide the family-wise target by the number of tests.",
+    "objective": "Explain family-wise error and distinguish exact assumptions from bounds.",
+    "misconception": "One significant result among many unreported tests is not equivalent to one prespecified test.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "theory-missing-data-mechanisms",
+    "title": "Missing observations and selection mechanisms",
+    "level": "Research",
+    "body": "Missing data can alter an analysis when the observed cases differ systematically from the intended population. Missing completely at random is a strong assumption that missingness does not depend on observed or unobserved study values. Missing at random, in its usual modeling sense, allows dependence on observed information while not depending on the missing values after conditioning on the observed information. Missing not at random allows remaining dependence on unobserved values. These mechanisms are assumptions about the data-generating process, not labels reliably determined by inspecting an incomplete table alone. Sensitivity analysis and transparent reporting are essential.",
+    "example": "A fictional survey has ten respondents with scores 80 and ten invited learners with no response. The observed mean is 80, but the full-group mean is unknown.",
+    "task": "Assume scores lie from 0 to 100. Calculate the possible full-group mean range with no further assumptions. Discuss what information might narrow it.",
+    "question": "What can the observed mean alone establish?",
+    "options": [
+      "The mean of the respondents, not necessarily the whole invited group",
+      "The exact mean of all invited learners",
+      "That missingness is completely at random"
+    ],
+    "answer": 0,
+    "why": "The unobserved scores are not supplied; population inference requires additional assumptions or data.",
+    "objective": "Identify missing-data assumptions and construct a transparent sensitivity bound.",
+    "misconception": "Missing values cannot be silently replaced with zeros or assumed representative.",
+    "review": "original; independent review pending"
+  }
+];
+const names={"reason":"Proof by cases and explanatory inference","systems":"State-dependent dynamics and dependencies","quant":"Linear algebra and numerical differentiation","science":"Chemical quantities and state equations","build":"Design margins and uncertainty","human":"Responsibility and cognitive evidence","compute":"Algorithmic invariants and concurrency","physical":"Momentum and electrical dynamics","bio":"Population genetics and biological regulation","earth":"Groundwater and surface energy","economics":"Incremental choice and information","research":"Multiplicity and incomplete evidence"};
+LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-theory',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
