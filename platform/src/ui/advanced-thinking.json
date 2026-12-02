@@ -1,0 +1,263 @@
+[
+  {
+    "lesson": "methods-conditional-proof",
+    "skill": "Formal reasoning",
+    "title": "The counterexample workshop",
+    "scenario": "A facility opens if a valid token is scanned. A supervisor concludes that every open facility must have had a valid token scanned.",
+    "evidence": [
+      "The stated rule is T → O.",
+      "A mechanical override can also open the facility."
+    ],
+    "question": "Which situation disproves the supervisor's inference?",
+    "options": [
+      "T true, O true",
+      "T false, O true",
+      "T true, O false"
+    ],
+    "answer": 1,
+    "explanation": "The original conditional permits T false and O true, which refutes O → T.",
+    "reason": "Write the original implication and its converse. Describe a countermodel in words.",
+    "transfer": "Explain how adding 'only if a token is scanned' would change the rule.",
+    "criteria": "A valid answer distinguishes necessary from sufficient conditions and explicitly shows the premise true while the inferred converse is false."
+  },
+  {
+    "lesson": "methods-likelihood-ratios",
+    "skill": "Formal reasoning",
+    "title": "The evidence independence challenge",
+    "scenario": "An analyst begins with odds of 1:4 in favor of a hypothesis. Three reports appear, but two are copies of the first result.",
+    "evidence": [
+      "One original result has likelihood ratio 4.",
+      "The other two reports contain no new observation."
+    ],
+    "question": "What are the justified updated odds using only that result?",
+    "options": [
+      "1:1",
+      "4:1",
+      "16:1"
+    ],
+    "answer": 0,
+    "explanation": "Multiply the prior odds by the original likelihood ratio once. Copying evidence does not create independent evidence.",
+    "reason": "Describe a dependency graph connecting the reports to their shared measurement.",
+    "transfer": "Specify when a genuinely new measurement would justify a further update.",
+    "criteria": "A strong answer states the competing hypotheses, provenance and conditional evidence assumptions rather than counting the number of reports."
+  },
+  {
+    "lesson": "methods-decision-framing",
+    "skill": "Cognitive biases",
+    "title": "The equivalent-options test",
+    "scenario": "A fictional board reads two descriptions of the same program. The first emphasizes success, the second emphasizes failure.",
+    "evidence": [
+      "The first description says 80 of 100 cases succeed.",
+      "The second says 20 of the same 100 cases fail.",
+      "The outcomes are binary, with identical population and period."
+    ],
+    "question": "Which conclusion follows from the figures alone?",
+    "options": [
+      "The first program is more effective",
+      "Every reader will make the same choice",
+      "Both descriptions give equivalent numerical outcomes"
+    ],
+    "answer": 2,
+    "explanation": "Eighty successes and twenty failures describe the same stipulated outcome. The choice behavior of readers remains an empirical question.",
+    "reason": "Rewrite both descriptions in a neutral form, including both success and failure.",
+    "transfer": "Design a comparison that tests framing rather than different factual content.",
+    "criteria": "A strong response holds outcomes constant, proposes a justified assignment procedure and avoids diagnosing individuals from a single choice."
+  },
+  {
+    "lesson": "methods-epistemic-virtue",
+    "skill": "Cognitive biases",
+    "title": "The belief revision journal",
+    "scenario": "A researcher expected a new learning method to help every learner. A valid counterexample is discovered in a small trial.",
+    "evidence": [
+      "The original claim was universal.",
+      "The counterexample is relevant and its measurement was checked.",
+      "Other observations may still support a narrower claim."
+    ],
+    "question": "What is the most defensible response?",
+    "options": [
+      "Retain the universal claim because most observations agree",
+      "Reject the universal claim and examine a narrower hypothesis",
+      "Conclude the method never helps anyone"
+    ],
+    "answer": 1,
+    "explanation": "One verified counterexample defeats the universal claim; it does not establish the opposite universal claim.",
+    "reason": "Write a narrower hypothesis that could be tested without hiding the counterexample.",
+    "transfer": "Name one observation that would increase and one that would decrease your confidence in that new hypothesis.",
+    "criteria": "A useful revision separates the invalidated claim from remaining evidence and identifies falsifiable conditions."
+  },
+  {
+    "lesson": "methods-quadrature",
+    "skill": "Abstract problem-solving",
+    "title": "The approximation puzzle",
+    "scenario": "An engineer needs the area under x² between zero and two. Only left-endpoint rectangles are available.",
+    "evidence": [
+      "Four equal intervals give 1.75; eight give 2.1875.",
+      "Exact area is 8/3.",
+      "The function is increasing on this interval."
+    ],
+    "question": "Which explanation accounts for the direction of the error?",
+    "options": [
+      "Left rectangles lie below or on the curve",
+      "Eight intervals guarantee exact equality",
+      "The antiderivative is always smaller than a left sum"
+    ],
+    "answer": 0,
+    "explanation": "On every subinterval of an increasing function the left value is the minimum, so the left estimate is a lower bound.",
+    "reason": "Explain how to use right-endpoint rectangles to bracket the unknown area.",
+    "transfer": "Give an example of a function for which the monotonicity argument cannot be applied over the whole interval.",
+    "criteria": "A strong answer derives its bound from the function's behavior and distinguishes local error from total error."
+  },
+  {
+    "lesson": "methods-hash-collisions",
+    "skill": "Abstract problem-solving",
+    "title": "The bucket invariant",
+    "scenario": "A registry uses five buckets and stores integer keys according to the remainder when divided by five.",
+    "evidence": [
+      "Keys inserted: 2, 7, 12, 4.",
+      "Full-key comparison is available in each bucket.",
+      "The table uses separate chaining."
+    ],
+    "question": "Which statement must hold after insertion?",
+    "options": [
+      "The keys 2 and 7 are the same record",
+      "Each of the five buckets contains one record",
+      "Bucket 2 contains three distinguishable keys"
+    ],
+    "answer": 2,
+    "explanation": "2, 7 and 12 have remainder 2, but each retains its identity.",
+    "reason": "State an invariant for lookup and insert that prevents one colliding key from overwriting another.",
+    "transfer": "Describe a test for deletion of key 7 that confirms the other colliding keys remain accessible.",
+    "criteria": "The solution should specify the bucket mapping, full-key equality and a test that would catch accidental removal of another key."
+  },
+  {
+    "lesson": "methods-regret-decisions",
+    "skill": "Strategic judgment",
+    "title": "Choice under unknown probabilities",
+    "scenario": "An institution must choose one of three fictional projects without defensible scenario probabilities.",
+    "evidence": [
+      "A payoffs: 80, 10.",
+      "B payoffs: 50, 40.",
+      "C payoffs: 65, 30.",
+      "Higher payoffs are preferable."
+    ],
+    "question": "Which action minimizes the maximum regret?",
+    "options": [
+      "A",
+      "C",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "Scenario maxima are 80 and 40. Maximum regrets are A=30, B=30 and C=15.",
+    "reason": "Construct the full regret matrix and explain why it is not the same as expected-value analysis.",
+    "transfer": "Describe a nonfinancial condition that could remove C from the feasible alternatives.",
+    "criteria": "A strong answer computes regrets against the best available payoff per scenario and states how the choice depends on assumptions."
+  },
+  {
+    "lesson": "methods-queue-averages",
+    "skill": "Strategic judgment",
+    "title": "The throughput intervention",
+    "scenario": "A center processes 12 requests an hour, but mean occupancy has risen from three to six.",
+    "evidence": [
+      "Both periods are stipulated steady-state periods.",
+      "The boundary includes waiting and service.",
+      "No separate service-time observations exist."
+    ],
+    "question": "What changed according to Little's law?",
+    "options": [
+      "Implied average total time doubled",
+      "Throughput doubled",
+      "Average service time necessarily doubled"
+    ],
+    "answer": 0,
+    "explanation": "W=L/λ implies 15 minutes and 30 minutes. It cannot identify waiting and service separately.",
+    "reason": "Compare two interventions: appointment scheduling and adding service capacity. Identify data needed before selecting one.",
+    "transfer": "Define a pilot outcome that includes access as well as mean total time.",
+    "criteria": "A strong answer distinguishes a mathematical inference from an intervention's causal effect and considers displaced demand."
+  },
+  {
+    "lesson": "methods-tolerance-stacks",
+    "skill": "Creative design",
+    "title": "Design within constraints",
+    "scenario": "An assembly must maintain minimum clearance 0.6 mm. Its worst-case clearance is 0.5 mm.",
+    "evidence": [
+      "Opening nominal 31 mm, tolerance ±0.2.",
+      "Part A nominal 20 mm, tolerance ±0.2.",
+      "Part B nominal 10 mm, tolerance ±0.1."
+    ],
+    "question": "Which single change meets the stated clearance requirement?",
+    "options": [
+      "Increase A's nominal size by 0.2 mm",
+      "Decrease the opening by 0.2 mm",
+      "Increase the opening nominal by 0.2 mm"
+    ],
+    "answer": 2,
+    "explanation": "The revised minimum is 31.0−20.2−10.1=0.7 mm. The stated requirement is satisfied under the toy bounds.",
+    "reason": "Generate two alternative designs, one changing tolerance and one changing nominal dimensions.",
+    "transfer": "Compare the designs using at least two other requirements that would need measurement.",
+    "criteria": "Creative design means producing distinct feasible alternatives and evaluating trade-offs rather than assuming one calculation proves complete safety."
+  },
+  {
+    "lesson": "methods-conversion-chains",
+    "skill": "Creative design",
+    "title": "The energy redesign",
+    "scenario": "A toy two-stage device receives 100 J. Its efficiencies are 0.8 and 0.75.",
+    "evidence": [
+      "Option A improves the first stage to 0.9.",
+      "Option B improves the second stage to 0.85.",
+      "No cost, mass or lifetime data are supplied."
+    ],
+    "question": "Which change gives more useful output energy?",
+    "options": [
+      "A, giving 67.5 J",
+      "B, giving 68 J",
+      "Both give 90 J"
+    ],
+    "answer": 1,
+    "explanation": "The products are 100×0.9×0.75=67.5 and 100×0.8×0.85=68.",
+    "reason": "Develop a third concept that reduces required useful output while preserving the intended function; specify how to test it.",
+    "transfer": "Explain why the best energy figure does not alone identify the best engineering design.",
+    "criteria": "A strong answer distinguishes energy demand from efficiency and specifies a comparable useful service and test."
+  },
+  {
+    "lesson": "moral-reasoning",
+    "skill": "Philosophical inquiry",
+    "title": "The allocation deliberation",
+    "scenario": "A library has ten evening seats and more requests than places. Some learners need predictability; others work irregular shifts.",
+    "evidence": [
+      "The institution values both fair opportunity and practical access.",
+      "Actual subgroup needs and availability have not been measured."
+    ],
+    "question": "Which statement follows from the evidence?",
+    "options": [
+      "A lottery is necessarily unjust",
+      "Reservations must always take priority",
+      "A policy needs a justified value judgment as well as capacity facts"
+    ],
+    "answer": 2,
+    "explanation": "Capacity limits constrain options but do not uniquely determine the ethically justified rule.",
+    "reason": "Defend an allocation policy using a principle, then formulate a strong objection from a different ethical perspective.",
+    "transfer": "Propose a revision and a fair review procedure that avoids collecting unnecessary personal data.",
+    "criteria": "A defensible response identifies affected groups, competing principles and evidence that could justify changing the policy."
+  },
+  {
+    "lesson": "methods-causal-graphs",
+    "skill": "Philosophical inquiry",
+    "title": "What would count as an explanation?",
+    "scenario": "Volunteers in a tutoring program score higher than nonvolunteers. The institution claims that the program caused the difference.",
+    "evidence": [
+      "Prior achievement may influence enrollment and later scores.",
+      "No random assignment or individual data are supplied."
+    ],
+    "question": "Which claim is justified?",
+    "options": [
+      "The reported association is compatible with multiple causal explanations",
+      "The program must cause the full difference",
+      "The program must have no effect"
+    ],
+    "answer": 0,
+    "explanation": "The association can arise from selection, a causal effect, or both; the supplied evidence does not distinguish them.",
+    "reason": "Draw competing causal diagrams and describe an observation or design that could discriminate between them.",
+    "transfer": "State how you would communicate the result to the public without implying more certainty than the evidence supports.",
+    "criteria": "A strong answer distinguishes description, explanation and intervention, makes causal assumptions explicit, and reports limitations."
+  }
+]
