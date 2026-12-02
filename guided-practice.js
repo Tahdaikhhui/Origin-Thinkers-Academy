@@ -2309,3 +2309,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A local estimate need not generalize to applicants far from the threshold."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:models-burden-of-proof": {
+    "goal": "State the claim and the relevant decision standard. Explain how detector reliability changes negative evidence.",
+    "steps": [
+      "State the claim and the relevant decision standard.",
+      "Identify evidence that would discriminate two explanations.",
+      "Explain how detector reliability changes negative evidence."
+    ],
+    "transfer": "Compare evidential burdens for a reversible trial and an irreversible investment.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "A burden of proof is not an automatic verdict on truth."
+  },
+  "advanced:models-reliability-parallel": {
+    "goal": "Draw the two system arrangements. Explain the effect of a common power failure.",
+    "steps": [
+      "Draw the two system arrangements.",
+      "Compute success probabilities for component reliabilities 0.8 and 0.9.",
+      "Explain the effect of a common power failure."
+    ],
+    "transfer": "Compare one 0.99 component with two independent 0.9 components in parallel.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Physical redundancy alone does not guarantee statistical independence."
+  },
+  "advanced:models-newton-root": {
+    "goal": "Derive the tangent-line update. Calculate the absolute residual after each iteration.",
+    "steps": [
+      "Derive the tangent-line update.",
+      "Compute two iterations starting at x=2.",
+      "Calculate the absolute residual after each iteration."
+    ],
+    "transfer": "Compare Newton and interval bisection for the positive root of x²−3.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Fast local convergence does not mean global convergence."
+  },
+  "advanced:models-solubility-product": {
+    "goal": "Write the Ksp expression for a 1:1 salt. Compare Q with Ksp=10⁻⁸.",
+    "steps": [
+      "Write the Ksp expression for a 1:1 salt.",
+      "Calculate Q for final concentrations 10⁻⁴ M each.",
+      "Compare Q with Ksp=10⁻⁸."
+    ],
+    "transfer": "Derive the concentration expression for a hypothetical solid releasing one divalent ion and two monovalent ions.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Thermodynamic favorability does not specify reaction speed."
+  },
+  "advanced:models-wheatstone-bridge": {
+    "goal": "Draw both divider branches and label the midpoint nodes. Subtract the second midpoint from the first.",
+    "steps": [
+      "Draw both divider branches and label the midpoint nodes.",
+      "Calculate the midpoint voltages for R1=R2=R3=1 kΩ and R4=2 kΩ at 6 V.",
+      "Subtract the second midpoint from the first."
+    ],
+    "transfer": "Find R4 for bridge balance when R1=2 kΩ, R2=1 kΩ and R3=6 kΩ.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Bridge balance is a ratio condition, not a requirement that every resistor be equal."
+  },
+  "advanced:models-care-ethics": {
+    "goal": "Describe the needs and dependencies in the classroom case. Identify a fairness constraint on assistance.",
+    "steps": [
+      "Describe the needs and dependencies in the classroom case.",
+      "Compare identical treatment with responsive assistance.",
+      "Identify a fairness constraint on assistance."
+    ],
+    "transfer": "Design a fictional caregiving policy balancing responsiveness and equitable allocation of burdens.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Care ethics is not a license for unlimited favoritism."
+  },
+  "advanced:models-prefix-sums": {
+    "goal": "Build the prefix array by hand. Verify both answers by direct addition.",
+    "steps": [
+      "Build the prefix array by hand.",
+      "Evaluate ranges [0,2] and [2,3].",
+      "Verify both answers by direct addition."
+    ],
+    "transfer": "Extend the idea to count true Boolean values within an index range.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "For inclusive ranges use r+1, not r, with this prefix convention."
+  },
+  "advanced:models-bernoulli-energy": {
+    "goal": "Use continuity to find speed after halving pipe area. List two real effects omitted by the equation.",
+    "steps": [
+      "Use continuity to find speed after halving pipe area.",
+      "Calculate the corresponding ideal pressure change from 2 m/s.",
+      "List two real effects omitted by the equation."
+    ],
+    "transfer": "Analyze two points of equal speed but a height difference of one metre.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Bernoulli's ideal equation is not an unrestricted law of real pipe losses."
+  },
+  "advanced:models-island-biogeography": {
+    "goal": "Set the illustrative immigration and extinction rates equal. Explain why equilibrium permits turnover.",
+    "steps": [
+      "Set the illustrative immigration and extinction rates equal.",
+      "Calculate richness and both rates.",
+      "Explain why equilibrium permits turnover."
+    ],
+    "transfer": "Repeat with immigration I(S)=8−0.2S and extinction E(S)=0.2S.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Stable species richness does not imply a static species composition."
+  },
+  "advanced:models-stream-power": {
+    "goal": "Calculate stream power for the example. Divide the original value by a channel width of five metres.",
+    "steps": [
+      "Calculate stream power for the example.",
+      "Repeat with half the energy slope.",
+      "Divide the original value by a channel width of five metres."
+    ],
+    "transfer": "Compare two fictional rivers with equal stream power but different widths and resistant bed material.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "Higher stream power does not automatically establish a particular erosion rate."
+  },
+  "advanced:models-present-value-annuity": {
+    "goal": "Calculate each payment's individual present value. Recalculate at a zero rate.",
+    "steps": [
+      "Calculate each payment's individual present value.",
+      "Add them and compare with the annuity expression.",
+      "Recalculate at a zero rate."
+    ],
+    "transfer": "Compare the value when both payments occur one period earlier.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "A level-payment formula depends on payment timing and discount-rate units."
+  },
+  "advanced:models-negative-controls": {
+    "goal": "Draw a causal timeline for the study-aid example. Propose one shared cause of both variables.",
+    "steps": [
+      "Draw a causal timeline for the study-aid example.",
+      "Explain why later aid use cannot cause earlier recorded scores.",
+      "Propose one shared cause of both variables."
+    ],
+    "transfer": "Construct another fictional negative-control outcome and identify a possible failure of its assumptions.",
+    "criteria": "Document the reasoning, verify the result with a second check where possible, and identify assumptions and limitations.",
+    "hint": "A null negative control is not a universal certificate of causal validity."
+  }
+});
