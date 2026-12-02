@@ -5112,3 +5112,500 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Market constraints and allocation",
   "research": "Experimental contrasts and interactions"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-integrated-inquiry',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original disciplinary frontier lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "frontier-contraposition",
+    "title": "Contraposition and directional implication",
+    "level": "Research",
+    "body": "An implication P→Q excludes a case in which P is true and Q false. Its contrapositive ¬Q→¬P excludes exactly the same case. The converse Q→P and inverse ¬P→¬Q do not generally follow. Contraposition is particularly useful when negating the conclusion gives a simpler algebraic representation than the original premise. The technique proves a directional logical statement, not an assumption about the direction of causation. An argument that establishes the converse instead may be valid in its own right, but it does not establish the original claim.\n\nWorked example: If n² is odd then n must be odd: if n=2k is even, its square 4k² is even.\n\nCase analysis: A virtual proof checker examines the claim that every multiple of eight is even. Does every even integer have to be a multiple of eight? No; six is an even integer not divisible by eight. It is a counterexample to the converse, not to the original claim.",
+    "example": "If n² is odd then n must be odd: if n=2k is even, its square 4k² is even.",
+    "task": "Write the contrapositive of the multiple-of-eight claim. Prove it using divisibility. Give a counterexample to the converse.",
+    "question": "What is the contrapositive of P→Q?",
+    "options": [
+      "Q→P",
+      "¬Q→¬P",
+      "¬P→¬Q"
+    ],
+    "answer": 1,
+    "why": "The contrapositive excludes precisely the same assignment of truth values as the original implication.",
+    "objective": "Distinguish equivalent and nonequivalent directional implications.",
+    "misconception": "The converse is not the contrapositive.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "frontier-exclusive-disjunction",
+    "title": "Exclusive disjunction and parity",
+    "level": "Research",
+    "body": "Exclusive disjunction XOR holds when exactly one of two propositions holds. Inclusive disjunction also permits both. For binary values XOR is addition modulo two, and it can be expressed as (A∨B)∧¬(A∧B). Iterating XOR gives a parity test: the result is one when an odd number of input bits are one. For more than two inputs, this differs from requiring exactly one true proposition. Boolean specifications therefore need to state the number of permitted true inputs rather than relying on ambiguous ordinary language.\n\nWorked example: For 1,1,1, repeated XOR equals one because there are three true bits. An exactly-one condition instead gives zero.\n\nCase analysis: A fictional rule system allows exactly one of two options. Does selecting both satisfy the rule? No. Inclusive OR would accept both options, but XOR rejects this combination because both propositions are true.",
+    "example": "For 1,1,1, repeated XOR equals one because there are three true bits. An exactly-one condition instead gives zero.",
+    "task": "Construct the two-input XOR truth table. Verify the compound Boolean expression in each case. Compute parity for 1,0,1,1.",
+    "question": "For two true inputs what does XOR return?",
+    "options": [
+      "True",
+      "False",
+      "Undefined"
+    ],
+    "answer": 1,
+    "why": "The two truth values must differ for exclusive disjunction to hold.",
+    "objective": "Compare inclusive and exclusive disjunction with parity.",
+    "misconception": "Repeated XOR over three inputs is not an exactly-one test.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "frontier-linear-controllability",
+    "title": "Linear controllability and reachable states",
+    "level": "Research",
+    "body": "For a two-dimensional discrete linear system x(t+1)=Ax(t)+Bu(t), starting at zero, two inputs give x(2)=ABu(0)+Bu(1). The columns B and AB must span the plane for every two-coordinate target to be reachable with unconstrained real inputs. This is a structural property of the model rather than a guarantee that real actuators can provide arbitrary input magnitudes. Input bounds and uncertainty can restrict practical reachability. The same model can be controllable while individual operating points are inadmissible under external constraints.\n\nWorked example: If A swaps coordinates and B=(1,0)ᵀ, inputs u(0)=5 and u(1)=3 reach (3,5) in two steps.\n\nCase analysis: A virtual controller directly affects only the first of two coordinates. Can it reach a nonzero second coordinate? Yes. The swapping update transfers the first input to the second coordinate, producing two independent input directions.",
+    "example": "If A swaps coordinates and B=(1,0)ᵀ, inputs u(0)=5 and u(1)=3 reach (3,5) in two steps.",
+    "task": "Trace the two updates for target (3,5). Replace A by the identity. Identify the unreachable targets in the second model.",
+    "question": "Which condition permits arbitrary two-coordinate targets?",
+    "options": [
+      "B and AB span the plane",
+      "A has positive entries",
+      "Both inputs are zero"
+    ],
+    "answer": 0,
+    "why": "The two independent directions span the target space.",
+    "objective": "Check reachability through independent input directions.",
+    "misconception": "Unconstrained reachability is not a guarantee of physical feasibility.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "frontier-graph-diffusion",
+    "title": "Graph diffusion and conserved network totals",
+    "level": "Research",
+    "body": "For two nodes with values a and b, consider simultaneous updates a'=a+α(b−a) and b'=b+α(a−b). Adding them preserves a+b, while subtracting yields a'−b'=(1−2α)(a−b). For 0<α<1 the difference decreases in magnitude, but at α>0.5 its sign alternates. Conservation of the total is compatible with changing local values. At α=0.5 the nodes become equal after one step. This ideal synchronous transfer model does not establish actual material transport rates in a physical network.\n\nWorked example: Starting at (10,0) with α=0.25 gives (7.5,2.5), then (6.25,3.75). Both updates retain a total of ten.\n\nCase analysis: A virtual two-node network starts with unequal stored amounts. Does symmetric transfer change their combined amount? No. The outgoing contribution at one node is exactly the incoming contribution at the other, so their sum remains fixed.",
+    "example": "Starting at (10,0) with α=0.25 gives (7.5,2.5), then (6.25,3.75). Both updates retain a total of ten.",
+    "task": "Start with (8,2) and α=0.25. Compute two updates and verify total conservation. Compare the sign of the difference at α=0.75.",
+    "question": "Which quantity stays constant?",
+    "options": [
+      "First node value",
+      "Sum of both values",
+      "Difference"
+    ],
+    "answer": 1,
+    "why": "The transfer terms cancel in the sum.",
+    "objective": "Derive conserved and decaying quantities from coupled updates.",
+    "misconception": "Conservation of a total does not imply constant individual values.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "frontier-integration-by-parts",
+    "title": "Integration by parts and the product rule",
+    "level": "Research",
+    "body": "Integration by parts follows from integrating the product rule (uv)'=u'v+uv'. Rearrangement gives ∫u dv=uv−∫v du. A definite integral requires the boundary term evaluated at both endpoints. A useful choice of u becomes simpler on differentiation, while dv has a tractable antiderivative. A poor choice can make the new integral harder rather than easier. Indefinite integrals include an arbitrary integration constant, and differentiating a proposed answer is an independent check of whether the original integrand has been recovered.\n\nWorked example: For ∫x eˣ dx choose u=x and v=eˣ to obtain (x−1)eˣ+C. From zero to one the integral equals one.\n\nCase analysis: A virtual symbolic calculator proposes an antiderivative for x cos x. How can the formula be checked independently? Differentiate the proposed expression and compare with x cos x; an added constant does not change the derivative.",
+    "example": "For ∫x eˣ dx choose u=x and v=eˣ to obtain (x−1)eˣ+C. From zero to one the integral equals one.",
+    "task": "Choose u=x and dv=cos x dx. Find the antiderivative and differentiate it. Evaluate the integral from zero to π.",
+    "question": "Which identity underlies integration by parts?",
+    "options": [
+      "Product rule",
+      "Quotient rule only",
+      "Variance identity"
+    ],
+    "answer": 0,
+    "why": "Integrating the product rule gives the rearranged formula.",
+    "objective": "Apply integration by parts and verify the result.",
+    "misconception": "A definite integral requires its boundary terms.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "frontier-singular-values",
+    "title": "Singular values and geometric stretching",
+    "level": "Research",
+    "body": "Singular values of a real matrix A are nonnegative square roots of eigenvalues of AᵀA, with the usual dimensional convention. Singular value decomposition expresses a linear map through orthogonal coordinate changes and nonnegative stretching factors. It applies to rectangular matrices as well as square ones. A zero stretching direction indicates a collapsed dimension. Small positive singular values can make inverse recovery sensitive because large input changes may produce small output changes. Singular values describe geometric stretching even when the original matrix lacks a useful orthogonal eigenvector representation.\n\nWorked example: For A=diag(4,2), AᵀA=diag(16,4), giving singular values four and two. A unit circle maps to an ellipse with those semiaxes.\n\nCase analysis: A fictional linear map sends a circular input region into a thin ellipse. What does the short semiaxis indicate? One direction has a small stretching factor, so recovering variation along that input direction may be sensitive to output errors.",
+    "example": "For A=diag(4,2), AᵀA=diag(16,4), giving singular values four and two. A unit circle maps to an ellipse with those semiaxes.",
+    "task": "Compute AᵀA for A=diag(5,0.5). Find its singular values and their ratio. Set the second entry to zero and interpret the null direction.",
+    "question": "How are singular values obtained?",
+    "options": [
+      "Square roots of nonnegative eigenvalues of AᵀA",
+      "Determinant alone",
+      "Entries of A"
+    ],
+    "answer": 0,
+    "why": "The quadratic form AᵀA represents squared output lengths.",
+    "objective": "Connect singular values with rank and inverse sensitivity.",
+    "misconception": "Eigenvalues of A and singular values need not coincide.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "frontier-arrhenius-model",
+    "title": "Arrhenius temperature dependence and activation scales",
+    "level": "Research",
+    "body": "The model k=A exp(−E_a/(RT)) relates a reaction rate constant to absolute temperature T, gas constant R, activation energy E_a and prefactor A. If A and E_a remain constant over a stipulated interval, plotting ln k against 1/T produces a line of slope −E_a/R. Positive E_a corresponds to an increasing rate constant with temperature. A mechanism change may invalidate the approximation. A kinetic rate constant differs from a thermodynamic equilibrium constant, and these numerical comparisons are theoretical only, not instructions for handling or performing chemical reactions.\n\nWorked example: For E_a/R=600 K and temperatures 300 K and 400 K, ln(k₂/k₁)=600(1/300−1/400)=0.5. The modeled ratio is exp(0.5).\n\nCase analysis: A fictional kinetics table gives two constants at different temperatures. What permits their comparison using the stated ratio? The activation parameter and prefactor must be assumed constant over that interval; a different mechanism could require a different expression.",
+    "example": "For E_a/R=600 K and temperatures 300 K and 400 K, ln(k₂/k₁)=600(1/300−1/400)=0.5. The modeled ratio is exp(0.5).",
+    "task": "Use E_a/R=1200 K and T=300,400 K. Compute the log ratio and its exponential. Describe why a mechanism change may invalidate the comparison.",
+    "question": "What is the slope of ln k versus 1/T?",
+    "options": [
+      "−E_a/R",
+      "E_a/R",
+      "A"
+    ],
+    "answer": 0,
+    "why": "Taking logarithms gives ln A−(E_a/R)/T.",
+    "objective": "Compute hypothetical rate-constant ratios.",
+    "misconception": "A larger rate constant does not determine equilibrium composition.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "frontier-nernst-relation",
+    "title": "Reversible electrochemical potential and reaction quotient",
+    "level": "Research",
+    "body": "For a specified electrochemical reaction transferring n electrons, reversible potential satisfies ΔrG=−nFE under the usual sign convention. Combining this with ΔrG=ΔrG°+RT ln Q yields E=E°−RT ln Q/(nF). The quotient Q is dimensionless and consistent with the reaction direction. This relation concerns the reversible thermodynamic potential rather than the voltage under load or rate of reaction. Activities, transport and electrical resistance need their own models. The exercise uses abstract normalized quantities, not an actual device or chemical operation.\n\nWorked example: When Q=1, the correction vanishes. With stipulated RT/(nF)=0.025 and Q=e², the correction is 0.05 potential units.\n\nCase analysis: A fictional electrochemical calculation compares two compositions. Does the quotient determine the loaded device's current? No. It gives a reversible potential under the specified assumptions; the current depends on additional electrical and kinetic information.",
+    "example": "When Q=1, the correction vanishes. With stipulated RT/(nF)=0.025 and Q=e², the correction is 0.05 potential units.",
+    "task": "Set E°=1 and coefficient RT/(nF)=0.025. Compute E at Q=1 and Q=e². Explain why current cannot be inferred.",
+    "question": "What happens when Q increases with the other parameters fixed?",
+    "options": [
+      "E decreases",
+      "E increases",
+      "E always becomes zero"
+    ],
+    "answer": 0,
+    "why": "A positive multiple of ln Q is subtracted.",
+    "objective": "Relate dimensionless reaction quotient to reversible potential.",
+    "misconception": "Reversible potential is not loaded-device performance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "frontier-control-charts",
+    "title": "Statistical process charts and unusual variation",
+    "level": "Research",
+    "body": "A process chart compares time-ordered measurements against a baseline model. For independent individual observations with known stable mean μ and standard deviation σ, illustrative monitoring limits are μ±3σ. They describe expected variation rather than product requirements. A point beyond the band merits investigation but does not identify a specific cause. Stable normally distributed observations can occasionally cross the limits, while serial correlation or changing variance may alter interpretation. The monitoring protocol should define its measurement and reference model before inspecting the signal.\n\nWorked example: For μ=20 and σ=2, the reference band is [14,26]. A specification of [18,22] classifies 24 as outside requirements but inside the monitoring band.\n\nCase analysis: A virtual quality dashboard reports a point beyond its reference band. Does that establish a particular fault? No. It flags an inconsistency with the baseline that needs investigation, rather than proving a specific failure mechanism.",
+    "example": "For μ=20 and σ=2, the reference band is [14,26]. A specification of [18,22] classifies 24 as outside requirements but inside the monitoring band.",
+    "task": "Compute limits for μ=50,σ=3. Classify 41,50,60 relative to the inclusive band. Compare with a specification of [45,55].",
+    "question": "What distinguishes monitoring limits and specification limits?",
+    "options": [
+      "Baseline variation versus product requirements",
+      "They are always identical",
+      "Specifications are always three standard deviations"
+    ],
+    "answer": 0,
+    "why": "These limits answer different questions.",
+    "objective": "Interpret monitoring bands without equating them with acceptance criteria.",
+    "misconception": "An in-limit observation need not conform to specifications.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "frontier-frequency-components",
+    "title": "Fourier components and periodic signal representation",
+    "level": "Research",
+    "body": "A periodic signal can be represented by combinations of sinusoidal components under suitable mathematical conditions. For a finite sum, each component has amplitude, frequency and phase. Angular frequency in radians per time unit equals 2π times frequency in cycles per unit. Changing one phase may change the shape of the sum without changing component amplitudes. A finite sampled record does not automatically reveal an exact continuous spectrum because sampling, observation length and noise constrain interpretation. This example works with specified functions rather than measured sensor data.\n\nWorked example: For x(t)=2 cos(2πt)+0.5 sin(4πt), frequencies are one and two cycles per unit; x(0)=2 and x(0.25)=0.\n\nCase analysis: A virtual signal combines a low-frequency cosine and higher-frequency sine. Is the sum necessarily one sinusoid? No. Different frequencies generally yield a more complex waveform, although each specified component still contributes through linear addition.",
+    "example": "For x(t)=2 cos(2πt)+0.5 sin(4πt), frequencies are one and two cycles per unit; x(0)=2 and x(0.25)=0.",
+    "task": "Identify frequencies of 3cos(2πt)+sin(4πt). Evaluate at 0,0.25 and 0.5. Explain how changing a phase alters the sum.",
+    "question": "What is the frequency of sin(6πt)?",
+    "options": [
+      "3",
+      "6",
+      "π"
+    ],
+    "answer": 0,
+    "why": "Divide angular frequency by 2π to obtain cycles per time unit.",
+    "objective": "Identify frequencies and reconstruct selected signal values.",
+    "misconception": "Angular frequency is not frequency in cycles per unit.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "frontier-hobbes-social-contract",
+    "title": "Hobbes and the problem of political authority",
+    "level": "Research",
+    "body": "Hobbes's political philosophy in Leviathan examines insecurity and cooperation through a hypothetical condition lacking effective common authority. Reasons for self-preservation and peace help motivate authorization of a sovereign. The state of nature is a philosophical construction, not verified history of every society. A contract theory addresses the justification of authority rather than merely how a ruler acquired power. Different contract traditions disagree about rights, consent and the permissible scope of authority. Explaining the motivation for political institutions is not equivalent to defending every action those institutions undertake.\n\nWorked example: A stipulated community with recurring disputes may have reasons to authorize a common adjudicator without thereby resolving the limits of that authority.\n\nCase analysis: A fictional community has no agreed procedure for settling disputes. Why might its members support shared adjudication? An enforceable common procedure may reduce uncertainty and recurring conflict, although the scope of its authority requires further justification.",
+    "example": "A stipulated community with recurring disputes may have reasons to authorize a common adjudicator without thereby resolving the limits of that authority.",
+    "task": "Identify insecurity in the fictional community. Explain the proposed role of common authority. State a question about limits of authority that remains unresolved.",
+    "question": "What problem is central to this account?",
+    "options": [
+      "Insecurity without common authority",
+      "Market price calculation",
+      "The impossibility of all cooperation"
+    ],
+    "answer": 0,
+    "why": "The argument examines reasons for peace and political order.",
+    "objective": "Distinguish philosophical justification from a historical origin story.",
+    "misconception": "A hypothetical state of nature is not historical evidence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "frontier-mill-liberty",
+    "title": "Mill's harm principle and liberty of conduct",
+    "level": "Research",
+    "body": "John Stuart Mill's On Liberty examines when social or political coercion over individual conduct can be justified. His harm principle gives prevention of harm to others a central role, rather than imposing a competent adult's own good merely because others consider it preferable. Interpreting the principle requires deliberation about what counts as harm, indirect consequences, evidence and scope. Disapproval alone does not automatically justify coercion. Neither does the principle settle every conflict between freedoms without further argument about the affected people and the proposed restriction.\n\nWorked example: A private reading choice and deliberate conduct preventing another learner's access raise different questions about the justification for interference.\n\nCase analysis: A fictional study space considers restricting harmless private reading choices. Does majority disapproval settle the moral justification? No. Under the harm principle a reason connected to harm to others needs to be defended; disapproval does not establish it.",
+    "example": "A private reading choice and deliberate conduct preventing another learner's access raise different questions about the justification for interference.",
+    "task": "Distinguish private choice from interference with another's access. Identify evidence relevant to a claim of harm. Compare a targeted response with a broad restriction.",
+    "question": "What consideration is central to the stated principle?",
+    "options": [
+      "Preventing harm to others",
+      "Enforcing every majority preference",
+      "Equalizing productivity"
+    ],
+    "answer": 0,
+    "why": "Mill distinguishes harm prevention from merely paternalistic interference.",
+    "objective": "Apply the harm principle and identify contested definitions.",
+    "misconception": "Disapproval alone does not establish harm.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "frontier-prefix-trie",
+    "title": "Tries and prefix-based retrieval",
+    "level": "Research",
+    "body": "A trie stores strings as paths through a tree whose edges carry symbols. The root represents the empty prefix, and each traversed edge extends it by one symbol. A terminal marker distinguishes a complete stored key from a prefix that merely leads to longer keys. Shared initial symbols can share nodes. With efficient child lookup, traversal takes time proportional to query length, but enumerating matching keys also requires producing those outputs. Memory use depends on alphabet, branching and implementation, so a trie does not automatically minimize storage.\n\nWorked example: Words art, article and arc share the path ar. The art node is terminal and also has a descendant for article, while ar need not be terminal.\n\nCase analysis: A fictional dictionary stores art and article. How can it recognize art as a complete word without ending the longer path? Place a terminal marker on the art node while retaining its descendants; the complete key and prefix roles can coexist.",
+    "example": "Words art, article and arc share the path ar. The art node is terminal and also has a descendant for article, while ar need not be terminal.",
+    "task": "Draw the trie for art, article, arc. Mark all terminal nodes. Trace exact lookup and prefix enumeration for ar.",
+    "question": "What marks a complete stored key?",
+    "options": [
+      "Terminal marker",
+      "Total key count",
+      "Presence of children"
+    ],
+    "answer": 0,
+    "why": "The marker is independent of whether longer keys exist.",
+    "objective": "Construct prefix structures and distinguish exact lookup.",
+    "misconception": "A traversable prefix need not be stored as a complete key.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "frontier-finite-automata",
+    "title": "Finite automata and regular-language recognition",
+    "level": "Research",
+    "body": "A deterministic finite automaton has a finite state set, alphabet, transition function, initial state and accepting states. It consumes one input symbol at a time and updates its current state. Acceptance depends on the state reached after the complete input. A two-state automaton can track parity of the number of ones: zero leaves the state unchanged while one switches it. The state summarizes relevant history, but finite memory limits the languages recognizable by this model. An invariant explains what each state means for every processed prefix, not just tested examples.\n\nWorked example: Starting in even, input 1011 gives odd, odd, even, odd, and is rejected by an even-parity recognizer.\n\nCase analysis: A fictional validator checks even parity of a binary message. Must it retain every earlier bit? No. Its two states summarize the parity of the prefix already read, and each transition preserves that interpretation.",
+    "example": "Starting in even, input 1011 gives odd, odd, even, odd, and is rejected by an even-parity recognizer.",
+    "task": "Draw transitions on zero and one for both states. Trace 0011 and 1110. Prove the state parity invariant by induction.",
+    "question": "What determines acceptance?",
+    "options": [
+      "Final state after consuming the complete input",
+      "First symbol alone",
+      "All earlier tested strings"
+    ],
+    "answer": 0,
+    "why": "The final state must belong to the accepting set.",
+    "objective": "Design a finite-state recognizer and verify its invariant.",
+    "misconception": "Finite automata do not retain unrestricted history.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "frontier-photoelectric-effect",
+    "title": "Photoelectric energy balance and threshold frequency",
+    "level": "Research",
+    "body": "In the ideal photoelectric model a photon carries energy hf, with frequency f and Planck constant h. Emitting an electron requires overcoming the material's work function Φ. The maximum kinetic energy is K_max=hf−Φ for photons above threshold, and the threshold frequency is Φ/h. Increasing frequency changes energy per photon. Increasing intensity at fixed frequency can change photon arrival rate rather than automatically changing each electron's maximum energy. Surface properties and other physical effects can complicate measurements. This lesson is a symbolic comparison, not an apparatus procedure.\n\nWorked example: If photon energy is five units and work function two units, maximum modeled kinetic energy is three; a photon with energy one is below threshold.\n\nCase analysis: A virtual photon-energy model varies frequency while retaining the material. Why can maximum electron energy change? The energy per photon changes in proportion to frequency, while the stipulated work function remains fixed in this comparison.",
+    "example": "If photon energy is five units and work function two units, maximum modeled kinetic energy is three; a photon with energy one is below threshold.",
+    "task": "Compare photon energies 1,3,5 at work function 2. Identify possible emission and compute maximum energies. Explain the distinction between photon count and photon energy.",
+    "question": "Which input changes maximum kinetic energy at fixed Φ?",
+    "options": [
+      "Photon frequency",
+      "Only beam area",
+      "Only photon count at the same frequency"
+    ],
+    "answer": 0,
+    "why": "Energy per photon is hf.",
+    "objective": "Apply the energy threshold and distinguish frequency from intensity.",
+    "misconception": "More photons need not increase maximum energy per emitted electron.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "frontier-faraday-induction",
+    "title": "Faraday induction and changing magnetic flux",
+    "level": "Research",
+    "body": "Faraday's law relates induced electromotive force around a closed path to the rate of change of magnetic flux. For a fixed orientation convention and N equivalent turns, emf=−N dΦ/dt. Flux depends on the field through the chosen surface, including its area and orientation. The negative sign expresses Lenz's law: the induced tendency opposes the change in flux rather than necessarily opposing the magnetic field itself. A constant nonzero flux yields zero induced emf in this formula. A circuit and material model are needed to predict current or heating.\n\nWorked example: One stipulated turn with flux increasing at 0.2 Wb/s has signed emf −0.2 V under the chosen orientation.\n\nCase analysis: A virtual loop experiences a rising magnetic flux. What does the negative sign represent? The induced orientation opposes the specified change in flux; reversing the convention reverses the signed representation consistently.",
+    "example": "One stipulated turn with flux increasing at 0.2 Wb/s has signed emf −0.2 V under the chosen orientation.",
+    "task": "Use N=2 and flux changing 0.1 to 0.4 Wb in three seconds. Calculate the average emf and repeat with constant flux. State what information is missing for inferring current.",
+    "question": "What directly determines ideal emf for fixed turns?",
+    "options": [
+      "Rate of flux change",
+      "Absolute flux alone",
+      "Temperature alone"
+    ],
+    "answer": 0,
+    "why": "The equation contains a time derivative of flux.",
+    "objective": "Calculate symbolic emf and explain its orientation.",
+    "misconception": "Strong constant flux need not produce emf.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "frontier-genetic-code-translation",
+    "title": "Translation and the genetic code",
+    "level": "Research",
+    "body": "Translation uses RNA sequence information to assemble a polypeptide according to a genetic code. In the standard code a codon consists of three RNA nucleotides. Most codons specify amino acids, while stop codons normally signal termination. Transfer RNAs participate in matching codons to amino acids. Degeneracy means several codons can specify the same amino acid. A change in one nucleotide can be synonymous, alter an amino acid or affect termination depending on the reading frame. A codon table alone cannot predict the full biological consequences of a real variant.\n\nWorked example: GGU and GGC both specify glycine in the standard code; substituting one for the other retains that amino acid assignment.\n\nCase analysis: A fictional RNA segment changes between two glycine codons. Does its amino acid assignment necessarily change? No. Different codons can specify the same amino acid, although this does not establish identical expression or every other biological property.",
+    "example": "GGU and GGC both specify glycine in the standard code; substituting one for the other retains that amino acid assignment.",
+    "task": "Read AUG GGU UAA using Met, Gly and stop assignments. Replace GGU with GGC and compare assignments. Explain why the table cannot establish expression level.",
+    "question": "What does code degeneracy mean?",
+    "options": [
+      "Several codons can specify one amino acid",
+      "One codon always specifies three amino acids",
+      "All proteins are identical"
+    ],
+    "answer": 0,
+    "why": "The assignment is many-to-one for some codons.",
+    "objective": "Interpret a small codon table without inferring phenotype.",
+    "misconception": "A synonymous substitution does not rule out every biological effect.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "frontier-competitive-inhibition",
+    "title": "Competitive inhibition in an ideal enzyme-rate model",
+    "level": "Research",
+    "body": "In the classical reversible competitive-inhibition model an inhibitor competes with substrate for mutually exclusive binding. Under standard Michaelis–Menten assumptions, the initial rate is v=V_max[S]/(αK_m+[S]) with α=1+[I]/K_i. Apparent half-saturation concentration increases while limiting V_max remains unchanged as substrate concentration grows. A fitted curve does not by itself establish a unique molecular mechanism: competing explanations and measurement uncertainty remain relevant. The normalized calculations below are fictional numerical comparisons, not a procedure for conducting an enzyme experiment or a medical recommendation.\n\nWorked example: At [S]/K_m=1 the modeled rate fraction is 1/2 for α=1 and 1/3 for α=2. Both approach one at very large substrate ratios.\n\nCase analysis: A virtual enzyme response shifts its half-saturation point but retains its asymptotic maximum. Is this consistent with the stipulated model? Yes, but other evidence is necessary to identify a real inhibition mechanism; a matching response shape is not proof.",
+    "example": "At [S]/K_m=1 the modeled rate fraction is 1/2 for α=1 and 1/3 for α=2. Both approach one at very large substrate ratios.",
+    "task": "Compute fractions at normalized substrate 1 and 4 for α=1. Repeat for α=2. Compare half-saturation and limiting values.",
+    "question": "Which quantity changes in the ideal competitive model?",
+    "options": [
+      "Apparent half-saturation concentration",
+      "V_max must double",
+      "Substrate becomes zero"
+    ],
+    "answer": 0,
+    "why": "The denominator contains αK_m while its asymptotic ratio is unchanged.",
+    "objective": "Compare ideal enzyme-rate curves and their limits.",
+    "misconception": "A curve fit is not proof of a biochemical mechanism.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "frontier-coriolis",
+    "title": "Coriolis acceleration and rotating frames",
+    "level": "Research",
+    "body": "In a rotating reference frame the Coriolis acceleration is −2Ω×v, where Ω is frame angular velocity and v is relative velocity. It is perpendicular to v, so this term alone does not change speed through work. A local horizontal approximation for Earth's rotation uses f=2Ω sinφ, with latitude φ. Its sign differs across hemispheres and the magnitude vanishes at the equator in that approximation. Pressure gradients, friction and other processes also influence actual atmospheric or ocean motion, so the local parameter alone is insufficient for predicting real flow trajectories.\n\nWorked example: At latitude 30° the parameter f equals Ω; at −30° it equals −Ω and at the equator it is zero.\n\nCase analysis: A virtual rotating-frame model compares identical horizontal motion at different latitudes. Why can the modeled horizontal deflection differ? The local horizontal parameter depends on the sine of latitude, including its sign; the model omits other forces.",
+    "example": "At latitude 30° the parameter f equals Ω; at −30° it equals −Ω and at the equator it is zero.",
+    "task": "Calculate f/Ω at 0°,30°,90°. Repeat at −30° and compare signs. Identify two other influences on real geophysical flows.",
+    "question": "What is the orientation of nonzero Coriolis acceleration relative to v?",
+    "options": [
+      "Perpendicular",
+      "Parallel",
+      "Always vertical"
+    ],
+    "answer": 0,
+    "why": "The vector cross product is perpendicular to its operands.",
+    "objective": "Interpret the rotation parameter and reference frame.",
+    "misconception": "Coriolis alone does not determine actual flow direction or speed.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "frontier-pressure-scale-height",
+    "title": "Atmospheric pressure and isothermal scale height",
+    "level": "Research",
+    "body": "Hydrostatic balance gives dP/dz=−ρg. For an ideal gas at constant absolute temperature T and molar mass M, density is MP/(RT). Substitution yields dP/dz=−P/H with H=RT/(Mg), assuming constant gravity. Integration gives P(z)=P₀ exp(−z/H). Scale height determines how quickly pressure declines, not a finite upper boundary. Real atmospheres vary in temperature, composition and motion, so the single exponential is a simplified reference profile rather than a local weather prediction. The pressure at a chosen height also depends on its reference value.\n\nWorked example: At one scale height pressure fraction is e⁻¹≈0.368; at two it is e⁻²≈0.135. Doubling H raises pressure fraction at a fixed positive altitude.\n\nCase analysis: A fictional planet has a warmer uniform atmosphere. Why does pressure decline more slowly in this model? At fixed gravity and molar mass, increasing absolute temperature increases scale height and reduces the magnitude of the exponent.",
+    "example": "At one scale height pressure fraction is e⁻¹≈0.368; at two it is e⁻²≈0.135. Doubling H raises pressure fraction at a fixed positive altitude.",
+    "task": "Compute pressure fractions at 0,H,2H. Compare a fixed altitude when H doubles. Explain why temperature varying with height alters the model.",
+    "question": "How does H change when T doubles at fixed M and g?",
+    "options": [
+      "Doubles",
+      "Halves",
+      "Stays fixed"
+    ],
+    "answer": 0,
+    "why": "Scale height is directly proportional to absolute temperature.",
+    "objective": "Derive and interpret the hydrostatic exponential.",
+    "misconception": "A scale height is not the physical top of an atmosphere.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "frontier-monopsony",
+    "title": "Monopsony and upward-sloping factor supply",
+    "level": "Research",
+    "body": "A simple monopsony model describes a single buyer facing upward-sloping supply. If every unit is purchased at uniform price w(q)=a+bq, total expenditure is aq+bq² and marginal expenditure is a+2bq. With constant marginal benefit v>a, the interior modeled quantity is (v−a)/(2b). A competitive benchmark instead equates price with marginal benefit, yielding (v−a)/b. Actual labor and factor markets depend on institutions, bargaining, mobility and constraints, so these equations are theoretical comparisons and do not establish a real wage-setting recommendation or employer's market power.\n\nWorked example: For supply w=4+q and benefit v=12, modeled buyer quantity is four and price eight; the competitive benchmark is quantity eight and price twelve.\n\nCase analysis: A fictional buyer raises its uniform price to obtain an additional unit. Why can marginal expenditure exceed the new price? The higher price applies to earlier units too, so the expenditure change includes both the added unit and higher previous payments.",
+    "example": "For supply w=4+q and benefit v=12, modeled buyer quantity is four and price eight; the competitive benchmark is quantity eight and price twelve.",
+    "task": "Use w=6+2q and v=18. Find the modeled buyer quantity and price. Compare the competitive benchmark and identify omitted institutional factors.",
+    "question": "What equals marginal benefit at the interior optimum?",
+    "options": [
+      "Marginal expenditure",
+      "Always supply price",
+      "Total expenditure"
+    ],
+    "answer": 0,
+    "why": "The marginal decision compares additional benefit and additional expenditure.",
+    "objective": "Derive marginal expenditure and distinguish it from price.",
+    "misconception": "A benchmark does not identify real labor-market conditions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "frontier-lorenz-curve",
+    "title": "Lorenz curves and the Gini coefficient",
+    "level": "Research",
+    "body": "A Lorenz curve describes a distribution of nonnegative quantities by ordering units from smallest to largest and plotting cumulative quantity share against cumulative population share. Perfect equality gives the diagonal. The Gini coefficient is twice the area between diagonal and Lorenz curve in the usual positive-total definition. For finite equally weighted observations it also equals the mean absolute pairwise difference divided by twice the mean. A single scalar cannot identify where in the distribution inequalities occur, whether total resources increased or whether an allocation is morally justified.\n\nWorked example: For fictional values 1 and 3, the mean absolute ordered-pair difference is one and mean value is two, giving Gini 1/4; values 2 and 2 give zero.\n\nCase analysis: Two fictional distributions have identical total resources but different individual shares. Can their inequality coefficients differ? Yes. Equal aggregate totals do not imply equal distributions, and the Lorenz curve depends on relative cumulative shares.",
+    "example": "For fictional values 1 and 3, the mean absolute ordered-pair difference is one and mean value is two, giving Gini 1/4; values 2 and 2 give zero.",
+    "task": "Sort 1,1,4 and compute cumulative shares. Draw the piecewise linear Lorenz curve. Compare with 2,2,2 and explain what is omitted.",
+    "question": "What does a Lorenz curve plot?",
+    "options": [
+      "Cumulative quantity share against ordered population share",
+      "Prices over time",
+      "Only extremes"
+    ],
+    "answer": 0,
+    "why": "It tracks accumulated shares across ordered units.",
+    "objective": "Construct a Lorenz curve and interpret its limitations.",
+    "misconception": "Inequality arithmetic alone does not establish fairness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "frontier-intention-to-treat",
+    "title": "Intention-to-treat analysis and assignment effects",
+    "level": "Research",
+    "body": "Intention-to-treat analysis groups participants according to original randomized assignment rather than actual post-assignment behavior. Under suitable design and outcome assumptions it estimates effects of assignment and preserves the comparison created by randomization. Restricting analysis to adherent participants may introduce selection because adherence can relate to outcomes. Assignment effects are not automatically effects of receiving an intervention. Missing outcomes, interference and protocol departures still require explicit treatment. A study should define its estimand before analysis and report the actual extent of nonadherence rather than treating a named procedure as proof of validity.\n\nWorked example: In a fictional interface study someone assigned A who uses B remains in group A for an assignment-based contrast; an as-used analysis places them in B.\n\nCase analysis: A fictional randomized study has some participants switch interfaces. Why might assignment and as-used estimates differ? Switching may depend on characteristics associated with outcomes, changing the meaning of the comparison beyond the original randomized allocation.",
+    "example": "In a fictional interface study someone assigned A who uses B remains in group A for an assignment-based contrast; an as-used analysis places them in B.",
+    "task": "Define hypothetical assignment and receipt estimands. Explain where a switcher enters each descriptive comparison. Identify evidence needed for causal interpretation of receipt.",
+    "question": "How does intention-to-treat group participants?",
+    "options": [
+      "Original assignment",
+      "Final choice only",
+      "Whether outcomes improve"
+    ],
+    "answer": 0,
+    "why": "Grouping follows randomized allocation.",
+    "objective": "Distinguish assignment effects from receipt effects.",
+    "misconception": "Original grouping does not resolve missing outcomes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "frontier-equivalence-testing",
+    "title": "Equivalence testing and meaningful effect margins",
+    "level": "Research",
+    "body": "Failing to reject a conventional zero-difference null does not establish practical equivalence. Equivalence analysis defines a scientifically justified margin δ and asks whether an effect lies between −δ and δ. For a standard two one-sided tests procedure at level α, equivalence is concluded when the corresponding 100(1−2α)% two-sided confidence interval lies entirely inside the prespecified range, under appropriate assumptions. The margin must be defended before results are inspected. Both the measurement scale and the consequences of meaningful differences matter when choosing it.\n\nWorked example: With margin ±2, a suitable 90% interval [−0.8,1.5] supports equivalence by containment; [−3,1] does not despite containing zero.\n\nCase analysis: A fictional comparison gives a broad interval crossing zero and an equivalence margin. Does it support equivalence by the stated criterion? No. The interval is not wholly inside the prespecified range, so insufficient precision can prevent an equivalence conclusion.",
+    "example": "With margin ±2, a suitable 90% interval [−0.8,1.5] supports equivalence by containment; [−3,1] does not despite containing zero.",
+    "task": "Use margin ±3 and intervals [−2,2], [−4,1], [0.5,2.5]. Classify each using strict containment. Explain why margin choice needs scientific justification.",
+    "question": "Does a nonsignificant conventional difference test establish equivalence?",
+    "options": [
+      "No",
+      "Always yes",
+      "Only for positive estimates"
+    ],
+    "answer": 0,
+    "why": "Failure to reject a zero effect may simply reflect imprecision.",
+    "objective": "Distinguish evidence of equivalence from absence of evidence of difference.",
+    "misconception": "Nonsignificance is not proof of equivalence.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Formal proof and logical operators",
+  "systems": "Dynamic reachability and coupled processes",
+  "quant": "Analytic and algebraic methods",
+  "science": "Kinetics and electrochemical thermodynamics",
+  "build": "Signals and process measurement",
+  "human": "Political legitimacy and liberty",
+  "compute": "Formal languages and prefix structures",
+  "physical": "Quantum and electromagnetic principles",
+  "bio": "Molecular biological mechanisms",
+  "earth": "Atmospheric dynamics and rotating frames",
+  "economics": "Market power and distribution",
+  "research": "Study estimands and equivalence"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-disciplinary-frontier',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
