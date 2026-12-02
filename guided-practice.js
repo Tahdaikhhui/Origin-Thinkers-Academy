@@ -3562,3 +3562,226 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Proper time refers to the events along the clock's worldline."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-mitosis-meiosis": {
+    "goal": "Draw three homologous pairs before replication. Represent sister-chromatid separation in meiosis II.",
+    "steps": [
+      "Draw three homologous pairs before replication.",
+      "Represent homolog separation in meiosis I.",
+      "Represent sister-chromatid separation in meiosis II."
+    ],
+    "transfer": "Trace DNA content and chromosome number separately through a hypothetical 2n=4 meiosis.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "DNA replication is not equivalent to a change in ploidy."
+  },
+  "advanced:completion-operon-control": {
+    "goal": "Draw a promoter, operator and downstream genes. Identify where repression and activation act.",
+    "steps": [
+      "Draw a promoter, operator and downstream genes.",
+      "Compare four glucose-lactose conditions.",
+      "Identify where repression and activation act."
+    ],
+    "transfer": "Design a fictional reporter experiment distinguishing loss of repression from loss of activation.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The lac operon is not controlled by lactose alone."
+  },
+  "advanced:completion-membrane-potential": {
+    "goal": "Identify the concentration ratio convention. Explain how reversing charge changes the sign.",
+    "steps": [
+      "Identify the concentration ratio convention.",
+      "Compute the logarithm for a tenfold ratio.",
+      "Explain how reversing charge changes the sign."
+    ],
+    "transfer": "Compare hypothetical potassium-like and chloride-like ions with equal inside-to-outside concentration ratios.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An individual equilibrium potential is not automatically the whole-cell membrane voltage."
+  },
+  "advanced:completion-antibody-affinity": {
+    "goal": "Write the equilibrium binding expression. Compare with Kd=6 nM at the same concentrations.",
+    "steps": [
+      "Write the equilibrium binding expression.",
+      "Calculate occupancy at 2 and 6 nM for Kd=2 nM.",
+      "Compare with Kd=6 nM at the same concentrations."
+    ],
+    "transfer": "Explain why a multivalent binding experiment may not estimate single-site affinity directly.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Affinity and avidity are distinct binding concepts."
+  },
+  "advanced:completion-receptor-signaling": {
+    "goal": "Draw the two activation levels. Identify one process that could limit amplification.",
+    "steps": [
+      "Draw the two activation levels.",
+      "Calculate output if each intermediate modifies three substrates.",
+      "Identify one process that could limit amplification."
+    ],
+    "transfer": "Construct a hypothetical cascade with negative feedback and explain its expected response to sustained input.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Signal amplification does not imply unbounded or linear response."
+  },
+  "advanced:completion-oxygen-dissociation": {
+    "goal": "Identify P50 on a schematic sigmoid curve. Distinguish oxygen saturation from bound oxygen amount.",
+    "steps": [
+      "Identify P50 on a schematic sigmoid curve.",
+      "Compare two curves with different P50 values.",
+      "Distinguish oxygen saturation from bound oxygen amount."
+    ],
+    "transfer": "Explain how an unchanged saturation can coexist with changed oxygen content in two hypothetical samples.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Saturation and oxygen content are different measurements."
+  },
+  "advanced:completion-life-table": {
+    "goal": "Calculate both interval survival fractions. Compare conditional deaths with deaths as a fraction of the original cohort.",
+    "steps": [
+      "Calculate both interval survival fractions.",
+      "Find conditional mortality for each interval.",
+      "Compare conditional deaths with deaths as a fraction of the original cohort."
+    ],
+    "transfer": "Create a hypothetical three-age life table and identify the interval with highest conditional mortality.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Conditional mortality uses the population at risk at the interval's start."
+  },
+  "advanced:completion-metapopulation": {
+    "goal": "Solve the equilibrium equation. Explain what occurs when e exceeds c.",
+    "steps": [
+      "Solve the equilibrium equation.",
+      "Compare equilibria at two extinction rates.",
+      "Explain what occurs when e exceeds c."
+    ],
+    "transfer": "Analyze a fictional connectivity intervention that increases c while leaving e unchanged.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Stable patch occupancy need not imply stable occupancy of each patch."
+  },
+  "advanced:completion-phylogenetic-parsimony": {
+    "goal": "Draw both candidate splits. Compare scores for the character.",
+    "steps": [
+      "Draw both candidate splits.",
+      "Assign internal states to minimize changes.",
+      "Compare scores for the character."
+    ],
+    "transfer": "Add a second conflicting fictional character and compare total parsimony scores.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Minimum change count is a model-based criterion, not historical certainty."
+  },
+  "advanced:completion-competitive-exclusion": {
+    "goal": "Define a limiting resource and competitor density. Identify one coexistence mechanism omitted from a constant homogeneous model.",
+    "steps": [
+      "Define a limiting resource and competitor density.",
+      "Explain mutual invasibility.",
+      "Identify one coexistence mechanism omitted from a constant homogeneous model."
+    ],
+    "transfer": "Compare two fictional competition models, one with weak interspecific competition and one with strong competition.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Resource overlap alone does not establish inevitable exclusion."
+  },
+  "advanced:completion-soil-water-balance": {
+    "goal": "Sum the inputs and outputs separately. Identify one omitted flux that might matter.",
+    "steps": [
+      "Sum the inputs and outputs separately.",
+      "Compute the storage change.",
+      "Identify one omitted flux that might matter."
+    ],
+    "transfer": "Create a hypothetical dry-week balance and calculate irrigation needed to maintain storage under specified losses.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An unchanged storage volume does not imply absent water fluxes."
+  },
+  "advanced:completion-darcy-transmissivity": {
+    "goal": "Compute transmissivity. Repeat with half the saturated thickness.",
+    "steps": [
+      "Compute transmissivity.",
+      "Calculate flow per unit width at the stated gradient.",
+      "Repeat with half the saturated thickness."
+    ],
+    "transfer": "Compare two hypothetical layered aquifers using the sum of horizontal layer transmissivities.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Transmissivity is not the same quantity as hydraulic conductivity."
+  },
+  "advanced:completion-potential-temperature": {
+    "goal": "Explain why temperatures must use kelvins. Compare two parcels at equal temperature but different pressure.",
+    "steps": [
+      "Explain why temperatures must use kelvins.",
+      "Calculate θ at the reference pressure.",
+      "Compare two parcels at equal temperature but different pressure."
+    ],
+    "transfer": "Use an ideal dry potential-temperature profile to explain the qualitative difference between stable and unstable stratification.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Actual temperature and potential temperature are distinct variables."
+  },
+  "advanced:completion-latent-heat-flux": {
+    "goal": "Convert evaporation depth or mass to mass flux. Explain why surface drying can change the flux.",
+    "steps": [
+      "Convert evaporation depth or mass to mass flux.",
+      "Calculate the latent energy transfer.",
+      "Explain why surface drying can change the flux."
+    ],
+    "transfer": "Compare two fictional surfaces with equal total available energy but different partitions between sensible and latent heat.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Latent heat flux depends on phase-change rate, not temperature alone."
+  },
+  "advanced:completion-pressure-gradient-ocean": {
+    "goal": "Calculate gauge pressure at ten metres. Explain the difference between gauge and absolute pressure.",
+    "steps": [
+      "Calculate gauge pressure at ten metres.",
+      "Repeat at twenty metres.",
+      "Explain the difference between gauge and absolute pressure."
+    ],
+    "transfer": "Compute the pressure increment through two hypothetical layers with different constant densities.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Pressure-depth proportionality assumes constant density and gravity."
+  },
+  "advanced:completion-ocean-ekman": {
+    "goal": "Compute the transport magnitude. Explain why the equatorial limit is problematic.",
+    "steps": [
+      "Compute the transport magnitude.",
+      "Draw the integrated direction in each hemisphere.",
+      "Explain why the equatorial limit is problematic."
+    ],
+    "transfer": "Use a fictional coastal wind direction to reason qualitatively about offshore or onshore Ekman transport.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Ekman transport is a depth-integrated quantity, not a single surface velocity."
+  },
+  "advanced:completion-clausius-clapeyron": {
+    "goal": "Calculate the derivative at 290 K. Explain how relative humidity depends on both vapor pressures.",
+    "steps": [
+      "Calculate the derivative at 290 K.",
+      "Repeat at 300 K.",
+      "Explain how relative humidity depends on both vapor pressures."
+    ],
+    "transfer": "Estimate the small-temperature-change saturation-pressure ratio for a hypothetical two-kelvin warming.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Saturation vapor pressure is not a direct prediction of atmospheric water content."
+  },
+  "advanced:completion-radiative-emissivity": {
+    "goal": "Write the emitted flux expression. Distinguish emitted from net outgoing flux.",
+    "steps": [
+      "Write the emitted flux expression.",
+      "Compare the two emissivities.",
+      "Distinguish emitted from net outgoing flux."
+    ],
+    "transfer": "Analyze a fictional surface warmer than its surrounding enclosure and determine the sign of net radiation.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Zero net radiation does not mean zero emission."
+  },
+  "advanced:completion-plate-motion": {
+    "goal": "Draw the perpendicular and tangential axes. Determine the angle relative to one axis.",
+    "steps": [
+      "Draw the perpendicular and tangential axes.",
+      "Calculate the velocity magnitude.",
+      "Determine the angle relative to one axis."
+    ],
+    "transfer": "Compare two fictional boundaries with equal relative speed but different component directions.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Relative velocity does not uniquely identify the driving forces."
+  },
+  "advanced:completion-sediment-shields": {
+    "goal": "Check the units of the numerator and denominator. Explain why critical thresholds can vary.",
+    "steps": [
+      "Check the units of the numerator and denominator.",
+      "Compare the parameter for two grain diameters.",
+      "Explain why critical thresholds can vary."
+    ],
+    "transfer": "Compare two hypothetical beds with different grain density at equal stress and diameter.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An incipient-motion threshold is not a complete transport-rate equation."
+  }
+});

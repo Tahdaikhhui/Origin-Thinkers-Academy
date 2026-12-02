@@ -8466,3 +8466,410 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "compute": "Advanced data structures, algorithms and consistency",
   "physical": "Mechanics, fields, waves and modern physics"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: biology and Earth science; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "bio",
+    "id": "completion-mitosis-meiosis",
+    "title": "Meiosis and chromosome-number reduction",
+    "level": "Research",
+    "body": "Meiosis generates haploid cells from a diploid precursor through two successive divisions after one round of DNA replication. During meiosis I, homologous chromosomes normally separate, reducing the chromosome-set number. During meiosis II, sister chromatids separate. Recombination between homologs and independent assortment contribute to genetic variation, although linked genes do not assort independently in every case. Chromosome number is conventionally counted by centromeres, whereas DNA content depends on replication and chromatid separation. Confusing these quantities can lead to incorrect interpretations of cell-cycle diagrams. Abnormal chromosome segregation can produce gametes with unexpected chromosome numbers.\n\nWorked example: In a hypothetical diploid species with 2n=6, a normal gamete has three chromosomes; each gamete carries one member of each homologous pair.\n\nCase analysis: A simulated cell has replicated all its chromosomes before meiosis I. Has its number of homologous chromosome sets doubled? No. Replication increases DNA content without doubling the number of chromosome sets.",
+    "example": "In a hypothetical diploid species with 2n=6, a normal gamete has three chromosomes; each gamete carries one member of each homologous pair.",
+    "task": "Draw three homologous pairs before replication. Represent homolog separation in meiosis I. Represent sister-chromatid separation in meiosis II.",
+    "question": "How many chromosomes are in a normal gamete when 2n=6?",
+    "options": [
+      "3",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "why": "Meiosis reduces the diploid set number from two to one.",
+    "objective": "Draw three homologous pairs before replication. Represent sister-chromatid separation in meiosis II.",
+    "misconception": "DNA replication is not equivalent to a change in ploidy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-operon-control",
+    "title": "Operon regulation and conditional gene expression",
+    "level": "Research",
+    "body": "An operon is a group of genes whose transcription can be coordinated by shared regulatory DNA in many bacteria. In the classic lac operon model, a repressor can bind an operator and inhibit transcription initiation. An inducer derived from lactose reduces the repressor's operator binding; glucose availability also affects activation through a separate regulatory pathway. Strong expression therefore depends on more than a single environmental input. The model demonstrates how regulatory proteins integrate information about available resources. Actual expression is graded and condition-dependent, rather than a perfectly digital switch, and other organisms use different regulatory architectures.\n\nWorked example: In a simplified lac model, abundant lactose and low glucose favor stronger transcription than conditions with abundant glucose and no lactose.\n\nCase analysis: A virtual bacterium has abundant lactose and abundant glucose. Must expression equal its maximum under lactose availability alone? No. Glucose-related regulation can affect the degree of activation even when repression is relieved.",
+    "example": "In a simplified lac model, abundant lactose and low glucose favor stronger transcription than conditions with abundant glucose and no lactose.",
+    "task": "Draw a promoter, operator and downstream genes. Compare four glucose-lactose conditions. Identify where repression and activation act.",
+    "question": "What does operator-bound lac repressor primarily do?",
+    "options": [
+      "Inhibits transcription initiation",
+      "Copies DNA into protein",
+      "Separates chromosomes"
+    ],
+    "answer": 0,
+    "why": "The repressor restricts expression by binding regulatory DNA.",
+    "objective": "Draw a promoter, operator and downstream genes. Identify where repression and activation act.",
+    "misconception": "The lac operon is not controlled by lactose alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-membrane-potential",
+    "title": "Membrane potential and ionic equilibrium",
+    "level": "Research",
+    "body": "A cell's membrane potential reflects unequal charge distributions across a membrane with selective ion permeability. For a single ion species at electrochemical equilibrium, the Nernst equation relates the inside-minus-outside potential to the concentration ratio: E=(RT/zF) ln(cout/cin), under an ideal activity approximation. The sign depends on ion charge and the concentration convention. When multiple species are permeable, the actual membrane potential generally differs from any one ion's equilibrium potential. Pumps maintain concentration gradients over time, whereas selective permeability allows those gradients to influence voltage. Equilibrium for one ion does not imply every membrane transport process has stopped.\n\nWorked example: At roughly 37 °C, a tenfold higher intracellular concentration of a monovalent positive ion corresponds to an ideal Nernst potential near −61 mV.\n\nCase analysis: A virtual cell has several ion channels open simultaneously. Must its voltage equal the equilibrium potential of one arbitrarily chosen ion? No. Relative permeabilities and other ion gradients affect the actual voltage.",
+    "example": "At roughly 37 °C, a tenfold higher intracellular concentration of a monovalent positive ion corresponds to an ideal Nernst potential near −61 mV.",
+    "task": "Identify the concentration ratio convention. Compute the logarithm for a tenfold ratio. Explain how reversing charge changes the sign.",
+    "question": "What sign has the stated example's equilibrium potential?",
+    "options": [
+      "Negative",
+      "Positive",
+      "Necessarily zero"
+    ],
+    "answer": 0,
+    "why": "The logarithm of outside-to-inside concentration is negative for a positive ion.",
+    "objective": "Identify the concentration ratio convention. Explain how reversing charge changes the sign.",
+    "misconception": "An individual equilibrium potential is not automatically the whole-cell membrane voltage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-antibody-affinity",
+    "title": "Antibody affinity and equilibrium binding",
+    "level": "Research",
+    "body": "Affinity describes the strength of a particular binding interaction under specified conditions. For a simple one-to-one equilibrium between ligand L and binding site B, the dissociation constant Kd equals [L][B]/[LB]. When free ligand concentration is controlled and sites behave independently, the occupied fraction is [L]/(Kd+[L]). Lower Kd implies greater occupancy at the same free ligand concentration in this model. Avidity describes the combined effects of multiple interactions and can differ from single-site affinity. Binding affinity alone does not establish biological effectiveness, specificity against other targets or the kinetics of association and dissociation.\n\nWorked example: A hypothetical binding site with Kd=2 nM has fifty percent occupancy at free ligand concentration 2 nM.\n\nCase analysis: A virtual antibody binds one target more strongly than another in an equilibrium assay. Does affinity alone establish its effectiveness in a living organism? No. Biological function also depends on specificity, accessibility, kinetics and context.",
+    "example": "A hypothetical binding site with Kd=2 nM has fifty percent occupancy at free ligand concentration 2 nM.",
+    "task": "Write the equilibrium binding expression. Calculate occupancy at 2 and 6 nM for Kd=2 nM. Compare with Kd=6 nM at the same concentrations.",
+    "question": "What is occupancy when free ligand equals Kd in the simple model?",
+    "options": [
+      "0.5",
+      "0.25",
+      "1"
+    ],
+    "answer": 0,
+    "why": "The denominator is twice the numerator.",
+    "objective": "Write the equilibrium binding expression. Compare with Kd=6 nM at the same concentrations.",
+    "misconception": "Affinity and avidity are distinct binding concepts.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-receptor-signaling",
+    "title": "Signal amplification and receptor-mediated response",
+    "level": "Research",
+    "body": "A receptor can convert an extracellular binding event into intracellular changes through a signaling pathway. Amplification occurs when one activated component influences multiple downstream components, such as a catalytic enzyme modifying many substrate molecules. Cascades also contain feedback, degradation and inhibitory mechanisms that constrain output. A high extracellular signal does not necessarily produce a proportionally high response because receptors or downstream steps can saturate. Different cell types can respond differently to the same signal depending on receptor expression and pathway state. A simplified cascade diagram supports mechanistic reasoning, but must be checked against time-resolved measurements and intervention evidence.\n\nWorked example: In an illustrative two-step cascade, one activated component activates five intermediates and each intermediate modifies four substrates, yielding twenty modifications if all targets are available.\n\nCase analysis: A fictional cell's downstream targets are already nearly saturated. Must doubling the input signal double the final response? No. Finite target availability and other pathway constraints can limit amplification.",
+    "example": "In an illustrative two-step cascade, one activated component activates five intermediates and each intermediate modifies four substrates, yielding twenty modifications if all targets are available.",
+    "task": "Draw the two activation levels. Calculate output if each intermediate modifies three substrates. Identify one process that could limit amplification.",
+    "question": "What is the illustrative total number of modifications?",
+    "options": [
+      "20",
+      "9",
+      "5"
+    ],
+    "answer": 0,
+    "why": "Multiply five intermediates by four modifications per intermediate.",
+    "objective": "Draw the two activation levels. Identify one process that could limit amplification.",
+    "misconception": "Signal amplification does not imply unbounded or linear response.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-oxygen-dissociation",
+    "title": "Oxygen dissociation and cooperative transport",
+    "level": "Research",
+    "body": "Hemoglobin binds oxygen reversibly, and its oxygen saturation varies with oxygen partial pressure. Cooperative binding produces a sigmoidal equilibrium dissociation curve rather than a simple one-site hyperbola. A common descriptive measure is P50, the oxygen partial pressure at half saturation. A higher P50 generally indicates lower apparent oxygen affinity under comparable conditions. Temperature, pH, carbon dioxide and other factors can shift the curve. Saturation describes the fraction of binding sites occupied; oxygen content also depends on hemoglobin concentration and dissolved oxygen. An illustrative equilibrium curve is not a complete clinical or physiological transport model.\n\nWorked example: In a hypothetical curve with P50=26 pressure units, saturation is fifty percent at a partial pressure of 26 under the stated conditions.\n\nCase analysis: A virtual blood model doubles hemoglobin concentration while preserving the same saturation. Must its hemoglobin-bound oxygen content remain unchanged? No. The number of available binding sites has increased, even though the occupied fraction is unchanged.",
+    "example": "In a hypothetical curve with P50=26 pressure units, saturation is fifty percent at a partial pressure of 26 under the stated conditions.",
+    "task": "Identify P50 on a schematic sigmoid curve. Compare two curves with different P50 values. Distinguish oxygen saturation from bound oxygen amount.",
+    "question": "What does P50 represent?",
+    "options": [
+      "Partial pressure at half saturation",
+      "Maximum possible pressure",
+      "Half the hemoglobin concentration"
+    ],
+    "answer": 0,
+    "why": "P50 is defined by fifty percent equilibrium saturation.",
+    "objective": "Identify P50 on a schematic sigmoid curve. Distinguish oxygen saturation from bound oxygen amount.",
+    "misconception": "Saturation and oxygen content are different measurements.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-life-table",
+    "title": "Life tables and age-specific survival",
+    "level": "Research",
+    "body": "A life table summarizes survival and mortality across age intervals in a population or cohort. The quantity lₓ often denotes the proportion of an initial cohort surviving to age x. The conditional probability of dying before the next age boundary is qₓ=(lₓ−lₓ₊₁)/lₓ when lₓ is positive. This probability differs from the proportion of the original cohort dying in that interval. Cohort and period life tables have different interpretations, and changing environmental conditions can affect estimates. Life tables describe population-level patterns; they cannot predict the exact lifespan of an individual organism.\n\nWorked example: A fictional cohort begins with 100 individuals, of whom 80 reach age one and 60 reach age two. Conditional mortality between ages one and two is 20/80=0.25.\n\nCase analysis: A virtual analyst divides the deaths during the second interval by the initial cohort of 100. Does that give conditional mortality among those alive at age one? No. The conditional denominator must be the 80 individuals at risk at the interval's start.",
+    "example": "A fictional cohort begins with 100 individuals, of whom 80 reach age one and 60 reach age two. Conditional mortality between ages one and two is 20/80=0.25.",
+    "task": "Calculate both interval survival fractions. Find conditional mortality for each interval. Compare conditional deaths with deaths as a fraction of the original cohort.",
+    "question": "What is conditional mortality in the second interval?",
+    "options": [
+      "0.2",
+      "0.25",
+      "0.4"
+    ],
+    "answer": 1,
+    "why": "Twenty deaths among eighty survivors give one quarter.",
+    "objective": "Calculate both interval survival fractions. Compare conditional deaths with deaths as a fraction of the original cohort.",
+    "misconception": "Conditional mortality uses the population at risk at the interval's start.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-metapopulation",
+    "title": "Metapopulation occupancy and recolonization",
+    "level": "Research",
+    "body": "A metapopulation consists of local populations occupying habitat patches that can become extinct and recolonized. In a simple Levins model, the occupied fraction p changes according to dp/dt=cp(1−p)−ep, with positive colonization and extinction parameters c and e. The nonzero equilibrium p*=1−e/c exists when c exceeds e. Below that condition, the simple model predicts decline toward zero occupancy. It assumes equivalent patches, a large patch system and simplified dispersal; actual habitats may differ greatly in size, quality and connectivity. Occupancy measures the fraction of patches containing populations, not the number of individual organisms.\n\nWorked example: For c=0.4 and e=0.1 per time unit, the nonzero equilibrium occupancy is 0.75 in the ideal model.\n\nCase analysis: A virtual habitat landscape maintains seventy-five percent patch occupancy while local populations disappear and reappear. Does stable occupancy imply that every occupied patch is permanent? No. Recolonization and local extinction can balance while patch identities change.",
+    "example": "For c=0.4 and e=0.1 per time unit, the nonzero equilibrium occupancy is 0.75 in the ideal model.",
+    "task": "Solve the equilibrium equation. Compare equilibria at two extinction rates. Explain what occurs when e exceeds c.",
+    "question": "What is the modeled nonzero equilibrium occupancy in the example?",
+    "options": [
+      "0.25",
+      "0.75",
+      "1.33"
+    ],
+    "answer": 1,
+    "why": "Subtract the extinction-to-colonization ratio of one quarter from one.",
+    "objective": "Solve the equilibrium equation. Explain what occurs when e exceeds c.",
+    "misconception": "Stable patch occupancy need not imply stable occupancy of each patch.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-phylogenetic-parsimony",
+    "title": "Phylogenetic parsimony and character changes",
+    "level": "Research",
+    "body": "Phylogenetic parsimony evaluates candidate evolutionary trees by the minimum number of character-state changes needed to explain observed traits under a specified cost model. In simple unordered binary characters, a change from zero to one and its reversal receive equal cost. A tree grouping taxa with a shared derived character may require fewer changes than one scattering them across distant branches. Convergent evolution, reversals and unequal rates can complicate the interpretation, and different trees can have equal minimum scores. Parsimony is an inference criterion, not a guarantee that evolution literally followed the fewest possible changes. Modern phylogenetics also uses likelihood and Bayesian methods.\n\nWorked example: For four fictional taxa, A and B share state one while C and D share state zero. An unrooted tree with split AB|CD requires one change for this character, while AC|BD requires at least two.\n\nCase analysis: A virtual analyst has a single binary character favoring one tree. Does this establish that the inferred tree is certainly correct? No. Other characters and evolutionary models may favor alternatives.",
+    "example": "For four fictional taxa, A and B share state one while C and D share state zero. An unrooted tree with split AB|CD requires one change for this character, while AC|BD requires at least two.",
+    "task": "Draw both candidate splits. Assign internal states to minimize changes. Compare scores for the character.",
+    "question": "How many changes are needed for AB|CD in the example?",
+    "options": [
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "why": "The single edge separating the two state groups can carry one change.",
+    "objective": "Draw both candidate splits. Compare scores for the character.",
+    "misconception": "Minimum change count is a model-based criterion, not historical certainty.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "completion-competitive-exclusion",
+    "title": "Niche overlap and competitive exclusion",
+    "level": "Research",
+    "body": "Competitive exclusion describes conditions under which species competing for the same limiting resource cannot coexist indefinitely at a stable equilibrium in a simple constant environment. Coexistence can instead arise from niche differences, spatial heterogeneity, temporal variation, trade-offs or interactions omitted from the simplest model. In two-species competition equations, each species' growth may depend on both its own density and its competitor's density. Whether each species can increase when rare provides a useful diagnostic of stable coexistence in common simple models. Observed overlap in resource use is not enough to determine whether competitive exclusion will occur.\n\nWorked example: In a hypothetical model with equal single-species carrying capacities and weak symmetric competition coefficients of 0.5, each species can invade the other's equilibrium and stable coexistence is possible.\n\nCase analysis: A virtual ecologist observes two species using one shared resource. Must one species inevitably disappear? No. Other resources, niche dimensions and population processes can permit coexistence.",
+    "example": "In a hypothetical model with equal single-species carrying capacities and weak symmetric competition coefficients of 0.5, each species can invade the other's equilibrium and stable coexistence is possible.",
+    "task": "Define a limiting resource and competitor density. Explain mutual invasibility. Identify one coexistence mechanism omitted from a constant homogeneous model.",
+    "question": "What is a useful diagnostic of coexistence in the stated simple competition model?",
+    "options": [
+      "Each species can increase when rare in the other's equilibrium",
+      "Both species have identical names",
+      "The combined density is always zero"
+    ],
+    "answer": 0,
+    "why": "Mutual invasibility is a diagnostic of stable coexistence in this simple setting.",
+    "objective": "Define a limiting resource and competitor density. Identify one coexistence mechanism omitted from a constant homogeneous model.",
+    "misconception": "Resource overlap alone does not establish inevitable exclusion.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-soil-water-balance",
+    "title": "Root-zone water balance and evapotranspiration",
+    "level": "Research",
+    "body": "A root-zone water balance accounts for changes in soil water storage over a chosen interval. With all flows expressed as equivalent water depths, a simplified balance is ΔS=P+I−ET−R−D, where precipitation P and irrigation I are inputs, evapotranspiration ET, runoff R and deep drainage D are outputs. Capillary rise or lateral flow may need additional terms. The balance cannot identify each unknown flux from storage measurements alone when several quantities are missing. Soil storage has physical limits that depend on root depth and water content. Time resolution and the boundary of the chosen soil volume determine what is included.\n\nWorked example: A hypothetical weekly balance has precipitation 30 mm, irrigation 10 mm, evapotranspiration 25 mm, runoff 5 mm and drainage 4 mm, giving storage increase 6 mm.\n\nCase analysis: A virtual soil model reports unchanged storage during a rainy week. Does that imply evapotranspiration was zero? No. Outputs can balance inputs while storage remains unchanged.",
+    "example": "A hypothetical weekly balance has precipitation 30 mm, irrigation 10 mm, evapotranspiration 25 mm, runoff 5 mm and drainage 4 mm, giving storage increase 6 mm.",
+    "task": "Sum the inputs and outputs separately. Compute the storage change. Identify one omitted flux that might matter.",
+    "question": "What is the storage increase in the example?",
+    "options": [
+      "6 mm",
+      "14 mm",
+      "40 mm"
+    ],
+    "answer": 0,
+    "why": "Total inputs are forty millimetres and outputs are thirty-four.",
+    "objective": "Sum the inputs and outputs separately. Identify one omitted flux that might matter.",
+    "misconception": "An unchanged storage volume does not imply absent water fluxes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-darcy-transmissivity",
+    "title": "Aquifer transmissivity and integrated groundwater flow",
+    "level": "Research",
+    "body": "Transmissivity measures the capacity of a saturated aquifer to transmit water through its saturated thickness. For a homogeneous layer of hydraulic conductivity K and thickness b, transmissivity T=Kb. Under a simplified horizontal Darcy-flow model with uniform hydraulic gradient i, discharge per unit aquifer width is Ti in magnitude. Transmissivity has dimensions of area per time, whereas hydraulic conductivity has dimensions of length per time. Heterogeneous layering, changing saturated thickness and anisotropy can make effective transmissivity direction- or condition-dependent. Pumping and boundary conditions determine actual hydraulic gradients; transmissivity alone does not determine discharge.\n\nWorked example: A fictional aquifer with K=2 m/day and saturated thickness 10 m has T=20 m²/day; at gradient 0.01, flow per unit width is 0.2 m²/day.\n\nCase analysis: A virtual aquifer loses saturated thickness while conductivity stays constant. Must its transmissivity remain constant? No. Under the homogeneous model, transmissivity scales with saturated thickness.",
+    "example": "A fictional aquifer with K=2 m/day and saturated thickness 10 m has T=20 m²/day; at gradient 0.01, flow per unit width is 0.2 m²/day.",
+    "task": "Compute transmissivity. Calculate flow per unit width at the stated gradient. Repeat with half the saturated thickness.",
+    "question": "What is transmissivity in the example?",
+    "options": [
+      "20 m²/day",
+      "5 m/day",
+      "0.2 m²/day"
+    ],
+    "answer": 0,
+    "why": "Multiply conductivity by saturated thickness.",
+    "objective": "Compute transmissivity. Repeat with half the saturated thickness.",
+    "misconception": "Transmissivity is not the same quantity as hydraulic conductivity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-potential-temperature",
+    "title": "Potential temperature and adiabatic comparison",
+    "level": "Research",
+    "body": "Potential temperature is the temperature a dry air parcel would attain if brought adiabatically and reversibly to a reference pressure p₀. For an ideal dry gas with approximately constant heat capacity, θ=T(p₀/p)^(R/cp). It provides a way to compare parcels at different pressures without confusing adiabatic temperature changes with heating or cooling by external energy exchange. In the dry ideal model, potential temperature is conserved along an adiabatic parcel trajectory. Moist processes and mixing require additional considerations. A potential-temperature profile can help diagnose dry static stability, but it is not identical to an ordinary temperature profile.\n\nWorked example: A hypothetical parcel at reference pressure p₀ has potential temperature equal to its actual absolute temperature because the pressure ratio is one.\n\nCase analysis: A virtual dry parcel rises adiabatically into lower pressure and cools. Must its potential temperature decrease by the same amount? No. Ideal dry adiabatic motion conserves potential temperature despite changes in actual temperature.",
+    "example": "A hypothetical parcel at reference pressure p₀ has potential temperature equal to its actual absolute temperature because the pressure ratio is one.",
+    "task": "Explain why temperatures must use kelvins. Calculate θ at the reference pressure. Compare two parcels at equal temperature but different pressure.",
+    "question": "What happens to θ for ideal reversible dry adiabatic motion?",
+    "options": [
+      "It stays constant",
+      "It always doubles",
+      "It becomes zero"
+    ],
+    "answer": 0,
+    "why": "Potential temperature is defined through a reversible dry adiabatic transformation to the reference pressure.",
+    "objective": "Explain why temperatures must use kelvins. Compare two parcels at equal temperature but different pressure.",
+    "misconception": "Actual temperature and potential temperature are distinct variables.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-latent-heat-flux",
+    "title": "Latent heat flux and surface evaporation",
+    "level": "Research",
+    "body": "Evaporation transfers energy because converting liquid water to vapor requires latent heat. If water mass flux E is expressed in kg per square metre per second, the associated latent heat flux is LvE, where Lv is the latent heat of vaporization at the relevant temperature. An upward evaporative flux removes energy from the surface in a conventional surface energy balance. Condensation reverses the phase change and releases latent heat. Evaporation rates depend on available energy, humidity gradients, turbulence and water supply, so latent heat alone cannot determine them. Sign conventions and averaging intervals must be made explicit.\n\nWorked example: A hypothetical evaporation of 1 kg/m² over 10000 seconds at Lv=2.5 million J/kg corresponds to mean latent heat flux 250 W/m².\n\nCase analysis: A virtual wet surface receives constant radiation but gradually dries. Must its evaporation remain constant? No. Water availability and other transfer constraints can alter the latent flux.",
+    "example": "A hypothetical evaporation of 1 kg/m² over 10000 seconds at Lv=2.5 million J/kg corresponds to mean latent heat flux 250 W/m².",
+    "task": "Convert evaporation depth or mass to mass flux. Calculate the latent energy transfer. Explain why surface drying can change the flux.",
+    "question": "What is the mean latent heat flux in the example?",
+    "options": [
+      "250 W/m²",
+      "25 W/m²",
+      "2500 W/m²"
+    ],
+    "answer": 0,
+    "why": "Divide the latent energy per square metre by the elapsed seconds.",
+    "objective": "Convert evaporation depth or mass to mass flux. Explain why surface drying can change the flux.",
+    "misconception": "Latent heat flux depends on phase-change rate, not temperature alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-pressure-gradient-ocean",
+    "title": "Hydrostatic balance and ocean pressure",
+    "level": "Research",
+    "body": "Hydrostatic balance describes a fluid whose vertical pressure gradient balances its weight per unit volume. Taking z positive upward gives dp/dz=−ρg. For constant density and gravitational acceleration, pressure increases linearly with depth by ρgh relative to surface pressure. In the ocean, density varies with temperature, salinity and pressure, so more detailed calculations integrate the density profile. Gauge pressure relative to the surface differs from absolute pressure, which includes atmospheric loading. Hydrostatic balance neglects significant vertical acceleration and does not by itself determine horizontal currents.\n\nWorked example: In a fictional constant-density water column with density 1000 kg/m³, a depth of ten metres gives a gauge pressure increase of about 98100 Pa.\n\nCase analysis: A virtual instrument displays gauge pressure at the water surface. Must its reading equal the atmospheric absolute pressure? No. Gauge pressure is measured relative to its reference, which can be the local atmosphere.",
+    "example": "In a fictional constant-density water column with density 1000 kg/m³, a depth of ten metres gives a gauge pressure increase of about 98100 Pa.",
+    "task": "Calculate gauge pressure at ten metres. Repeat at twenty metres. Explain the difference between gauge and absolute pressure.",
+    "question": "What is the ideal gauge pressure increase at ten metres in the example?",
+    "options": [
+      "98100 Pa",
+      "981 Pa",
+      "9810000 Pa"
+    ],
+    "answer": 0,
+    "why": "Multiply density, gravitational acceleration and depth.",
+    "objective": "Calculate gauge pressure at ten metres. Explain the difference between gauge and absolute pressure.",
+    "misconception": "Pressure-depth proportionality assumes constant density and gravity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-ocean-ekman",
+    "title": "Ekman transport and wind-driven surface flow",
+    "level": "Research",
+    "body": "Wind stress can transfer horizontal momentum into the ocean's surface layer. In an ideal steady homogeneous Ekman model on a rotating Earth, the depth-integrated horizontal transport is perpendicular to the applied wind stress, with magnitude |τ|/(ρ|f|), where τ is stress, ρ is seawater density and f is the Coriolis parameter. The transport lies to the right of wind stress in the Northern Hemisphere and to the left in the Southern Hemisphere. Individual currents within the layer do not necessarily point in that integrated direction. Near-equatorial conditions, coastlines, stratification and time dependence can invalidate the ideal model.\n\nWorked example: For hypothetical stress 0.1 N/m², density 1000 kg/m³ and |f|=10⁻⁴ s⁻¹, transport magnitude is 1 m²/s.\n\nCase analysis: A virtual analyst observes a surface-current direction different from the depth-integrated Ekman transport direction. Does this alone contradict the ideal theory? No. The depth-integrated direction and individual layer currents are distinct.",
+    "example": "For hypothetical stress 0.1 N/m², density 1000 kg/m³ and |f|=10⁻⁴ s⁻¹, transport magnitude is 1 m²/s.",
+    "task": "Compute the transport magnitude. Draw the integrated direction in each hemisphere. Explain why the equatorial limit is problematic.",
+    "question": "What is the transport magnitude in the example?",
+    "options": [
+      "1 m²/s",
+      "10 m/s",
+      "0.1 m²/s"
+    ],
+    "answer": 0,
+    "why": "Divide stress by density times the Coriolis parameter magnitude.",
+    "objective": "Compute the transport magnitude. Explain why the equatorial limit is problematic.",
+    "misconception": "Ekman transport is a depth-integrated quantity, not a single surface velocity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-clausius-clapeyron",
+    "title": "Saturation vapor pressure and temperature sensitivity",
+    "level": "Research",
+    "body": "The Clausius–Clapeyron relation describes how equilibrium vapor pressure varies with temperature. With ideal vapor behavior, negligible liquid volume and approximately constant latent heat of vaporization, its differential approximation is d ln es/dT=Lv/(Rv T²), where Rv is the specific gas constant for water vapor. Near ordinary terrestrial surface temperatures, this implies a fractional increase of roughly six to seven percent per kelvin in saturation vapor pressure. It does not directly predict relative humidity, which depends on actual vapor pressure as well. The fractional sensitivity changes with temperature, and precipitation depends on atmospheric dynamics and moisture transport.\n\nWorked example: At T=290 K, using Lv=2.5 million J/kg and Rv=461 J/(kg·K), the approximate fractional sensitivity is 0.064 per kelvin.\n\nCase analysis: A virtual air parcel warms while its actual vapor pressure remains constant. Must its relative humidity remain unchanged? No. Saturation vapor pressure rises, so the ratio of actual to saturation pressure falls.",
+    "example": "At T=290 K, using Lv=2.5 million J/kg and Rv=461 J/(kg·K), the approximate fractional sensitivity is 0.064 per kelvin.",
+    "task": "Calculate the derivative at 290 K. Repeat at 300 K. Explain how relative humidity depends on both vapor pressures.",
+    "question": "What is the approximate fractional sensitivity in the example?",
+    "options": [
+      "6.4% per K",
+      "64% per K",
+      "0.064% per K"
+    ],
+    "answer": 0,
+    "why": "Evaluate Lv/(RvT²), giving about 0.064 or 6.4 percent per kelvin.",
+    "objective": "Calculate the derivative at 290 K. Explain how relative humidity depends on both vapor pressures.",
+    "misconception": "Saturation vapor pressure is not a direct prediction of atmospheric water content.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-radiative-emissivity",
+    "title": "Emissivity and thermal radiative exchange",
+    "level": "Research",
+    "body": "An ideal blackbody emits thermal radiant power per area σT⁴, where σ is the Stefan–Boltzmann constant and T is absolute temperature. A graybody approximation multiplies this by emissivity ε between zero and one, giving εσT⁴. For a small gray surface exchanging radiation with large isothermal black surroundings, an idealized net outgoing flux is εσ(Ts⁴−Tsur⁴). This model assumes suitable geometry and effective spectral properties. Actual atmospheric and surface radiation is wavelength-dependent, and emissivity cannot be replaced by visible reflectivity without additional conditions. Net exchange must distinguish emitted radiation from absorbed incoming radiation.\n\nWorked example: Two fictional gray surfaces of equal temperature but emissivities 0.8 and 0.4 emit radiant fluxes in a ratio of two under the graybody approximation.\n\nCase analysis: A virtual surface has the same temperature as its surrounding black enclosure. Must its emitted radiation vanish? No. Emission continues, but incoming absorption balances it in the stated net-exchange model.",
+    "example": "Two fictional gray surfaces of equal temperature but emissivities 0.8 and 0.4 emit radiant fluxes in a ratio of two under the graybody approximation.",
+    "task": "Write the emitted flux expression. Compare the two emissivities. Distinguish emitted from net outgoing flux.",
+    "question": "What is the emitted-flux ratio for the two example surfaces?",
+    "options": [
+      "2",
+      "0.5",
+      "4"
+    ],
+    "answer": 0,
+    "why": "At equal temperature, emitted flux is proportional to emissivity.",
+    "objective": "Write the emitted flux expression. Distinguish emitted from net outgoing flux.",
+    "misconception": "Zero net radiation does not mean zero emission.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-plate-motion",
+    "title": "Plate kinematics and relative velocity",
+    "level": "Research",
+    "body": "Tectonic plate motion is commonly described through relative velocities between plates rather than absolute motion in a uniquely fixed global frame. Locally, a relative velocity vector can be resolved into components perpendicular and parallel to a plate boundary. Convergence or divergence relates to the signed perpendicular component; strike-parallel motion relates to the tangential component. In a spherical global model, plate rotations about Euler poles provide a more complete representation. Measured surface velocities can also include elastic deformation, local fault slip and other nonrigid effects. A kinematic description establishes how motion is represented, not all forces causing it.\n\nWorked example: A hypothetical relative motion of 5 cm/year perpendicular to a boundary and 12 cm/year parallel to it has magnitude 13 cm/year by the Pythagorean relation.\n\nCase analysis: A virtual boundary exhibits both convergence and strike-parallel motion. Must it be classified as purely convergent in a local kinematic description? No. Both components are relevant to describing oblique relative motion.",
+    "example": "A hypothetical relative motion of 5 cm/year perpendicular to a boundary and 12 cm/year parallel to it has magnitude 13 cm/year by the Pythagorean relation.",
+    "task": "Draw the perpendicular and tangential axes. Calculate the velocity magnitude. Determine the angle relative to one axis.",
+    "question": "What is the relative speed magnitude in the example?",
+    "options": [
+      "13 cm/year",
+      "17 cm/year",
+      "7 cm/year"
+    ],
+    "answer": 0,
+    "why": "The orthogonal components combine as the square root of 25+144.",
+    "objective": "Draw the perpendicular and tangential axes. Determine the angle relative to one axis.",
+    "misconception": "Relative velocity does not uniquely identify the driving forces.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "completion-sediment-shields",
+    "title": "Shields parameter and sediment motion thresholds",
+    "level": "Research",
+    "body": "The Shields parameter expresses bed shear stress relative to the submerged weight scale of sediment grains: θ=τ/[(ρs−ρ)gd], where τ is bed shear stress, ρs and ρ are sediment and fluid densities, g is gravity and d is representative grain diameter. It is dimensionless and helps organize empirical thresholds for incipient grain motion. Critical values depend on grain Reynolds number, bed packing, shape, slope and other conditions. A single assumed threshold is therefore only an approximate model. Sediment transport rates also depend on factors beyond whether grains have begun moving, including sediment supply and flow variability.\n\nWorked example: In a hypothetical comparison with fixed stress and densities, doubling representative grain diameter halves the Shields parameter.\n\nCase analysis: A virtual river has the same Shields parameter in two different sediment beds. Must both have identical sediment transport rates? No. The parameter is a useful dimensionless ratio but does not capture all sediment and flow characteristics.",
+    "example": "In a hypothetical comparison with fixed stress and densities, doubling representative grain diameter halves the Shields parameter.",
+    "task": "Check the units of the numerator and denominator. Compare the parameter for two grain diameters. Explain why critical thresholds can vary.",
+    "question": "How does θ change when d doubles with other inputs fixed?",
+    "options": [
+      "It halves",
+      "It doubles",
+      "It quadruples"
+    ],
+    "answer": 0,
+    "why": "Grain diameter occurs in the denominator of the ratio.",
+    "objective": "Check the units of the numerator and denominator. Explain why critical thresholds can vary.",
+    "misconception": "An incipient-motion threshold is not a complete transport-rate equation.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "bio": "Cellular regulation, heredity and ecological dynamics",
+  "earth": "Hydrology, atmosphere, ocean and geology"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

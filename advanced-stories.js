@@ -2361,3 +2361,106 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. For speeds much smaller than c, γ is extremely close to one."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-mitosis-meiosis": {
+    "scene": "A simulated cell has replicated all its chromosomes before meiosis I.",
+    "prompt": "Has its number of homologous chromosome sets doubled?",
+    "reveal": "No. Replication increases DNA content without doubling the number of chromosome sets."
+  },
+  "completion-operon-control": {
+    "scene": "A virtual bacterium has abundant lactose and abundant glucose.",
+    "prompt": "Must expression equal its maximum under lactose availability alone?",
+    "reveal": "No. Glucose-related regulation can affect the degree of activation even when repression is relieved."
+  },
+  "completion-membrane-potential": {
+    "scene": "A virtual cell has several ion channels open simultaneously.",
+    "prompt": "Must its voltage equal the equilibrium potential of one arbitrarily chosen ion?",
+    "reveal": "No. Relative permeabilities and other ion gradients affect the actual voltage."
+  },
+  "completion-antibody-affinity": {
+    "scene": "A virtual antibody binds one target more strongly than another in an equilibrium assay.",
+    "prompt": "Does affinity alone establish its effectiveness in a living organism?",
+    "reveal": "No. Biological function also depends on specificity, accessibility, kinetics and context."
+  },
+  "completion-receptor-signaling": {
+    "scene": "A fictional cell's downstream targets are already nearly saturated.",
+    "prompt": "Must doubling the input signal double the final response?",
+    "reveal": "No. Finite target availability and other pathway constraints can limit amplification."
+  },
+  "completion-oxygen-dissociation": {
+    "scene": "A virtual blood model doubles hemoglobin concentration while preserving the same saturation.",
+    "prompt": "Must its hemoglobin-bound oxygen content remain unchanged?",
+    "reveal": "No. The number of available binding sites has increased, even though the occupied fraction is unchanged."
+  },
+  "completion-life-table": {
+    "scene": "A virtual analyst divides the deaths during the second interval by the initial cohort of 100.",
+    "prompt": "Does that give conditional mortality among those alive at age one?",
+    "reveal": "No. The conditional denominator must be the 80 individuals at risk at the interval's start."
+  },
+  "completion-metapopulation": {
+    "scene": "A virtual habitat landscape maintains seventy-five percent patch occupancy while local populations disappear and reappear.",
+    "prompt": "Does stable occupancy imply that every occupied patch is permanent?",
+    "reveal": "No. Recolonization and local extinction can balance while patch identities change."
+  },
+  "completion-phylogenetic-parsimony": {
+    "scene": "A virtual analyst has a single binary character favoring one tree.",
+    "prompt": "Does this establish that the inferred tree is certainly correct?",
+    "reveal": "No. Other characters and evolutionary models may favor alternatives."
+  },
+  "completion-competitive-exclusion": {
+    "scene": "A virtual ecologist observes two species using one shared resource.",
+    "prompt": "Must one species inevitably disappear?",
+    "reveal": "No. Other resources, niche dimensions and population processes can permit coexistence."
+  },
+  "completion-soil-water-balance": {
+    "scene": "A virtual soil model reports unchanged storage during a rainy week.",
+    "prompt": "Does that imply evapotranspiration was zero?",
+    "reveal": "No. Outputs can balance inputs while storage remains unchanged."
+  },
+  "completion-darcy-transmissivity": {
+    "scene": "A virtual aquifer loses saturated thickness while conductivity stays constant.",
+    "prompt": "Must its transmissivity remain constant?",
+    "reveal": "No. Under the homogeneous model, transmissivity scales with saturated thickness."
+  },
+  "completion-potential-temperature": {
+    "scene": "A virtual dry parcel rises adiabatically into lower pressure and cools.",
+    "prompt": "Must its potential temperature decrease by the same amount?",
+    "reveal": "No. Ideal dry adiabatic motion conserves potential temperature despite changes in actual temperature."
+  },
+  "completion-latent-heat-flux": {
+    "scene": "A virtual wet surface receives constant radiation but gradually dries.",
+    "prompt": "Must its evaporation remain constant?",
+    "reveal": "No. Water availability and other transfer constraints can alter the latent flux."
+  },
+  "completion-pressure-gradient-ocean": {
+    "scene": "A virtual instrument displays gauge pressure at the water surface.",
+    "prompt": "Must its reading equal the atmospheric absolute pressure?",
+    "reveal": "No. Gauge pressure is measured relative to its reference, which can be the local atmosphere."
+  },
+  "completion-ocean-ekman": {
+    "scene": "A virtual analyst observes a surface-current direction different from the depth-integrated Ekman transport direction.",
+    "prompt": "Does this alone contradict the ideal theory?",
+    "reveal": "No. The depth-integrated direction and individual layer currents are distinct."
+  },
+  "completion-clausius-clapeyron": {
+    "scene": "A virtual air parcel warms while its actual vapor pressure remains constant.",
+    "prompt": "Must its relative humidity remain unchanged?",
+    "reveal": "No. Saturation vapor pressure rises, so the ratio of actual to saturation pressure falls."
+  },
+  "completion-radiative-emissivity": {
+    "scene": "A virtual surface has the same temperature as its surrounding black enclosure.",
+    "prompt": "Must its emitted radiation vanish?",
+    "reveal": "No. Emission continues, but incoming absorption balances it in the stated net-exchange model."
+  },
+  "completion-plate-motion": {
+    "scene": "A virtual boundary exhibits both convergence and strike-parallel motion.",
+    "prompt": "Must it be classified as purely convergent in a local kinematic description?",
+    "reveal": "No. Both components are relevant to describing oblique relative motion."
+  },
+  "completion-sediment-shields": {
+    "scene": "A virtual river has the same Shields parameter in two different sediment beds.",
+    "prompt": "Must both have identical sediment transport rates?",
+    "reveal": "No. The parameter is a useful dimensionless ratio but does not capture all sediment and flow characteristics."
+  }
+});
