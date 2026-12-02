@@ -2,7 +2,7 @@
 
 ## Current candidate inventory
 
-- 276 academic lessons; 138 pathways across 12 disciplines.
+- 288 academic lessons; 150 pathways across 12 disciplines.
 - 100 extended chapters; 50 seminar models with observation ledgers.
 - 100 evidence investigations; 50 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
@@ -17,7 +17,7 @@ Each candidate must pass both release workflows, both static export targets, liv
 
 | Inventory | Candidate | Target | Remaining |
 |---|---:|---:|---:|
-| Academic lessons | 276 | 500 | 224 |
+| Academic lessons | 288 | 500 | 212 |
 | Extended chapters | 100 | 100 | 0 |
 | Seminar models | 50 | 50 | 0 |
 | Evidence investigations | 100 | 100 | 0 |

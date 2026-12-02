@@ -1405,3 +1405,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Ordering alone is insufficient."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "synthesis-diagonal-argument": {
+    "scene": "A fictional archivist claims a numbered catalog contains every infinite binary sequence.",
+    "prompt": "Can the proposed enumeration be contradicted without inspecting the full catalog?",
+    "reveal": "Define one sequence by flipping the bit at each diagonal position; it cannot equal any indexed row."
+  },
+  "synthesis-discrete-convolution": {
+    "scene": "A fictional sensor retains a diminishing contribution from earlier input pulses.",
+    "prompt": "Why can its output remain nonzero after the input returns to zero?",
+    "reveal": "Earlier inputs continue contributing through nonzero delayed impulse-response coefficients."
+  },
+  "synthesis-complex-rotation": {
+    "scene": "A virtual geometric representation applies successive quarter-turns to a point.",
+    "prompt": "What algebraic operation expresses a counterclockwise quarter-turn?",
+    "reveal": "Multiply by i, which sends (a,b) to (−b,a)."
+  },
+  "synthesis-equilibrium-temperature": {
+    "scene": "A fictional thermodynamic table gives positive reaction enthalpy and two temperatures.",
+    "prompt": "Can the equilibrium trend be inferred from the enthalpy sign?",
+    "reveal": "Yes, within the stipulated temperature model, positive standard enthalpy corresponds to increasing K."
+  },
+  "synthesis-sampling-aliasing": {
+    "scene": "A virtual measurement system records a seven-cycle-per-second cosine ten times per second.",
+    "prompt": "Could the same samples be explained by a lower-frequency cosine?",
+    "reveal": "Yes. A three-cycle-per-second cosine yields the same zero-phase samples."
+  },
+  "synthesis-is-ought": {
+    "scene": "A fictional board argues that its most popular teaching method should therefore become mandatory.",
+    "prompt": "Does popularity alone justify the obligation?",
+    "reveal": "No. A further normative principle connecting popularity to the obligation must be defended."
+  },
+  "synthesis-stable-matching": {
+    "scene": "A fictional assignment process tentatively holds preferred proposals while other applicants continue.",
+    "prompt": "Why are held proposals provisional rather than final immediately?",
+    "reveal": "A later preferred proposal may replace the current one, allowing the process to resolve competing preferences."
+  },
+  "synthesis-buoyancy": {
+    "scene": "A virtual block floats with part of its volume above a fictional fluid surface.",
+    "prompt": "Why is its submerged fraction linked to its average density?",
+    "reveal": "Its weight equals the weight of the fluid displaced by the submerged volume."
+  },
+  "synthesis-viability-selection": {
+    "scene": "A synthetic population begins with equal allele frequencies but one genotype has a lower stipulated survival weight.",
+    "prompt": "Must the allele frequencies remain equal after modeled survival?",
+    "reveal": "No. Differential survival changes the normalized representation of alleles."
+  },
+  "synthesis-seismic-travel": {
+    "scene": "A virtual seismic signal crosses two fictional layers along a stipulated path.",
+    "prompt": "Can different layer arrangements have the same total time?",
+    "reveal": "Yes. Distinct lengths and speeds can yield the same sum of travel times."
+  },
+  "synthesis-certainty-equivalent": {
+    "scene": "A fictional agent ranks a certain token amount and a lottery by square-root utility.",
+    "prompt": "Can the certain amount have lower wealth than the lottery's mean but equal modeled utility?",
+    "reveal": "Yes; a concave utility function can give that result."
+  },
+  "synthesis-bootstrap-resampling": {
+    "scene": "A fictional researcher has three observations and generates many resampled means.",
+    "prompt": "Has the researcher acquired additional independent data?",
+    "reveal": "No. The replicates are generated from the empirical distribution of the same observations."
+  }
+});

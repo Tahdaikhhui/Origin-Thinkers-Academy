@@ -4598,3 +4598,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Market welfare and pricing structures",
   "research": "Measurement design and bias control"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-academic-mastery',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original synthesis lessons; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "synthesis-diagonal-argument",
+    "title": "Diagonal arguments and limits of enumeration",
+    "level": "Research",
+    "body": "A diagonal argument constructs an object that differs from every entry in a proposed complete list. Suppose each row of an infinite list is an infinite binary sequence, and the nth entry of row n is either zero or one. Construct a new sequence by choosing its nth entry to be the opposite of that diagonal entry. It differs from row one at position one, from row two at position two, and generally from row n at position n. Therefore the proposed list cannot contain every infinite binary sequence. The proof uses an arbitrary alleged enumeration, not a finite experiment or an assumption that every collection must be listable. It establishes a specific impossibility concerning the set of all infinite binary sequences.",
+    "example": "For the finite square of rows 001, 110, 101, flipping the diagonal 011 gives 100, which differs from each listed row in its own indexed position.",
+    "task": "For rows 010, 111, 000, extract and flip the three diagonal bits. Verify the constructed sequence differs from each row at its corresponding position. Explain why the arbitrary-index argument extends to any proposed enumeration of infinite sequences.",
+    "question": "Why is the newly constructed infinite sequence absent from the proposed list?",
+    "options": [
+      "It differs from each row at that row's index",
+      "It contains more digits than any row",
+      "The rows must all be identical"
+    ],
+    "answer": 0,
+    "why": "For any natural-number index n, the constructed nth bit contradicts the nth bit of row n.",
+    "objective": "Explain diagonal construction and the logical scope of its conclusion.",
+    "misconception": "A finite demonstration is an illustration, not a proof that infinite sequences are uncountable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "synthesis-discrete-convolution",
+    "title": "Discrete impulse responses and convolution",
+    "level": "Research",
+    "body": "A causal discrete-time linear time-invariant model represents output as a weighted sum of present and past inputs. An impulse response h[k] describes how a unit input at time zero contributes to later outputs, with h[k]=0 for negative k in a causal model. If the system starts at rest and the response has three nonzero coefficients, its output is y[t]=h[0]x[t]+h[1]x[t−1]+h[2]x[t−2], taking unavailable past inputs as zero. This sum is a discrete convolution. In a virtual system with coefficients 1, 0.5 and 0.25, two unit inputs at successive times produce overlapping responses. Superposition is the assumption that permits adding these contributions; nonlinear saturation or changing response coefficients invalidate the same calculation.",
+    "example": "For x=[1,1,0,0] and h=[1,0.5,0.25], the output is [1,1.5,0.75,0.25].",
+    "task": "Use h=[2,1] and x=[1,3,0]. Compute y[0], y[1], and y[2] using the causal formula. Explain why clipping an output at a fixed maximum breaks the general superposition rule.",
+    "question": "What allows separate input responses to be added in this model?",
+    "options": [
+      "Linearity and the specified initial state",
+      "Every coefficient being one",
+      "Output having the same length as input"
+    ],
+    "answer": 0,
+    "why": "Linearity supplies superposition, and the starting state has no extra contribution.",
+    "objective": "Compute discrete convolution and identify linearity and time-invariance assumptions.",
+    "misconception": "Overlapping responses do not imply nonlinear interaction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "synthesis-complex-rotation",
+    "title": "Complex numbers and planar rotations",
+    "level": "Research",
+    "body": "A complex number z=a+bi combines two real coordinates with the defining relation i²=−1. Addition combines coordinates, while multiplication follows distributivity and that defining relation. Multiplication by i maps (a,b) to (−b,a), a counterclockwise quarter-turn in the standard plane. More generally, multiplying by cos θ+i sin θ rotates the vector by angle θ without changing its magnitude, because this multiplier has magnitude one. This representation connects algebraic multiplication to geometric transformations. For z=3+4i, multiplication by i gives −4+3i, whose magnitude is still five. Multipliers with magnitude other than one combine scaling and rotation. The zero complex number has no uniquely defined direction angle.",
+    "example": "(1+i)(1−i)=1−i²=2, a positive real number.",
+    "task": "Multiply 2−i by i and then by i again. Calculate magnitudes before and after each transformation. Explain the geometric result of multiplying by −1.",
+    "question": "What is i(2+3i)?",
+    "options": [
+      "3+2i",
+      "−3+2i",
+      "2−3i"
+    ],
+    "answer": 1,
+    "why": "Distribute i to obtain 2i+3i²=−3+2i.",
+    "objective": "Connect complex multiplication with rotation and magnitude.",
+    "misconception": "Multiplication by i is not a reflection across the imaginary axis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "synthesis-equilibrium-temperature",
+    "title": "Temperature dependence of equilibrium constants",
+    "level": "Research",
+    "body": "The thermodynamic equilibrium constant depends on temperature for a specified reaction and consistent standard-state convention. The van 't Hoff relation is d ln K/dT=ΔrH°/(RT²), where T is absolute temperature, R is the gas constant and ΔrH° is the standard reaction enthalpy at that temperature. If the enthalpy is approximately constant over a stipulated interval, integration gives ln(K₂/K₁)=−ΔrH°/R(1/T₂−1/T₁). A positive enthalpy therefore predicts increasing K with increasing T under this approximation; a negative enthalpy predicts the opposite. The sign concerns equilibrium tendencies, not the speed of approach, and the constant-enthalpy approximation can deteriorate over wide temperature ranges. This is a paper-only relation using hypothetical thermodynamic values, not a physical reaction procedure.",
+    "example": "For hypothetical ΔrH°/R=1200 K, T₁=300 K and T₂=400 K, ln(K₂/K₁)=1, so K₂/K₁=e.",
+    "task": "Use ΔrH°/R=600 K and T₁=300 K,T₂=400 K. Find ln(K₂/K₁) and the ratio. Repeat after changing the enthalpy sign and explain why neither ratio predicts a reaction rate.",
+    "question": "Under the stated approximation, what happens to K as absolute temperature increases when ΔrH° is positive?",
+    "options": [
+      "K increases",
+      "K decreases",
+      "K is necessarily unchanged"
+    ],
+    "answer": 0,
+    "why": "The derivative of ln K with respect to T is positive for positive enthalpy.",
+    "objective": "Determine the direction and magnitude of a modeled equilibrium shift.",
+    "misconception": "A larger equilibrium constant does not establish a faster reaction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "synthesis-sampling-aliasing",
+    "title": "Sampling frequency and aliasing",
+    "level": "Research",
+    "body": "Sampling records values of a continuous signal at discrete times. For ideal equally spaced samples at frequency f_s, sinusoidal frequencies separated by integer multiples of f_s can produce indistinguishable sample values. In particular, the real cosines at frequencies f and f_s−f have identical values at every integer sample index because cos(2πn−α)=cos α. Under appropriate band-limited conditions, sampling above twice the highest frequency supports ideal reconstruction; this statement is not a guarantee for arbitrary signals, finite records or noisy instruments. A virtual sampler running at ten samples per second cannot distinguish zero-phase cosines at three and seven cycles per second from their samples alone. Practical measurement design needs explicit bandwidth and appropriate filtering assumptions, not merely a fast-looking numerical rate.",
+    "example": "At integer n, cos(2π·3n/10)=cos(2π·7n/10).",
+    "task": "Compare the first four cosine samples at 2 Hz and 8 Hz using a 10 Hz sample rate. Explain the identity that makes the two sequences equal. State the ideal bandwidth assumption necessary before interpreting a reconstructed signal.",
+    "question": "Which frequency can alias to 3 Hz at 10 samples per second for the stipulated cosine model?",
+    "options": [
+      "7 Hz",
+      "4 Hz",
+      "5 Hz"
+    ],
+    "answer": 0,
+    "why": "7=10−3, so their zero-phase real cosine samples coincide.",
+    "objective": "Explain aliasing and distinguish sampling from faithful reconstruction.",
+    "misconception": "More recorded samples do not eliminate aliasing if the sampling assumptions remain inadequate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "synthesis-is-ought",
+    "title": "Hume's is–ought distinction and normative premises",
+    "level": "Research",
+    "body": "David Hume famously draws attention to a transition in moral reasoning from descriptions of what is the case to statements about what ought to be the case. The central lesson for argument analysis is that a normative conclusion needs a defensible normative connection; descriptive premises alone should not silently be treated as sufficient justification. Suppose a fictional institute reports that a policy increases the average number of completed lessons. The additional conclusion that the policy ought to be adopted requires an evaluative premise, such as a commitment to educational benefit subject to fairness, accuracy and reasonable costs. Competing normative premises may change the conclusion without contradicting the empirical observation. This distinction does not make factual evidence irrelevant to moral reasoning; it clarifies how evidence and values work together.",
+    "example": "A higher completion count is descriptive; prioritizing completion over every other consideration is normative.",
+    "task": "Identify the descriptive premise and normative conclusion. Formulate a plausible bridging principle and a competing principle. Explain what additional evidence would matter under each principle.",
+    "question": "What additional element is missing when an argument moves from a numerical benefit to a claim that a policy ought to be adopted?",
+    "options": [
+      "A longer spreadsheet",
+      "A justified normative premise",
+      "An assumption that facts never matter"
+    ],
+    "answer": 1,
+    "why": "The evaluative connection must be defended rather than inferred silently from the number.",
+    "objective": "Identify an implicit normative premise and distinguish its role from empirical evidence.",
+    "misconception": "The is–ought distinction does not mean facts are irrelevant to ethics.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "synthesis-stable-matching",
+    "title": "Stable matching and deferred acceptance",
+    "level": "Research",
+    "body": "A matching problem assigns members of two groups to one another under specified preferences. In the classical equal-size one-to-one model with complete strict rankings, a matching is stable when no unmatched pair prefer each other to their assigned partners. The deferred-acceptance procedure lets unmatched proposers approach their highest-ranked remaining option. Each receiver tentatively retains its preferred proposal so far and rejects others; rejected proposers continue down their lists. Since no proposer repeats a rejected proposal and there are finitely many pairs, the procedure terminates. A blocking pair cannot remain at termination: if a proposer prefers a receiver to the final partner, that receiver previously rejected the proposer or replaced them with a preferred option. Stability does not imply equal satisfaction, every kind of fairness or maximum total utility.",
+    "example": "A prefers X then Y; B prefers X then Y; X prefers B then A; Y prefers A then B. Proposals from A and B to X leave B tentatively at X and A subsequently at Y.",
+    "task": "Trace the supplied example with A and B as proposers. Check both unmatched pairs for blocking conditions. Explain why the algorithm's stability property does not determine whether its underlying preference data are fair.",
+    "question": "What makes a pair blocking in the stated model?",
+    "options": [
+      "Both are unmatched to each other and both prefer each other to their assigned partners",
+      "Their rankings have different lengths",
+      "One participant alone prefers a change"
+    ],
+    "answer": 0,
+    "why": "Both members must prefer the proposed reassignment to their current partners.",
+    "objective": "Trace deferred acceptance and check for blocking pairs.",
+    "misconception": "Stability is not a guarantee of equal welfare or universal fairness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "synthesis-buoyancy",
+    "title": "Buoyancy and displaced-fluid equilibrium",
+    "level": "Research",
+    "body": "In a static fluid under uniform gravitational acceleration, pressure increases with depth. The resulting net pressure force on a submerged object has an upward component equal to the weight of displaced fluid under the standard Archimedes model. For fluid density ρ, displaced volume V_d and gravitational acceleration g, the buoyant force is ρgV_d. An object floating at rest with no other vertical forces satisfies equality of its weight and buoyant force. If it has uniform average density ρ_o and total volume V, the submerged fraction is ρ_o/ρ when the object can float partially submerged. This simplified balance does not settle stability against tipping, the effects of currents, waves or actual load capacity. Those require geometry and further physical evidence.",
+    "example": "A hypothetical object of average density 600 kg/m³ in fluid of density 1000 kg/m³ has an ideal submerged volume fraction of 0.6.",
+    "task": "For normalized densities 0.75 and 1, find the submerged fraction. Repeat for object density 1.1 and explain why partial floating is impossible in the simple model. Distinguish vertical force balance from rotational stability.",
+    "question": "What determines the ideal buoyant force for fixed fluid density and gravity?",
+    "options": [
+      "The displaced fluid volume",
+      "The object's color",
+      "Its total volume regardless of how much is submerged"
+    ],
+    "answer": 0,
+    "why": "The modeled force equals the weight of displaced fluid.",
+    "objective": "Derive a vertical force balance and distinguish floating equilibrium from stability.",
+    "misconception": "Buoyant equilibrium alone does not prove an object is stable against tipping.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "synthesis-viability-selection",
+    "title": "Viability selection and allele-frequency change",
+    "level": "Research",
+    "body": "In a simplified diploid population model, genotype frequencies before selection can be written p², 2pq and q² when random union of gametes with allele frequencies p and q=1−p is assumed. Let stipulated relative survival weights for AA, Aa and aa be w_AA, w_Aa and w_aa. After survival, each genotype frequency is multiplied by its weight and divided by the mean weight so the new frequencies sum to one, provided the mean is positive. The resulting allele A frequency is the AA frequency plus half the heterozygote frequency. Differential survival can change allele frequency even if reproduction before selection produced the Hardy–Weinberg proportions. This is a deterministic hypothetical population calculation; finite sampling, reproduction, environment and changing fitness may alter actual dynamics.",
+    "example": "For p=q=0.5 and survival weights 1,1,0.5, the mean weight is 0.875 and post-selection A frequency is 4/7.",
+    "task": "Start from p=q=0.5 and weights 1,0.5,1. Calculate the mean weight and normalize all three genotype frequencies. Compute the resulting A frequency and explain the symmetry.",
+    "question": "How is the post-selection A frequency obtained from genotype frequencies?",
+    "options": [
+      "Frequency(AA)+0.5 frequency(Aa)",
+      "Frequency(AA)+Frequency(Aa)",
+      "Frequency(aa)"
+    ],
+    "answer": 0,
+    "why": "Each AA individual contributes two A alleles, each Aa one, and each aa none.",
+    "objective": "Calculate normalized genotype weights and infer allele frequency in a stipulated model.",
+    "misconception": "Selection weights are not genotype frequencies and do not by themselves imply genetic health or value.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "synthesis-seismic-travel",
+    "title": "Seismic travel times and layered velocity models",
+    "level": "Research",
+    "body": "Seismic travel-time reasoning relates a wave's arrival time to the propagation path and speed along that path. In a homogeneous region with constant speed v, a straight path of length L takes time L/v. In a stipulated piecewise homogeneous model with known segments, total time is the sum of segment travel times. A hypothetical direct path with three kilometers at 3 km/s followed by six kilometers at 6 km/s takes two seconds. Dividing total distance by total time gives an effective path speed of 4.5 km/s, not the unweighted average of local speeds in every case. Real seismic rays may bend at boundaries, and distinct internal structures can produce similar observed travel times. A simple time ledger is not a full inversion of Earth structure or an earthquake prediction.",
+    "example": "Two specified path segments of 4 km at 2 km/s and 8 km at 4 km/s give total travel time 4 s.",
+    "task": "Calculate time for segments 3 km at 3 km/s and 6 km at 6 km/s. Find the effective speed along the full path. Construct another two-segment hypothetical model with the same total length and time.",
+    "question": "What is the travel time along known segments of different speeds?",
+    "options": [
+      "Sum of length divided by speed for each segment",
+      "Total length divided by the sum of speeds",
+      "Average of the segment speeds"
+    ],
+    "answer": 0,
+    "why": "Travel times add along the prescribed path.",
+    "objective": "Compute piecewise travel times and explain why inference of structure can be nonunique.",
+    "misconception": "One arrival time does not uniquely determine a subsurface velocity structure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "synthesis-certainty-equivalent",
+    "title": "Expected utility and certainty-equivalent reasoning",
+    "level": "Research",
+    "body": "Expected utility represents preferences over uncertain outcomes under a specified utility function and probability model. It differs from the expected monetary or token payoff whenever utility is nonlinear. In a fictional model with utility u(w)=√w for nonnegative final wealth w, an equally likely lottery between 25 and 81 tokens has expected wealth 53 but expected utility (5+9)/2=7. The certainty equivalent is the certain wealth with utility seven, namely 49 tokens. The difference 53−49 is the risk premium for that stipulated preference and lottery. Concavity expresses risk aversion over wealth in this model; it does not describe every person's actual preferences, and changing initial wealth or the utility function can change the result. These are abstract economic choices, not advice about actual investments or gambling.",
+    "example": "An equal chance of 25 and 81 tokens has expected wealth 53 and certainty equivalent 49 with square-root utility.",
+    "task": "For equal outcomes 16 and 64 tokens, find expected wealth. Compute expected square-root utility and its certainty equivalent. Find the difference between expected wealth and certainty equivalent and explain its dependence on the utility assumption.",
+    "question": "Which quantity is inverted through the utility function to obtain the certainty equivalent?",
+    "options": [
+      "Expected utility",
+      "The maximum possible payoff",
+      "The probability of the higher payoff"
+    ],
+    "answer": 0,
+    "why": "The certain outcome is chosen to have the same utility as the lottery's expected utility.",
+    "objective": "Distinguish expected payoff, expected utility and certainty equivalent.",
+    "misconception": "Equal expected payoff does not imply equal expected utility under a nonlinear model.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "synthesis-bootstrap-resampling",
+    "title": "Bootstrap resampling and sampling uncertainty",
+    "level": "Research",
+    "body": "The nonparametric bootstrap approximates a statistic's sampling variability by treating the empirical distribution of observed data as a stand-in for the unknown population distribution. In the simplest independent identically distributed setting, each bootstrap sample draws n observations with replacement from the original n observations. Recomputing a statistic across many such samples provides an empirical distribution of bootstrap statistics. Consider observed values 1, 3 and 5. A valid bootstrap sample is 1, 1, 5, whose mean is 7/3; repetition and omission of original values are allowed. The bootstrap does not create new independent observations, and its accuracy depends on the statistic, sample size and assumptions. Dependent data, complex designs and irregular statistics may require specialized methods or invalidate naive resampling. Monte Carlo repetition reduces simulation noise, not the original data's sampling bias.",
+    "example": "From observations 1,3,5, sample [5,5,1] with replacement has mean 11/3.",
+    "task": "Use observations 2 and 6 and enumerate the four ordered samples of size two drawn with replacement. Compute their means and probabilities. Find the mean of the bootstrap distribution and explain what it represents.",
+    "question": "Which procedure defines a simple nonparametric bootstrap sample of size n?",
+    "options": [
+      "Draw n times with replacement from the observed sample",
+      "Take n new participants automatically",
+      "Permute all n values without replacement"
+    ],
+    "answer": 0,
+    "why": "Replacement allows each observed value to recur or be omitted.",
+    "objective": "Construct bootstrap replicates and distinguish resampling variation from new evidence.",
+    "misconception": "Increasing bootstrap repetitions does not increase the number of originally observed independent units.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Constructive logical limits",
+  "systems": "Dynamic input–output models",
+  "quant": "Algebraic and geometric representations",
+  "science": "Thermodynamic equilibrium and temperature",
+  "build": "Measurement and signal fidelity",
+  "human": "Empirical evidence and moral justification",
+  "compute": "Matching algorithms and formal guarantees",
+  "physical": "Fluid mechanics and force balances",
+  "bio": "Population genetics and differential survival",
+  "earth": "Geophysical signals and model inversion",
+  "economics": "Uncertain outcomes and preference models",
+  "research": "Resampling and uncertainty"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-academic-synthesis',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

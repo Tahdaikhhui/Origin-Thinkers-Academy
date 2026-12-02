@@ -1502,3 +1502,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Numerical labels do not automatically define equal measurement intervals."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:synthesis-diagonal-argument": {
+    "goal": "Explain diagonal construction and the logical scope of its conclusion.",
+    "steps": [
+      "For rows 010, 111, 000, extract and flip the three diagonal bits.",
+      "Verify the constructed sequence differs from each row at its corresponding position.",
+      "Explain why the arbitrary-index argument extends to any proposed enumeration of infinite sequences."
+    ],
+    "transfer": "Contrast diagonalization of infinite binary sequences with a finite list of all binary strings of a fixed length.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "A finite demonstration is an illustration, not a proof that infinite sequences are uncountable."
+  },
+  "advanced:synthesis-discrete-convolution": {
+    "goal": "Compute discrete convolution and identify linearity and time-invariance assumptions.",
+    "steps": [
+      "Use h=[2,1] and x=[1,3,0].",
+      "Compute y[0], y[1], and y[2] using the causal formula.",
+      "Explain why clipping an output at a fixed maximum breaks the general superposition rule."
+    ],
+    "transfer": "Compare the response of the same kernel to two isolated impulses versus two adjacent impulses.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Overlapping responses do not imply nonlinear interaction."
+  },
+  "advanced:synthesis-complex-rotation": {
+    "goal": "Connect complex multiplication with rotation and magnitude.",
+    "steps": [
+      "Multiply 2−i by i and then by i again.",
+      "Calculate magnitudes before and after each transformation.",
+      "Explain the geometric result of multiplying by −1."
+    ],
+    "transfer": "Show how multiplication by (1+i)/√2 rotates a nonzero complex number by 45 degrees.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Multiplication by i is not a reflection across the imaginary axis."
+  },
+  "advanced:synthesis-equilibrium-temperature": {
+    "goal": "Determine the direction and magnitude of a modeled equilibrium shift.",
+    "steps": [
+      "Use ΔrH°/R=600 K and T₁=300 K,T₂=400 K.",
+      "Find ln(K₂/K₁) and the ratio.",
+      "Repeat after changing the enthalpy sign and explain why neither ratio predicts a reaction rate."
+    ],
+    "transfer": "Explain the difference between a local van 't Hoff derivative and integrating it across a large temperature interval.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "A larger equilibrium constant does not establish a faster reaction."
+  },
+  "advanced:synthesis-sampling-aliasing": {
+    "goal": "Explain aliasing and distinguish sampling from faithful reconstruction.",
+    "steps": [
+      "Compare the first four cosine samples at 2 Hz and 8 Hz using a 10 Hz sample rate.",
+      "Explain the identity that makes the two sequences equal.",
+      "State the ideal bandwidth assumption necessary before interpreting a reconstructed signal."
+    ],
+    "transfer": "Find an alias of a 9 Hz zero-phase cosine sampled at 12 Hz and verify it algebraically.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "More recorded samples do not eliminate aliasing if the sampling assumptions remain inadequate."
+  },
+  "advanced:synthesis-is-ought": {
+    "goal": "Identify an implicit normative premise and distinguish its role from empirical evidence.",
+    "steps": [
+      "Identify the descriptive premise and normative conclusion.",
+      "Formulate a plausible bridging principle and a competing principle.",
+      "Explain what additional evidence would matter under each principle."
+    ],
+    "transfer": "Compare two ethical conclusions supported by the same factual observation but different stated evaluative premises.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "The is–ought distinction does not mean facts are irrelevant to ethics."
+  },
+  "advanced:synthesis-stable-matching": {
+    "goal": "Trace deferred acceptance and check for blocking pairs.",
+    "steps": [
+      "Trace the supplied example with A and B as proposers.",
+      "Check both unmatched pairs for blocking conditions.",
+      "Explain why the algorithm's stability property does not determine whether its underlying preference data are fair."
+    ],
+    "transfer": "Reverse proposer and receiver roles in a two-by-two example where more than one stable matching exists.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Stability is not a guarantee of equal welfare or universal fairness."
+  },
+  "advanced:synthesis-buoyancy": {
+    "goal": "Derive a vertical force balance and distinguish floating equilibrium from stability.",
+    "steps": [
+      "For normalized densities 0.75 and 1, find the submerged fraction.",
+      "Repeat for object density 1.1 and explain why partial floating is impossible in the simple model.",
+      "Distinguish vertical force balance from rotational stability."
+    ],
+    "transfer": "Compare submerged fractions for a fixed hypothetical object in two different fluid densities.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Buoyant equilibrium alone does not prove an object is stable against tipping."
+  },
+  "advanced:synthesis-viability-selection": {
+    "goal": "Calculate normalized genotype weights and infer allele frequency in a stipulated model.",
+    "steps": [
+      "Start from p=q=0.5 and weights 1,0.5,1.",
+      "Calculate the mean weight and normalize all three genotype frequencies.",
+      "Compute the resulting A frequency and explain the symmetry."
+    ],
+    "transfer": "Compare the initial-to-final allele frequency change for unequal starting allele frequencies with symmetric homozygote weights.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Selection weights are not genotype frequencies and do not by themselves imply genetic health or value."
+  },
+  "advanced:synthesis-seismic-travel": {
+    "goal": "Compute piecewise travel times and explain why inference of structure can be nonunique.",
+    "steps": [
+      "Calculate time for segments 3 km at 3 km/s and 6 km at 6 km/s.",
+      "Find the effective speed along the full path.",
+      "Construct another two-segment hypothetical model with the same total length and time."
+    ],
+    "transfer": "Explain why a refracted path or multiple wave modes complicate the straight-segment interpretation.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "One arrival time does not uniquely determine a subsurface velocity structure."
+  },
+  "advanced:synthesis-certainty-equivalent": {
+    "goal": "Distinguish expected payoff, expected utility and certainty equivalent.",
+    "steps": [
+      "For equal outcomes 16 and 64 tokens, find expected wealth.",
+      "Compute expected square-root utility and its certainty equivalent.",
+      "Find the difference between expected wealth and certainty equivalent and explain its dependence on the utility assumption."
+    ],
+    "transfer": "Compare the same fictional lottery under linear utility and square-root utility.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Equal expected payoff does not imply equal expected utility under a nonlinear model."
+  },
+  "advanced:synthesis-bootstrap-resampling": {
+    "goal": "Construct bootstrap replicates and distinguish resampling variation from new evidence.",
+    "steps": [
+      "Use observations 2 and 6 and enumerate the four ordered samples of size two drawn with replacement.",
+      "Compute their means and probabilities.",
+      "Find the mean of the bootstrap distribution and explain what it represents."
+    ],
+    "transfer": "Explain why resampling individual records independently could be misleading when records are strongly clustered.",
+    "criteria": "Show the complete derivation or argument, independently check the intermediate results, and state the precise scope of the conclusion.",
+    "hint": "Increasing bootstrap repetitions does not increase the number of originally observed independent units."
+  }
+});
