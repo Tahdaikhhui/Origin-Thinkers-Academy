@@ -6123,3 +6123,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Market segmentation and third-degree price discrimination",
   "research": "Regression discontinuity and local causal inference"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-applied-reasoning',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original model and argument lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "models-burden-of-proof",
+    "title": "Burden of proof and asymmetric evidential obligations",
+    "level": "Research",
+    "body": "A burden of proof identifies who must supply adequate reasons for a claim under a specified decision procedure. It is not a rule that unsupported claims are necessarily false. Standards vary by purpose: a conjecture may deserve investigation before it deserves acceptance, and a costly irreversible intervention may require stronger evidence than a reversible trial. Distinguish the initial burden of supporting a claim from the burden of responding to relevant counterevidence. An argument from ignorance incorrectly treats the absence of proof against a claim as sufficient proof for it. Absence of evidence can nevertheless be informative when a reliable test would probably detect the proposed phenomenon.\n\nWorked example: If a validated detector catches ninety-nine percent of true positives, repeated negative results under suitable conditions can weaken a hypothesis; an untested detector supplies no such guarantee.\n\nCase analysis: A fictional review panel receives a claim that an undetected process explains all failures. Does failure to disprove the process establish that it exists? No. The claimant still needs positive support, or a prediction that distinguishes the proposed process from alternatives.",
+    "example": "If a validated detector catches ninety-nine percent of true positives, repeated negative results under suitable conditions can weaken a hypothesis; an untested detector supplies no such guarantee.",
+    "task": "State the claim and the relevant decision standard. Identify evidence that would discriminate two explanations. Explain how detector reliability changes negative evidence.",
+    "question": "What does a failure to disprove a claim establish by itself?",
+    "options": [
+      "The claim is necessarily false",
+      "The claim is necessarily true",
+      "Neither truth nor falsity"
+    ],
+    "answer": 2,
+    "why": "A failure to disprove a claim does not by itself prove either truth or falsity; the evidential value depends on the test's capacity to discriminate.",
+    "objective": "State the claim and the relevant decision standard. Explain how detector reliability changes negative evidence.",
+    "misconception": "A burden of proof is not an automatic verdict on truth.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "models-reliability-parallel",
+    "title": "Series and parallel reliability under independence",
+    "level": "Research",
+    "body": "Reliability is the probability that a specified function succeeds over a stated time interval and operating environment. A series system succeeds only when all required components succeed. With independent component events, its reliability is the product of their success probabilities. A parallel redundant system that needs at least one working component fails only when every component fails; independence gives the product of failure probabilities. Redundancy can therefore improve reliability, but common-cause failures can defeat independence assumptions. Shared power, environmental exposure or common software may make supposedly separate components fail together. Component probabilities must refer to compatible missions and operating conditions.\n\nWorked example: Two independent components each with reliability 0.9 yield series reliability 0.81 and at-least-one parallel reliability 1−0.1²=0.99.\n\nCase analysis: A hypothetical archive uses two servers connected to one shared power supply. Can the independent parallel formula automatically predict their overall reliability? No. A shared power loss can disable both simultaneously, introducing a common failure cause.",
+    "example": "Two independent components each with reliability 0.9 yield series reliability 0.81 and at-least-one parallel reliability 1−0.1²=0.99.",
+    "task": "Draw the two system arrangements. Compute success probabilities for component reliabilities 0.8 and 0.9. Explain the effect of a common power failure.",
+    "question": "What is the series reliability of two independent 0.8 components?",
+    "options": [
+      "0.64",
+      "0.96",
+      "1.6"
+    ],
+    "answer": 0,
+    "why": "Both independent components must succeed, so multiply 0.8 by 0.8 to get 0.64.",
+    "objective": "Draw the two system arrangements. Explain the effect of a common power failure.",
+    "misconception": "Physical redundancy alone does not guarantee statistical independence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "models-newton-root",
+    "title": "Newton's method and local root approximation",
+    "level": "Research",
+    "body": "Newton's method solves an equation f(x)=0 by replacing the function near a current estimate with its tangent line. The tangent crosses the horizontal axis at x−f(x)/f′(x), provided the derivative is nonzero. Iterating this rule can converge rapidly near a simple root when the function is sufficiently smooth and the initial estimate is suitable. Convergence is not guaranteed from arbitrary starting points: iterates may diverge, enter a cycle or encounter a zero derivative. Residual size and change between successive iterates are useful diagnostic quantities, though neither guarantees accuracy without additional conditions. A bracketing method can provide a more conservative alternative.\n\nWorked example: For f(x)=x²−2 and initial x=1, Newton updates to 1.5, then 17/12≈1.4167, approaching the positive square root of two.\n\nCase analysis: A fictional solver begins the same square-root problem at x=0. Can it compute the first Newton step? No. The derivative 2x is zero at that point, so the update formula is undefined.",
+    "example": "For f(x)=x²−2 and initial x=1, Newton updates to 1.5, then 17/12≈1.4167, approaching the positive square root of two.",
+    "task": "Derive the tangent-line update. Compute two iterations starting at x=2. Calculate the absolute residual after each iteration.",
+    "question": "What is the next Newton estimate from x=2 for f(x)=x²−2?",
+    "options": [
+      "1.5",
+      "2.5",
+      "1"
+    ],
+    "answer": 0,
+    "why": "The tangent update is 2−(4−2)/4=1.5.",
+    "objective": "Derive the tangent-line update. Calculate the absolute residual after each iteration.",
+    "misconception": "Fast local convergence does not mean global convergence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "models-solubility-product",
+    "title": "Solubility product and precipitation thresholds",
+    "level": "Research",
+    "body": "For an idealized sparingly soluble ionic solid at equilibrium, the solubility product is the product of dissolved ion activities raised to their stoichiometric powers. In dilute introductory models, concentrations approximate activities. The reaction quotient Q uses the same expression at the current state. If Q exceeds Ksp, precipitation is thermodynamically favored; if Q is smaller, dissolution is favored when solid is present. The equilibrium expression does not establish the rate of precipitation, and complex formation, pH and nonideal behavior can alter the dissolved concentrations. When mixing solutions, calculate concentrations after dilution before comparing the quotient with the equilibrium constant.\n\nWorked example: For a hypothetical 1:1 salt with Ksp=10⁻⁸, concentrations 10⁻³ M for each ion give Q≈10⁻⁶, above Ksp.\n\nCase analysis: A virtual chemistry model mixes equal volumes of two dilute ion solutions. Can the unmixed concentrations be substituted directly into Q? No. Mixing changes concentrations; compute the final volume and diluted values first.",
+    "example": "For a hypothetical 1:1 salt with Ksp=10⁻⁸, concentrations 10⁻³ M for each ion give Q≈10⁻⁶, above Ksp.",
+    "task": "Write the Ksp expression for a 1:1 salt. Calculate Q for final concentrations 10⁻⁴ M each. Compare Q with Ksp=10⁻⁸.",
+    "question": "What does Q>Ksp indicate in the ideal model?",
+    "options": [
+      "Precipitation is favored",
+      "Precipitation is impossible",
+      "The reaction must be instantaneous"
+    ],
+    "answer": 0,
+    "why": "When Q exceeds Ksp, reducing dissolved ion activities through precipitation moves the system toward equilibrium, subject to kinetics.",
+    "objective": "Write the Ksp expression for a 1:1 salt. Compare Q with Ksp=10⁻⁸.",
+    "misconception": "Thermodynamic favorability does not specify reaction speed.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "models-wheatstone-bridge",
+    "title": "Resistive bridge balance and differential sensing",
+    "level": "Research",
+    "body": "A resistive Wheatstone bridge contains two voltage-divider branches connected across a common supply. Label the upper and lower resistors of one branch R1 and R2, and those of the other R3 and R4. With an ideal high-impedance measuring device, the two midpoint voltages relative to the lower rail are V R2/(R1+R2) and V R4/(R3+R4). Their difference vanishes when R1/R2=R3/R4. A small change to a sensing resistor can create a measurable differential signal. Real bridge measurements may require accounting for temperature drift, supply variation, resistor tolerances and amplifier loading.\n\nWorked example: With a five-volt supply and four equal one-kilohm resistors, both midpoints sit at 2.5 V, so the ideal differential output is zero.\n\nCase analysis: A simulated bridge has an unknown resistor and three calibrated resistors. Must the supply voltage be known exactly to infer the unknown from perfect balance? No. In the ideal ratio model the common nonzero supply cancels from the balance condition.",
+    "example": "With a five-volt supply and four equal one-kilohm resistors, both midpoints sit at 2.5 V, so the ideal differential output is zero.",
+    "task": "Draw both divider branches and label the midpoint nodes. Calculate the midpoint voltages for R1=R2=R3=1 kΩ and R4=2 kΩ at 6 V. Subtract the second midpoint from the first.",
+    "question": "What is the differential voltage of a perfectly balanced bridge?",
+    "options": [
+      "The full supply",
+      "Zero",
+      "Half the supply"
+    ],
+    "answer": 1,
+    "why": "Equal midpoint voltages have zero difference.",
+    "objective": "Draw both divider branches and label the midpoint nodes. Subtract the second midpoint from the first.",
+    "misconception": "Bridge balance is a ratio condition, not a requirement that every resistor be equal.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "models-care-ethics",
+    "title": "Care ethics and relational moral responsibility",
+    "level": "Research",
+    "body": "Care ethics emphasizes the moral significance of relationships, dependency, responsiveness and concrete needs. Work associated with Carol Gilligan and Nel Noddings challenged approaches that treat impartial principles as the sole lens for moral reasoning. Care is not merely a pleasant emotion: it can require attentive understanding, competent action and responsibility for how support affects another person. A relational perspective can reveal needs obscured by formally equal treatment, while uncritical preference for one's own circle can entrench unfairness or unequal burdens. Different care ethicists offer different accounts; the framework does not require abandoning rights or general principles in every case.\n\nWorked example: A fictional classroom gives every learner identical written instructions, but one learner needs accessible material. Responsive support can promote meaningful participation rather than merely identical treatment.\n\nCase analysis: A hypothetical support team assumes that offering the same help to everyone is always sufficient. What might a care-oriented analysis add? It would examine actual needs, relationships and whether the proposed help is responsive rather than simply uniform.",
+    "example": "A fictional classroom gives every learner identical written instructions, but one learner needs accessible material. Responsive support can promote meaningful participation rather than merely identical treatment.",
+    "task": "Describe the needs and dependencies in the classroom case. Compare identical treatment with responsive assistance. Identify a fairness constraint on assistance.",
+    "question": "Which consideration is central to care ethics?",
+    "options": [
+      "Ignoring all relationships",
+      "Responsiveness to concrete needs and dependency",
+      "Measuring morality only by income"
+    ],
+    "answer": 1,
+    "why": "Care ethics foregrounds relational needs and responsibilities rather than ignoring dependency.",
+    "objective": "Describe the needs and dependencies in the classroom case. Identify a fairness constraint on assistance.",
+    "misconception": "Care ethics is not a license for unlimited favoritism.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "models-prefix-sums",
+    "title": "Prefix sums and constant-time range queries",
+    "level": "Research",
+    "body": "A prefix sum array stores cumulative totals so repeated range-sum queries can reuse earlier computation. For a sequence indexed from zero, define P[0]=0 and P[k+1]=P[k]+a[k]. The inclusive sum from index l through r is then P[r+1]−P[l]. Building the prefix array takes linear time and extra linear storage; each valid range query takes constant time after preprocessing. The cancellation works for negative as well as positive numbers. A simple static prefix array is less suitable when elements change often, because an update may require revising many cumulative entries. Dynamic alternatives include Fenwick trees and segment trees.\n\nWorked example: For values [3,−1,4,2], the prefix array is [0,3,2,6,8]. The sum at indices one through two is P[3]−P[1]=3.\n\nCase analysis: A virtual analytics dashboard repeatedly totals different contiguous slices of one fixed data sequence. Must every query scan all requested elements? No. Precomputed cumulative sums permit two lookups and one subtraction for each range.",
+    "example": "For values [3,−1,4,2], the prefix array is [0,3,2,6,8]. The sum at indices one through two is P[3]−P[1]=3.",
+    "task": "Build the prefix array by hand. Evaluate ranges [0,2] and [2,3]. Verify both answers by direct addition.",
+    "question": "What is the sum of indices 1 through 2 in [3,−1,4,2]?",
+    "options": [
+      "3",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "why": "P[3]−P[1]=6−3=3, which is also −1+4.",
+    "objective": "Build the prefix array by hand. Verify both answers by direct addition.",
+    "misconception": "For inclusive ranges use r+1, not r, with this prefix convention.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "models-bernoulli-energy",
+    "title": "Bernoulli's equation and ideal fluid energy",
+    "level": "Research",
+    "body": "Along a streamline in steady, incompressible, inviscid flow without added mechanical energy, Bernoulli's equation relates static pressure p, kinetic energy per unit volume ρv²/2, and gravitational potential energy per unit volume ρgz. Their sum remains constant under these assumptions. At equal elevation, an increase in speed corresponds to a decrease in static pressure when the model applies. Continuity additionally gives Av constant for incompressible flow through a closed streamtube. Real systems can lose energy through friction or turbulence, and pumps may add energy. The equation must therefore be applied with attention to its assumptions and the locations being compared.\n\nWorked example: For water of density 1000 kg/m³ accelerating from 1 to 3 m/s at the same elevation, the ideal pressure decreases by 1000(9−1)/2=4000 Pa.\n\nCase analysis: A fictional horizontal pipe narrows while carrying steady ideal incompressible flow. Does the reduced cross-section require slower fluid speed? No. With constant volume flow rate, reducing cross-section increases the average speed.",
+    "example": "For water of density 1000 kg/m³ accelerating from 1 to 3 m/s at the same elevation, the ideal pressure decreases by 1000(9−1)/2=4000 Pa.",
+    "task": "Use continuity to find speed after halving pipe area. Calculate the corresponding ideal pressure change from 2 m/s. List two real effects omitted by the equation.",
+    "question": "What is the ideal pressure decrease in the example?",
+    "options": [
+      "400 Pa",
+      "4000 Pa",
+      "8000 Pa"
+    ],
+    "answer": 1,
+    "why": "The pressure decrease is ρ(3²−1²)/2=4000 Pa under the stated ideal assumptions.",
+    "objective": "Use continuity to find speed after halving pipe area. List two real effects omitted by the equation.",
+    "misconception": "Bernoulli's ideal equation is not an unrestricted law of real pipe losses.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "models-island-biogeography",
+    "title": "Island biogeography and dynamic species richness",
+    "level": "Research",
+    "body": "The classic equilibrium theory of island biogeography models species richness through the balance of immigration and extinction rates. Immigration often declines as more of the regional species pool becomes established, while extinction can increase with the number of species present. Larger islands may support larger populations and lower extinction, while more isolated islands may receive fewer immigrants. An equilibrium richness occurs where immigration and extinction rates match, even though individual species may continue to turn over. The model is a conceptual baseline rather than a complete account: habitat diversity, dispersal ability, evolutionary history and disturbance can modify predictions.\n\nWorked example: For illustrative rates I(S)=12−0.3S and E(S)=0.1S species per year, the intersection is S=30, at which both rates are three per year.\n\nCase analysis: A fictional island has stable species richness across several years. Does that prove that no species arrived or disappeared? No. Immigration and extinction may balance while the identities of species change.",
+    "example": "For illustrative rates I(S)=12−0.3S and E(S)=0.1S species per year, the intersection is S=30, at which both rates are three per year.",
+    "task": "Set the illustrative immigration and extinction rates equal. Calculate richness and both rates. Explain why equilibrium permits turnover.",
+    "question": "What characterizes equilibrium richness in this model?",
+    "options": [
+      "Both rates are necessarily zero",
+      "Immigration equals extinction",
+      "Every species is permanent"
+    ],
+    "answer": 1,
+    "why": "Equal immigration and extinction rates produce zero net change in expected richness.",
+    "objective": "Set the illustrative immigration and extinction rates equal. Explain why equilibrium permits turnover.",
+    "misconception": "Stable species richness does not imply a static species composition.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "models-stream-power",
+    "title": "Stream power and river energy expenditure",
+    "level": "Research",
+    "body": "Stream power expresses the rate at which flowing water loses gravitational potential energy along a channel. In a simplified steady-flow description, total stream power per unit channel length is Ω=ρgQS, where ρ is water density, g is gravitational acceleration, Q is discharge and S is energy slope. Dividing by representative channel width gives unit stream power per bed area. These quantities can help compare hydraulic energy available for sediment transport and channel adjustment, but erosion is not determined by stream power alone. Sediment size, bank resistance, vegetation, flow variability and bedrock strength may strongly alter outcomes.\n\nWorked example: For water density 1000 kg/m³, g=9.81 m/s², discharge 10 m³/s and slope 0.01, stream power is 981 W per metre of channel.\n\nCase analysis: A hypothetical river doubles discharge while its energy slope stays fixed. Does the model predict twice the stream power? Yes. With all other terms unchanged the formula is linear in discharge.",
+    "example": "For water density 1000 kg/m³, g=9.81 m/s², discharge 10 m³/s and slope 0.01, stream power is 981 W per metre of channel.",
+    "task": "Calculate stream power for the example. Repeat with half the energy slope. Divide the original value by a channel width of five metres.",
+    "question": "What is stream power for Q=10 and S=0.01 using the stated constants?",
+    "options": [
+      "98.1 W/m",
+      "981 W/m",
+      "9810 W/m"
+    ],
+    "answer": 1,
+    "why": "Multiplying 1000×9.81×10×0.01 gives 981 watts per metre.",
+    "objective": "Calculate stream power for the example. Divide the original value by a channel width of five metres.",
+    "misconception": "Higher stream power does not automatically establish a particular erosion rate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "models-present-value-annuity",
+    "title": "Present value of level payment streams",
+    "level": "Research",
+    "body": "Present value expresses future cash flows in today's units under an assumed discount rate. For a constant per-period rate r and end-of-period payments C, the value of n payments is the sum of C/(1+r)^t for t from one through n. When r is nonzero this geometric series equals C[1−(1+r)⁻ⁿ]/r. At a zero discount rate the value is simply nC. The calculation requires consistent time units, an explicit payment timing convention and an appropriate rate. Real uncertainty, inflation and changing rates can complicate interpretation; the arithmetic does not determine what discount rate is ethically or economically appropriate.\n\nWorked example: Two end-of-year payments of 110 units discounted at ten percent have present value 100+90.909≈190.91 units.\n\nCase analysis: A fictional project analyst values two identical payments, one now and one next year. Should both payments be discounted for one full year? No. The immediate payment already has present timing and receives no one-year discount.",
+    "example": "Two end-of-year payments of 110 units discounted at ten percent have present value 100+90.909≈190.91 units.",
+    "task": "Calculate each payment's individual present value. Add them and compare with the annuity expression. Recalculate at a zero rate.",
+    "question": "What is the present value of two end-of-year payments of 110 at 10%?",
+    "options": [
+      "220",
+      "190.91 approximately",
+      "110"
+    ],
+    "answer": 1,
+    "why": "The discounted payments are 110/1.1=100 and 110/1.21≈90.91.",
+    "objective": "Calculate each payment's individual present value. Recalculate at a zero rate.",
+    "misconception": "A level-payment formula depends on payment timing and discount-rate units.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "models-negative-controls",
+    "title": "Negative controls and diagnostic bias checks",
+    "level": "Research",
+    "body": "A negative control is an exposure or outcome selected because a causal effect of interest should be absent under a specified scientific model, yet important sources of bias may still operate. An association involving the control can therefore reveal potential confounding, selection bias or measurement artifacts. Choosing controls requires subject-matter knowledge: an apparently irrelevant outcome may actually be affected through an overlooked pathway. A null control result cannot establish that all biases are absent, and a nonnull control does not by itself identify exactly which bias occurred. Researchers should document the rationale, predicted null relationship and the ways a control could fail.\n\nWorked example: In a fictional study of a new study aid, an association between future aid use and test scores recorded before the aid existed could indicate selection or shared causes, rather than a causal effect of later use on earlier scores.\n\nCase analysis: A hypothetical investigator observes no association with one proposed negative-control outcome. Does this prove the primary estimated effect is unbiased? No. The control may be insensitive to other bias mechanisms or estimated imprecisely.",
+    "example": "In a fictional study of a new study aid, an association between future aid use and test scores recorded before the aid existed could indicate selection or shared causes, rather than a causal effect of later use on earlier scores.",
+    "task": "Draw a causal timeline for the study-aid example. Explain why later aid use cannot cause earlier recorded scores. Propose one shared cause of both variables.",
+    "question": "What does a negative-control association primarily provide?",
+    "options": [
+      "A diagnostic warning about possible bias",
+      "Proof of one particular confounder",
+      "Proof that treatment never works"
+    ],
+    "answer": 0,
+    "why": "An unexpected control association may indicate bias, but it does not uniquely diagnose its cause.",
+    "objective": "Draw a causal timeline for the study-aid example. Propose one shared cause of both variables.",
+    "misconception": "A null negative control is not a universal certificate of causal validity.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Burden of proof and asymmetric evidential obligations",
+  "systems": "Series and parallel reliability under independence",
+  "quant": "Newton's method and local root approximation",
+  "science": "Solubility product and precipitation thresholds",
+  "build": "Resistive bridge balance and differential sensing",
+  "human": "Care ethics and relational moral responsibility",
+  "compute": "Prefix sums and constant-time range queries",
+  "physical": "Bernoulli's equation and ideal fluid energy",
+  "bio": "Island biogeography and dynamic species richness",
+  "earth": "Stream power and river energy expenditure",
+  "economics": "Present value of level payment streams",
+  "research": "Negative controls and diagnostic bias checks"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-models-argument',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

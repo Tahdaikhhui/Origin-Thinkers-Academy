@@ -1780,3 +1780,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Manipulation can undermine continuity and comparability near the cutoff."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "models-burden-of-proof": {
+    "scene": "A fictional review panel receives a claim that an undetected process explains all failures.",
+    "prompt": "Does failure to disprove the process establish that it exists?",
+    "reveal": "No. The claimant still needs positive support, or a prediction that distinguishes the proposed process from alternatives."
+  },
+  "models-reliability-parallel": {
+    "scene": "A hypothetical archive uses two servers connected to one shared power supply.",
+    "prompt": "Can the independent parallel formula automatically predict their overall reliability?",
+    "reveal": "No. A shared power loss can disable both simultaneously, introducing a common failure cause."
+  },
+  "models-newton-root": {
+    "scene": "A fictional solver begins the same square-root problem at x=0.",
+    "prompt": "Can it compute the first Newton step?",
+    "reveal": "No. The derivative 2x is zero at that point, so the update formula is undefined."
+  },
+  "models-solubility-product": {
+    "scene": "A virtual chemistry model mixes equal volumes of two dilute ion solutions.",
+    "prompt": "Can the unmixed concentrations be substituted directly into Q?",
+    "reveal": "No. Mixing changes concentrations; compute the final volume and diluted values first."
+  },
+  "models-wheatstone-bridge": {
+    "scene": "A simulated bridge has an unknown resistor and three calibrated resistors.",
+    "prompt": "Must the supply voltage be known exactly to infer the unknown from perfect balance?",
+    "reveal": "No. In the ideal ratio model the common nonzero supply cancels from the balance condition."
+  },
+  "models-care-ethics": {
+    "scene": "A hypothetical support team assumes that offering the same help to everyone is always sufficient.",
+    "prompt": "What might a care-oriented analysis add?",
+    "reveal": "It would examine actual needs, relationships and whether the proposed help is responsive rather than simply uniform."
+  },
+  "models-prefix-sums": {
+    "scene": "A virtual analytics dashboard repeatedly totals different contiguous slices of one fixed data sequence.",
+    "prompt": "Must every query scan all requested elements?",
+    "reveal": "No. Precomputed cumulative sums permit two lookups and one subtraction for each range."
+  },
+  "models-bernoulli-energy": {
+    "scene": "A fictional horizontal pipe narrows while carrying steady ideal incompressible flow.",
+    "prompt": "Does the reduced cross-section require slower fluid speed?",
+    "reveal": "No. With constant volume flow rate, reducing cross-section increases the average speed."
+  },
+  "models-island-biogeography": {
+    "scene": "A fictional island has stable species richness across several years.",
+    "prompt": "Does that prove that no species arrived or disappeared?",
+    "reveal": "No. Immigration and extinction may balance while the identities of species change."
+  },
+  "models-stream-power": {
+    "scene": "A hypothetical river doubles discharge while its energy slope stays fixed.",
+    "prompt": "Does the model predict twice the stream power?",
+    "reveal": "Yes. With all other terms unchanged the formula is linear in discharge."
+  },
+  "models-present-value-annuity": {
+    "scene": "A fictional project analyst values two identical payments, one now and one next year.",
+    "prompt": "Should both payments be discounted for one full year?",
+    "reveal": "No. The immediate payment already has present timing and receives no one-year discount."
+  },
+  "models-negative-controls": {
+    "scene": "A hypothetical investigator observes no association with one proposed negative-control outcome.",
+    "prompt": "Does this prove the primary estimated effect is unbiased?",
+    "reveal": "No. The control may be insensitive to other bias mechanisms or estimated imprecisely."
+  }
+});
