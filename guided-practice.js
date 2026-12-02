@@ -2984,3 +2984,336 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Reliable scores alone do not guarantee comparable measurement across groups."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-modus-ponens": {
+    "goal": "Symbolize the multiples-of-ten argument. Explain why validity and soundness differ.",
+    "steps": [
+      "Symbolize the multiples-of-ten argument.",
+      "Construct a counterexample to affirming the consequent.",
+      "Explain why validity and soundness differ."
+    ],
+    "transfer": "Test a conditional about prime numbers for valid detachment and invalid reversal.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Observing the consequent does not prove the antecedent."
+  },
+  "advanced:completion-scope-ambiguity": {
+    "goal": "Write two interpretations of a sentence containing all and not. Identify the interpretation supported by the report.",
+    "steps": [
+      "Write two interpretations of a sentence containing all and not.",
+      "Construct a mixed population separating them.",
+      "Identify the interpretation supported by the report."
+    ],
+    "transfer": "Compare everyone may enter with there is someone everyone may enter with, using explicit quantifiers.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Negating all is not the same as negating each."
+  },
+  "advanced:completion-argument-mapping": {
+    "goal": "Draw the mammal argument with two linked premises. Identify where a factual objection would attach.",
+    "steps": [
+      "Draw the mammal argument with two linked premises.",
+      "Draw two independent reports as convergent support.",
+      "Identify where a factual objection would attach."
+    ],
+    "transfer": "Map a hypothetical policy argument with one linked reason and one independent objection.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A visually elaborate argument map does not prove the claims."
+  },
+  "advanced:completion-base-rate-neglect": {
+    "goal": "Construct the two-by-two frequency table. Repeat with prevalence ten percent and unchanged test rates.",
+    "steps": [
+      "Construct the two-by-two frequency table.",
+      "Compute the positive predictive proportion.",
+      "Repeat with prevalence ten percent and unchanged test rates."
+    ],
+    "transfer": "Explain why a screening threshold may need re-evaluation in a population with different prevalence.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Sensitivity reverses the conditioning direction of positive predictive value."
+  },
+  "advanced:completion-defeasible-defaults": {
+    "goal": "Write the bird default and its penguin exception. Describe how the conclusion changes after new evidence.",
+    "steps": [
+      "Write the bird default and its penguin exception.",
+      "Distinguish the default from a universal implication.",
+      "Describe how the conclusion changes after new evidence."
+    ],
+    "transfer": "Design a toy library-return default with a more specific exception and explicit priority.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A default is not a deductive guarantee."
+  },
+  "advanced:completion-eulerian-network": {
+    "goal": "Draw the square and add a diagonal. Find an open traversal beginning and ending at the odd vertices.",
+    "steps": [
+      "Draw the square and add a diagonal.",
+      "Compute each degree.",
+      "Find an open traversal beginning and ending at the odd vertices."
+    ],
+    "transfer": "Construct a connected six-edge graph with all even degrees and exhibit its circuit.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Eulerian edge coverage is not Hamiltonian vertex coverage."
+  },
+  "advanced:completion-feedback-gain": {
+    "goal": "Solve the scalar feedback equation. Explain how delay can invalidate a static stability inference.",
+    "steps": [
+      "Solve the scalar feedback equation.",
+      "Compute the closed-loop gain at A=10 and A=20.",
+      "Explain how delay can invalidate a static stability inference."
+    ],
+    "transfer": "Compare the percentage change in open-loop and closed-loop gain under a ten percent forward-gain increase.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Negative feedback is not an unconditional guarantee of stability."
+  },
+  "advanced:completion-renewal-residual": {
+    "goal": "Compute the first two moments of the example intervals. Compare with fixed intervals of two minutes.",
+    "steps": [
+      "Compute the first two moments of the example intervals.",
+      "Evaluate the residual-time formula.",
+      "Compare with fixed intervals of two minutes."
+    ],
+    "transfer": "Derive the length-biased interval probabilities for intervals of two and six minutes occurring equally often.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Sampling at random times differs from sampling at event boundaries."
+  },
+  "advanced:completion-network-assortativity": {
+    "goal": "List endpoint degree pairs for a five-vertex star. Explain why a regular graph can have undefined degree correlation.",
+    "steps": [
+      "List endpoint degree pairs for a five-vertex star.",
+      "Compare with a path graph.",
+      "Explain why a regular graph can have undefined degree correlation."
+    ],
+    "transfer": "Construct two small graphs with different component structure and discuss why degree correlation cannot capture that difference.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Assortativity alone does not characterize a network's topology."
+  },
+  "advanced:completion-inventory-bullwhip": {
+    "goal": "Calculate the variance ratio. Specify matched sampling intervals for a comparison.",
+    "steps": [
+      "Calculate the variance ratio.",
+      "Identify one possible batching mechanism.",
+      "Specify matched sampling intervals for a comparison."
+    ],
+    "transfer": "Simulate weekly purchases of ten units with orders placed only every four weeks and compare variability.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Order variability is not necessarily customer-demand variability."
+  },
+  "advanced:completion-euler-polynomial": {
+    "goal": "Evaluate the example at one and two. Verify the quotient identity by multiplication.",
+    "steps": [
+      "Evaluate the example at one and two.",
+      "Divide the polynomial by x−1.",
+      "Verify the quotient identity by multiplication."
+    ],
+    "transfer": "Find a cubic with a double root at two and test both p(2) and p′(2).",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A zero remainder does not determine root multiplicity."
+  },
+  "advanced:completion-gram-schmidt": {
+    "goal": "Compute the projection coefficient. Normalize both orthogonal vectors.",
+    "steps": [
+      "Compute the projection coefficient.",
+      "Verify the dot product is zero.",
+      "Normalize both orthogonal vectors."
+    ],
+    "transfer": "Apply Gram–Schmidt to (1,0,1) and (0,1,1), then verify their span and orthogonality.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Orthogonalization preserves span, not the original vector lengths."
+  },
+  "advanced:completion-conditional-expectation": {
+    "goal": "Calculate both weighted contributions. Repeat when the first mode occurs 50% of the time.",
+    "steps": [
+      "Calculate both weighted contributions.",
+      "Compare with an unweighted mean.",
+      "Repeat when the first mode occurs 50% of the time."
+    ],
+    "transfer": "Decompose the expectation of a fair die by whether its value is even or odd.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Conditional averages need the correct group probabilities."
+  },
+  "advanced:completion-chebyshev-bound": {
+    "goal": "Convert a twelve-unit deviation into standard deviations. Compare with a three-point distribution having the stated mean and variance.",
+    "steps": [
+      "Convert a twelve-unit deviation into standard deviations.",
+      "Calculate the bound.",
+      "Compare with a three-point distribution having the stated mean and variance."
+    ],
+    "transfer": "Find a deviation threshold that guarantees at most five percent probability by Chebyshev's inequality.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An upper bound is not necessarily a sharp probability prediction."
+  },
+  "advanced:completion-power-series-radius": {
+    "goal": "Identify the common ratio. Check both boundary points.",
+    "steps": [
+      "Identify the common ratio.",
+      "Derive the open convergence interval.",
+      "Check both boundary points."
+    ],
+    "transfer": "Analyze Σ xⁿ/n for n≥1 and compare its two endpoints.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A radius does not settle endpoint convergence."
+  },
+  "advanced:completion-raoult-law": {
+    "goal": "Calculate both partial pressures. Explain the difference between liquid and vapor composition.",
+    "steps": [
+      "Calculate both partial pressures.",
+      "Compute total pressure and vapor fractions.",
+      "Explain the difference between liquid and vapor composition."
+    ],
+    "transfer": "Repeat for liquid mole fractions 0.8 and 0.2 at the same pure pressures.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Equal liquid mole fractions do not imply equal vapor mole fractions."
+  },
+  "advanced:completion-beer-lambert": {
+    "goal": "Calculate the example absorbance. Describe why a blank is useful.",
+    "steps": [
+      "Calculate the example absorbance.",
+      "Find the transmittance 10 raised to negative absorbance.",
+      "Describe why a blank is useful."
+    ],
+    "transfer": "Compare two path lengths at fixed concentration and check whether observed absorbances scale proportionally.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Absorbance is logarithmic in transmittance, not a direct percent of light absorbed."
+  },
+  "advanced:completion-electrolysis-charge": {
+    "goal": "Compute electron amount for the example. Explain how current efficiency changes product yield.",
+    "steps": [
+      "Compute electron amount for the example.",
+      "Repeat for a two-electron transformation.",
+      "Explain how current efficiency changes product yield."
+    ],
+    "transfer": "Calculate theoretical product amount for a hypothetical three-electron transformation at 50% current efficiency.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The ideal charge-to-product relation assumes a specified reaction and current efficiency."
+  },
+  "advanced:completion-isotope-abundance": {
+    "goal": "Verify the fractions sum to one. Repeat using equal abundances.",
+    "steps": [
+      "Verify the fractions sum to one.",
+      "Calculate their weighted mass contributions.",
+      "Repeat using equal abundances."
+    ],
+    "transfer": "Infer the heavier isotope fraction from a hypothetical two-isotope mean of 11.4 with masses ten and twelve.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Atomic mass of a mixture is not generally an unweighted isotope average."
+  },
+  "advanced:completion-chemical-rate-integral": {
+    "goal": "Derive the reciprocal concentration equation by separation. Compare half-lives for two initial concentrations.",
+    "steps": [
+      "Derive the reciprocal concentration equation by separation.",
+      "Calculate concentration after four seconds.",
+      "Compare half-lives for two initial concentrations."
+    ],
+    "transfer": "Explain how a reciprocal concentration plot could distinguish this model from a first-order model.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Not every reaction involving two molecules follows this specific single-reactant rate law."
+  },
+  "advanced:completion-strain-gauge": {
+    "goal": "Convert 500 microstrain to a fraction. Identify two sources of measurement error.",
+    "steps": [
+      "Convert 500 microstrain to a fraction.",
+      "Calculate the resistance change.",
+      "Identify two sources of measurement error."
+    ],
+    "transfer": "Compare tensile and compressive strain for a positive gauge factor.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A local strain reading is not a full structural stress analysis."
+  },
+  "advanced:completion-pwm-average": {
+    "goal": "Compute average and RMS voltage. Compare with constant 3 V operation.",
+    "steps": [
+      "Compute average and RMS voltage.",
+      "Calculate mean power into a hypothetical 12 Ω resistor.",
+      "Compare with constant 3 V operation."
+    ],
+    "transfer": "Repeat the calculations at a duty cycle of one half.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Average voltage and RMS voltage characterize different effects."
+  },
+  "advanced:completion-hydraulic-pascal": {
+    "goal": "Compute the output force. Compare ideal input and output work.",
+    "steps": [
+      "Compute the output force.",
+      "Find output displacement for 5 cm input travel.",
+      "Compare ideal input and output work."
+    ],
+    "transfer": "Analyze a fictional system with an output piston half the input area.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Hydraulic force multiplication does not create energy."
+  },
+  "advanced:completion-beam-section": {
+    "goal": "Compute the two section moments. Explain why section orientation matters.",
+    "steps": [
+      "Compute the two section moments.",
+      "Check the length-to-fourth units.",
+      "Explain why section orientation matters."
+    ],
+    "transfer": "Compare a rectangular section with a square of equal area under the same bending axis convention.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Area alone does not determine bending stiffness."
+  },
+  "advanced:completion-process-capability": {
+    "goal": "Compute both indices for the centered example. Explain the difference between specifications and control limits.",
+    "steps": [
+      "Compute both indices for the centered example.",
+      "Repeat for mean 10.4 mm.",
+      "Explain the difference between specifications and control limits."
+    ],
+    "transfer": "Compare two fictional processes with identical Cp but different means and Cpk.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Capability indices are not substitutes for establishing process stability."
+  },
+  "advanced:completion-psychological-reactance": {
+    "goal": "Identify the manipulated feature in the learning example. List an alternative explanation for resistance.",
+    "steps": [
+      "Identify the manipulated feature in the learning example.",
+      "Specify a possible measure of perceived freedom.",
+      "List an alternative explanation for resistance."
+    ],
+    "transfer": "Design a fictional randomized comparison of two equally informative instructional messages.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Disagreement is not by itself a diagnosis of psychological reactance."
+  },
+  "advanced:completion-virtue-epistemology": {
+    "goal": "Identify the investigator's relevant intellectual trait. Compare reliable competence and responsible motivation.",
+    "steps": [
+      "Identify the investigator's relevant intellectual trait.",
+      "Explain why the corrected belief still needs evidence.",
+      "Compare reliable competence and responsible motivation."
+    ],
+    "transfer": "Construct a hypothetical case where intellectual courage without care leads to an unjustified conclusion.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Intellectual virtue is not infallibility."
+  },
+  "advanced:completion-procedural-justice": {
+    "goal": "Identify three safeguards in the panel example. Propose a transparent appeal mechanism.",
+    "steps": [
+      "Identify three safeguards in the panel example.",
+      "Explain why outcomes and procedures differ.",
+      "Propose a transparent appeal mechanism."
+    ],
+    "transfer": "Compare two fictional allocation procedures yielding the same distribution but differing in participation and transparency.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Fair outcomes and fair procedures are distinct evaluative dimensions."
+  },
+  "advanced:completion-moral-responsibility-control": {
+    "goal": "Identify the agent's options and constraints. Compare alternative-possibility and reasons-responsive analyses.",
+    "steps": [
+      "Identify the agent's options and constraints.",
+      "Distinguish causation from responsibility.",
+      "Compare alternative-possibility and reasons-responsive analyses."
+    ],
+    "transfer": "Construct two fictional cases with equal causal contribution but different levels of coercion.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Causal participation is not identical to full moral responsibility."
+  },
+  "advanced:completion-cognitive-dissonance": {
+    "goal": "Identify the potentially inconsistent cognitions. Propose evidence distinguishing rationalization from evidence-based revision.",
+    "steps": [
+      "Identify the potentially inconsistent cognitions.",
+      "Describe two possible responses.",
+      "Propose evidence distinguishing rationalization from evidence-based revision."
+    ],
+    "transfer": "Design a fictional experiment comparing opportunities to correct behavior with opportunities to justify it.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Not all belief change reflects cognitive dissonance."
+  }
+});

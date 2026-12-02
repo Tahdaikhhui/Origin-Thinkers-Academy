@@ -2095,3 +2095,156 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. Group-dependent item functioning or measurement parameters could contribute to the observed gap."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-modus-ponens": {
+    "scene": "A fictional classifier marks every square as a rectangle, and a displayed figure is a rectangle.",
+    "prompt": "Must it be a square?",
+    "reveal": "No. The reverse implication fails because nonsquare rectangles exist."
+  },
+  "completion-scope-ambiguity": {
+    "scene": "A virtual report states that not all sensors are working.",
+    "prompt": "Does that establish that none are working?",
+    "reveal": "No. At least one fails, but others may work."
+  },
+  "completion-argument-mapping": {
+    "scene": "A fictional reviewer rejects one of two independent records supporting an event.",
+    "prompt": "Must the other record become irrelevant?",
+    "reveal": "No. Convergent evidence can retain its own evidential contribution."
+  },
+  "completion-base-rate-neglect": {
+    "scene": "A virtual screening tool detects ninety percent of true cases.",
+    "prompt": "Does that imply ninety percent of positive results are true cases?",
+    "reveal": "No. The number of false positives and the underlying prevalence also matter."
+  },
+  "completion-defeasible-defaults": {
+    "scene": "A fictional knowledge base learns a new exception to an earlier default.",
+    "prompt": "Must it preserve its earlier provisional conclusion?",
+    "reveal": "No. The exception can legitimately defeat the default."
+  },
+  "completion-eulerian-network": {
+    "scene": "A fictional route inspector adds one diagonal to the square.",
+    "prompt": "Does the modified graph still admit a closed Eulerian circuit?",
+    "reveal": "No. The diagonal makes its two endpoints odd-degree vertices."
+  },
+  "completion-feedback-gain": {
+    "scene": "A virtual controller increases gain while retaining a long delay.",
+    "prompt": "Does the static gain formula prove the controller remains stable?",
+    "reveal": "No. Stability requires analysis of the dynamic loop, including delay."
+  },
+  "completion-renewal-residual": {
+    "scene": "A fictional passenger arrives at a stop at a random time rather than just after a departure.",
+    "prompt": "Are short and long intervals equally likely to contain that arrival?",
+    "reveal": "No. Longer intervals occupy more clock time and are more likely to be sampled."
+  },
+  "completion-network-assortativity": {
+    "scene": "A virtual analyst measures positive assortativity in a network.",
+    "prompt": "Does that establish the network has one connected component?",
+    "reveal": "No. Mixing patterns do not determine the number of components."
+  },
+  "completion-inventory-bullwhip": {
+    "scene": "A fictional supplier observes nearly constant customer purchases but highly irregular retailer orders.",
+    "prompt": "Must the upstream pattern reflect equivalent volatility in actual customer demand?",
+    "reveal": "No. Replenishment decisions and aggregation can amplify fluctuations independently of purchases."
+  },
+  "completion-euler-polynomial": {
+    "scene": "A virtual algebra checker finds p(3)=0.",
+    "prompt": "Does this alone prove that x−3 occurs twice as a factor?",
+    "reveal": "No. It establishes at least one factor, not its multiplicity."
+  },
+  "completion-gram-schmidt": {
+    "scene": "A virtual procedure obtains a zero residual for a new vector.",
+    "prompt": "Can it normalize that residual to a unit vector?",
+    "reveal": "No. Zero has no direction and cannot be divided by its norm."
+  },
+  "completion-conditional-expectation": {
+    "scene": "A virtual analyst averages the two mode means without weighting.",
+    "prompt": "Will this necessarily recover the overall mean?",
+    "reveal": "No. Modes with different probabilities must receive different weights."
+  },
+  "completion-chebyshev-bound": {
+    "scene": "A fictional analyst assumes the Chebyshev bound gives the exact probability of an extreme observation.",
+    "prompt": "Is this justified?",
+    "reveal": "No. The bound is an upper limit and may be far above the actual probability."
+  },
+  "completion-power-series-radius": {
+    "scene": "A virtual symbolic tool finds a radius of convergence equal to two.",
+    "prompt": "Does this determine convergence at both endpoints?",
+    "reveal": "No. Each endpoint requires a separate analysis."
+  },
+  "completion-raoult-law": {
+    "scene": "A fictional liquid contains equal amounts of two ideal components with unequal vapor pressures.",
+    "prompt": "Must the vapor contain equal mole fractions?",
+    "reveal": "No. The more volatile component contributes a larger fraction of the vapor."
+  },
+  "completion-beer-lambert": {
+    "scene": "A virtual spectrometer measures a solution well above its calibration range.",
+    "prompt": "Can the linear formula be used without checking for deviations?",
+    "reveal": "No. Extrapolation can be unreliable if the instrument or solution departs from the model."
+  },
+  "completion-electrolysis-charge": {
+    "scene": "A virtual electrochemical cell has competing reactions at the electrode.",
+    "prompt": "Does the total transferred charge uniquely determine the desired product amount?",
+    "reveal": "No. The fraction of current driving the desired reaction must also be known."
+  },
+  "completion-isotope-abundance": {
+    "scene": "A hypothetical sample has altered isotopic composition after separation.",
+    "prompt": "Must its average atomic mass match the original sample exactly?",
+    "reveal": "No. Changing isotope fractions can change the weighted average."
+  },
+  "completion-chemical-rate-integral": {
+    "scene": "A virtual reaction begins at half the original reactant concentration with unchanged k.",
+    "prompt": "Does its second-order half-life remain unchanged?",
+    "reveal": "No. The half-life doubles because it is inversely proportional to initial concentration."
+  },
+  "completion-strain-gauge": {
+    "scene": "A fictional gauge reports local strain on a complex component.",
+    "prompt": "Can the reading alone determine the entire component's stress field?",
+    "reveal": "No. A local measurement and an appropriate constitutive and structural model are needed."
+  },
+  "completion-pwm-average": {
+    "scene": "A virtual engineer assumes a resistive load dissipates the same power at the PWM average as at the actual waveform.",
+    "prompt": "Is that generally correct?",
+    "reveal": "No. Resistive heating depends on mean squared voltage, so RMS voltage matters."
+  },
+  "completion-hydraulic-pascal": {
+    "scene": "A virtual designer increases the output piston area without increasing input work.",
+    "prompt": "Can the system deliver arbitrarily large output work?",
+    "reveal": "No. Ideal force multiplication is accompanied by reduced displacement."
+  },
+  "completion-beam-section": {
+    "scene": "A fictional designer rotates a rectangular beam ninety degrees while retaining identical material and area.",
+    "prompt": "Must bending stiffness remain unchanged?",
+    "reveal": "No. The section's geometric distribution about the bending axis changes."
+  },
+  "completion-process-capability": {
+    "scene": "A virtual process drifts toward the upper specification while its variation is unchanged.",
+    "prompt": "Will Cp necessarily reveal the drift?",
+    "reveal": "No. Cp uses only specification width and variation; Cpk reflects mean displacement."
+  },
+  "completion-psychological-reactance": {
+    "scene": "A virtual tutor assumes every student who rejects a suggestion is experiencing reactance.",
+    "prompt": "Is this inference warranted?",
+    "reveal": "No. Students may disagree for evidential, practical or other reasons unrelated to perceived freedom."
+  },
+  "completion-virtue-epistemology": {
+    "scene": "A virtual evaluator trusts a claim solely because its speaker appears intellectually courageous.",
+    "prompt": "Does that establish the claim's truth?",
+    "reveal": "No. Character may matter to inquiry, but the evidence and competence relevant to the claim still require evaluation."
+  },
+  "completion-procedural-justice": {
+    "scene": "A virtual applicant receives a favorable decision made through undisclosed personal favoritism.",
+    "prompt": "Does the favorable outcome establish procedural fairness?",
+    "reveal": "No. The decision process can be unfair despite benefiting that applicant."
+  },
+  "completion-moral-responsibility-control": {
+    "scene": "A virtual assessor observes that a person causally contributed to an outcome.",
+    "prompt": "Does causal contribution alone establish full moral responsibility?",
+    "reveal": "No. Knowledge, control and coercion may alter responsibility under different accounts."
+  },
+  "completion-cognitive-dissonance": {
+    "scene": "A virtual observer sees someone change an opinion after encountering reliable evidence.",
+    "prompt": "Must this be an attempt to reduce cognitive dissonance?",
+    "reveal": "No. Evidence-based revision can occur without the proposed dissonance mechanism."
+  }
+});

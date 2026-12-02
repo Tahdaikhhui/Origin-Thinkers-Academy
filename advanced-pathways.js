@@ -7408,3 +7408,614 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Substitution and income effects of price changes",
   "research": "Measurement invariance and group comparisons"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-mechanisms-measurement',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: foundations and analysis; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "completion-modus-ponens",
+    "title": "Modus ponens and valid detachment",
+    "level": "Research",
+    "body": "Modus ponens is the inference from P implies Q and P to Q. The conditional excludes the case where P holds and Q fails, so the two premises together force Q. The rule does not license affirming the consequent: observing Q does not establish P when other sufficient conditions exist. In ordinary arguments the conditional may be uncertain, underspecified or merely statistical. A deductively valid form therefore needs independently supported premises before it warrants accepting its conclusion.\n\nWorked example: Every multiple of ten is even. Thirty is a multiple of ten, so thirty is even.\n\nCase analysis: A fictional classifier marks every square as a rectangle, and a displayed figure is a rectangle. Must it be a square? No. The reverse implication fails because nonsquare rectangles exist.",
+    "example": "Every multiple of ten is even. Thirty is a multiple of ten, so thirty is even.",
+    "task": "Symbolize the multiples-of-ten argument. Construct a counterexample to affirming the consequent. Explain why validity and soundness differ.",
+    "question": "What follows from P→Q and P?",
+    "options": [
+      "Q",
+      "¬Q",
+      "¬P"
+    ],
+    "answer": 0,
+    "why": "The conditional requires Q whenever P holds.",
+    "objective": "Symbolize the multiples-of-ten argument. Explain why validity and soundness differ.",
+    "misconception": "Observing the consequent does not prove the antecedent.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-scope-ambiguity",
+    "title": "Scope ambiguity in ordinary language",
+    "level": "Research",
+    "body": "The scope of a logical operator determines which parts of a statement it governs. Ambiguity arises when natural language admits several structurally different interpretations. Negation, quantification and modal expressions are frequent sources of such ambiguity. A careful argument replaces the ambiguous sentence with explicit alternatives, then determines which interpretation is supported by context. Two sentences using the same words can have different truth conditions if the operators bind differently. Formal notation helps reveal the distinction but cannot determine intended meaning without contextual evidence.\n\nWorked example: Not every student passed means at least one student did not pass; it does not mean every student failed.\n\nCase analysis: A virtual report states that not all sensors are working. Does that establish that none are working? No. At least one fails, but others may work.",
+    "example": "Not every student passed means at least one student did not pass; it does not mean every student failed.",
+    "task": "Write two interpretations of a sentence containing all and not. Construct a mixed population separating them. Identify the interpretation supported by the report.",
+    "question": "Which statement is equivalent to ¬∀x P(x) in classical logic?",
+    "options": [
+      "∃x ¬P(x)",
+      "∀x ¬P(x)",
+      "¬∃x P(x)"
+    ],
+    "answer": 0,
+    "why": "Negating a universal yields an existential counterexample.",
+    "objective": "Write two interpretations of a sentence containing all and not. Identify the interpretation supported by the report.",
+    "misconception": "Negating all is not the same as negating each.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-argument-mapping",
+    "title": "Argument maps and linked premises",
+    "level": "Research",
+    "body": "An argument map represents claims as nodes and support or objection relations as connections. Linked premises support a conclusion jointly, so neither premise may be sufficient on its own. Convergent premises provide distinct lines of support that may remain informative if another line fails. The structure is not determined merely by the order in which sentences appear. Mapping helps identify missing warrants, circular support and objections directed at specific premises rather than the ultimate conclusion. A map records proposed relations; it does not establish that the represented reasoning is valid or factually sound.\n\nWorked example: A rule that all mammals breathe air and the claim that whales are mammals jointly support the conclusion that whales breathe air.\n\nCase analysis: A fictional reviewer rejects one of two independent records supporting an event. Must the other record become irrelevant? No. Convergent evidence can retain its own evidential contribution.",
+    "example": "A rule that all mammals breathe air and the claim that whales are mammals jointly support the conclusion that whales breathe air.",
+    "task": "Draw the mammal argument with two linked premises. Draw two independent reports as convergent support. Identify where a factual objection would attach.",
+    "question": "Which structure requires premises to work together?",
+    "options": [
+      "Linked support",
+      "Independent convergence",
+      "An unsupported claim"
+    ],
+    "answer": 0,
+    "why": "Linked premises jointly provide the intended inference.",
+    "objective": "Draw the mammal argument with two linked premises. Identify where a factual objection would attach.",
+    "misconception": "A visually elaborate argument map does not prove the claims.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-base-rate-neglect",
+    "title": "Base-rate neglect and diagnostic judgments",
+    "level": "Research",
+    "body": "Diagnostic evidence should be evaluated relative to the prior frequency of the relevant condition. A positive result from a test with high sensitivity and specificity may still leave substantial uncertainty when the condition is rare. Natural-frequency tables make the comparison transparent by counting expected true positives and false positives within the same reference population. The posterior probability depends on the prevalence and test characteristics, not sensitivity alone. Choosing a reference population matters because its prior rate may differ from the population in which a test was originally evaluated.\n\nWorked example: Among 1000 hypothetical cases, 10 have a condition. A test detects nine of them and falsely flags 99 of the other 990; nine of 108 flagged cases have the condition.\n\nCase analysis: A virtual screening tool detects ninety percent of true cases. Does that imply ninety percent of positive results are true cases? No. The number of false positives and the underlying prevalence also matter.",
+    "example": "Among 1000 hypothetical cases, 10 have a condition. A test detects nine of them and falsely flags 99 of the other 990; nine of 108 flagged cases have the condition.",
+    "task": "Construct the two-by-two frequency table. Compute the positive predictive proportion. Repeat with prevalence ten percent and unchanged test rates.",
+    "question": "What is the positive predictive proportion in the example?",
+    "options": [
+      "9/108",
+      "9/10",
+      "99/990"
+    ],
+    "answer": 0,
+    "why": "The denominator includes all positive results, both true and false.",
+    "objective": "Construct the two-by-two frequency table. Repeat with prevalence ten percent and unchanged test rates.",
+    "misconception": "Sensitivity reverses the conditioning direction of positive predictive value.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "completion-defeasible-defaults",
+    "title": "Defeasible reasoning and exception handling",
+    "level": "Research",
+    "body": "A defeasible inference licenses a provisional conclusion that can be withdrawn when relevant new information appears. Defaults summarize typical relationships without treating them as exceptionless universal laws. Unlike classical monotonic consequence, where adding premises cannot invalidate an established entailment, a default reasoning system may revise conclusions when a more specific exception is learned. Such revision need not indicate irrationality; it can reflect the difference between a reasonable provisional inference and a guaranteed conclusion. Explicit exception rules and priorities help prevent incompatible defaults from being applied without explanation.\n\nWorked example: A default that birds fly supports expecting an unfamiliar bird to fly; identifying it as a penguin defeats that expectation.\n\nCase analysis: A fictional knowledge base learns a new exception to an earlier default. Must it preserve its earlier provisional conclusion? No. The exception can legitimately defeat the default.",
+    "example": "A default that birds fly supports expecting an unfamiliar bird to fly; identifying it as a penguin defeats that expectation.",
+    "task": "Write the bird default and its penguin exception. Distinguish the default from a universal implication. Describe how the conclusion changes after new evidence.",
+    "question": "What distinguishes defeasible reasoning?",
+    "options": [
+      "Relevant new information can withdraw a conclusion",
+      "Every inference is irreversible",
+      "All defaults are universal laws"
+    ],
+    "answer": 0,
+    "why": "Defaults are revisable when exceptions or stronger reasons arise.",
+    "objective": "Write the bird default and its penguin exception. Describe how the conclusion changes after new evidence.",
+    "misconception": "A default is not a deductive guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-eulerian-network",
+    "title": "Eulerian circuits and edge traversal",
+    "level": "Research",
+    "body": "An Eulerian circuit in a graph is a closed walk that uses each edge exactly once. For a finite undirected graph whose nonisolated vertices are connected, such a circuit exists exactly when every vertex has even degree. Each visit to an intermediate vertex pairs an incoming edge with an outgoing edge, explaining the parity requirement. The connectivity condition prevents separate edge-containing components from being traversed in one walk. This is an edge-coverage problem, unlike a Hamiltonian cycle which aims to visit vertices exactly once. Directed graphs require different degree-balance conditions.\n\nWorked example: A square with four edges has degree two at every vertex and admits a circuit around its perimeter.\n\nCase analysis: A fictional route inspector adds one diagonal to the square. Does the modified graph still admit a closed Eulerian circuit? No. The diagonal makes its two endpoints odd-degree vertices.",
+    "example": "A square with four edges has degree two at every vertex and admits a circuit around its perimeter.",
+    "task": "Draw the square and add a diagonal. Compute each degree. Find an open traversal beginning and ending at the odd vertices.",
+    "question": "Which condition is required for an undirected Eulerian circuit?",
+    "options": [
+      "All nonisolated vertices have even degree",
+      "All edges have equal length",
+      "Every vertex has degree one"
+    ],
+    "answer": 0,
+    "why": "A closed edge traversal pairs incident edges at each vertex.",
+    "objective": "Draw the square and add a diagonal. Find an open traversal beginning and ending at the odd vertices.",
+    "misconception": "Eulerian edge coverage is not Hamiltonian vertex coverage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-feedback-gain",
+    "title": "Feedback sensitivity and closed-loop gain",
+    "level": "Research",
+    "body": "A simple negative feedback system compares an input reference with a fraction of the output, producing an error that drives a forward gain. In a static scalar model y=A(r−βy), solving gives closed-loop gain A/(1+Aβ). For positive A and β, increasing forward gain makes the closed-loop response less sensitive to proportional changes in A. This static result does not establish dynamical stability, because delays and frequency-dependent phase shifts can convert corrective feedback into amplification of disturbances. Real controllers also have saturation and measurement noise.\n\nWorked example: For A=10 and β=0.2, closed-loop gain is 10/3, approximately 3.33, compared with open-loop gain ten.\n\nCase analysis: A virtual controller increases gain while retaining a long delay. Does the static gain formula prove the controller remains stable? No. Stability requires analysis of the dynamic loop, including delay.",
+    "example": "For A=10 and β=0.2, closed-loop gain is 10/3, approximately 3.33, compared with open-loop gain ten.",
+    "task": "Solve the scalar feedback equation. Compute the closed-loop gain at A=10 and A=20. Explain how delay can invalidate a static stability inference.",
+    "question": "What is the static closed-loop gain when A=4 and β=0.5?",
+    "options": [
+      "4/3",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "why": "The denominator is 1+4×0.5=3.",
+    "objective": "Solve the scalar feedback equation. Explain how delay can invalidate a static stability inference.",
+    "misconception": "Negative feedback is not an unconditional guarantee of stability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-renewal-residual",
+    "title": "Residual waiting time and the inspection paradox",
+    "level": "Research",
+    "body": "When an observer samples a renewal process at a random time, longer intervals are more likely to contain the observation than shorter intervals. This length-biased sampling is the basis of the inspection paradox. For independent identically distributed positive interarrival times with finite second moment, the stationary mean residual waiting time in continuous time is E[T²]/(2E[T]). It need not equal half the mean interval because interval variability matters. The formula assumes a stationary observation regime; sampling specifically at renewal instants creates a different distribution.\n\nWorked example: For intervals of one and three minutes with equal probability, E[T]=2 and E[T²]=5, giving mean residual wait 1.25 minutes.\n\nCase analysis: A fictional passenger arrives at a stop at a random time rather than just after a departure. Are short and long intervals equally likely to contain that arrival? No. Longer intervals occupy more clock time and are more likely to be sampled.",
+    "example": "For intervals of one and three minutes with equal probability, E[T]=2 and E[T²]=5, giving mean residual wait 1.25 minutes.",
+    "task": "Compute the first two moments of the example intervals. Evaluate the residual-time formula. Compare with fixed intervals of two minutes.",
+    "question": "What is mean residual waiting time for fixed intervals of four minutes?",
+    "options": [
+      "2 minutes",
+      "4 minutes",
+      "8 minutes"
+    ],
+    "answer": 0,
+    "why": "With constant interval length, a random arrival is uniformly located within the interval.",
+    "objective": "Compute the first two moments of the example intervals. Compare with fixed intervals of two minutes.",
+    "misconception": "Sampling at random times differs from sampling at event boundaries.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-network-assortativity",
+    "title": "Degree assortativity and mixing patterns",
+    "level": "Research",
+    "body": "Degree assortativity measures the tendency of connected vertices to have similar degrees. In a standard undirected formulation it is the correlation between endpoint degrees across sampled edges, with endpoints treated symmetrically. Positive values indicate that high-degree vertices tend to connect to high-degree vertices and low-degree vertices to low-degree vertices; negative values indicate opposite-degree mixing. The statistic is undefined if the relevant endpoint degrees have no variation. It compresses a full topology into one number, so networks with identical assortativity can differ in clustering, component structure or resilience.\n\nWorked example: In an ideal star every edge joins the high-degree center to a degree-one leaf, producing perfectly negative degree mixing under the standard symmetric correlation convention when the center degree exceeds one.\n\nCase analysis: A virtual analyst measures positive assortativity in a network. Does that establish the network has one connected component? No. Mixing patterns do not determine the number of components.",
+    "example": "In an ideal star every edge joins the high-degree center to a degree-one leaf, producing perfectly negative degree mixing under the standard symmetric correlation convention when the center degree exceeds one.",
+    "task": "List endpoint degree pairs for a five-vertex star. Compare with a path graph. Explain why a regular graph can have undefined degree correlation.",
+    "question": "What does negative degree assortativity describe?",
+    "options": [
+      "Tendency toward unlike endpoint degrees",
+      "Absence of all hubs",
+      "Identical degree at every vertex"
+    ],
+    "answer": 0,
+    "why": "A negative correlation reflects unlike endpoint degree pairing.",
+    "objective": "List endpoint degree pairs for a five-vertex star. Explain why a regular graph can have undefined degree correlation.",
+    "misconception": "Assortativity alone does not characterize a network's topology.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "completion-inventory-bullwhip",
+    "title": "Demand forecasting and the bullwhip effect",
+    "level": "Research",
+    "body": "The bullwhip effect describes amplification of order variability as information and ordering decisions propagate upstream through a supply chain. Forecast updating, batching, lead times and reactions to temporary shortages can cause orders to fluctuate more than final consumer demand. One simple diagnostic compares the variance of upstream orders with the variance of downstream demand measured over compatible intervals. A ratio exceeding one indicates amplification in that comparison. It does not identify which mechanism caused it. Information sharing and carefully designed replenishment rules may reduce amplification, while external disruptions and changing demand regimes complicate interpretation.\n\nWorked example: If downstream demand has variance four units squared and upstream orders have variance sixteen, the variance ratio is four.\n\nCase analysis: A fictional supplier observes nearly constant customer purchases but highly irregular retailer orders. Must the upstream pattern reflect equivalent volatility in actual customer demand? No. Replenishment decisions and aggregation can amplify fluctuations independently of purchases.",
+    "example": "If downstream demand has variance four units squared and upstream orders have variance sixteen, the variance ratio is four.",
+    "task": "Calculate the variance ratio. Identify one possible batching mechanism. Specify matched sampling intervals for a comparison.",
+    "question": "What is the amplification ratio in the example?",
+    "options": [
+      "4",
+      "12",
+      "64"
+    ],
+    "answer": 0,
+    "why": "Divide the upstream order variance by the downstream demand variance.",
+    "objective": "Calculate the variance ratio. Specify matched sampling intervals for a comparison.",
+    "misconception": "Order variability is not necessarily customer-demand variability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-euler-polynomial",
+    "title": "Polynomial division and the remainder theorem",
+    "level": "Research",
+    "body": "For a polynomial p(x), division by x−a yields a quotient polynomial q(x) and a constant remainder r such that p(x)=(x−a)q(x)+r. Evaluating at x=a eliminates the product and gives r=p(a). The factor theorem follows: x−a divides p(x) exactly when p(a)=0. This identity avoids full polynomial division when only a remainder or factor check is required. It applies over ordinary polynomial coefficient fields, not to arbitrary nonpolynomial expressions. A root's multiplicity requires additional factorization or derivative information.\n\nWorked example: For p(x)=x³−2x+1, p(1)=0, so x−1 is a factor. At x=2 the remainder on division by x−2 is five.\n\nCase analysis: A virtual algebra checker finds p(3)=0. Does this alone prove that x−3 occurs twice as a factor? No. It establishes at least one factor, not its multiplicity.",
+    "example": "For p(x)=x³−2x+1, p(1)=0, so x−1 is a factor. At x=2 the remainder on division by x−2 is five.",
+    "task": "Evaluate the example at one and two. Divide the polynomial by x−1. Verify the quotient identity by multiplication.",
+    "question": "What is the remainder when x²+1 is divided by x−2?",
+    "options": [
+      "5",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "why": "The remainder equals p(2)=4+1=5.",
+    "objective": "Evaluate the example at one and two. Verify the quotient identity by multiplication.",
+    "misconception": "A zero remainder does not determine root multiplicity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-gram-schmidt",
+    "title": "Gram–Schmidt orthogonalization",
+    "level": "Research",
+    "body": "Gram–Schmidt converts a linearly independent list of vectors in an inner-product space into an orthogonal list spanning the same subspace. Beginning with the first vector, each later vector has its projections onto previously constructed orthogonal vectors subtracted. For a nonzero u, projection of v onto u is (v·u)/(u·u) times u in Euclidean space. Normalizing the resulting vectors gives an orthonormal basis. If the original list is dependent, a residual may be zero and cannot be normalized. Classical floating-point implementations can lose orthogonality for nearly dependent data.\n\nWorked example: For v₁=(1,1) and v₂=(1,0), subtracting half of (1,1) from v₂ produces (0.5,−0.5), orthogonal to v₁.\n\nCase analysis: A virtual procedure obtains a zero residual for a new vector. Can it normalize that residual to a unit vector? No. Zero has no direction and cannot be divided by its norm.",
+    "example": "For v₁=(1,1) and v₂=(1,0), subtracting half of (1,1) from v₂ produces (0.5,−0.5), orthogonal to v₁.",
+    "task": "Compute the projection coefficient. Verify the dot product is zero. Normalize both orthogonal vectors.",
+    "question": "What is the dot product of the two orthogonal example vectors?",
+    "options": [
+      "0",
+      "1",
+      "0.5"
+    ],
+    "answer": 0,
+    "why": "Their coordinate products sum to 0.5−0.5=0.",
+    "objective": "Compute the projection coefficient. Normalize both orthogonal vectors.",
+    "misconception": "Orthogonalization preserves span, not the original vector lengths.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-conditional-expectation",
+    "title": "Conditional expectation and partition averaging",
+    "level": "Research",
+    "body": "Conditional expectation is the mean of a random quantity given specified information. For discrete X and an event A with positive probability, E[X|A] sums each possible value weighted by its conditional probability. If events form a disjoint exhaustive partition, total expectation expresses E[X] as the sum of the conditional means weighted by the probabilities of those events. This allows complicated averages to be decomposed by regimes or subgroups. Conditional means are summaries of distributions rather than guarantees about individuals, and conditioning on a zero-probability event needs a more careful formal definition.\n\nWorked example: A fictional machine has mean output two in a mode occurring 25% of the time and six in its other mode. Overall mean output is 0.25×2+0.75×6=5.\n\nCase analysis: A virtual analyst averages the two mode means without weighting. Will this necessarily recover the overall mean? No. Modes with different probabilities must receive different weights.",
+    "example": "A fictional machine has mean output two in a mode occurring 25% of the time and six in its other mode. Overall mean output is 0.25×2+0.75×6=5.",
+    "task": "Calculate both weighted contributions. Compare with an unweighted mean. Repeat when the first mode occurs 50% of the time.",
+    "question": "What is the overall mean in the example?",
+    "options": [
+      "4",
+      "5",
+      "8"
+    ],
+    "answer": 1,
+    "why": "Weight the conditional means by 0.25 and 0.75.",
+    "objective": "Calculate both weighted contributions. Repeat when the first mode occurs 50% of the time.",
+    "misconception": "Conditional averages need the correct group probabilities.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-chebyshev-bound",
+    "title": "Chebyshev's inequality and distribution-free bounds",
+    "level": "Research",
+    "body": "Chebyshev's inequality bounds the probability that a random variable with finite mean μ and finite variance σ² differs from its mean by at least k standard deviations. For positive k, the probability is at most 1/k² when σ is positive. The result follows from applying Markov's inequality to the nonnegative squared deviation. It does not assume a normal distribution, making it useful when distributional shape is unknown. The resulting bound is often loose and may exceed one for small k, in which case the trivial probability bound is better. It is a guarantee under assumptions, not an estimated exact tail probability.\n\nWorked example: For mean 50 and standard deviation 4, the probability of deviation at least 12 is at most 1/9.\n\nCase analysis: A fictional analyst assumes the Chebyshev bound gives the exact probability of an extreme observation. Is this justified? No. The bound is an upper limit and may be far above the actual probability.",
+    "example": "For mean 50 and standard deviation 4, the probability of deviation at least 12 is at most 1/9.",
+    "task": "Convert a twelve-unit deviation into standard deviations. Calculate the bound. Compare with a three-point distribution having the stated mean and variance.",
+    "question": "What is the bound for deviation at least two standard deviations?",
+    "options": [
+      "1/4",
+      "1/2",
+      "1/8"
+    ],
+    "answer": 0,
+    "why": "Substitute k=2 into 1/k².",
+    "objective": "Convert a twelve-unit deviation into standard deviations. Compare with a three-point distribution having the stated mean and variance.",
+    "misconception": "An upper bound is not necessarily a sharp probability prediction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "completion-power-series-radius",
+    "title": "Power series and radius of convergence",
+    "level": "Research",
+    "body": "A power series centered at a has the form Σ cₙ(x−a)ⁿ. There is a radius of convergence R such that the series converges absolutely for distances less than R and diverges for distances greater than R. Endpoints at distance R must be considered separately. Ratio or root tests often determine the radius when their relevant limits exist. Within the open interval of convergence, power series can generally be differentiated and integrated term by term. The behavior at boundaries need not match behavior strictly inside the interval.\n\nWorked example: The geometric power series Σ xⁿ converges to 1/(1−x) for |x|<1; at x=1 and x=−1 the series does not converge.\n\nCase analysis: A virtual symbolic tool finds a radius of convergence equal to two. Does this determine convergence at both endpoints? No. Each endpoint requires a separate analysis.",
+    "example": "The geometric power series Σ xⁿ converges to 1/(1−x) for |x|<1; at x=1 and x=−1 the series does not converge.",
+    "task": "Identify the common ratio. Derive the open convergence interval. Check both boundary points.",
+    "question": "What is the radius of Σ (x/3)ⁿ?",
+    "options": [
+      "1",
+      "3",
+      "1/3"
+    ],
+    "answer": 1,
+    "why": "The geometric ratio must have magnitude less than one, so |x|<3.",
+    "objective": "Identify the common ratio. Check both boundary points.",
+    "misconception": "A radius does not settle endpoint convergence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-raoult-law",
+    "title": "Raoult's law and ideal solution vapor pressure",
+    "level": "Research",
+    "body": "For a liquid mixture that behaves ideally, Raoult's law relates the partial vapor pressure of component i to its liquid mole fraction xᵢ and pure-component saturation vapor pressure pᵢ*. The relation is pᵢ=xᵢpᵢ* at a specified temperature. Summing partial pressures gives the total vapor pressure under ideal gas assumptions. The vapor composition generally differs from the liquid composition because components can have different pure vapor pressures. Real mixtures may show positive or negative deviations due to intermolecular interactions, and ideal predictions need not describe azeotropes or highly nonideal systems.\n\nWorked example: A liquid mixture with equal mole fractions and pure vapor pressures 20 and 60 kPa has partial pressures 10 and 30 kPa, totaling 40 kPa.\n\nCase analysis: A fictional liquid contains equal amounts of two ideal components with unequal vapor pressures. Must the vapor contain equal mole fractions? No. The more volatile component contributes a larger fraction of the vapor.",
+    "example": "A liquid mixture with equal mole fractions and pure vapor pressures 20 and 60 kPa has partial pressures 10 and 30 kPa, totaling 40 kPa.",
+    "task": "Calculate both partial pressures. Compute total pressure and vapor fractions. Explain the difference between liquid and vapor composition.",
+    "question": "What is the vapor mole fraction of the 60 kPa component in the example?",
+    "options": [
+      "0.75",
+      "0.5",
+      "0.25"
+    ],
+    "answer": 0,
+    "why": "Its partial pressure is thirty of the total forty kilopascals.",
+    "objective": "Calculate both partial pressures. Explain the difference between liquid and vapor composition.",
+    "misconception": "Equal liquid mole fractions do not imply equal vapor mole fractions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-beer-lambert",
+    "title": "Beer–Lambert absorbance and calibration limits",
+    "level": "Research",
+    "body": "The Beer–Lambert relation models absorbance A as εlc for a dilute homogeneous absorbing solution, where ε is molar absorptivity, l is optical path length and c is concentration. Absorbance is defined as the negative base-ten logarithm of transmitted intensity relative to incident intensity. Under suitable conditions, plotting absorbance against concentration gives a linear calibration. Stray light, scattering, chemical association and instrumental limitations can produce deviations. A calibration should use a blank and suitable concentration range rather than assuming the theoretical linear relation is valid at every concentration.\n\nWorked example: For ε=100 L/(mol·cm), l=1 cm and c=0.002 mol/L, predicted absorbance is 0.2.\n\nCase analysis: A virtual spectrometer measures a solution well above its calibration range. Can the linear formula be used without checking for deviations? No. Extrapolation can be unreliable if the instrument or solution departs from the model.",
+    "example": "For ε=100 L/(mol·cm), l=1 cm and c=0.002 mol/L, predicted absorbance is 0.2.",
+    "task": "Calculate the example absorbance. Find the transmittance 10 raised to negative absorbance. Describe why a blank is useful.",
+    "question": "What absorbance is predicted in the example?",
+    "options": [
+      "0.2",
+      "2",
+      "0.02"
+    ],
+    "answer": 0,
+    "why": "Multiply absorptivity, path length and concentration.",
+    "objective": "Calculate the example absorbance. Describe why a blank is useful.",
+    "misconception": "Absorbance is logarithmic in transmittance, not a direct percent of light absorbed.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-electrolysis-charge",
+    "title": "Faraday's laws of electrolysis and charge accounting",
+    "level": "Research",
+    "body": "Electrolysis links the amount of chemical transformation at an electrode to the electric charge transferred through an external circuit. For a constant current I over time t, charge is Q=It. Dividing charge by the Faraday constant, approximately 96485 coulombs per mole of electrons, gives the amount of electrons transferred. A balanced half-reaction specifies how many moles of electrons are required per mole of desired transformation. The ideal calculation assumes all charge drives that reaction; competing reactions reduce current efficiency. Charge accounting alone does not determine electrode kinetics, cell voltage or real product yield.\n\nWorked example: A hypothetical one-electron transformation receiving 964.85 C at perfect current efficiency corresponds to 0.01 mol of transformed species.\n\nCase analysis: A virtual electrochemical cell has competing reactions at the electrode. Does the total transferred charge uniquely determine the desired product amount? No. The fraction of current driving the desired reaction must also be known.",
+    "example": "A hypothetical one-electron transformation receiving 964.85 C at perfect current efficiency corresponds to 0.01 mol of transformed species.",
+    "task": "Compute electron amount for the example. Repeat for a two-electron transformation. Explain how current efficiency changes product yield.",
+    "question": "How many moles of electrons correspond to 964.85 C?",
+    "options": [
+      "0.01",
+      "1",
+      "100"
+    ],
+    "answer": 0,
+    "why": "Divide charge by approximately 96485 C/mol.",
+    "objective": "Compute electron amount for the example. Explain how current efficiency changes product yield.",
+    "misconception": "The ideal charge-to-product relation assumes a specified reaction and current efficiency.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-isotope-abundance",
+    "title": "Isotopic abundance and average atomic mass",
+    "level": "Research",
+    "body": "An element's average atomic mass reflects the weighted mean of its isotope masses in a specified sample. Isotopes of the same element have the same proton number but differ in neutron number. For isotope masses mᵢ and abundance fractions fᵢ, the mean is Σfᵢmᵢ with fractions nonnegative and summing to one. Natural isotope abundances can vary between samples because of physical, chemical or nuclear processes. Mass numbers are integers counting nucleons, whereas precise isotope masses generally are not integers. Using rounded mass numbers can be suitable for an illustrative calculation but not for high-precision work.\n\nWorked example: A fictional element with isotopes of masses ten and twelve units at fractions 0.75 and 0.25 has average mass 10.5 units.\n\nCase analysis: A hypothetical sample has altered isotopic composition after separation. Must its average atomic mass match the original sample exactly? No. Changing isotope fractions can change the weighted average.",
+    "example": "A fictional element with isotopes of masses ten and twelve units at fractions 0.75 and 0.25 has average mass 10.5 units.",
+    "task": "Verify the fractions sum to one. Calculate their weighted mass contributions. Repeat using equal abundances.",
+    "question": "What is the weighted mean in the example?",
+    "options": [
+      "11",
+      "10.5",
+      "12"
+    ],
+    "answer": 1,
+    "why": "The contributions are 7.5 and 3, summing to 10.5.",
+    "objective": "Verify the fractions sum to one. Repeat using equal abundances.",
+    "misconception": "Atomic mass of a mixture is not generally an unweighted isotope average.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "completion-chemical-rate-integral",
+    "title": "Integrated second-order rate laws",
+    "level": "Research",
+    "body": "For a single-reactant reaction with disappearance rate −d[A]/dt=k[A]² and constant positive k, separating variables and integrating gives 1/[A]=1/[A]₀+kt. The reciprocal concentration is therefore linear in time under the stated kinetic model. Its half-life equals 1/(k[A]₀), so unlike ideal first-order decay the half-life depends on the initial concentration. The units of k depend on reaction order; here they are inverse concentration per unit time. Other reactions involving two reactants with unequal starting concentrations may require a different integrated expression.\n\nWorked example: For [A]₀=1 mol/L and k=0.5 L/(mol·s), the modeled concentration after two seconds is 1/(1+1)=0.5 mol/L.\n\nCase analysis: A virtual reaction begins at half the original reactant concentration with unchanged k. Does its second-order half-life remain unchanged? No. The half-life doubles because it is inversely proportional to initial concentration.",
+    "example": "For [A]₀=1 mol/L and k=0.5 L/(mol·s), the modeled concentration after two seconds is 1/(1+1)=0.5 mol/L.",
+    "task": "Derive the reciprocal concentration equation by separation. Calculate concentration after four seconds. Compare half-lives for two initial concentrations.",
+    "question": "What is the half-life in the example?",
+    "options": [
+      "2 s",
+      "1 s",
+      "0.5 s"
+    ],
+    "answer": 0,
+    "why": "Substitute the initial concentration and rate constant into 1/(k[A]₀).",
+    "objective": "Derive the reciprocal concentration equation by separation. Compare half-lives for two initial concentrations.",
+    "misconception": "Not every reaction involving two molecules follows this specific single-reactant rate law.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-strain-gauge",
+    "title": "Strain gauges and resistance-based sensing",
+    "level": "Research",
+    "body": "A resistive strain gauge converts small mechanical deformation into a change in electrical resistance. The gauge factor GF relates fractional resistance change to axial strain ε through ΔR/R≈GF ε under its calibrated operating conditions. Strain is dimensionless, often reported in microstrain, where one microstrain is 10⁻⁶. Bridge circuits can detect the small resistance changes, but temperature dependence, bonding quality and transverse sensitivity may affect measurements. The gauge measures local deformation; inferring stress requires a material model and a suitable understanding of loading geometry.\n\nWorked example: A nominal 120 Ω gauge with factor two experiences 500 microstrain. Predicted resistance change is 120×2×0.0005=0.12 Ω.\n\nCase analysis: A fictional gauge reports local strain on a complex component. Can the reading alone determine the entire component's stress field? No. A local measurement and an appropriate constitutive and structural model are needed.",
+    "example": "A nominal 120 Ω gauge with factor two experiences 500 microstrain. Predicted resistance change is 120×2×0.0005=0.12 Ω.",
+    "task": "Convert 500 microstrain to a fraction. Calculate the resistance change. Identify two sources of measurement error.",
+    "question": "What is the modeled resistance change in the example?",
+    "options": [
+      "0.12 Ω",
+      "12 Ω",
+      "120 Ω"
+    ],
+    "answer": 0,
+    "why": "Convert microstrain to dimensionless strain and multiply by resistance and gauge factor.",
+    "objective": "Convert 500 microstrain to a fraction. Identify two sources of measurement error.",
+    "misconception": "A local strain reading is not a full structural stress analysis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-pwm-average",
+    "title": "Pulse-width modulation and average actuator voltage",
+    "level": "Research",
+    "body": "Pulse-width modulation controls the fraction of each period that a switching signal remains high. Its duty cycle D is the on-time divided by the total period. An ideal signal switching between zero and a fixed supply voltage V has time-average voltage DV over a complete period. Its root-mean-square voltage instead equals V√D, which matters for resistive heating. The response of a motor, filter or other load depends on its dynamics and switching frequency; an average voltage model may omit ripple and losses. Practical switching also involves finite transition times and electromagnetic effects.\n\nWorked example: A 12 V ideal pulse train with duty cycle 0.25 has average voltage 3 V and RMS voltage 6 V.\n\nCase analysis: A virtual engineer assumes a resistive load dissipates the same power at the PWM average as at the actual waveform. Is that generally correct? No. Resistive heating depends on mean squared voltage, so RMS voltage matters.",
+    "example": "A 12 V ideal pulse train with duty cycle 0.25 has average voltage 3 V and RMS voltage 6 V.",
+    "task": "Compute average and RMS voltage. Calculate mean power into a hypothetical 12 Ω resistor. Compare with constant 3 V operation.",
+    "question": "What is the ideal average voltage in the example?",
+    "options": [
+      "3 V",
+      "6 V",
+      "12 V"
+    ],
+    "answer": 0,
+    "why": "Multiply supply voltage by the duty cycle.",
+    "objective": "Compute average and RMS voltage. Compare with constant 3 V operation.",
+    "misconception": "Average voltage and RMS voltage characterize different effects.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-hydraulic-pascal",
+    "title": "Hydraulic force multiplication and displacement",
+    "level": "Research",
+    "body": "Pascal's principle states that a pressure change applied to an enclosed fluid is transmitted throughout the fluid in ideal static conditions. For two pistons at similar elevation with negligible losses, applied pressure F₁/A₁ produces output force F₂=F₁A₂/A₁. If fluid volume is conserved, piston displacements satisfy A₁d₁=A₂d₂. Thus greater force is traded against shorter displacement; ideal work remains equal. Real hydraulic systems may include leakage, fluid compressibility, friction, height differences and pressure limitations. The simple area ratio is not a safe operating specification.\n\nWorked example: A fictional system with areas 2 and 10 cm² and input force 20 N gives ideal output force 100 N and output travel one fifth of input travel.\n\nCase analysis: A virtual designer increases the output piston area without increasing input work. Can the system deliver arbitrarily large output work? No. Ideal force multiplication is accompanied by reduced displacement.",
+    "example": "A fictional system with areas 2 and 10 cm² and input force 20 N gives ideal output force 100 N and output travel one fifth of input travel.",
+    "task": "Compute the output force. Find output displacement for 5 cm input travel. Compare ideal input and output work.",
+    "question": "What is the ideal output force in the example?",
+    "options": [
+      "100 N",
+      "4 N",
+      "20 N"
+    ],
+    "answer": 0,
+    "why": "The area ratio is five, multiplying input force by five.",
+    "objective": "Compute the output force. Compare ideal input and output work.",
+    "misconception": "Hydraulic force multiplication does not create energy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-beam-section",
+    "title": "Second moment of area and section orientation",
+    "level": "Research",
+    "body": "The second moment of area measures how cross-sectional area is distributed about a chosen bending axis. For a rectangle of width b and depth h measured perpendicular to its centroidal bending axis, I=bh³/12. In the linear Euler–Bernoulli model, bending stiffness is EI, so increasing depth can strongly increase stiffness without changing material modulus. Rotating a rectangular section changes its second moment even when its area remains identical. The geometric quantity has units of length to the fourth power and differs from mass moment of inertia. Strength and stability require further loading and material checks.\n\nWorked example: A rectangular cross-section 2 cm wide and 4 cm deep has I=128/12 cm⁴; rotating it gives I=32/12 cm⁴, four times smaller.\n\nCase analysis: A fictional designer rotates a rectangular beam ninety degrees while retaining identical material and area. Must bending stiffness remain unchanged? No. The section's geometric distribution about the bending axis changes.",
+    "example": "A rectangular cross-section 2 cm wide and 4 cm deep has I=128/12 cm⁴; rotating it gives I=32/12 cm⁴, four times smaller.",
+    "task": "Compute the two section moments. Check the length-to-fourth units. Explain why section orientation matters.",
+    "question": "What is the stiffness ratio between the two example orientations at equal E?",
+    "options": [
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 0,
+    "why": "The second moment ratio is 128/32=4.",
+    "objective": "Compute the two section moments. Explain why section orientation matters.",
+    "misconception": "Area alone does not determine bending stiffness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "completion-process-capability",
+    "title": "Process capability and specification limits",
+    "level": "Research",
+    "body": "Process capability compares the variation of a stable manufacturing process with specified engineering tolerance limits. For a process with standard deviation σ and upper and lower specification limits USL and LSL, Cp=(USL−LSL)/(6σ) measures spread relative to tolerance width. Cpk additionally accounts for off-center mean μ by taking the smaller of (USL−μ)/(3σ) and (μ−LSL)/(3σ). These indices require reliable measurement and a stable process; interpreting them as defect probabilities generally needs additional distribution assumptions. Specification limits are design requirements, unlike control limits estimated from observed process behavior.\n\nWorked example: For fictional limits 9 and 11 mm, mean 10 mm and standard deviation 0.2 mm, Cp and Cpk both equal 2/1.2≈1.67.\n\nCase analysis: A virtual process drifts toward the upper specification while its variation is unchanged. Will Cp necessarily reveal the drift? No. Cp uses only specification width and variation; Cpk reflects mean displacement.",
+    "example": "For fictional limits 9 and 11 mm, mean 10 mm and standard deviation 0.2 mm, Cp and Cpk both equal 2/1.2≈1.67.",
+    "task": "Compute both indices for the centered example. Repeat for mean 10.4 mm. Explain the difference between specifications and control limits.",
+    "question": "Which index accounts for mean position?",
+    "options": [
+      "Cpk",
+      "Cp alone",
+      "Neither"
+    ],
+    "answer": 0,
+    "why": "Cpk uses the distance from the mean to the nearest specification boundary.",
+    "objective": "Compute both indices for the centered example. Explain the difference between specifications and control limits.",
+    "misconception": "Capability indices are not substitutes for establishing process stability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-psychological-reactance",
+    "title": "Psychological reactance and perceived autonomy",
+    "level": "Research",
+    "body": "Psychological reactance theory proposes that a perceived threat to a valued behavioral freedom can evoke motivation to restore that freedom. A person might resist a recommendation because it feels coercive rather than because its factual content is false. Reactance is a theoretical construct studied through self-reports, behavior and experimental manipulations; it should not be inferred from every disagreement. The perceived legitimacy of a restriction, importance of freedom and available alternatives can affect responses. Communicators can preserve meaningful choices and explain constraints while maintaining legitimate boundaries. Explaining resistance does not establish that every restriction is unjustified.\n\nWorked example: In a hypothetical learning experiment, two groups receive identical advice, but one receives controlling language and the other receives a choice-supportive explanation.\n\nCase analysis: A virtual tutor assumes every student who rejects a suggestion is experiencing reactance. Is this inference warranted? No. Students may disagree for evidential, practical or other reasons unrelated to perceived freedom.",
+    "example": "In a hypothetical learning experiment, two groups receive identical advice, but one receives controlling language and the other receives a choice-supportive explanation.",
+    "task": "Identify the manipulated feature in the learning example. Specify a possible measure of perceived freedom. List an alternative explanation for resistance.",
+    "question": "What is central to reactance theory?",
+    "options": [
+      "Motivation to restore threatened freedom",
+      "Automatic agreement with authority",
+      "Inability to evaluate evidence"
+    ],
+    "answer": 0,
+    "why": "A perceived threat to behavioral freedom can motivate restoration.",
+    "objective": "Identify the manipulated feature in the learning example. List an alternative explanation for resistance.",
+    "misconception": "Disagreement is not by itself a diagnosis of psychological reactance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-virtue-epistemology",
+    "title": "Virtue epistemology and intellectual character",
+    "level": "Research",
+    "body": "Virtue epistemology studies knowledge and justified belief through intellectual abilities or character traits of the knower. Different approaches emphasize reliable cognitive competences, responsible intellectual motivations, or both. Intellectual courage, humility and conscientiousness can support inquiry when they help people seek evidence and revise error. Yet a person's confidence in their own character does not guarantee that any particular belief is true or justified. Evaluating inquiry requires considering the relation between intellectual conduct, evidence, reliability and the epistemic goal. Excessive caution or misplaced courage can also undermine well-directed inquiry.\n\nWorked example: A fictional investigator publicly corrects a favored conclusion after discovering a measurement error, illustrating responsible intellectual revision rather than mere confidence.\n\nCase analysis: A virtual evaluator trusts a claim solely because its speaker appears intellectually courageous. Does that establish the claim's truth? No. Character may matter to inquiry, but the evidence and competence relevant to the claim still require evaluation.",
+    "example": "A fictional investigator publicly corrects a favored conclusion after discovering a measurement error, illustrating responsible intellectual revision rather than mere confidence.",
+    "task": "Identify the investigator's relevant intellectual trait. Explain why the corrected belief still needs evidence. Compare reliable competence and responsible motivation.",
+    "question": "Which practice best illustrates intellectual conscientiousness?",
+    "options": [
+      "Checking evidence that could overturn a favored belief",
+      "Ignoring counterevidence",
+      "Equating confidence with truth"
+    ],
+    "answer": 0,
+    "why": "Conscientious inquiry includes examining evidence against one's preferred conclusion.",
+    "objective": "Identify the investigator's relevant intellectual trait. Compare reliable competence and responsible motivation.",
+    "misconception": "Intellectual virtue is not infallibility.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-procedural-justice",
+    "title": "Procedural justice and fair decision processes",
+    "level": "Research",
+    "body": "Procedural justice concerns the fairness of the processes through which decisions are made, not only the distribution of their outcomes. Common dimensions include consistency, opportunities for affected people to express their views, impartiality, accurate information and avenues for correction. A fair procedure may support legitimacy even when some participants dislike the result, but fair process does not automatically justify substantively unjust outcomes. Conversely, a favorable result does not demonstrate that its method was fair. Different institutional settings require attention to power, access, applicable rights and the consequences of decisions.\n\nWorked example: A fictional scholarship panel publishes criteria before review, evaluates applications consistently and provides a process for correcting factual mistakes.\n\nCase analysis: A virtual applicant receives a favorable decision made through undisclosed personal favoritism. Does the favorable outcome establish procedural fairness? No. The decision process can be unfair despite benefiting that applicant.",
+    "example": "A fictional scholarship panel publishes criteria before review, evaluates applications consistently and provides a process for correcting factual mistakes.",
+    "task": "Identify three safeguards in the panel example. Explain why outcomes and procedures differ. Propose a transparent appeal mechanism.",
+    "question": "Which feature directly supports procedural fairness?",
+    "options": [
+      "An accessible mechanism to correct factual errors",
+      "Secret criteria changed for each applicant",
+      "Unreviewable personal favoritism"
+    ],
+    "answer": 0,
+    "why": "Correction mechanisms help decisions reflect accurate information and accountable procedure.",
+    "objective": "Identify three safeguards in the panel example. Propose a transparent appeal mechanism.",
+    "misconception": "Fair outcomes and fair procedures are distinct evaluative dimensions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-moral-responsibility-control",
+    "title": "Control conditions and moral responsibility",
+    "level": "Research",
+    "body": "Philosophical accounts of moral responsibility often ask what kind of control an agent must possess to be appropriately praised or blamed. Some accounts emphasize the availability of alternative possibilities, while others focus on the actual mechanism by which the person acted and its responsiveness to reasons. Knowledge, coercion, incapacity and foreseeability may also influence assessments. There is no universally accepted single control condition; philosophical disagreement concerns both its necessity and interpretation. Evaluating a case therefore requires distinguishing causal involvement from moral responsibility and specifying the normative assumptions used in the judgment.\n\nWorked example: A fictional worker follows an instruction under a credible threat, raising questions about whether the action reflects sufficiently free and reason-responsive agency.\n\nCase analysis: A virtual assessor observes that a person causally contributed to an outcome. Does causal contribution alone establish full moral responsibility? No. Knowledge, control and coercion may alter responsibility under different accounts.",
+    "example": "A fictional worker follows an instruction under a credible threat, raising questions about whether the action reflects sufficiently free and reason-responsive agency.",
+    "task": "Identify the agent's options and constraints. Distinguish causation from responsibility. Compare alternative-possibility and reasons-responsive analyses.",
+    "question": "Which question directly concerns a control condition?",
+    "options": [
+      "Could the agent respond to relevant reasons under the account?",
+      "Was the outcome numerically large?",
+      "Did someone else observe the event?"
+    ],
+    "answer": 0,
+    "why": "Reasons-responsiveness is one influential approach to the relevant kind of control.",
+    "objective": "Identify the agent's options and constraints. Compare alternative-possibility and reasons-responsive analyses.",
+    "misconception": "Causal participation is not identical to full moral responsibility.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "completion-cognitive-dissonance",
+    "title": "Cognitive dissonance and belief revision",
+    "level": "Research",
+    "body": "Cognitive dissonance theory proposes that psychologically inconsistent cognitions can produce discomfort and motivate changes that reduce inconsistency. People may change behavior, revise beliefs, add justifying cognitions or reinterpret the importance of a conflict. The theory does not say that inconsistency always produces the same response, and the construct must be assessed through appropriate evidence rather than assumed from observed behavior alone. Belief revision motivated by discomfort may differ from revision driven by strong new evidence, although both mechanisms can coexist. A good inquiry design distinguishes these explanations through specific predictions.\n\nWorked example: A hypothetical learner values accuracy but submits an unchecked answer, then either corrects the error or rationalizes that checking never mattered.\n\nCase analysis: A virtual observer sees someone change an opinion after encountering reliable evidence. Must this be an attempt to reduce cognitive dissonance? No. Evidence-based revision can occur without the proposed dissonance mechanism.",
+    "example": "A hypothetical learner values accuracy but submits an unchecked answer, then either corrects the error or rationalizes that checking never mattered.",
+    "task": "Identify the potentially inconsistent cognitions. Describe two possible responses. Propose evidence distinguishing rationalization from evidence-based revision.",
+    "question": "Which response could reduce dissonance in the learner example?",
+    "options": [
+      "Correcting the inconsistent behavior",
+      "Making the original contradiction logically necessary",
+      "Eliminating all possible evidence"
+    ],
+    "answer": 0,
+    "why": "Changing behavior can reduce the conflict between behavior and an endorsed standard.",
+    "objective": "Identify the potentially inconsistent cognitions. Propose evidence distinguishing rationalization from evidence-based revision.",
+    "misconception": "Not all belief change reflects cognitive dissonance.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "reason": "Argument evaluation and intellectual revision",
+  "systems": "Network structure and feedback dynamics",
+  "quant": "Algebraic and probabilistic methods",
+  "science": "Solution chemistry and quantitative measurement",
+  "build": "Engineering measurement and design",
+  "human": "Moral psychology and intellectual agency"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
