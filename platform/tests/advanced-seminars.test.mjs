@@ -63,7 +63,6 @@ test("Intellectual development modules have valid unique curriculum links and si
  for(const m of modules){assert.ok(ids.has(m.lesson),m.lesson);assert.equal(m.options.length,3);assert.equal(new Set(m.options).size,3);assert.ok(Number.isInteger(m.answer)&&m.answer>=0&&m.answer<3);assert.ok(m.evidence.length>=2);for(const k of ["scenario","explanation","reason","transfer","criteria"])assert.ok(m[k].length>30,m.lesson+" "+k)}
 });
 
-test("Academic library has 26 distinct HTTPS links mapped to lessons in twelve disciplines",()=>{const rows=JSON.parse(readFileSync(new URL("../src/ui/advanced-resources.json",import.meta.url),"utf8"));assert.equal(rows.length,26);assert.equal(new Set(rows.map(r=>r.url)).size,26);assert.equal(new Set(rows.map(r=>r.domain)).size,12);for(const r of rows){assert.ok(ids.has(r.lesson),r.lesson);assert.equal(new URL(r.url).protocol,"https:");assert.ok(r.publisher&&r.activity&&r.checked&&r.access)}});
 
 test("Eight new laboratory formulas match independent benchmarks",()=>{
  const l=model("methods-likelihood-ratios");close(l.evaluate(20,4)[0],50);close(l.evaluate(20,1)[0],20);
@@ -76,4 +75,6 @@ test("Eight new laboratory formulas match independent benchmarks",()=>{
  const b=model("methods-contribution-margin");close(b.evaluate(20,4)[0],200);close(b.evaluate(20,4)[1],200);assert.ok(b.evaluate(60,10)[0]<b.evaluate(60,10)[1]);
 });
 
-test("Theoretical chapters and further-reading destinations match one-to-one across twelve disciplines",()=>{const chapters=seminars.chapters.filter(c=>c.id.startsWith("theory-"));const resources=JSON.parse(readFileSync(new URL("../src/ui/advanced-resources.json",import.meta.url),"utf8")).filter(r=>r.lesson.startsWith("theory-"));assert.equal(chapters.length,12);assert.equal(resources.length,12);assert.equal(new Set(chapters.map(c=>c.field)).size,12);assert.deepEqual(chapters.map(c=>c.id).sort(),resources.map(r=>r.lesson).sort());for(const c of chapters){const resource=resources.find(r=>r.lesson===c.id);assert.equal(c.field,resource.domain);assert.ok(c.exercise.length>35&&c.answer.length>35);assert.ok(c.sections.every(s=>s.text.split(/\s+/).length>=65));}});
+test("Twelve original theoretical chapters cover twelve disciplines",()=>{const chapters=seminars.chapters.filter(c=>c.id.startsWith("theory-"));assert.equal(chapters.length,12);assert.equal(new Set(chapters.map(c=>c.field)).size,12);for(const c of chapters){assert.ok(ids.has(c.id));assert.ok(c.exercise.length>35&&c.answer.length>35);assert.ok(c.sections.every(s=>s.text.split(/\s+/).length>=65));}});
+
+test("Advanced is self-contained and exposes six original curriculum gateways",()=>{const academy=readFileSync(new URL("../src/ui/Academy.tsx",import.meta.url),"utf8");const experience=readFileSync(new URL("../src/ui/AdvancedExperience.tsx",import.meta.url),"utf8");assert.doesNotMatch(academy,/AcademicResources|LessonResources|AdvancedResources/);assert.equal((experience.match(/id:"advanced-/g)||[]).length,6);assert.match(academy,/item\.academy==="junior"&&item\.reference/);});

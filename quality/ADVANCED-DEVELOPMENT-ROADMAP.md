@@ -6,7 +6,6 @@
 - 30 extended introductory chapters; 22 seminar models with observation ledgers.
 - 24 evidence investigations; 12 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
-- 26 curated external destinations across 12 disciplines (official source pages located on 2026-12-02; no copied material).
 - Curriculum Evidence Map counts existing lesson checks and notes; not a competency assessment.
 
 ## Release gates
@@ -22,12 +21,10 @@ Each candidate must pass both release workflows, both static export targets, liv
 | Seminar models | 22 | 50 | 28 |
 | Evidence investigations | 24 | 100 | 76 |
 | Interdisciplinary capstones | 12 | 50 | 38 |
-| Curated resource destinations | 26 | 1000 | 974 |
 
-Next increment: deeper investigations and capstones linked to the theoretical foundations, alongside additional curriculum and model expansion. Do not count reused links or generated variants as independent authored resources. The numeric register tracks candidate inventory, not publication or institutional accreditation.
+Next increment: deeper investigations and capstones linked to the theoretical foundations, alongside additional curriculum and model expansion. Origin Advanced is the learning source; do not add an external academic resource directory or count generated variants as authored courses. The numeric register tracks candidate inventory, not publication or institutional accreditation.
 
 - Expand to the aspirational 500 lessons, 100 chapters, 50 seminar models, 100 extended investigations and 50 capstones with substantive authored content, not generated variants counted as courses.
-- Curriculum-mapped library: target 1,000 actually verified resources, license and link review, no invented references or implied endorsements.
 - Research apprenticeship: further guided studies, reproducibility packets, ethical review and feedback.
 - Competency assessment: meaningful performance evidence, transparent criteria, independent review; no intelligence, accreditation or professional credential claims.
 - Commercial foundation: assess secure accounts, progress sync, privacy and institutional management separately. No credentials, new payment systems or paid infrastructure without authorization.
