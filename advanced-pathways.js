@@ -7441,11 +7441,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Write two interpretations of a sentence containing all and not. Construct a mixed population separating them. Identify the interpretation supported by the report.",
     "question": "Which statement is equivalent to ¬∀x P(x) in classical logic?",
     "options": [
-      "∃x ¬P(x)",
       "∀x ¬P(x)",
+      "∃x ¬P(x)",
       "¬∃x P(x)"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Negating a universal yields an existential counterexample.",
     "objective": "Write two interpretations of a sentence containing all and not. Identify the interpretation supported by the report.",
     "misconception": "Negating all is not the same as negating each.",
@@ -7461,11 +7461,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw the mammal argument with two linked premises. Draw two independent reports as convergent support. Identify where a factual objection would attach.",
     "question": "Which structure requires premises to work together?",
     "options": [
-      "Linked support",
       "Independent convergence",
-      "An unsupported claim"
+      "An unsupported claim",
+      "Linked support"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Linked premises jointly provide the intended inference.",
     "objective": "Draw the mammal argument with two linked premises. Identify where a factual objection would attach.",
     "misconception": "A visually elaborate argument map does not prove the claims.",
@@ -7501,11 +7501,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Write the bird default and its penguin exception. Distinguish the default from a universal implication. Describe how the conclusion changes after new evidence.",
     "question": "What distinguishes defeasible reasoning?",
     "options": [
-      "Relevant new information can withdraw a conclusion",
       "Every inference is irreversible",
+      "Relevant new information can withdraw a conclusion",
       "All defaults are universal laws"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Defaults are revisable when exceptions or stronger reasons arise.",
     "objective": "Write the bird default and its penguin exception. Describe how the conclusion changes after new evidence.",
     "misconception": "A default is not a deductive guarantee.",
@@ -7521,11 +7521,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw the square and add a diagonal. Compute each degree. Find an open traversal beginning and ending at the odd vertices.",
     "question": "Which condition is required for an undirected Eulerian circuit?",
     "options": [
-      "All nonisolated vertices have even degree",
       "All edges have equal length",
-      "Every vertex has degree one"
+      "Every vertex has degree one",
+      "All nonisolated vertices have even degree"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "A closed edge traversal pairs incident edges at each vertex.",
     "objective": "Draw the square and add a diagonal. Find an open traversal beginning and ending at the odd vertices.",
     "misconception": "Eulerian edge coverage is not Hamiltonian vertex coverage.",
@@ -7561,11 +7561,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the first two moments of the example intervals. Evaluate the residual-time formula. Compare with fixed intervals of two minutes.",
     "question": "What is mean residual waiting time for fixed intervals of four minutes?",
     "options": [
-      "2 minutes",
       "4 minutes",
+      "2 minutes",
       "8 minutes"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "With constant interval length, a random arrival is uniformly located within the interval.",
     "objective": "Compute the first two moments of the example intervals. Compare with fixed intervals of two minutes.",
     "misconception": "Sampling at random times differs from sampling at event boundaries.",
@@ -7581,11 +7581,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "List endpoint degree pairs for a five-vertex star. Compare with a path graph. Explain why a regular graph can have undefined degree correlation.",
     "question": "What does negative degree assortativity describe?",
     "options": [
-      "Tendency toward unlike endpoint degrees",
       "Absence of all hubs",
-      "Identical degree at every vertex"
+      "Identical degree at every vertex",
+      "Tendency toward unlike endpoint degrees"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "A negative correlation reflects unlike endpoint degree pairing.",
     "objective": "List endpoint degree pairs for a five-vertex star. Explain why a regular graph can have undefined degree correlation.",
     "misconception": "Assortativity alone does not characterize a network's topology.",
@@ -7621,11 +7621,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Evaluate the example at one and two. Divide the polynomial by x−1. Verify the quotient identity by multiplication.",
     "question": "What is the remainder when x²+1 is divided by x−2?",
     "options": [
-      "5",
       "3",
+      "5",
       "0"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The remainder equals p(2)=4+1=5.",
     "objective": "Evaluate the example at one and two. Verify the quotient identity by multiplication.",
     "misconception": "A zero remainder does not determine root multiplicity.",
@@ -7641,11 +7641,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the projection coefficient. Verify the dot product is zero. Normalize both orthogonal vectors.",
     "question": "What is the dot product of the two orthogonal example vectors?",
     "options": [
-      "0",
       "1",
-      "0.5"
+      "0.5",
+      "0"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Their coordinate products sum to 0.5−0.5=0.",
     "objective": "Compute the projection coefficient. Normalize both orthogonal vectors.",
     "misconception": "Orthogonalization preserves span, not the original vector lengths.",
@@ -7661,11 +7661,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Calculate both weighted contributions. Compare with an unweighted mean. Repeat when the first mode occurs 50% of the time.",
     "question": "What is the overall mean in the example?",
     "options": [
-      "4",
       "5",
+      "4",
       "8"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "Weight the conditional means by 0.25 and 0.75.",
     "objective": "Calculate both weighted contributions. Repeat when the first mode occurs 50% of the time.",
     "misconception": "Conditional averages need the correct group probabilities.",
@@ -7681,11 +7681,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Convert a twelve-unit deviation into standard deviations. Calculate the bound. Compare with a three-point distribution having the stated mean and variance.",
     "question": "What is the bound for deviation at least two standard deviations?",
     "options": [
-      "1/4",
       "1/2",
+      "1/4",
       "1/8"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Substitute k=2 into 1/k².",
     "objective": "Convert a twelve-unit deviation into standard deviations. Compare with a three-point distribution having the stated mean and variance.",
     "misconception": "An upper bound is not necessarily a sharp probability prediction.",
@@ -7702,10 +7702,10 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "question": "What is the radius of Σ (x/3)ⁿ?",
     "options": [
       "1",
-      "3",
-      "1/3"
+      "1/3",
+      "3"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "The geometric ratio must have magnitude less than one, so |x|<3.",
     "objective": "Identify the common ratio. Check both boundary points.",
     "misconception": "A radius does not settle endpoint convergence.",
@@ -7741,11 +7741,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Calculate the example absorbance. Find the transmittance 10 raised to negative absorbance. Describe why a blank is useful.",
     "question": "What absorbance is predicted in the example?",
     "options": [
-      "0.2",
       "2",
+      "0.2",
       "0.02"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Multiply absorptivity, path length and concentration.",
     "objective": "Calculate the example absorbance. Describe why a blank is useful.",
     "misconception": "Absorbance is logarithmic in transmittance, not a direct percent of light absorbed.",
@@ -7761,11 +7761,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute electron amount for the example. Repeat for a two-electron transformation. Explain how current efficiency changes product yield.",
     "question": "How many moles of electrons correspond to 964.85 C?",
     "options": [
-      "0.01",
       "1",
-      "100"
+      "100",
+      "0.01"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Divide charge by approximately 96485 C/mol.",
     "objective": "Compute electron amount for the example. Explain how current efficiency changes product yield.",
     "misconception": "The ideal charge-to-product relation assumes a specified reaction and current efficiency.",
@@ -7781,11 +7781,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Verify the fractions sum to one. Calculate their weighted mass contributions. Repeat using equal abundances.",
     "question": "What is the weighted mean in the example?",
     "options": [
-      "11",
       "10.5",
+      "11",
       "12"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "The contributions are 7.5 and 3, summing to 10.5.",
     "objective": "Verify the fractions sum to one. Repeat using equal abundances.",
     "misconception": "Atomic mass of a mixture is not generally an unweighted isotope average.",
@@ -7801,11 +7801,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Derive the reciprocal concentration equation by separation. Calculate concentration after four seconds. Compare half-lives for two initial concentrations.",
     "question": "What is the half-life in the example?",
     "options": [
-      "2 s",
       "1 s",
+      "2 s",
       "0.5 s"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Substitute the initial concentration and rate constant into 1/(k[A]₀).",
     "objective": "Derive the reciprocal concentration equation by separation. Compare half-lives for two initial concentrations.",
     "misconception": "Not every reaction involving two molecules follows this specific single-reactant rate law.",
@@ -7821,11 +7821,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Convert 500 microstrain to a fraction. Calculate the resistance change. Identify two sources of measurement error.",
     "question": "What is the modeled resistance change in the example?",
     "options": [
-      "0.12 Ω",
       "12 Ω",
-      "120 Ω"
+      "120 Ω",
+      "0.12 Ω"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Convert microstrain to dimensionless strain and multiply by resistance and gauge factor.",
     "objective": "Convert 500 microstrain to a fraction. Identify two sources of measurement error.",
     "misconception": "A local strain reading is not a full structural stress analysis.",
@@ -7861,11 +7861,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the output force. Find output displacement for 5 cm input travel. Compare ideal input and output work.",
     "question": "What is the ideal output force in the example?",
     "options": [
-      "100 N",
       "4 N",
+      "100 N",
       "20 N"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The area ratio is five, multiplying input force by five.",
     "objective": "Compute the output force. Compare ideal input and output work.",
     "misconception": "Hydraulic force multiplication does not create energy.",
@@ -7881,11 +7881,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the two section moments. Check the length-to-fourth units. Explain why section orientation matters.",
     "question": "What is the stiffness ratio between the two example orientations at equal E?",
     "options": [
-      "4",
       "2",
-      "1"
+      "1",
+      "4"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "The second moment ratio is 128/32=4.",
     "objective": "Compute the two section moments. Explain why section orientation matters.",
     "misconception": "Area alone does not determine bending stiffness.",
@@ -7921,11 +7921,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Identify the manipulated feature in the learning example. Specify a possible measure of perceived freedom. List an alternative explanation for resistance.",
     "question": "What is central to reactance theory?",
     "options": [
-      "Motivation to restore threatened freedom",
       "Automatic agreement with authority",
+      "Motivation to restore threatened freedom",
       "Inability to evaluate evidence"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "A perceived threat to behavioral freedom can motivate restoration.",
     "objective": "Identify the manipulated feature in the learning example. List an alternative explanation for resistance.",
     "misconception": "Disagreement is not by itself a diagnosis of psychological reactance.",
@@ -7941,11 +7941,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Identify the investigator's relevant intellectual trait. Explain why the corrected belief still needs evidence. Compare reliable competence and responsible motivation.",
     "question": "Which practice best illustrates intellectual conscientiousness?",
     "options": [
-      "Checking evidence that could overturn a favored belief",
       "Ignoring counterevidence",
-      "Equating confidence with truth"
+      "Equating confidence with truth",
+      "Checking evidence that could overturn a favored belief"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Conscientious inquiry includes examining evidence against one's preferred conclusion.",
     "objective": "Identify the investigator's relevant intellectual trait. Compare reliable competence and responsible motivation.",
     "misconception": "Intellectual virtue is not infallibility.",
@@ -7981,11 +7981,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Identify the agent's options and constraints. Distinguish causation from responsibility. Compare alternative-possibility and reasons-responsive analyses.",
     "question": "Which question directly concerns a control condition?",
     "options": [
-      "Could the agent respond to relevant reasons under the account?",
       "Was the outcome numerically large?",
+      "Could the agent respond to relevant reasons under the account?",
       "Did someone else observe the event?"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Reasons-responsiveness is one influential approach to the relevant kind of control.",
     "objective": "Identify the agent's options and constraints. Compare alternative-possibility and reasons-responsive analyses.",
     "misconception": "Causal participation is not identical to full moral responsibility.",
@@ -8001,11 +8001,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Identify the potentially inconsistent cognitions. Describe two possible responses. Propose evidence distinguishing rationalization from evidence-based revision.",
     "question": "Which response could reduce dissonance in the learner example?",
     "options": [
-      "Correcting the inconsistent behavior",
       "Making the original contradiction logically necessary",
-      "Eliminating all possible evidence"
+      "Eliminating all possible evidence",
+      "Correcting the inconsistent behavior"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Changing behavior can reduce the conflict between behavior and an endorsed standard.",
     "objective": "Identify the potentially inconsistent cognitions. Propose evidence distinguishing rationalization from evidence-based revision.",
     "misconception": "Not all belief change reflects cognitive dissonance.",
@@ -8072,11 +8072,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw a node with separators 20 and 50. Route keys 10, 35 and 70. Explain how a full node can split.",
     "question": "Which feature distinguishes a B-tree from a binary search tree?",
     "options": [
-      "Multiple separators and potentially many children per node",
       "Unordered keys in every node",
-      "No balancing requirement"
+      "No balancing requirement",
+      "Multiple separators and potentially many children per node"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "A B-tree partitions the key space into multiple intervals at each internal node.",
     "objective": "Draw a node with separators 20 and 50. Explain how a full node can split.",
     "misconception": "B-tree terminology and occupancy bounds vary by implementation.",
@@ -8092,11 +8092,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Trace the queue from A. Record distance and predecessor values. Reconstruct a shortest path to D.",
     "question": "What is D's unweighted distance from A in the example?",
     "options": [
-      "1",
       "2",
+      "1",
       "3"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "The route A–C–D has two edges and no direct A–D edge exists.",
     "objective": "Trace the queue from A. Reconstruct a shortest path to D.",
     "misconception": "Breadth-first search is not a general weighted shortest-path algorithm.",
@@ -8112,11 +8112,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Trace discovery and finish times for the example. Mark the active stack at each step. Explain why C→A proves a cycle.",
     "question": "Which edge establishes a directed cycle in the stated DFS method?",
     "options": [
-      "An edge to an active ancestor",
       "Any edge to any discovered vertex",
+      "An edge to an active ancestor",
       "An edge to a newly discovered child"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "An active ancestor has an existing directed DFS path to the current vertex.",
     "objective": "Trace discovery and finish times for the example. Explain why C→A proves a cycle.",
     "misconception": "A visited mark alone cannot distinguish directed back edges from all other edges.",
@@ -8133,10 +8133,10 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "question": "What is the shortest A-to-B cost in the example?",
     "options": [
       "5",
-      "3",
-      "2"
+      "2",
+      "3"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "The route through C costs one plus two.",
     "objective": "Initialize the tentative distances. Trace the improvement to B.",
     "misconception": "Dijkstra requires nonnegative edge weights for its standard guarantee.",
@@ -8172,11 +8172,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Color a four-cycle. Attempt to color a triangle. Identify the exact conflicting edge.",
     "question": "Which cycle is incompatible with bipartiteness?",
     "options": [
-      "A three-edge cycle",
       "A four-edge cycle",
+      "A three-edge cycle",
       "A six-edge cycle"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Alternating two colors around an odd cycle returns to a conflicting color.",
     "objective": "Color a four-cycle. Identify the exact conflicting edge.",
     "misconception": "The absence of conflicts in one connected component does not certify every component.",
@@ -8193,10 +8193,10 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "question": "What is the longest proper border length of ABAB?",
     "options": [
       "1",
-      "2",
-      "4"
+      "4",
+      "2"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "AB appears as both a proper prefix and suffix.",
     "objective": "List the proper prefixes of ABAB. Build the prefix-length table for A, AB, ABA and ABAB.",
     "misconception": "A proper prefix cannot be the entire string.",
@@ -8232,11 +8232,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Trace both transactions' reads. Trace their separate writes. Check the availability invariant after both commit.",
     "question": "What does serializability require?",
     "options": [
-      "Equivalence to some serial transaction execution",
       "Every operation completes simultaneously",
+      "Equivalence to some serial transaction execution",
       "All transactions modify the same record"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Serializable outcomes preserve the effect of a valid serial ordering.",
     "objective": "Trace both transactions' reads. Check the availability invariant after both commit.",
     "misconception": "Absence of same-row write conflicts does not guarantee serializability.",
@@ -8252,11 +8252,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Calculate the series equivalent stiffness. Find extension under a 20 N force. Compare with the parallel configuration.",
     "question": "What is the parallel stiffness in the example?",
     "options": [
-      "300 N/m",
       "200/3 N/m",
-      "150 N/m"
+      "150 N/m",
+      "300 N/m"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Parallel forces add at the same displacement, so the stiffnesses sum.",
     "objective": "Calculate the series equivalent stiffness. Compare with the parallel configuration.",
     "misconception": "Static equivalent stiffness does not determine every distributed dynamic mode.",
@@ -8312,11 +8312,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Convert microcoulombs to coulombs. Compute energy change and field work. Repeat for a negative charge.",
     "question": "What is the energy change in the example?",
     "options": [
-      "10 μJ",
       "2.5 μJ",
-      "−10 μJ"
+      "−10 μJ",
+      "10 μJ"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Multiply the positive charge by the five-volt increase.",
     "objective": "Convert microcoulombs to coulombs. Repeat for a negative charge.",
     "misconception": "Electric potential and charge potential energy are not interchangeable.",
@@ -8332,11 +8332,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Choose a loop direction. Write the signed loop equation. Solve for current and both drops.",
     "question": "What is the drop across the 4 Ω resistor?",
     "options": [
-      "4 V",
       "8 V",
+      "4 V",
       "12 V"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "Current two amperes times four ohms gives eight volts.",
     "objective": "Choose a loop direction. Solve for current and both drops.",
     "misconception": "Loop equations require consistent orientation and all relevant electromotive forces.",
@@ -8352,11 +8352,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Calculate the voltage ratio. Compare currents under an ideal equal-power assumption. Explain why changing flux matters.",
     "question": "What is the ideal voltage ratio for the example?",
     "options": [
-      "2",
       "1/2",
+      "2",
       "1"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The secondary-to-primary turns ratio is two hundred divided by one hundred.",
     "objective": "Calculate the voltage ratio. Explain why changing flux matters.",
     "misconception": "Transformer ratios assume ideal coupling and an appropriate varying input.",
@@ -8372,11 +8372,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the example entropy change. Reverse the reversible transfer and find its sign. Explain why system and total entropy differ.",
     "question": "What is the entropy increase in the example?",
     "options": [
-      "2 J/K",
       "180000 J/K",
-      "0.5 J/K"
+      "0.5 J/K",
+      "2 J/K"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Divide reversible heat received by the absolute temperature.",
     "objective": "Compute the example entropy change. Explain why system and total entropy differ.",
     "misconception": "Irreversible entropy changes cannot always be computed from actual heat divided by one temperature.",
@@ -8392,11 +8392,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the amplitude coefficient. Square it for reflected intensity fraction. Reverse the media and compare coefficient sign.",
     "question": "What fraction of incident intensity is reflected in the example?",
     "options": [
-      "0.5",
       "0.25",
+      "0.5",
       "0.75"
     ],
-    "answer": 1,
+    "answer": 0,
     "why": "Square the pressure amplitude reflection coefficient of one half.",
     "objective": "Compute the amplitude coefficient. Reverse the media and compare coefficient sign.",
     "misconception": "Pressure amplitude fraction and reflected intensity fraction are not the same.",
@@ -8413,10 +8413,10 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "question": "What is the shift at 180 degrees?",
     "options": [
       "Zero",
-      "One Compton wavelength",
-      "Two Compton wavelengths"
+      "Two Compton wavelengths",
+      "One Compton wavelength"
     ],
-    "answer": 2,
+    "answer": 1,
     "why": "The cosine of 180 degrees is minus one, making the factor two.",
     "objective": "Evaluate the angle factor at zero and ninety degrees. Explain the significance of photon momentum.",
     "misconception": "The formula assumes a free target electron initially at rest.",
@@ -8433,10 +8433,10 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "question": "What happens to wavelength when momentum triples?",
     "options": [
       "It triples",
-      "It becomes one third as large",
-      "It remains unchanged"
+      "It remains unchanged",
+      "It becomes one third as large"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "Wavelength is inversely proportional to momentum.",
     "objective": "Write the nonrelativistic wavelength expression. Identify why a relativistic correction can matter.",
     "misconception": "Matter-wave wavelength is not a particle's physical diameter.",
@@ -8452,11 +8452,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute γ for 0.6c. Calculate laboratory elapsed time. Explain which clock measures proper time.",
     "question": "What is laboratory elapsed time in the example?",
     "options": [
+      "5 s",
       "3.2 s",
-      "4 s",
-      "5 s"
+      "4 s"
     ],
-    "answer": 2,
+    "answer": 0,
     "why": "Multiply four seconds by the Lorentz factor 1.25.",
     "objective": "Compute γ for 0.6c. Explain which clock measures proper time.",
     "misconception": "Proper time refers to the events along the clock's worldline.",
@@ -8479,11 +8479,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw three homologous pairs before replication. Represent homolog separation in meiosis I. Represent sister-chromatid separation in meiosis II.",
     "question": "How many chromosomes are in a normal gamete when 2n=6?",
     "options": [
-      "3",
       "6",
+      "3",
       "12"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Meiosis reduces the diploid set number from two to one.",
     "objective": "Draw three homologous pairs before replication. Represent sister-chromatid separation in meiosis II.",
     "misconception": "DNA replication is not equivalent to a change in ploidy.",
@@ -8499,11 +8499,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw a promoter, operator and downstream genes. Compare four glucose-lactose conditions. Identify where repression and activation act.",
     "question": "What does operator-bound lac repressor primarily do?",
     "options": [
-      "Inhibits transcription initiation",
       "Copies DNA into protein",
-      "Separates chromosomes"
+      "Separates chromosomes",
+      "Inhibits transcription initiation"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "The repressor restricts expression by binding regulatory DNA.",
     "objective": "Draw a promoter, operator and downstream genes. Identify where repression and activation act.",
     "misconception": "The lac operon is not controlled by lactose alone.",
@@ -8539,11 +8539,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Write the equilibrium binding expression. Calculate occupancy at 2 and 6 nM for Kd=2 nM. Compare with Kd=6 nM at the same concentrations.",
     "question": "What is occupancy when free ligand equals Kd in the simple model?",
     "options": [
-      "0.5",
       "0.25",
+      "0.5",
       "1"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The denominator is twice the numerator.",
     "objective": "Write the equilibrium binding expression. Compare with Kd=6 nM at the same concentrations.",
     "misconception": "Affinity and avidity are distinct binding concepts.",
@@ -8559,11 +8559,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw the two activation levels. Calculate output if each intermediate modifies three substrates. Identify one process that could limit amplification.",
     "question": "What is the illustrative total number of modifications?",
     "options": [
-      "20",
       "9",
-      "5"
+      "5",
+      "20"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Multiply five intermediates by four modifications per intermediate.",
     "objective": "Draw the two activation levels. Identify one process that could limit amplification.",
     "misconception": "Signal amplification does not imply unbounded or linear response.",
@@ -8620,10 +8620,10 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "question": "What is the modeled nonzero equilibrium occupancy in the example?",
     "options": [
       "0.25",
-      "0.75",
-      "1.33"
+      "1.33",
+      "0.75"
     ],
-    "answer": 1,
+    "answer": 2,
     "why": "Subtract the extinction-to-colonization ratio of one quarter from one.",
     "objective": "Solve the equilibrium equation. Explain what occurs when e exceeds c.",
     "misconception": "Stable patch occupancy need not imply stable occupancy of each patch.",
@@ -8659,11 +8659,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Define a limiting resource and competitor density. Explain mutual invasibility. Identify one coexistence mechanism omitted from a constant homogeneous model.",
     "question": "What is a useful diagnostic of coexistence in the stated simple competition model?",
     "options": [
-      "Each species can increase when rare in the other's equilibrium",
       "Both species have identical names",
+      "Each species can increase when rare in the other's equilibrium",
       "The combined density is always zero"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Mutual invasibility is a diagnostic of stable coexistence in this simple setting.",
     "objective": "Define a limiting resource and competitor density. Identify one coexistence mechanism omitted from a constant homogeneous model.",
     "misconception": "Resource overlap alone does not establish inevitable exclusion.",
@@ -8679,11 +8679,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Sum the inputs and outputs separately. Compute the storage change. Identify one omitted flux that might matter.",
     "question": "What is the storage increase in the example?",
     "options": [
-      "6 mm",
       "14 mm",
-      "40 mm"
+      "40 mm",
+      "6 mm"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Total inputs are forty millimetres and outputs are thirty-four.",
     "objective": "Sum the inputs and outputs separately. Identify one omitted flux that might matter.",
     "misconception": "An unchanged storage volume does not imply absent water fluxes.",
@@ -8719,11 +8719,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Explain why temperatures must use kelvins. Calculate θ at the reference pressure. Compare two parcels at equal temperature but different pressure.",
     "question": "What happens to θ for ideal reversible dry adiabatic motion?",
     "options": [
-      "It stays constant",
       "It always doubles",
+      "It stays constant",
       "It becomes zero"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Potential temperature is defined through a reversible dry adiabatic transformation to the reference pressure.",
     "objective": "Explain why temperatures must use kelvins. Compare two parcels at equal temperature but different pressure.",
     "misconception": "Actual temperature and potential temperature are distinct variables.",
@@ -8739,11 +8739,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Convert evaporation depth or mass to mass flux. Calculate the latent energy transfer. Explain why surface drying can change the flux.",
     "question": "What is the mean latent heat flux in the example?",
     "options": [
-      "250 W/m²",
       "25 W/m²",
-      "2500 W/m²"
+      "2500 W/m²",
+      "250 W/m²"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Divide the latent energy per square metre by the elapsed seconds.",
     "objective": "Convert evaporation depth or mass to mass flux. Explain why surface drying can change the flux.",
     "misconception": "Latent heat flux depends on phase-change rate, not temperature alone.",
@@ -8779,11 +8779,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Compute the transport magnitude. Draw the integrated direction in each hemisphere. Explain why the equatorial limit is problematic.",
     "question": "What is the transport magnitude in the example?",
     "options": [
-      "1 m²/s",
       "10 m/s",
+      "1 m²/s",
       "0.1 m²/s"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Divide stress by density times the Coriolis parameter magnitude.",
     "objective": "Compute the transport magnitude. Explain why the equatorial limit is problematic.",
     "misconception": "Ekman transport is a depth-integrated quantity, not a single surface velocity.",
@@ -8799,11 +8799,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Calculate the derivative at 290 K. Repeat at 300 K. Explain how relative humidity depends on both vapor pressures.",
     "question": "What is the approximate fractional sensitivity in the example?",
     "options": [
-      "6.4% per K",
       "64% per K",
-      "0.064% per K"
+      "0.064% per K",
+      "6.4% per K"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Evaluate Lv/(RvT²), giving about 0.064 or 6.4 percent per kelvin.",
     "objective": "Calculate the derivative at 290 K. Explain how relative humidity depends on both vapor pressures.",
     "misconception": "Saturation vapor pressure is not a direct prediction of atmospheric water content.",
@@ -8839,11 +8839,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Draw the perpendicular and tangential axes. Calculate the velocity magnitude. Determine the angle relative to one axis.",
     "question": "What is the relative speed magnitude in the example?",
     "options": [
-      "13 cm/year",
       "17 cm/year",
+      "13 cm/year",
       "7 cm/year"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "The orthogonal components combine as the square root of 25+144.",
     "objective": "Draw the perpendicular and tangential axes. Determine the angle relative to one axis.",
     "misconception": "Relative velocity does not uniquely identify the driving forces.",
@@ -8859,11 +8859,11 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
     "task": "Check the units of the numerator and denominator. Compare the parameter for two grain diameters. Explain why critical thresholds can vary.",
     "question": "How does θ change when d doubles with other inputs fixed?",
     "options": [
-      "It halves",
       "It doubles",
-      "It quadruples"
+      "It quadruples",
+      "It halves"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Grain diameter occurs in the denominator of the ratio.",
     "objective": "Check the units of the numerator and denominator. Explain why critical thresholds can vary.",
     "misconception": "An incipient-motion threshold is not a complete transport-rate equation.",
@@ -8872,4 +8872,411 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
 ],labels={
   "bio": "Cellular regulation, heredity and ecological dynamics",
   "earth": "Hydrology, atmosphere, ocean and geology"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Completion series: economics and research methodology; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "economics",
+    "id": "completion-cross-price-elasticity",
+    "title": "Cross-price elasticity and related goods",
+    "level": "Research",
+    "body": "Cross-price elasticity measures how the quantity demanded of one good responds to a change in another good's price, holding relevant conditions fixed. A local elasticity can be written as the derivative of quantity with respect to the other price multiplied by that price divided by quantity. Positive cross-price elasticity is consistent with gross substitutes in this demand framework, while negative elasticity is consistent with gross complements. Estimates depend on the market boundary, time horizon and whether income is compensated. A raw correlation between two observed prices or sales quantities does not by itself identify this response.\n\nWorked example: In a hypothetical comparison, the price of good B rises by ten percent and demand for good A rises by five percent, giving an approximate cross-price elasticity of 0.5.\n\nCase analysis: A fictional analyst sees positive cross-price elasticity between two products. Does this establish that the products have identical functions? No. It indicates a demand response consistent with substitution, not physical identity.",
+    "example": "In a hypothetical comparison, the price of good B rises by ten percent and demand for good A rises by five percent, giving an approximate cross-price elasticity of 0.5.",
+    "task": "Calculate the approximate elasticity. Compare its sign with a hypothetical negative response. Identify one condition that must be held fixed.",
+    "question": "What is the approximate elasticity in the example?",
+    "options": [
+      "0.5",
+      "2",
+      "−0.5"
+    ],
+    "answer": 0,
+    "why": "Divide the percentage demand change by the percentage price change of the other good.",
+    "objective": "Calculate the approximate elasticity. Identify one condition that must be held fixed.",
+    "misconception": "Cross-price elasticity is a response measure rather than a simple correlation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-consumer-budget",
+    "title": "Budget constraints and feasible consumption",
+    "level": "Research",
+    "body": "A consumer budget constraint specifies the bundles affordable at given prices and available expenditure. For two goods with positive prices p₁ and p₂ and budget M, feasible nonnegative quantities satisfy p₁x₁+p₂x₂≤M. The boundary has intercepts M/p₁ and M/p₂ and slope −p₁/p₂ when x₁ is horizontal. Changing income at fixed prices shifts the boundary in parallel; changing one price generally rotates it around the other intercept. A budget constraint identifies feasibility, not the consumer's preferences or chosen bundle. Indivisible goods, credit constraints and nonlinear prices can alter the simple geometry.\n\nWorked example: A fictional consumer has budget 60 and prices 3 and 6. The maximum individual quantities are twenty and ten, with boundary slope −0.5.\n\nCase analysis: A virtual household's income doubles while both prices stay fixed. Does the slope of its budget boundary change? No. Relative prices remain unchanged, although both intercepts double.",
+    "example": "A fictional consumer has budget 60 and prices 3 and 6. The maximum individual quantities are twenty and ten, with boundary slope −0.5.",
+    "task": "Find both intercepts. Check whether bundle (8,6) is affordable. Recompute the boundary if the first price doubles.",
+    "question": "What is the maximum quantity of the second good in the example?",
+    "options": [
+      "20",
+      "10",
+      "360"
+    ],
+    "answer": 1,
+    "why": "Divide the budget of sixty by the second price of six.",
+    "objective": "Find both intercepts. Recompute the boundary if the first price doubles.",
+    "misconception": "Affordability alone does not determine preferred consumption.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-cournot-competition",
+    "title": "Cournot competition and quantity best responses",
+    "level": "Research",
+    "body": "The Cournot model represents firms choosing quantities while market price depends on total output. Each firm evaluates how changing its own quantity affects revenue, treating its competitors' quantities as fixed. In a simple two-firm model with inverse demand P=a−b(q₁+q₂), positive b, and common constant marginal cost c<a, the interior best response of firm one is (a−c−bq₂)/(2b), constrained to nonnegative output. A symmetric equilibrium occurs when both best responses coincide. Predictions depend on simultaneous quantity choice, demand, cost and market assumptions; actual firms may instead compete on prices, capacity or differentiated products.\n\nWorked example: With a=100, b=1 and c=10, symmetric equilibrium quantities are thirty per firm, giving total output sixty and price forty.\n\nCase analysis: A fictional firm raises its competitor's assumed output while demand and marginal cost remain fixed. Does its interior Cournot best response increase? No. Greater competing quantity reduces its residual marginal-revenue opportunity in this model.",
+    "example": "With a=100, b=1 and c=10, symmetric equilibrium quantities are thirty per firm, giving total output sixty and price forty.",
+    "task": "Derive the first firm's marginal revenue. Solve the symmetric best-response equation. Compute equilibrium price and profit before fixed costs.",
+    "question": "What is each firm's symmetric equilibrium quantity in the example?",
+    "options": [
+      "45",
+      "90",
+      "30"
+    ],
+    "answer": 2,
+    "why": "The symmetric best-response equation is q=(90−q)/2, giving thirty.",
+    "objective": "Derive the first firm's marginal revenue. Compute equilibrium price and profit before fixed costs.",
+    "misconception": "Cournot quantity competition is not a universal description of strategic markets.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-bertrand-competition",
+    "title": "Bertrand pricing and homogeneous-product assumptions",
+    "level": "Research",
+    "body": "In the textbook Bertrand duopoly, firms simultaneously choose prices for an identical product, face identical constant marginal costs and can satisfy all demand. Customers purchase from the cheaper firm, with a specified split at equal prices. When a price exceeds marginal cost, a competitor can often profit by slightly undercutting it and capturing demand. Under the standard assumptions, pricing at marginal cost is a Nash equilibrium. Capacity constraints, product differentiation, repeated interaction and asymmetric costs can change the conclusion. The model illustrates how the chosen strategic variable and institutional assumptions shape predicted competition, rather than establishing that every two-firm market has competitive prices.\n\nWorked example: If both hypothetical firms have marginal cost ten and price at twelve, either can potentially profit by charging slightly less than twelve and serving the market.\n\nCase analysis: A virtual model has two sellers with distinct products and loyal customers. Does the homogeneous-good Bertrand conclusion automatically apply? No. Differentiation alters how customers respond to price differences.",
+    "example": "If both hypothetical firms have marginal cost ten and price at twelve, either can potentially profit by charging slightly less than twelve and serving the market.",
+    "task": "Describe a firm's incentive when both prices exceed cost. Explain why below-cost sales are unattractive in the standard model. Identify a capacity assumption.",
+    "question": "What is the textbook equilibrium price with identical marginal cost ten?",
+    "options": [
+      "10",
+      "12",
+      "20"
+    ],
+    "answer": 0,
+    "why": "Under the stated model, above-cost prices invite profitable undercutting.",
+    "objective": "Describe a firm's incentive when both prices exceed cost. Identify a capacity assumption.",
+    "misconception": "The marginal-cost result depends on restrictive model assumptions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-price-floor",
+    "title": "Binding price floors and excess supply",
+    "level": "Research",
+    "body": "A price floor sets a minimum permitted transaction price in a market. In a basic competitive model with downward-sloping demand and upward-sloping supply, a floor above the unrestricted equilibrium price creates quantity supplied greater than quantity demanded. Unless another purchaser absorbs the excess or market rules differ, not every offered unit can be sold. A floor at or below equilibrium is nonbinding in that simple model. Welfare and distributional consequences depend on allocation, enforcement and the appropriate market benchmark. For example, labor markets with buyer power may respond differently from the perfectly competitive textbook case.\n\nWorked example: In a fictional market, demand is Qd=100−2P and supply is Qs=2P. Equilibrium price is 25; at a floor of 30, demand is forty and supply is sixty.\n\nCase analysis: A virtual regulator sets a floor of twenty in this market. Must the unrestricted equilibrium change? No. The minimum lies below the equilibrium price and is nonbinding under the model.",
+    "example": "In a fictional market, demand is Qd=100−2P and supply is Qs=2P. Equilibrium price is 25; at a floor of 30, demand is forty and supply is sixty.",
+    "task": "Solve the unrestricted equilibrium. Calculate quantities at the binding floor. Distinguish actual transactions from offered supply.",
+    "question": "How much excess supply occurs at the floor of thirty?",
+    "options": [
+      "40",
+      "20",
+      "60"
+    ],
+    "answer": 1,
+    "why": "Subtract demand forty from supply sixty.",
+    "objective": "Solve the unrestricted equilibrium. Distinguish actual transactions from offered supply.",
+    "misconception": "A price floor does not imply that all offered units are transacted.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-fiscal-multiplier",
+    "title": "Simple expenditure multipliers and model boundaries",
+    "level": "Research",
+    "body": "A simple fixed-price Keynesian expenditure model assumes output adjusts to planned spending, with consumption C=C₀+cY and marginal propensity to consume c between zero and one. In a closed economy without taxes, equilibrium Y=C₀+cY+I+G gives a change in output of ΔG/(1−c) for an exogenous spending change when other autonomous components remain fixed. The multiplier summarizes induced spending rounds in that stylized model. Taxes, imports, interest-rate responses, supply constraints and expectations can alter real-world multipliers. The algebra does not establish a universal causal estimate for a specific policy or economy.\n\nWorked example: For c=0.8, a hypothetical government-spending increase of ten units yields an equilibrium output increase of fifty in the specified fixed-price model.\n\nCase analysis: A virtual economy is already constrained by production capacity. Can the fixed-price multiplier be applied unchanged as a real output forecast? No. Capacity and price responses violate key simplifying assumptions.",
+    "example": "For c=0.8, a hypothetical government-spending increase of ten units yields an equilibrium output increase of fifty in the specified fixed-price model.",
+    "task": "Derive the equilibrium income equation. Calculate the example's output change. Repeat with c=0.5.",
+    "question": "What is the simple multiplier when c=0.8?",
+    "options": [
+      "0.8",
+      "1.8",
+      "5"
+    ],
+    "answer": 2,
+    "why": "Take the reciprocal of one minus the marginal propensity to consume.",
+    "objective": "Derive the equilibrium income equation. Repeat with c=0.5.",
+    "misconception": "A theoretical multiplier is not automatically an empirical policy effect.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-money-velocity",
+    "title": "Money velocity and the quantity identity",
+    "level": "Research",
+    "body": "The quantity identity MV=PY relates a defined money aggregate M, its income velocity V, the price level P and real output Y. Velocity is defined as nominal output divided by that money aggregate over a compatible period, so the identity holds by construction under consistent definitions. It does not by itself establish causal direction or a constant velocity. Institutional changes, financial conditions and payment practices can alter velocity, and real output may respond differently across time horizons. Growth-rate approximations can be useful for small changes, but exact comparisons use products of growth factors.\n\nWorked example: If hypothetical M=100 and nominal output PY=500 over a year, measured annual income velocity is five.\n\nCase analysis: A virtual economy doubles a money aggregate while nominal output remains unchanged. Must measured velocity remain fixed by the identity? No. Given unchanged nominal output, measured velocity halves.",
+    "example": "If hypothetical M=100 and nominal output PY=500 over a year, measured annual income velocity is five.",
+    "task": "Calculate velocity for the example. Repeat after money doubles at fixed nominal output. Explain why an identity is not a causal model.",
+    "question": "What is measured velocity in the example?",
+    "options": [
+      "5",
+      "0.2",
+      "50000"
+    ],
+    "answer": 0,
+    "why": "Divide nominal output by the defined money aggregate.",
+    "objective": "Calculate velocity for the example. Explain why an identity is not a causal model.",
+    "misconception": "MV=PY does not assume velocity is constant.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-balance-of-payments",
+    "title": "Balance of payments and accounting counterparts",
+    "level": "Research",
+    "body": "The balance of payments records economic transactions between residents of an economy and nonresidents over a period. Its accounts distinguish current transactions such as trade and income, capital transfers and transactions in financial assets and liabilities. Double-entry accounting creates counterpart entries for each transaction, while practical statistics can include errors and omissions. Sign conventions vary, especially between net financial acquisition and net financial inflow presentations. An external-account deficit is not automatically evidence of insolvency or poor welfare; its financing, composition and economic context matter. The balance-of-payments identity records accounting consistency, not a standalone causal mechanism.\n\nWorked example: A fictional resident imports goods worth one hundred units and pays by transferring a foreign financial deposit; the goods transaction has an offsetting financial counterpart.\n\nCase analysis: A virtual analyst counts the imported goods but omits the payment-side financial transaction. Is the resulting ledger a complete double-entry account? No. The import must have an accounting counterpart in the relevant financial or other account.",
+    "example": "A fictional resident imports goods worth one hundred units and pays by transferring a foreign financial deposit; the goods transaction has an offsetting financial counterpart.",
+    "task": "Identify the current-account transaction in the example. Describe its financial counterpart without imposing a sign convention. Explain why errors and omissions may be recorded.",
+    "question": "What principle underlies the balance-of-payments accounts?",
+    "options": [
+      "Every country must export more than it imports",
+      "Double-entry accounting",
+      "All financial transactions are domestic"
+    ],
+    "answer": 1,
+    "why": "Transactions are recorded with offsetting accounting entries.",
+    "objective": "Identify the current-account transaction in the example. Explain why errors and omissions may be recorded.",
+    "misconception": "A current-account balance alone does not establish economic health.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-moral-hazard",
+    "title": "Moral hazard and hidden action incentives",
+    "level": "Research",
+    "body": "Moral hazard describes incentive problems that arise when one party's actions after an agreement affect outcomes but are imperfectly observable or contractible by another party. Risk sharing or protection can change the private cost of risky actions. This differs from adverse selection, which concerns hidden information about relevant types before contracting in common textbook formulations. Moral hazard need not imply deliberate misconduct or moral character defects. Contracts can balance risk protection and incentives through monitoring, deductibles, performance measures or other mechanisms, though such devices may introduce costs and distortions.\n\nWorked example: In a fictional warranty arrangement, a user whose maintenance effort is unobservable may face weaker private incentives to prevent failures if all repair costs are covered.\n\nCase analysis: A virtual insurer faces uncertainty about applicants' existing risk characteristics before enrollment. Is that alone the standard hidden-action moral hazard problem? No. Pre-contract hidden type information is commonly analyzed as adverse selection.",
+    "example": "In a fictional warranty arrangement, a user whose maintenance effort is unobservable may face weaker private incentives to prevent failures if all repair costs are covered.",
+    "task": "Identify the hidden action in the warranty example. Describe the incentive change from full coverage. Propose one trade-off between protection and monitoring.",
+    "question": "Which feature defines the standard hidden-action problem?",
+    "options": [
+      "Identical information about every action",
+      "A fixed price by itself",
+      "Unobservable or imperfectly contractible action after agreement"
+    ],
+    "answer": 2,
+    "why": "Moral hazard concerns incentive-relevant actions that cannot be fully observed or contracted.",
+    "objective": "Identify the hidden action in the warranty example. Propose one trade-off between protection and monitoring.",
+    "misconception": "Moral hazard does not by itself imply a moral failing.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "completion-repeated-games",
+    "title": "Repeated games and conditional cooperation",
+    "level": "Research",
+    "body": "A repeated game allows players to interact through multiple rounds, so current actions can affect future responses. In an indefinitely repeated stage game with discount factor δ between zero and one, future payoffs have present weights δᵗ. A strategy may condition later behavior on earlier observations. Cooperation can sometimes be sustained by the threat of future punishment when the discounted loss from deviating exceeds the immediate benefit, provided strategies and beliefs satisfy the relevant equilibrium conditions. Finite horizons, imperfect observation, uncertain continuation and credible punishments change the analysis. Repetition alone does not guarantee cooperation.\n\nWorked example: In a fictional repeated interaction, cooperation gives three per round and a one-time deviation gives five followed by one each later round. Comparing 3/(1−δ) with 5+δ/(1−δ) gives a cooperation condition δ≥0.5 for this deviation calculation.\n\nCase analysis: A virtual game has players who place almost no weight on future rounds. Will a distant future penalty necessarily prevent a profitable immediate deviation? No. Heavy discounting reduces the present value of future consequences.",
+    "example": "In a fictional repeated interaction, cooperation gives three per round and a one-time deviation gives five followed by one each later round. Comparing 3/(1−δ) with 5+δ/(1−δ) gives a cooperation condition δ≥0.5 for this deviation calculation.",
+    "task": "Compute the discounted cooperation payoff. Compute the deviation-and-punishment payoff. Solve their inequality.",
+    "question": "What threshold does the example's deviation comparison give?",
+    "options": [
+      "δ≥0.5",
+      "δ≥1.5",
+      "δ=0"
+    ],
+    "answer": 0,
+    "why": "Rearrange 3≥5(1−δ)+δ to obtain 4δ≥2.",
+    "objective": "Compute the discounted cooperation payoff. Solve their inequality.",
+    "misconception": "Deterring one deviation does not automatically verify every equilibrium requirement.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-instrumental-variables",
+    "title": "Instrumental variables and identification assumptions",
+    "level": "Research",
+    "body": "An instrumental-variable design uses a variable Z that shifts an exposure X to help estimate a causal effect on outcome Y under specified assumptions. Relevance requires the instrument to affect or predict the exposure in the appropriate model. Independence or exogeneity concerns its relation to unmeasured outcome causes, while the exclusion restriction rules out a direct effect on the outcome except through the exposure. With a binary instrument and treatment, a Wald ratio divides the instrument's outcome contrast by its treatment contrast. A local average treatment effect interpretation additionally requires assumptions such as monotonicity. Strong association with treatment alone does not validate the instrument.\n\nWorked example: In a hypothetical randomized encouragement, treatment uptake rises by 0.2 and mean outcome rises by 0.4. The Wald ratio is two outcome units per induced treatment unit under the applicable assumptions.\n\nCase analysis: A virtual encouragement directly changes the outcome even among people whose treatment is unchanged. Could this threaten the exclusion restriction? Yes. The instrument may affect outcomes through a pathway other than treatment.",
+    "example": "In a hypothetical randomized encouragement, treatment uptake rises by 0.2 and mean outcome rises by 0.4. The Wald ratio is two outcome units per induced treatment unit under the applicable assumptions.",
+    "task": "Draw the proposed instrument-exposure-outcome graph. Compute the Wald ratio. State one possible exclusion violation.",
+    "question": "What is the Wald ratio in the example?",
+    "options": [
+      "0.08",
+      "2",
+      "0.5"
+    ],
+    "answer": 1,
+    "why": "Divide the outcome contrast 0.4 by the treatment contrast 0.2.",
+    "objective": "Draw the proposed instrument-exposure-outcome graph. State one possible exclusion violation.",
+    "misconception": "Instrument relevance is necessary but not sufficient for causal identification.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-matching-overlap",
+    "title": "Matching, common support and causal comparisons",
+    "level": "Research",
+    "body": "Matching attempts to compare treated and untreated units that have similar measured pre-treatment covariates. Its usefulness depends on overlap: comparable units must exist in the relevant covariate region for the chosen causal estimand. Matching can improve observed covariate balance but does not automatically remove unmeasured confounding. Researchers should assess balance after matching, describe discarded units and consider how the matched sample changes the target population. Distance choices, exact matching variables and calipers can affect the comparison. Including post-treatment variables or inappropriate colliders can introduce bias instead of improving adjustment.\n\nWorked example: A fictional study finds that every treated unit in one age range has no comparable untreated unit. Matching without extrapolation cannot estimate that region's treatment contrast directly.\n\nCase analysis: A virtual analyst obtains excellent balance on measured age and baseline scores. Does this prove no unmeasured confounding remains? No. Balance diagnostics address measured variables, not every possible common cause.",
+    "example": "A fictional study finds that every treated unit in one age range has no comparable untreated unit. Matching without extrapolation cannot estimate that region's treatment contrast directly.",
+    "task": "Identify a region without comparison units. Describe one consequence of discarding it. Explain why balance is not an identification proof.",
+    "question": "What does lack of common support mean here?",
+    "options": [
+      "Every recorded outcome is missing",
+      "All covariates must be identical everywhere",
+      "Comparable treatment groups are absent in part of covariate space"
+    ],
+    "answer": 2,
+    "why": "Overlap requires suitable comparison units where the target contrast is estimated.",
+    "objective": "Identify a region without comparison units. Explain why balance is not an identification proof.",
+    "misconception": "Matching does not automatically establish exchangeability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-sensitivity-bounds",
+    "title": "Sensitivity analysis and unmeasured confounding",
+    "level": "Research",
+    "body": "Sensitivity analysis evaluates how a result changes when uncertain assumptions or model inputs are varied. In causal inference, a sensitivity model can parameterize the possible influence of unmeasured confounders and determine how large that influence would need to be to change a conclusion. The parameter values are not automatically empirically verified; they should be justified or compared with relevant measured relationships when possible. Sensitivity analysis differs from arbitrary searching for a preferred result: the range and decision criterion should be transparent. Robustness within one assumed range does not establish robustness to every possible violation.\n\nWorked example: A fictional estimated contrast of five units is examined under a simplified additive bias assumption ranging from zero to three units. Adjusted contrasts range from two to five, conditional on that model.\n\nCase analysis: A virtual report finds its conclusion unchanged over a narrow chosen bias range. Does this prove the result is unaffected by all unmeasured confounding? No. The finding is conditional on the chosen range and sensitivity model.",
+    "example": "A fictional estimated contrast of five units is examined under a simplified additive bias assumption ranging from zero to three units. Adjusted contrasts range from two to five, conditional on that model.",
+    "task": "Write the simplified bias adjustment. Calculate both ends of the range. Find the bias value that would reduce the contrast to zero.",
+    "question": "What is the smallest adjusted contrast in the example?",
+    "options": [
+      "2",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "why": "Subtract the largest assumed positive bias of three from the estimate of five.",
+    "objective": "Write the simplified bias adjustment. Find the bias value that would reduce the contrast to zero.",
+    "misconception": "Sensitivity analysis is conditional rather than a universal guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-meta-analysis",
+    "title": "Inverse-variance meta-analysis and study weighting",
+    "level": "Research",
+    "body": "A fixed-effect inverse-variance meta-analysis combines study estimates of a common underlying effect using weights equal to the reciprocal of their estimated variances. The combined estimate is the weighted mean, and under independent estimates with known or adequately estimated variances its variance is the reciprocal of the total weight. More precise studies therefore contribute more under this model. Different populations, interventions, outcome measures and biases can challenge the common-effect assumption. Random-effects approaches address a different model of effect variation but do not solve poor study quality or incompatibility automatically. The synthesis depends on comparable effect definitions and justified inclusion decisions.\n\nWorked example: Two independent fictional estimates are 2 and 5 with variances 1 and 4. Their weights are 1 and 0.25, giving pooled estimate (2+1.25)/1.25=2.6.\n\nCase analysis: A virtual synthesis includes studies of fundamentally different outcome scales without conversion. Can their numerical effect estimates be pooled directly as though they measured the same quantity? No. A common interpretable effect definition must be established first.",
+    "example": "Two independent fictional estimates are 2 and 5 with variances 1 and 4. Their weights are 1 and 0.25, giving pooled estimate (2+1.25)/1.25=2.6.",
+    "task": "Compute both inverse-variance weights. Calculate the weighted estimate. Compare with an unweighted average.",
+    "question": "What is the pooled estimate in the example?",
+    "options": [
+      "3.5",
+      "2.6",
+      "7"
+    ],
+    "answer": 1,
+    "why": "Use weights one and one quarter and divide their weighted sum by 1.25.",
+    "objective": "Compute both inverse-variance weights. Compare with an unweighted average.",
+    "misconception": "Inverse-variance precision weighting does not remove systematic bias.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-publication-bias",
+    "title": "Publication bias and selective evidence availability",
+    "level": "Research",
+    "body": "Publication bias occurs when the availability of completed studies depends on their results or related characteristics. A literature consisting mainly of statistically significant positive findings can exaggerate an effect if less striking findings are missing. Funnel plots compare study effect estimates with a precision measure and may reveal asymmetry, but asymmetry can also arise from heterogeneity, methodological differences or chance. Study registries, protocols and searches for unpublished work can help assess the evidence base. No diagnostic plot can reconstruct all missing studies without assumptions. Distinguish publication bias across studies from selective outcome reporting within a study.\n\nWorked example: A fictional field runs ten similar experiments but publishes only the three with the largest positive estimates. A synthesis of the visible subset can be systematically misleading.\n\nCase analysis: A virtual review finds an asymmetric funnel plot. Does the asymmetry uniquely establish publication bias? No. Other mechanisms can generate asymmetry, so supporting evidence is needed.",
+    "example": "A fictional field runs ten similar experiments but publishes only the three with the largest positive estimates. A synthesis of the visible subset can be systematically misleading.",
+    "task": "Describe the selection process in the fictional field. Explain why the visible mean may be biased. Identify a source of information about missing studies.",
+    "question": "What process defines publication bias?",
+    "options": [
+      "Every study is published regardless of findings",
+      "All studies use the same sample size",
+      "Study availability depends on results or related characteristics"
+    ],
+    "answer": 2,
+    "why": "Selective availability can distort the distribution of visible evidence.",
+    "objective": "Describe the selection process in the fictional field. Identify a source of information about missing studies.",
+    "misconception": "Funnel-plot asymmetry is not a unique diagnosis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-survival-censoring",
+    "title": "Right censoring and Kaplan–Meier estimation",
+    "level": "Research",
+    "body": "Time-to-event studies may observe some individuals until an event occurs and others only until follow-up ends. Right censoring means the event has not been observed by the last known time; it does not mean the event never occurs. The Kaplan–Meier estimator multiplies conditional survival factors 1−dᵢ/nᵢ at observed event times, where dᵢ is the number of events and nᵢ the risk-set size immediately before the time. Censored individuals contribute information until censoring and then leave later risk sets. Standard interpretation requires appropriate censoring assumptions, and informative loss to follow-up can distort estimates. Competing events may require other estimands.\n\nWorked example: In a fictional risk set of five, one observed event gives factor four fifths. If one remaining individual is then censored before the next event, the next risk set contains three.\n\nCase analysis: A virtual analyst treats every censored individual as permanently event-free. Is that consistent with the meaning of right censoring? No. Future event status after the last observation is unknown.",
+    "example": "In a fictional risk set of five, one observed event gives factor four fifths. If one remaining individual is then censored before the next event, the next risk set contains three.",
+    "task": "Draw an event and censoring timeline. Compute the first risk-set factor. Compute the next factor if one of three has an event.",
+    "question": "What is the first survival factor in the example?",
+    "options": [
+      "0.8",
+      "0.2",
+      "1"
+    ],
+    "answer": 0,
+    "why": "Subtract the event proportion one fifth from one.",
+    "objective": "Draw an event and censoring timeline. Compute the next factor if one of three has an event.",
+    "misconception": "Censoring is not the same as absence of the event forever.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-likelihood-profile",
+    "title": "Profile likelihood and nuisance parameters",
+    "level": "Research",
+    "body": "Likelihood evaluates how a statistical model's parameters support the observed data through the probability or density assigned to those data. When interest centers on one parameter and other parameters are nuisance quantities, profile likelihood fixes the parameter of interest at a candidate value and maximizes the likelihood over the nuisance parameters. This produces a one-dimensional function without simply holding nuisance estimates fixed at their original optimum. Likelihood-ratio intervals can be constructed from differences in maximized log likelihood under suitable regularity conditions; small samples, boundaries and nonidentifiability can invalidate standard asymptotic thresholds.\n\nWorked example: A hypothetical model has parameters θ and η. To profile θ at two, maximize the likelihood over η conditional on θ=2, then repeat for other θ values.\n\nCase analysis: A virtual analyst fixes nuisance parameters at their global estimates for every θ value. Is this necessarily the profile likelihood? No. True profiling reoptimizes nuisance parameters at each candidate value of θ.",
+    "example": "A hypothetical model has parameters θ and η. To profile θ at two, maximize the likelihood over η conditional on θ=2, then repeat for other θ values.",
+    "task": "Identify the parameter of interest and nuisance parameter. Describe the constrained optimization for three candidate values. Explain one regularity limitation of likelihood-ratio thresholds.",
+    "question": "What is done to nuisance parameters during profiling?",
+    "options": [
+      "They must be set to zero",
+      "They are optimized at each fixed candidate",
+      "They are treated as observed outcomes"
+    ],
+    "answer": 1,
+    "why": "The profile is defined by constrained maximization over nuisance parameters.",
+    "objective": "Identify the parameter of interest and nuisance parameter. Explain one regularity limitation of likelihood-ratio thresholds.",
+    "misconception": "Profiling is not equivalent to integrating over nuisance parameters.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-simulation-study",
+    "title": "Simulation studies and Monte Carlo error",
+    "level": "Research",
+    "body": "A statistical simulation study evaluates a procedure using repeated datasets generated from specified data-generating mechanisms. It can measure bias, variance, interval coverage or decision errors because the relevant target is known under each simulated scenario. Results depend on the chosen mechanisms and do not automatically generalize to every real dataset. With R independent replicates and an estimated coverage proportion p, the approximate Monte Carlo standard error is √(p(1−p)/R). This uncertainty concerns the finite simulation estimate, distinct from the sampling uncertainty within each generated dataset. Reproducible simulation requires seeds or documented randomization, code and scenario definitions.\n\nWorked example: A fictional study estimates coverage 0.95 from 1000 independent replicates. Its approximate Monte Carlo standard error is √(0.95×0.05/1000), about 0.0069.\n\nCase analysis: A virtual simulation doubles its replicate count while retaining identical dataset sizes. Does this directly reduce the uncertainty inside each simulated study? No. It reduces uncertainty in the simulation's aggregate performance estimate, not the sampling variation of each generated study.",
+    "example": "A fictional study estimates coverage 0.95 from 1000 independent replicates. Its approximate Monte Carlo standard error is √(0.95×0.05/1000), about 0.0069.",
+    "task": "Calculate the example Monte Carlo error. Compare it at four thousand replicates. Describe two data-generating mechanisms worth testing.",
+    "question": "What happens to Monte Carlo standard error if independent replicates quadruple?",
+    "options": [
+      "It quadruples",
+      "It stays constant",
+      "It halves"
+    ],
+    "answer": 2,
+    "why": "The standard error scales as one over the square root of replicate count.",
+    "objective": "Calculate the example Monte Carlo error. Describe two data-generating mechanisms worth testing.",
+    "misconception": "Monte Carlo precision and real-world generalizability are distinct.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-cross-validation-leakage",
+    "title": "Cross-validation, preprocessing and information leakage",
+    "level": "Research",
+    "body": "Cross-validation estimates a model's predictive performance by repeatedly training on one subset of data and evaluating on held-out observations. Every data-dependent preprocessing step, including scaling, feature selection and imputation, must be fitted only on the training portion within each split when evaluating the complete pipeline. Fitting those steps on all observations can leak information about held-out data and produce optimistic estimates. Related observations, time ordering and group membership may require structured splits rather than ordinary random folds. Hyperparameter selection and final performance estimation may need separate or nested validation. Predictive performance does not automatically establish causal interpretation.\n\nWorked example: In a fictional study, feature selection uses outcome labels from all one hundred records before five-fold validation. The held-out labels have already influenced the selected features.\n\nCase analysis: A virtual analyst trains the classifier only on training folds but selects features using all outcome labels. Has the full evaluation pipeline avoided leakage? No. Feature selection has used held-out outcome information.",
+    "example": "In a fictional study, feature selection uses outcome labels from all one hundred records before five-fold validation. The held-out labels have already influenced the selected features.",
+    "task": "Draw a five-fold training and evaluation sequence. Locate the leakage in the example. Move feature selection inside the fold-specific pipeline.",
+    "question": "Where should a data-dependent feature selection step be fitted?",
+    "options": [
+      "Only within each training fold",
+      "On all outcomes before splitting",
+      "Only on the held-out test outcomes"
+    ],
+    "answer": 0,
+    "why": "The held-out fold must remain independent of fitted pipeline decisions.",
+    "objective": "Draw a five-fold training and evaluation sequence. Move feature selection inside the fold-specific pipeline.",
+    "misconception": "Splitting only the final estimator does not prevent preprocessing leakage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "completion-estimand-missingness",
+    "title": "Estimands and intercurrent events",
+    "level": "Research",
+    "body": "An estimand specifies the precise quantity a study intends to estimate, including the population, treatment or exposure conditions, outcome variable and summary contrast. In longitudinal intervention studies, events after assignment such as discontinuation or use of another intervention can affect what outcomes mean. Different strategies address these intercurrent events through treatment-policy, hypothetical, composite or other defined approaches. The choice depends on the substantive question, not merely convenience of analysis. An estimator is a procedure for estimating the chosen quantity; missing-data assumptions concern whether the available observations identify it. A well-computed estimate may answer a different question from the one initially intended.\n\nWorked example: A fictional study compares learning programs. One question concerns assignment regardless of switching, while another concerns outcomes in a hypothetical setting where participants never switch programs.\n\nCase analysis: A virtual report excludes every participant who changes programs without explaining its target quantity. Does that automatically estimate the effect of initial assignment? No. Exclusion can alter the estimand and introduce selection bias.",
+    "example": "A fictional study compares learning programs. One question concerns assignment regardless of switching, while another concerns outcomes in a hypothetical setting where participants never switch programs.",
+    "task": "Define population, intervention and outcome for the example. Contrast assignment-policy and hypothetical no-switch questions. Explain one missing-data issue for each.",
+    "question": "What is an estimand?",
+    "options": [
+      "A software command for calculation",
+      "The target quantity defined by the scientific question",
+      "The number of missing observations"
+    ],
+    "answer": 1,
+    "why": "The estimand specifies what is being estimated rather than how the computation runs.",
+    "objective": "Define population, intervention and outcome for the example. Explain one missing-data issue for each.",
+    "misconception": "An estimator and an estimand are not interchangeable.",
+    "review": "original; independent review pending"
+  }
+],labels={
+  "economics": "Microeconomic, macroeconomic and strategic models",
+  "research": "Identification, synthesis and reproducible evaluation"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);if(items.length)d.paths.push({id:d.track+'-completion-analysis',title:labels[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

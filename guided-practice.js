@@ -3785,3 +3785,226 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "An incipient-motion threshold is not a complete transport-rate equation."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:completion-cross-price-elasticity": {
+    "goal": "Calculate the approximate elasticity. Identify one condition that must be held fixed.",
+    "steps": [
+      "Calculate the approximate elasticity.",
+      "Compare its sign with a hypothetical negative response.",
+      "Identify one condition that must be held fixed."
+    ],
+    "transfer": "Design a fictional price experiment estimating cross-price elasticity while controlling a common demand shock.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Cross-price elasticity is a response measure rather than a simple correlation."
+  },
+  "advanced:completion-consumer-budget": {
+    "goal": "Find both intercepts. Recompute the boundary if the first price doubles.",
+    "steps": [
+      "Find both intercepts.",
+      "Check whether bundle (8,6) is affordable.",
+      "Recompute the boundary if the first price doubles."
+    ],
+    "transfer": "Compare two fictional households with equal budgets but different relative prices and identify their feasible sets.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Affordability alone does not determine preferred consumption."
+  },
+  "advanced:completion-cournot-competition": {
+    "goal": "Derive the first firm's marginal revenue. Compute equilibrium price and profit before fixed costs.",
+    "steps": [
+      "Derive the first firm's marginal revenue.",
+      "Solve the symmetric best-response equation.",
+      "Compute equilibrium price and profit before fixed costs."
+    ],
+    "transfer": "Repeat with hypothetical marginal cost twenty and compare total output.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Cournot quantity competition is not a universal description of strategic markets."
+  },
+  "advanced:completion-bertrand-competition": {
+    "goal": "Describe a firm's incentive when both prices exceed cost. Identify a capacity assumption.",
+    "steps": [
+      "Describe a firm's incentive when both prices exceed cost.",
+      "Explain why below-cost sales are unattractive in the standard model.",
+      "Identify a capacity assumption."
+    ],
+    "transfer": "Construct a differentiated-product scenario in which a small price cut does not capture all customers.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "The marginal-cost result depends on restrictive model assumptions."
+  },
+  "advanced:completion-price-floor": {
+    "goal": "Solve the unrestricted equilibrium. Distinguish actual transactions from offered supply.",
+    "steps": [
+      "Solve the unrestricted equilibrium.",
+      "Calculate quantities at the binding floor.",
+      "Distinguish actual transactions from offered supply."
+    ],
+    "transfer": "Compare a hypothetical price floor with a government purchasing program that absorbs excess units.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A price floor does not imply that all offered units are transacted."
+  },
+  "advanced:completion-fiscal-multiplier": {
+    "goal": "Derive the equilibrium income equation. Repeat with c=0.5.",
+    "steps": [
+      "Derive the equilibrium income equation.",
+      "Calculate the example's output change.",
+      "Repeat with c=0.5."
+    ],
+    "transfer": "Extend the hypothetical model to proportional taxes and derive the revised multiplier algebraically.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A theoretical multiplier is not automatically an empirical policy effect."
+  },
+  "advanced:completion-money-velocity": {
+    "goal": "Calculate velocity for the example. Explain why an identity is not a causal model.",
+    "steps": [
+      "Calculate velocity for the example.",
+      "Repeat after money doubles at fixed nominal output.",
+      "Explain why an identity is not a causal model."
+    ],
+    "transfer": "Construct two hypothetical economies with identical money growth but different nominal-output growth and infer velocity changes.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "MV=PY does not assume velocity is constant."
+  },
+  "advanced:completion-balance-of-payments": {
+    "goal": "Identify the current-account transaction in the example. Explain why errors and omissions may be recorded.",
+    "steps": [
+      "Identify the current-account transaction in the example.",
+      "Describe its financial counterpart without imposing a sign convention.",
+      "Explain why errors and omissions may be recorded."
+    ],
+    "transfer": "Construct a hypothetical export settled through a financial claim and trace both sides of the transaction.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "A current-account balance alone does not establish economic health."
+  },
+  "advanced:completion-moral-hazard": {
+    "goal": "Identify the hidden action in the warranty example. Propose one trade-off between protection and monitoring.",
+    "steps": [
+      "Identify the hidden action in the warranty example.",
+      "Describe the incentive change from full coverage.",
+      "Propose one trade-off between protection and monitoring."
+    ],
+    "transfer": "Compare fictional contracts with different risk sharing and monitoring costs.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Moral hazard does not by itself imply a moral failing."
+  },
+  "advanced:completion-repeated-games": {
+    "goal": "Compute the discounted cooperation payoff. Solve their inequality.",
+    "steps": [
+      "Compute the discounted cooperation payoff.",
+      "Compute the deviation-and-punishment payoff.",
+      "Solve their inequality."
+    ],
+    "transfer": "Change the fictional punishment payoff to two and recompute the threshold.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Deterring one deviation does not automatically verify every equilibrium requirement."
+  },
+  "advanced:completion-instrumental-variables": {
+    "goal": "Draw the proposed instrument-exposure-outcome graph. State one possible exclusion violation.",
+    "steps": [
+      "Draw the proposed instrument-exposure-outcome graph.",
+      "Compute the Wald ratio.",
+      "State one possible exclusion violation."
+    ],
+    "transfer": "Compare a fictional strong instrument with one having a near-zero treatment contrast and discuss uncertainty.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Instrument relevance is necessary but not sufficient for causal identification."
+  },
+  "advanced:completion-matching-overlap": {
+    "goal": "Identify a region without comparison units. Explain why balance is not an identification proof.",
+    "steps": [
+      "Identify a region without comparison units.",
+      "Describe one consequence of discarding it.",
+      "Explain why balance is not an identification proof."
+    ],
+    "transfer": "Construct fictional treated and untreated covariate lists and identify which units can be matched within a specified caliper.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Matching does not automatically establish exchangeability."
+  },
+  "advanced:completion-sensitivity-bounds": {
+    "goal": "Write the simplified bias adjustment. Find the bias value that would reduce the contrast to zero.",
+    "steps": [
+      "Write the simplified bias adjustment.",
+      "Calculate both ends of the range.",
+      "Find the bias value that would reduce the contrast to zero."
+    ],
+    "transfer": "Compare two hypothetical sensitivity ranges and explain why their scientific justification matters.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Sensitivity analysis is conditional rather than a universal guarantee."
+  },
+  "advanced:completion-meta-analysis": {
+    "goal": "Compute both inverse-variance weights. Compare with an unweighted average.",
+    "steps": [
+      "Compute both inverse-variance weights.",
+      "Calculate the weighted estimate.",
+      "Compare with an unweighted average."
+    ],
+    "transfer": "Add a fictional highly imprecise study and evaluate how much the pooled estimate changes.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Inverse-variance precision weighting does not remove systematic bias."
+  },
+  "advanced:completion-publication-bias": {
+    "goal": "Describe the selection process in the fictional field. Identify a source of information about missing studies.",
+    "steps": [
+      "Describe the selection process in the fictional field.",
+      "Explain why the visible mean may be biased.",
+      "Identify a source of information about missing studies."
+    ],
+    "transfer": "Design a review workflow using a hypothetical study registry to compare completed and published trials.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Funnel-plot asymmetry is not a unique diagnosis."
+  },
+  "advanced:completion-survival-censoring": {
+    "goal": "Draw an event and censoring timeline. Compute the next factor if one of three has an event.",
+    "steps": [
+      "Draw an event and censoring timeline.",
+      "Compute the first risk-set factor.",
+      "Compute the next factor if one of three has an event."
+    ],
+    "transfer": "Construct a fictional time-to-event dataset with two censored observations and trace each risk set.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Censoring is not the same as absence of the event forever."
+  },
+  "advanced:completion-likelihood-profile": {
+    "goal": "Identify the parameter of interest and nuisance parameter. Explain one regularity limitation of likelihood-ratio thresholds.",
+    "steps": [
+      "Identify the parameter of interest and nuisance parameter.",
+      "Describe the constrained optimization for three candidate values.",
+      "Explain one regularity limitation of likelihood-ratio thresholds."
+    ],
+    "transfer": "Compare a fictional profile-likelihood curve with a slice that holds nuisance parameters fixed.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Profiling is not equivalent to integrating over nuisance parameters."
+  },
+  "advanced:completion-simulation-study": {
+    "goal": "Calculate the example Monte Carlo error. Describe two data-generating mechanisms worth testing.",
+    "steps": [
+      "Calculate the example Monte Carlo error.",
+      "Compare it at four thousand replicates.",
+      "Describe two data-generating mechanisms worth testing."
+    ],
+    "transfer": "Design a fictional simulation evaluating interval coverage under symmetric and strongly skewed distributions.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Monte Carlo precision and real-world generalizability are distinct."
+  },
+  "advanced:completion-cross-validation-leakage": {
+    "goal": "Draw a five-fold training and evaluation sequence. Move feature selection inside the fold-specific pipeline.",
+    "steps": [
+      "Draw a five-fold training and evaluation sequence.",
+      "Locate the leakage in the example.",
+      "Move feature selection inside the fold-specific pipeline."
+    ],
+    "transfer": "Design a fictional grouped validation scheme where repeated measurements from the same individual never cross training and evaluation folds.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "Splitting only the final estimator does not prevent preprocessing leakage."
+  },
+  "advanced:completion-estimand-missingness": {
+    "goal": "Define population, intervention and outcome for the example. Explain one missing-data issue for each.",
+    "steps": [
+      "Define population, intervention and outcome for the example.",
+      "Contrast assignment-policy and hypothetical no-switch questions.",
+      "Explain one missing-data issue for each."
+    ],
+    "transfer": "Construct a fictional study with treatment discontinuation and specify two distinct estimands before choosing analysis methods.",
+    "criteria": "Show the argument or calculation, check the result independently where possible, and state assumptions and limitations.",
+    "hint": "An estimator and an estimand are not interchangeable."
+  }
+});

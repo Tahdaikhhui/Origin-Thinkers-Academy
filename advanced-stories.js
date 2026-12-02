@@ -2464,3 +2464,106 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. The parameter is a useful dimensionless ratio but does not capture all sediment and flow characteristics."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "completion-cross-price-elasticity": {
+    "scene": "A fictional analyst sees positive cross-price elasticity between two products.",
+    "prompt": "Does this establish that the products have identical functions?",
+    "reveal": "No. It indicates a demand response consistent with substitution, not physical identity."
+  },
+  "completion-consumer-budget": {
+    "scene": "A virtual household's income doubles while both prices stay fixed.",
+    "prompt": "Does the slope of its budget boundary change?",
+    "reveal": "No. Relative prices remain unchanged, although both intercepts double."
+  },
+  "completion-cournot-competition": {
+    "scene": "A fictional firm raises its competitor's assumed output while demand and marginal cost remain fixed.",
+    "prompt": "Does its interior Cournot best response increase?",
+    "reveal": "No. Greater competing quantity reduces its residual marginal-revenue opportunity in this model."
+  },
+  "completion-bertrand-competition": {
+    "scene": "A virtual model has two sellers with distinct products and loyal customers.",
+    "prompt": "Does the homogeneous-good Bertrand conclusion automatically apply?",
+    "reveal": "No. Differentiation alters how customers respond to price differences."
+  },
+  "completion-price-floor": {
+    "scene": "A virtual regulator sets a floor of twenty in this market.",
+    "prompt": "Must the unrestricted equilibrium change?",
+    "reveal": "No. The minimum lies below the equilibrium price and is nonbinding under the model."
+  },
+  "completion-fiscal-multiplier": {
+    "scene": "A virtual economy is already constrained by production capacity.",
+    "prompt": "Can the fixed-price multiplier be applied unchanged as a real output forecast?",
+    "reveal": "No. Capacity and price responses violate key simplifying assumptions."
+  },
+  "completion-money-velocity": {
+    "scene": "A virtual economy doubles a money aggregate while nominal output remains unchanged.",
+    "prompt": "Must measured velocity remain fixed by the identity?",
+    "reveal": "No. Given unchanged nominal output, measured velocity halves."
+  },
+  "completion-balance-of-payments": {
+    "scene": "A virtual analyst counts the imported goods but omits the payment-side financial transaction.",
+    "prompt": "Is the resulting ledger a complete double-entry account?",
+    "reveal": "No. The import must have an accounting counterpart in the relevant financial or other account."
+  },
+  "completion-moral-hazard": {
+    "scene": "A virtual insurer faces uncertainty about applicants' existing risk characteristics before enrollment.",
+    "prompt": "Is that alone the standard hidden-action moral hazard problem?",
+    "reveal": "No. Pre-contract hidden type information is commonly analyzed as adverse selection."
+  },
+  "completion-repeated-games": {
+    "scene": "A virtual game has players who place almost no weight on future rounds.",
+    "prompt": "Will a distant future penalty necessarily prevent a profitable immediate deviation?",
+    "reveal": "No. Heavy discounting reduces the present value of future consequences."
+  },
+  "completion-instrumental-variables": {
+    "scene": "A virtual encouragement directly changes the outcome even among people whose treatment is unchanged.",
+    "prompt": "Could this threaten the exclusion restriction?",
+    "reveal": "Yes. The instrument may affect outcomes through a pathway other than treatment."
+  },
+  "completion-matching-overlap": {
+    "scene": "A virtual analyst obtains excellent balance on measured age and baseline scores.",
+    "prompt": "Does this prove no unmeasured confounding remains?",
+    "reveal": "No. Balance diagnostics address measured variables, not every possible common cause."
+  },
+  "completion-sensitivity-bounds": {
+    "scene": "A virtual report finds its conclusion unchanged over a narrow chosen bias range.",
+    "prompt": "Does this prove the result is unaffected by all unmeasured confounding?",
+    "reveal": "No. The finding is conditional on the chosen range and sensitivity model."
+  },
+  "completion-meta-analysis": {
+    "scene": "A virtual synthesis includes studies of fundamentally different outcome scales without conversion.",
+    "prompt": "Can their numerical effect estimates be pooled directly as though they measured the same quantity?",
+    "reveal": "No. A common interpretable effect definition must be established first."
+  },
+  "completion-publication-bias": {
+    "scene": "A virtual review finds an asymmetric funnel plot.",
+    "prompt": "Does the asymmetry uniquely establish publication bias?",
+    "reveal": "No. Other mechanisms can generate asymmetry, so supporting evidence is needed."
+  },
+  "completion-survival-censoring": {
+    "scene": "A virtual analyst treats every censored individual as permanently event-free.",
+    "prompt": "Is that consistent with the meaning of right censoring?",
+    "reveal": "No. Future event status after the last observation is unknown."
+  },
+  "completion-likelihood-profile": {
+    "scene": "A virtual analyst fixes nuisance parameters at their global estimates for every θ value.",
+    "prompt": "Is this necessarily the profile likelihood?",
+    "reveal": "No. True profiling reoptimizes nuisance parameters at each candidate value of θ."
+  },
+  "completion-simulation-study": {
+    "scene": "A virtual simulation doubles its replicate count while retaining identical dataset sizes.",
+    "prompt": "Does this directly reduce the uncertainty inside each simulated study?",
+    "reveal": "No. It reduces uncertainty in the simulation's aggregate performance estimate, not the sampling variation of each generated study."
+  },
+  "completion-cross-validation-leakage": {
+    "scene": "A virtual analyst trains the classifier only on training folds but selects features using all outcome labels.",
+    "prompt": "Has the full evaluation pipeline avoided leakage?",
+    "reveal": "No. Feature selection has used held-out outcome information."
+  },
+  "completion-estimand-missingness": {
+    "scene": "A virtual report excludes every participant who changes programs without explaining its target quantity.",
+    "prompt": "Does that automatically estimate the effect of initial assignment?",
+    "reveal": "No. Exclusion can alter the estimand and introduce selection bias."
+  }
+});
