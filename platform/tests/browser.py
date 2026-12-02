@@ -917,6 +917,11 @@ with TemporaryDirectory() as temp:
             with isolated.expect_download() as download:
                 isolated.get_by_role("button",name="Export this research portfolio").click()
             assert download.value.suggested_filename=="origin-research-archive.json"
+            with isolated.expect_download() as research_backup:
+                isolated.get_by_role("button",name="Export research backup").click()
+            assert research_backup.value.suggested_filename=="origin-research-portfolio.json"
+            isolated.locator('.research-toolbar input[type=file]').set_input_files(research_backup.value.path())
+            expect(isolated.get_by_text("0 new research drafts imported",exact=False)).to_be_visible()
             isolated.get_by_label("Protocol and prediction response").fill("Revised protocol")
             expect(isolated.locator(".research-criterion input").first).not_to_be_checked()
             isolated.get_by_role("link",name="Open linked theory and laboratory").click()
