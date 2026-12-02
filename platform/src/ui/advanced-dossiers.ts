@@ -851,4 +851,283 @@ export const dossiers = [
     "limit": "Synthetic planning illustration; not a real study or power guarantee."
   }
 
+,
+
+  {
+    "id": "analysis-mathematical-induction",
+    "field": "Logic & reasoning",
+    "title": "Mathematical induction and recursive proof — evidence investigation",
+    "scene": "A student checks the first hundred sums of odd numbers and claims the identity is proved.",
+    "evidence": [
+      "Claim: sum of the first n positive odd integers equals n².",
+      "The next term after n terms is 2n+1.",
+      "Domain: integers n≥1."
+    ],
+    "tasks": [
+      "Verify the base case.",
+      "Prove the conditional step algebraically.",
+      "Explain the scope of a base case at n=3."
+    ],
+    "solution": [
+      "At n=1 both expressions equal one.",
+      "Assume S(k)=k²; S(k+1)=k²+2k+1=(k+1)².",
+      "The chain starting at three proves n≥3 only; earlier cases need separate proof."
+    ],
+    "transfer": "Prove that the sum of the first n positive even integers is n(n+1).",
+    "limit": "A formal proof exercise on the specified integer domain."
+  },
+  {
+    "id": "analysis-markov-states",
+    "field": "Systems thinking",
+    "title": "Markov transitions and stationary distributions — evidence investigation",
+    "scene": "A fictional activity system switches between two states at stipulated fixed probabilities.",
+    "evidence": [
+      "A→B probability 0.25; B→A probability 0.50.",
+      "Initial A probability 0.20.",
+      "Use the recurrence pₙ₊₁=0.5+0.25pₙ."
+    ],
+    "tasks": [
+      "Calculate stationary probability.",
+      "Calculate the first two updates.",
+      "Explain whether stationarity fixes individual states."
+    ],
+    "solution": [
+      "p*=2/3.",
+      "p₁=0.55; p₂=0.6375.",
+      "No; both transition probabilities remain positive."
+    ],
+    "transfer": "Analyze a=b=1 and describe why a stationary distribution need not attract every initial distribution.",
+    "limit": "Ideal two-state stochastic model, not an observed behavior forecast."
+  },
+  {
+    "id": "analysis-constrained-optimization",
+    "field": "Mathematics & statistics",
+    "title": "Constrained optimization and feasible boundaries — evidence investigation",
+    "scene": "A virtual designer must maximize an area using a weighted resource budget.",
+    "evidence": [
+      "Constraint 3x+y=18, x,y≥0.",
+      "Objective xy.",
+      "Feasible x interval [0,6]."
+    ],
+    "tasks": [
+      "Substitute and differentiate.",
+      "Find the optimum and endpoint values.",
+      "Verify by completing the square."
+    ],
+    "solution": [
+      "A=18x−3x²; A′=18−6x.",
+      "x=3,y=9,A=27; endpoints give zero.",
+      "A=27−3(x−3)², establishing the maximum."
+    ],
+    "transfer": "Impose x≤2 and determine the new maximizing values.",
+    "limit": "Ideal continuous resource model, not a physical construction plan."
+  },
+  {
+    "id": "analysis-hess-enthalpy",
+    "field": "Scientific inquiry",
+    "title": "Hess's law and thermochemical cycles — evidence investigation",
+    "scene": "A paper-only thermochemical table lists two routes between identical endpoint states.",
+    "evidence": [
+      "Fictional A→B +30 kJ.",
+      "B→C −70 kJ.",
+      "A→D +15 kJ; matching states and amounts."
+    ],
+    "tasks": [
+      "Calculate A→C.",
+      "Calculate D→C.",
+      "Explain why reaction rate is undetermined."
+    ],
+    "solution": [
+      "−40 kJ.",
+      "D→A −15; D→C −55 kJ.",
+      "The enthalpy difference does not specify kinetics or activation barriers."
+    ],
+    "transfer": "Calculate the enthalpy change of twice the stipulated C→A reaction.",
+    "limit": "Fictional paper-only energy accounting; no chemical handling."
+  },
+  {
+    "id": "analysis-dimensional-similarity",
+    "field": "Engineering & design",
+    "title": "Dimensional analysis and physical similarity — evidence investigation",
+    "scene": "A virtual gravity-based prototype scales length fourfold at fixed acceleration.",
+    "evidence": [
+      "ℓ has dimension L; g has L/T².",
+      "Assume time depends only on these quantities.",
+      "Scale ℓ by nine while holding g fixed."
+    ],
+    "tasks": [
+      "Match exponents in ℓᵃgᵇ.",
+      "Find the time-scale ratio.",
+      "Explain why dimensions cannot determine C."
+    ],
+    "solution": [
+      "a=1/2,b=−1/2.",
+      "The ratio is three.",
+      "A dimensionless multiplier leaves dimensions unchanged."
+    ],
+    "transfer": "Derive a characteristic speed scale using only ℓ and g.",
+    "limit": "Ideal dimensional argument, not a verified engineering design."
+  },
+  {
+    "id": "analysis-distributive-justice",
+    "field": "Philosophy & human inquiry",
+    "title": "Distributive justice and competing welfare criteria — evidence investigation",
+    "scene": "A fictional committee must distribute learning opportunities among three recipients.",
+    "evidence": [
+      "A=(10,4,2), B=(6,5,4), C=(5,5,5).",
+      "All units are fictional and stipulated comparable.",
+      "Compare total and minimum benefit."
+    ],
+    "tasks": [
+      "Calculate each total and minimum.",
+      "Rank the choices under both criteria.",
+      "Identify a relevant omitted consideration."
+    ],
+    "solution": [
+      "Totals 16,15,15; minima 2,4,5.",
+      "Additive total favors A; maximum-minimum favors C.",
+      "Basic needs or rights might justify a constraint before optional benefits are compared."
+    ],
+    "transfer": "Construct equal-total allocations with unequal minima and justify a choice.",
+    "limit": "Hypothetical ethical analysis, not a real policy recommendation."
+  },
+  {
+    "id": "analysis-information-entropy",
+    "field": "Computer science & AI",
+    "title": "Shannon entropy and expected information — evidence investigation",
+    "scene": "A virtual symbol stream favors one of two possible symbols.",
+    "evidence": [
+      "Binary probabilities 0.5 and 0.25.",
+      "Use log₂ and zero-probability limits.",
+      "Compare independent fair draws with repeated copies of one fair draw."
+    ],
+    "tasks": [
+      "Calculate both entropies.",
+      "Compare joint entropy of two independent draws and two copies.",
+      "Explain why actual code length can differ."
+    ],
+    "solution": [
+      "1 bit and approximately 0.811 bits.",
+      "Independent pair: 2 bits; identical copies: 1 bit.",
+      "Code lengths are integers; coding overhead and source structure matter."
+    ],
+    "transfer": "Calculate entropy for four equally probable outcomes and compare with two.",
+    "limit": "Stipulated distributions, not actual compression measurements."
+  },
+  {
+    "id": "analysis-escape-energy",
+    "field": "Physics & astronomy",
+    "title": "Gravitational potential and escape energy — evidence investigation",
+    "scene": "A virtual planetary model doubles radial distance from the same central mass.",
+    "evidence": [
+      "Normalized GM=18 and radius 4.",
+      "Assume ideal isolated spherical Newtonian mass.",
+      "Compare with radius 8."
+    ],
+    "tasks": [
+      "Compute circular and escape speeds at radius 4.",
+      "Compute escape speed at radius 8.",
+      "Explain why energy alone does not specify a trajectory."
+    ],
+    "solution": [
+      "Circular √4.5≈2.121; escape 3.",
+      "Escape √4.5≈2.121.",
+      "Direction, collision, other bodies and drag are not specified."
+    ],
+    "transfer": "Double both GM and r and calculate the new speed ratio.",
+    "limit": "Abstract gravitational model, not operational flight guidance."
+  },
+  {
+    "id": "analysis-genetic-linkage",
+    "field": "Life sciences",
+    "title": "Genetic linkage and recombination frequencies — evidence investigation",
+    "scene": "A fictional cross yields frequent parental classes and less frequent recombinant classes.",
+    "evidence": [
+      "Parental counts 72,68.",
+      "Recombinant counts 18,22.",
+      "Total 180 fictional observations."
+    ],
+    "tasks": [
+      "Estimate recombination fraction.",
+      "Calculate expected class counts under fitted symmetry.",
+      "Calculate approximate binomial standard error."
+    ],
+    "solution": [
+      "40/180=2/9≈0.222.",
+      "Parental 70 each; recombinant 20 each.",
+      "√[(2/9)(7/9)/180]≈0.031, assuming independence and correct classification."
+    ],
+    "transfer": "Compare the standard error with four times as many observations at the same fraction.",
+    "limit": "Synthetic inheritance model, not genetic health interpretation."
+  },
+  {
+    "id": "analysis-adiabatic-lapse",
+    "field": "Earth & environmental systems",
+    "title": "Adiabatic cooling and atmospheric stability — evidence investigation",
+    "scene": "A virtual dry parcel rises one kilometer where the environment cools 6 K/km.",
+    "evidence": [
+      "Initial temperature 25°C for both.",
+      "Γd=9.8 K/km.",
+      "Γe=5 or 11 K/km; displacement 0.5 km."
+    ],
+    "tasks": [
+      "Find the parcel temperature.",
+      "Find both environmental temperatures and differences.",
+      "Classify the dry restoring or reinforcing tendency."
+    ],
+    "solution": [
+      "20.1°C.",
+      "22.5°C and 19.5°C; differences −2.4 K and +0.6 K.",
+      "First restoring, second reinforcing under dry assumptions."
+    ],
+    "transfer": "Explain why using the dry lapse rate for saturated rising air can mislead.",
+    "limit": "Ideal stipulated atmospheric profile, not a real forecast."
+  },
+  {
+    "id": "analysis-social-marginal-cost",
+    "field": "Economics & decision science",
+    "title": "Marginal social cost and external effects — evidence investigation",
+    "scene": "A fictional activity creates a marginal cost borne by third parties.",
+    "evidence": [
+      "MB=30−q.",
+      "MPC=6+q; marginal external damage=6.",
+      "Continuous nonnegative q, competitive benchmark."
+    ],
+    "tasks": [
+      "Calculate private and social quantities.",
+      "Find triangular welfare loss.",
+      "Identify a missing institutional or distributional consideration."
+    ],
+    "solution": [
+      "Private 12, social 9.",
+      "Base 3 and height 6 give loss 9 tokens.",
+      "Affected groups may bear different damages and policy costs."
+    ],
+    "transfer": "Set external marginal damage to zero and compare both quantities.",
+    "limit": "Fictional partial-equilibrium exercise, not real economic policy advice."
+  },
+  {
+    "id": "analysis-randomization-inference",
+    "field": "Research & knowledge",
+    "title": "Randomization inference and sharp null hypotheses — evidence investigation",
+    "scene": "A miniature fictional trial allocates exactly two of four units to treatment.",
+    "evidence": [
+      "Outcomes 2,4,6,8; exactly two treated.",
+      "All six assignments are equally likely; observed treated pair 6,8.",
+      "Statistic: treated mean minus control mean; absolute two-sided tail."
+    ],
+    "tasks": [
+      "Enumerate the six statistic values.",
+      "Calculate the observed difference and exact p-value.",
+      "Explain why the result does not give the probability of the null."
+    ],
+    "solution": [
+      "−4,−2,0,0,2,4.",
+      "Observed 4; two extreme assignments give 1/3.",
+      "The probability is conditional on the specified null and random assignment."
+    ],
+    "transfer": "Compare the prespecified one-sided positive tail with the two-sided result.",
+    "limit": "Synthetic exact randomization exercise, not real research findings."
+  }
+
 ];

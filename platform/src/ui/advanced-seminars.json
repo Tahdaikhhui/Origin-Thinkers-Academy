@@ -1091,6 +1091,162 @@
       ],
       "exercise": "Compute both standard errors. Compute corresponding interval half-widths. Explain why sample size alone cannot establish a causal effect.",
       "answer": "SE=12√(2/36)≈2.828 and 12√(2/144)≈1.414. Half-widths approximately 5.54 and 2.77. Selection, confounding, measurement quality and design assumptions still affect causal identification."
+    },
+    {
+      "id": "analysis-markov-states",
+      "field": "Systems thinking",
+      "title": "Markov transitions and stationary distributions: foundations, derivation and model criticism",
+      "intro": "A fictional activity system switches between two states at stipulated fixed probabilities. Derive stationary proportions and a convergence rate for a two-state model.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A discrete-time Markov chain describes random transitions whose conditional next-state distribution depends only on the current state under the specified model. For two states A and B, let a denote the probability of A→B and b the probability of B→A during one step. Staying in the respective states has probabilities 1−a and 1−b. Distinguish the probability distribution of the population from the uncertain path of one individual."
+        },
+        {
+          "heading": "Derivation and worked reasoning",
+          "text": "If pₙ is the probability of state A, then pₙ₊₁=(1−a)pₙ+b(1−pₙ)=b+(1−a−b)pₙ. Stationarity means p*=b+(1−a−b)p*, giving p*=b/(a+b) when a+b>0. Subtracting p* yields the exact recurrence pₙ−p*=(1−a−b)ⁿ(p₀−p*). This expression separates the equilibrium distribution from its rate of approach. It depends on fixed transition probabilities and does not mean individual states stop changing. a=0.2,b=0.3,p₀=1 gives p*=0.6,p₁=0.8,p₂=0.7. Yes. Balanced probability flows can preserve the aggregate distribution."
+        },
+        {
+          "heading": "Convergence and oscillation",
+          "text": "For a and b strictly between zero and one, the magnitude of 1−a−b is below one and the initial deviation shrinks. If the multiplier is negative, successive deviations alternate around equilibrium. When a=b=1, the multiplier is −1: the distribution alternates indefinitely unless it starts at p*=0.5. This is a useful boundary case because the existence of a stationary distribution is not sufficient for convergence."
+        },
+        {
+          "heading": "Model criticism",
+          "text": "A real transition process may have hidden memory, duration effects, changing conditions or different rates for different groups. Estimating a transition rule requires representative observations and uncertainty assessment. A stationary result derived from stipulated probabilities is not evidence that actual probabilities are fixed. Compare transition frequencies across periods and initial states, and document the chosen time interval. The model provides a conditional mathematical prediction, not an empirical conclusion about a specific population."
+        }
+      ],
+      "exercise": "Calculate stationary probability. Calculate the first two updates. Explain whether stationarity fixes individual states.",
+      "answer": "p*=2/3. p₁=0.55; p₂=0.6375. No; both transition probabilities remain positive."
+    },
+    {
+      "id": "analysis-constrained-optimization",
+      "field": "Mathematics & statistics",
+      "title": "Constrained optimization and feasible boundaries: foundations, derivation and model criticism",
+      "intro": "A virtual designer must maximize an area using a weighted resource budget. Reduce a constrained problem to one variable and verify the global maximum.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Optimization requires both an objective and a feasible set. Suppose a virtual rectangle has perimeter 20 units, with nonnegative sides x and y. The resource constraint 2x+2y=20 gives y=10−x and x in the interval from zero to ten. Area becomes A(x)=x(10−x), a one-variable objective. The constraint defines which choices are allowed; changing it can change the optimum even if the objective remains the same."
+        },
+        {
+          "heading": "Derivation and worked reasoning",
+          "text": "Differentiating gives A′=10−2x, whose zero occurs at x=5. The second derivative is −2, and both endpoints give zero area. Completing the square independently gives A=25−(x−5)², proving the maximum is 25. A stationary point alone does not prove optimality for an arbitrary function; it must be feasible and compared with relevant boundaries. If integer choices or further restrictions apply, the continuous result may cease to be feasible."
+        },
+        {
+          "heading": "Weighted resource use",
+          "text": "For a weighted constraint 2x+y=B with B>0, substitution yields A=Bx−2x² and feasible x from zero to B/2. Differentiation or completing the square gives x=B/4 and y=B/2. The maximum objective is B²/8. Equal numerical coordinates are not generally optimal under unequal resource costs. This result is meaningful only with the specified abstract objective and units; changing the value assigned to each coordinate changes the problem."
+        },
+        {
+          "heading": "Beyond the ideal continuous result",
+          "text": "A discrete design may permit only whole units, or a second constraint may exclude the unconstrained stationary point. Enumerate feasible candidates when the set is small, and compare objective values rather than rounding automatically. In larger problems use an algorithm whose assumptions match the constraint structure. A complete optimization report states the objective, domain, chosen solution and independent verification of its feasibility, then explains which real requirements are absent from the mathematical abstraction."
+        }
+      ],
+      "exercise": "Substitute and differentiate. Find the optimum and endpoint values. Verify by completing the square.",
+      "answer": "A=18x−3x²; A′=18−6x. x=3,y=9,A=27; endpoints give zero. A=27−3(x−3)², establishing the maximum."
+    },
+    {
+      "id": "analysis-hess-enthalpy",
+      "field": "Scientific inquiry",
+      "title": "Hess's law and thermochemical cycles: foundations, derivation and model criticism",
+      "intro": "A paper-only thermochemical table lists two routes between identical endpoint states. Combine stipulated enthalpy changes in a consistent cycle.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Enthalpy is a thermodynamic state function H=U+pV, where U is internal energy. Its change depends on the specified initial and final states, rather than the route used to connect them. Under suitable constant-pressure conditions with only pressure-volume work, transferred heat equals the change in enthalpy. Heat itself is not generally a state function. A thermochemical cycle combines changes with consistent endpoint states, quantities, phases and reference conditions."
+        },
+        {
+          "heading": "Derivation and worked reasoning",
+          "text": "If A→B has stipulated enthalpy change ΔH₁ and B→C has ΔH₂, then A→C has change ΔH₁+ΔH₂ when the intermediate states match. Reversing a transformation reverses its change, and multiplying a balanced reaction by a factor multiplies its enthalpy change by that factor. These rules follow from differences of a state function. A negative change does not establish rapid reaction, spontaneity in every condition, or safety; mechanism and additional thermodynamic quantities matter."
+        },
+        {
+          "heading": "Audit a cycle",
+          "text": "Suppose A→B is +40 kJ and B→C is −90 kJ, so the direct A→C change is −50 kJ. A separate reported route yields −45 kJ for allegedly identical endpoints. That five-kilojoule discrepancy requires investigation of rounding, measurement uncertainty, phase differences or inconsistent stoichiometric amounts. It is not evidence that identical equilibrium states can have arbitrary enthalpy differences. Record the individual changes and explicitly cancel intermediates to make the calculation reproducible."
+        },
+        {
+          "heading": "Separate energy from kinetics",
+          "text": "At fixed temperature and pressure, Gibbs energy rather than enthalpy alone is related to thermodynamic spontaneity under the appropriate assumptions. A reaction can be energetically favorable yet slow because of kinetic barriers. The paper-only model does not identify actual reaction mechanisms, operating conditions or hazards. A responsible research report documents the supplied state definitions, signs and uncertainty, and avoids physical recommendations derived from an idealized enthalpy ledger."
+        }
+      ],
+      "exercise": "Calculate A→C. Calculate D→C. Explain why reaction rate is undetermined.",
+      "answer": "−40 kJ. D→A −15; D→C −55 kJ. The enthalpy difference does not specify kinetics or activation barriers."
+    },
+    {
+      "id": "analysis-information-entropy",
+      "field": "Computer science & AI",
+      "title": "Shannon entropy and expected information: foundations, derivation and model criticism",
+      "intro": "A virtual symbol stream favors one of two possible symbols. Compute source entropy and distinguish it from actual encoded length.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Shannon entropy measures uncertainty in a discrete random variable with specified probabilities. An outcome of probability p>0 has surprise −log₂p bits. The expected surprise over all outcomes is H=−Σpᵢlog₂pᵢ, treating zero-probability terms as zero by continuity. A certain outcome has zero surprise in this mathematical sense; a rare outcome has larger surprise. Entropy describes a probability distribution rather than the semantic importance or moral value of an encoded message."
+        },
+        {
+          "heading": "Derivation and worked reasoning",
+          "text": "For a binary source H(p)=−p log₂p−(1−p)log₂(1−p). At p=0.5, entropy equals one bit; at p=0.25 it is approximately 0.811 bits. Deterministic endpoints have zero entropy. The derivative inside the interval is log₂[(1−p)/p], so the maximum occurs at equal probabilities. For independent symbols, joint entropy adds across draws, whereas duplicated symbols do not provide independent information. Finite code lengths and overhead need separate examination."
+        },
+        {
+          "heading": "Coding and expected length",
+          "text": "For a known discrete source under standard source-coding assumptions, entropy is a lower bound on expected length for uniquely decodable binary codes. One binary symbol in a simple prefix code may require a whole bit even when its entropy is below one. Coding blocks can approach an appropriate entropy rate under suitable assumptions. Dependencies matter because repeated symbols have less joint uncertainty than independent draws with the same individual distribution."
+        },
+        {
+          "heading": "Test a compression claim",
+          "text": "A compression evaluation should count the full encoded representation, including any model description or metadata needed for decoding. Verify exact reconstruction before reporting a lossless coding result. Finite-size effects and unmodeled dependence may explain a difference from the theoretical bound. An assumed source distribution must be distinguished from probabilities estimated from observed data. A mathematical entropy value gives a conditional benchmark, not a measured file compression ratio or a statement about the meaning of the message."
+        }
+      ],
+      "exercise": "Calculate both entropies. Compare joint entropy of two independent draws and two copies. Explain why actual code length can differ.",
+      "answer": "1 bit and approximately 0.811 bits. Independent pair: 2 bits; identical copies: 1 bit. Code lengths are integers; coding overhead and source structure matter."
+    },
+    {
+      "id": "analysis-escape-energy",
+      "field": "Physics & astronomy",
+      "title": "Gravitational potential and escape energy: foundations, derivation and model criticism",
+      "intro": "A virtual planetary model doubles radial distance from the same central mass. Derive escape energy and compare circular and escape speed scales.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "In an ideal Newtonian field outside a spherical body of mass M, a test mass m has gravitational potential energy U=−GMm/r when the zero is chosen at infinite separation. Here r is distance from the center and G is the gravitational constant. Negative potential energy under this convention indicates that separating a bound object to infinity requires energy. The near-surface expression mgh approximates a change over small height differences, not large radial changes."
+        },
+        {
+          "heading": "Derivation and worked reasoning",
+          "text": "With no drag or further propulsion, mechanical energy is E=mv²/2−GMm/r. Zero total energy gives the ideal escape threshold v=√(2GM/r). The test mass cancels. Circular motion at the same radius instead satisfies v_c=√(GM/r) from centripetal acceleration balance. Thus the ratio of ideal escape speed to circular speed is √2. The energy threshold does not specify a complete trajectory, and the assumptions exclude other bodies, atmospheric effects and relativistic gravity."
+        },
+        {
+          "heading": "Scaling the threshold",
+          "text": "At fixed central mass, doubling radius reduces the ideal circular and escape speeds by the same factor of √2. Doubling both GM and radius leaves their ratio GM/r unchanged, and therefore both speed scales are unchanged. At the escape threshold an outward ideal trajectory can approach zero speed at infinity, while a negative total energy cannot reach infinity. A trajectory directed toward the body may collide even if its mechanical energy is nonnegative."
+        },
+        {
+          "heading": "Choose the domain of validity",
+          "text": "Newtonian central-field energy conservation assumes an isolated source and negligible test mass relative to it. Real motion can involve atmosphere, thrust, rotation, nonspherical mass distributions and other bodies. Relativistic gravity is required for suitable compact-object regimes. State the reference energy and radius convention and check the dimensions of GM/r, which are speed squared. The ideal threshold is a conceptual consequence of conservation, not a prediction of real launch or mission feasibility."
+        }
+      ],
+      "exercise": "Compute circular and escape speeds at radius 4. Compute escape speed at radius 8. Explain why energy alone does not specify a trajectory.",
+      "answer": "Circular √4.5≈2.121; escape 3. Escape √4.5≈2.121. Direction, collision, other bodies and drag are not specified."
+    },
+    {
+      "id": "analysis-social-marginal-cost",
+      "field": "Economics & decision science",
+      "title": "Marginal social cost and external effects: foundations, derivation and model criticism",
+      "intro": "A fictional activity creates a marginal cost borne by third parties. Derive private and social benchmark quantities and welfare loss.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A market activity may create costs for people outside the transaction. A simplified welfare model distinguishes marginal private cost from marginal social cost, which adds the stipulated marginal external damage. Marginal benefit measures the additional modeled benefit of one more unit. Under a competitive benchmark with no other distortions, private equilibrium equates marginal benefit with private marginal cost. A social benchmark equates benefit with social marginal cost, subject to feasibility and the chosen welfare accounting assumptions."
+        },
+        {
+          "heading": "Derivation and worked reasoning",
+          "text": "For fictional MB(q)=20−q, MPC(q)=4+q and external damage four per unit, the private benchmark is q=8 and social benchmark q=6. The social marginal benefit minus cost is 12−2q, negative above six. Moving from six to eight therefore creates a modeled triangular welfare loss of 4 tokens. These calculations reveal the effect of omitting an external cost, but do not establish real-world damages, equitable outcomes or a universally appropriate policy."
+        },
+        {
+          "heading": "Marginal and total welfare",
+          "text": "For the second example, the private quantity solves 30−q=6+q, giving twelve. Social marginal cost is 12+q, so the social quantity is nine. The loss from expanding beyond nine to twelve is the integral of MSC−MB over that interval, equal to one half times three times six, or nine. The calculation assumes linear marginal functions and a common accounting unit. A different objective or nonlinear costs could change the geometry."
+        },
+        {
+          "heading": "Institutions and uncertainty",
+          "text": "In the ideal competitive benchmark a per-unit charge equal to marginal external damage can align private and social marginal incentives at the optimum. Actual harms may vary by location, person or time and may be difficult to measure. Market power, existing policies, administrative costs and equity can alter the institutional choice. Compare alternative mechanisms and identify who bears their consequences. A bounded welfare model reveals a mechanism under assumptions, not evidence that any particular policy is fair or effective."
+        }
+      ],
+      "exercise": "Calculate private and social quantities. Find triangular welfare loss. Identify a missing institutional or distributional consideration.",
+      "answer": "Private 12, social 9. Base 3 and height 6 give loss 9 tokens. Affected groups may bear different damages and policy costs."
     }
   ],
   "projects": [

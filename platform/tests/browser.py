@@ -701,7 +701,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_label("Discipline")).to_have_value("Ethics & Civilization")
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==204 and len({l["id"] for l in lessons})==204
+            assert len(lessons)==216 and len({l["id"] for l in lessons})==216
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
@@ -736,7 +736,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator(".as-visual-value")).to_contain_text("80 %")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/home")
-            expect(isolated.locator(".dossier-grid button")).to_have_count(36)
+            expect(isolated.locator(".dossier-grid button")).to_have_count(48)
             isolated.locator(".dossier-grid button").filter(has_text="The reading lamp acceptance review").click()
             expect(isolated.get_by_role("region",name="Extended investigation")).to_be_visible()
             dossier=isolated.locator(".advanced-dossier")
@@ -750,7 +750,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.get_by_label("My notes")).to_have_value("Inquiry: The reading lamp acceptance review\n1. R1 pass, R2 fail, R3 pass.")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/home")
-            expect(isolated.locator(".seminar-grid button")).to_have_count(42)
+            expect(isolated.locator(".seminar-grid button")).to_have_count(48)
             isolated.locator(".seminar-grid button").filter(has_text="Balance, rates and the logic of chemical equilibrium").click()
             expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
             isolated.get_by_role("button",name="Academic chapter ↓").click()
@@ -772,8 +772,8 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator(".sample-result")).to_contain_text("200 samples")
             expect(isolated.locator(".sampling-bars>div")).to_have_count(10)
             isolated.goto(url+"#advanced/home")
-            isolated.get_by_role("button",name="Interactive models · 34").click()
-            expect(isolated.locator(".seminar-grid button")).to_have_count(34)
+            isolated.get_by_role("button",name="Interactive models · 40").click()
+            expect(isolated.locator(".seminar-grid button")).to_have_count(40)
             isolated.locator(".seminar-grid button").filter(has_text="Numerical integration convergence").click()
             expect(isolated.locator("main h1")).to_have_text("Riemann sums and numerical integration")
             lab=isolated.locator("#seminar-model")
@@ -813,6 +813,16 @@ with TemporaryDirectory() as temp:
             isolated.reload()
             assert "Useful output rose by 8 J" in isolated.get_by_label("My notes").input_value()
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            isolated.goto(url+"#advanced/lesson/advanced%3Aanalysis-information-entropy")
+            expect(isolated.locator("main h1")).to_have_text("Shannon entropy and expected information")
+            lab=isolated.locator("#seminar-model")
+            expect(lab.locator(".seminar-results strong").first).to_have_text("1.6226")
+            lab.get_by_role("slider",name="Probability of first symbol (%)",exact=True).fill("50")
+            expect(lab.locator(".seminar-results strong").first).to_have_text("2")
+            lab.get_by_role("button",name="Save model observation").click()
+            assert "Binary source entropy" in isolated.get_by_label("My notes").input_value()
+            expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
+            expect(isolated.locator(".dossier-task")).to_have_count(3)
             isolated.goto(url+"#advanced/lesson/advanced%3Aresearch-population-logistic")
             lab=isolated.locator("#seminar-model")
             expect(lab.locator(".seminar-results strong").first).to_have_text("20")
@@ -872,7 +882,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator("#advanced-pathways")).to_be_focused()
             evidence=isolated.get_by_role("region",name="Curriculum Evidence Map")
             expect(evidence.locator(".evidence-entry")).to_have_count(12)
-            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 204
+            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 216
             isolated.goto(url+"#advanced/home")
             expect(isolated.locator(".thinking-grid button")).to_have_count(12)
             isolated.get_by_role("button",name="Formal reasoning",exact=True).click()
