@@ -2849,3 +2849,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A before-and-after trend model is not itself proof of causal identification."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:mechanisms-inference-rule": {
+    "goal": "Express the toy rule as a conditional. Give a counterexample to denying the antecedent.",
+    "steps": [
+      "Express the toy rule as a conditional.",
+      "Apply modus tollens to the odd-length candidate.",
+      "Give a counterexample to denying the antecedent."
+    ],
+    "transfer": "Translate a hypothetical geometric implication and determine which reversed inferences are invalid.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Validity of an inference does not establish the truth of its premises."
+  },
+  "advanced:mechanisms-branching-process": {
+    "goal": "Write the offspring generating function. Explain why the smaller root is selected.",
+    "steps": [
+      "Write the offspring generating function.",
+      "Solve the fixed-point equation.",
+      "Explain why the smaller root is selected."
+    ],
+    "transfer": "Analyze the extinction probability for zero or two offspring with equal probabilities.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Expected growth is not certainty of survival."
+  },
+  "advanced:mechanisms-euler-integration": {
+    "goal": "Calculate three Euler steps with h=0.1. Repeat over the same time interval with h=0.05.",
+    "steps": [
+      "Calculate three Euler steps with h=0.1.",
+      "Compare with the exact exponential solution.",
+      "Repeat over the same time interval with h=0.05."
+    ],
+    "transfer": "Find the interval of positive step sizes giving magnitude decay for y′=−3y.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "A small local truncation error does not automatically ensure stability."
+  },
+  "advanced:mechanisms-henry-law": {
+    "goal": "Identify the units of the given Henry constant. Explain why the law cannot predict equilibration time.",
+    "steps": [
+      "Identify the units of the given Henry constant.",
+      "Calculate concentration at 0.25 bar.",
+      "Explain why the law cannot predict equilibration time."
+    ],
+    "transfer": "Compare two hypothetical solvents with different Henry constants under the same gas partial pressure.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Henry constants use different conventions; verify units before calculating."
+  },
+  "advanced:mechanisms-heat-exchanger": {
+    "goal": "Calculate the maximum heat transfer. Check that hot-stream energy loss equals cold-stream gain.",
+    "steps": [
+      "Calculate the maximum heat transfer.",
+      "Compute both outlet temperatures assuming constant heat capacities.",
+      "Check that hot-stream energy loss equals cold-stream gain."
+    ],
+    "transfer": "Repeat for effectiveness 0.75 and compare outlet temperatures.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Effectiveness is not identical to an exchanger's energy conservation balance."
+  },
+  "advanced:mechanisms-moral-disengagement": {
+    "goal": "Identify the euphemistic description in the committee case. Propose a procedure for transparent accountability.",
+    "steps": [
+      "Identify the euphemistic description in the committee case.",
+      "Explain the distinction between diffusion and displacement of responsibility.",
+      "Propose a procedure for transparent accountability."
+    ],
+    "transfer": "Compare two fictional team decisions with identical outcomes but different accountability structures.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Explaining a mechanism does not excuse harmful conduct."
+  },
+  "advanced:mechanisms-amortized-array": {
+    "goal": "Trace capacities for the first eight insertions. Explain why additive growth by one is less efficient.",
+    "steps": [
+      "Trace capacities for the first eight insertions.",
+      "Count ordinary writes and copies separately.",
+      "Explain why additive growth by one is less efficient."
+    ],
+    "transfer": "Derive a bound on total copy work for n appends with doubling starting at capacity one.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Amortized constant cost is not a worst-case bound for each operation."
+  },
+  "advanced:mechanisms-inductor-energy": {
+    "goal": "Compute the given stored energy. Find the voltage for a current ramp of 5 A/s.",
+    "steps": [
+      "Compute the given stored energy.",
+      "Double current and compute the energy ratio.",
+      "Find the voltage for a current ramp of 5 A/s."
+    ],
+    "transfer": "Compare energy scaling of an ideal inductor at fixed L with a capacitor at fixed C.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Zero ideal voltage does not imply zero stored magnetic energy."
+  },
+  "advanced:mechanisms-bottleneck-sampling": {
+    "goal": "Compute the one-generation retention factor. Explain why effective and census size can differ.",
+    "steps": [
+      "Compute the one-generation retention factor.",
+      "Calculate expected heterozygosity after two generations at the same size.",
+      "Explain why effective and census size can differ."
+    ],
+    "transfer": "Compare ten generations at effective sizes ten and one hundred, holding initial diversity fixed.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "A demographic rebound is not necessarily a genetic recovery."
+  },
+  "advanced:mechanisms-unit-hydrograph": {
+    "goal": "Scale the unit response by two. Add original and shifted responses elementwise.",
+    "steps": [
+      "Scale the unit response by two.",
+      "Shift a single unit response by one time step.",
+      "Add original and shifted responses elementwise."
+    ],
+    "transfer": "Compare the total discrete discharge sum of two separated pulses with that of two simultaneous pulses.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Linear superposition assumes consistent catchment response conditions."
+  },
+  "advanced:mechanisms-income-substitution": {
+    "goal": "Draw a budget constraint before and after a price decrease. Distinguish normal and inferior good income effects.",
+    "steps": [
+      "Draw a budget constraint before and after a price decrease.",
+      "Explain the compensated comparison verbally.",
+      "Distinguish normal and inferior good income effects."
+    ],
+    "transfer": "Construct a fictional inferior-good case and explain the condition required for Giffen behavior.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Inferior goods are not automatically Giffen goods."
+  },
+  "advanced:mechanisms-measurement-invariance": {
+    "goal": "Distinguish the three levels of invariance. Propose a sensitivity check for a fictional questionnaire.",
+    "steps": [
+      "Distinguish the three levels of invariance.",
+      "Explain how an intercept difference can alter observed means.",
+      "Propose a sensitivity check for a fictional questionnaire."
+    ],
+    "transfer": "Describe why an ordinal response scale requires attention to item thresholds rather than directly copying continuous-indicator assumptions.",
+    "criteria": "Show the reasoning or calculation, verify the result independently where possible, and identify assumptions and limitations.",
+    "hint": "Reliable scores alone do not guarantee comparable measurement across groups."
+  }
+});

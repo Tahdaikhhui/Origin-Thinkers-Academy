@@ -2032,3 +2032,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. The assessment change is a competing explanation for the discontinuity."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "mechanisms-inference-rule": {
+    "scene": "A fictional examiner knows that every valid code in a toy system has even length. A candidate has odd length.",
+    "prompt": "Can the examiner infer that the candidate is invalid under this rule?",
+    "reveal": "Yes. The required consequence fails, so the candidate cannot satisfy the stated validity condition."
+  },
+  "mechanisms-branching-process": {
+    "scene": "A fictional colony has expected offspring count above one but begins with a single individual.",
+    "prompt": "Must the colony survive forever?",
+    "reveal": "No. Early generations can still produce no descendants, so extinction can occur despite expected growth."
+  },
+  "mechanisms-euler-integration": {
+    "scene": "A virtual numerical model of decay uses a step h=1.1 for y′=−2y.",
+    "prompt": "Will the computed values necessarily decay in magnitude?",
+    "reveal": "No. The update factor is 1−2h=−1.2, whose magnitude exceeds one."
+  },
+  "mechanisms-henry-law": {
+    "scene": "A virtual sealed vessel doubles the gas partial pressure while holding temperature and solvent conditions fixed.",
+    "prompt": "Does the equilibrium dissolved concentration double under the stated law?",
+    "reveal": "Yes, in the dilute proportionality regime; the time required to approach equilibrium is a separate question."
+  },
+  "mechanisms-heat-exchanger": {
+    "scene": "A fictional exchanger has a cold stream with smaller heat-capacity rate than its hot stream.",
+    "prompt": "Can the maximum transfer be calculated using the larger rate instead?",
+    "reveal": "No. The smaller heat-capacity rate constrains the maximum under the specified model."
+  },
+  "mechanisms-moral-disengagement": {
+    "scene": "A hypothetical team distributes a questionable task among many participants so each believes someone else is accountable.",
+    "prompt": "Which possible mechanism does this illustrate?",
+    "reveal": "Diffusion of responsibility: perceived accountability is spread across the group, potentially weakening individual self-regulation."
+  },
+  "mechanisms-amortized-array": {
+    "scene": "A virtual data structure has one slow append that copies thousands of elements.",
+    "prompt": "Does that contradict the constant amortized bound?",
+    "reveal": "No. Occasional expensive operations are accounted for across the complete insertion sequence."
+  },
+  "mechanisms-inductor-energy": {
+    "scene": "A simulated inductor carries a steady nonzero current.",
+    "prompt": "Must its ideal terminal voltage remain nonzero to maintain the stored energy?",
+    "reveal": "No. The ideal voltage depends on current change, which is zero for constant current."
+  },
+  "mechanisms-bottleneck-sampling": {
+    "scene": "A fictional population rebounds numerically after a brief bottleneck.",
+    "prompt": "Does the recovery in census size guarantee recovery of every lost allele?",
+    "reveal": "No. Lost variation requires sources such as mutation or migration to reappear; numerical growth alone does not restore it."
+  },
+  "mechanisms-unit-hydrograph": {
+    "scene": "A virtual catchment receives a second equal rainfall pulse one time step later.",
+    "prompt": "Can the second response simply be added without shifting its timing?",
+    "reveal": "No. The response to the later pulse must be shifted by one time step before superposition."
+  },
+  "mechanisms-income-substitution": {
+    "scene": "A fictional inferior good becomes cheaper, and the household can afford a broader range of alternatives.",
+    "prompt": "Must its income and substitution effects point in the same direction?",
+    "reveal": "No. The compensated substitution effect favors the cheaper good, while the income effect can oppose it for an inferior good."
+  },
+  "mechanisms-measurement-invariance": {
+    "scene": "A hypothetical evaluator observes different raw questionnaire totals across two groups without checking how items function.",
+    "prompt": "Can the difference automatically be interpreted as a difference in the latent construct?",
+    "reveal": "No. Group-dependent item functioning or measurement parameters could contribute to the observed gap."
+  }
+});

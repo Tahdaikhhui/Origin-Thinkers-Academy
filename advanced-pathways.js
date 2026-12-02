@@ -7151,3 +7151,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Laspeyres price indices and fixed-basket weighting",
   "research": "Interrupted time series and intervention trends"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-dynamics-decision',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original mechanisms and measurement lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "mechanisms-inference-rule",
+    "title": "Modus tollens and conditional reasoning",
+    "level": "Research",
+    "body": "Modus tollens is a deductively valid inference from the premises P implies Q and not Q to the conclusion not P. If P were true, the first premise would require Q to be true, contradicting the second premise. It is different from denying the antecedent, which takes not P and incorrectly infers not Q from the same conditional. A valid inference can still have a false conclusion if its premises are false. In empirical applications, a conditional often depends on background assumptions, so a failed prediction may challenge the combined assumptions rather than uniquely disprove one isolated hypothesis.\n\nWorked example: If a positive integer is divisible by six, it is divisible by three. Since fourteen is not divisible by three, fourteen cannot be divisible by six.\n\nCase analysis: A fictional examiner knows that every valid code in a toy system has even length. A candidate has odd length. Can the examiner infer that the candidate is invalid under this rule? Yes. The required consequence fails, so the candidate cannot satisfy the stated validity condition.",
+    "example": "If a positive integer is divisible by six, it is divisible by three. Since fourteen is not divisible by three, fourteen cannot be divisible by six.",
+    "task": "Express the toy rule as a conditional. Apply modus tollens to the odd-length candidate. Give a counterexample to denying the antecedent.",
+    "question": "Which conclusion follows from P→Q and ¬Q?",
+    "options": [
+      "¬P",
+      "P",
+      "Q"
+    ],
+    "answer": 0,
+    "why": "Assuming P would entail Q, contradicting ¬Q.",
+    "objective": "Express the toy rule as a conditional. Give a counterexample to denying the antecedent.",
+    "misconception": "Validity of an inference does not establish the truth of its premises.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "mechanisms-branching-process",
+    "title": "Branching processes and extinction probability",
+    "level": "Research",
+    "body": "A Galton–Watson branching process describes a population of independent individuals, each producing a random number of descendants according to a common distribution. Starting with one individual, its eventual extinction probability q is the smallest solution in [0,1] of q=G(q), where G is the offspring probability generating function. The equation follows because extinction requires every descendant lineage to die out. The mean offspring number governs the usual subcritical and supercritical regimes, but the full distribution matters for the extinction probability. Under standard assumptions, mean greater than one allows survival with positive probability; it does not guarantee survival of any particular lineage.\n\nWorked example: If offspring number is zero with probability one third and two with probability two thirds, q=1/3+(2/3)q² has roots 0.5 and 1. The extinction probability is 0.5.\n\nCase analysis: A fictional colony has expected offspring count above one but begins with a single individual. Must the colony survive forever? No. Early generations can still produce no descendants, so extinction can occur despite expected growth.",
+    "example": "If offspring number is zero with probability one third and two with probability two thirds, q=1/3+(2/3)q² has roots 0.5 and 1. The extinction probability is 0.5.",
+    "task": "Write the offspring generating function. Solve the fixed-point equation. Explain why the smaller root is selected.",
+    "question": "What is the extinction probability in the example?",
+    "options": [
+      "1",
+      "0.5",
+      "0"
+    ],
+    "answer": 1,
+    "why": "The smaller fixed point of the generating function in the unit interval is one half.",
+    "objective": "Write the offspring generating function. Explain why the smaller root is selected.",
+    "misconception": "Expected growth is not certainty of survival.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "mechanisms-euler-integration",
+    "title": "Forward Euler integration of differential equations",
+    "level": "Research",
+    "body": "Forward Euler's method approximates the solution to an initial-value differential equation y′=f(t,y) by the update yₙ₊₁=yₙ+h f(tₙ,yₙ), where h is the time step. The method uses the current derivative to approximate the change over the next step. For sufficiently smooth well-posed problems on a fixed interval, the local truncation error is generally of order h² and accumulated global error of order h. Stability imposes additional restrictions: even an equation with a decaying exact solution may yield oscillating or growing numerical approximations if the step is too large. Accuracy therefore requires checking both step refinement and stability.\n\nWorked example: For y′=−2y with y(0)=1 and h=0.1, the first two Euler values are 0.8 and 0.64. The exact value at t=0.2 is exp(−0.4), approximately 0.6703.\n\nCase analysis: A virtual numerical model of decay uses a step h=1.1 for y′=−2y. Will the computed values necessarily decay in magnitude? No. The update factor is 1−2h=−1.2, whose magnitude exceeds one.",
+    "example": "For y′=−2y with y(0)=1 and h=0.1, the first two Euler values are 0.8 and 0.64. The exact value at t=0.2 is exp(−0.4), approximately 0.6703.",
+    "task": "Calculate three Euler steps with h=0.1. Compare with the exact exponential solution. Repeat over the same time interval with h=0.05.",
+    "question": "What is the first Euler approximation with h=0.1 in the example?",
+    "options": [
+      "0.2",
+      "0.8",
+      "1.2"
+    ],
+    "answer": 1,
+    "why": "The initial value is reduced by 0.1 times twice its value.",
+    "objective": "Calculate three Euler steps with h=0.1. Repeat over the same time interval with h=0.05.",
+    "misconception": "A small local truncation error does not automatically ensure stability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "mechanisms-henry-law",
+    "title": "Henry's law and dissolved gas equilibrium",
+    "level": "Research",
+    "body": "Henry's law describes a limiting relation between dissolved gas concentration and its partial pressure above a liquid at a specified temperature. Using the concentration-per-pressure convention, c=kH p, where kH has units of concentration divided by pressure. Other conventions define reciprocal or differently normalized constants, so their numerical values cannot be interchanged without checking units. The proportionality is most suitable for sufficiently dilute solutions and gases that do not substantially react with the solvent. Temperature, solvent composition and chemical reactions may affect actual solubility. An equilibrium concentration says nothing by itself about how rapidly gas enters or leaves a liquid.\n\nWorked example: In a hypothetical dilute system with kH=0.02 mol/(L·bar), a gas partial pressure of 0.5 bar gives an equilibrium concentration of 0.01 mol/L.\n\nCase analysis: A virtual sealed vessel doubles the gas partial pressure while holding temperature and solvent conditions fixed. Does the equilibrium dissolved concentration double under the stated law? Yes, in the dilute proportionality regime; the time required to approach equilibrium is a separate question.",
+    "example": "In a hypothetical dilute system with kH=0.02 mol/(L·bar), a gas partial pressure of 0.5 bar gives an equilibrium concentration of 0.01 mol/L.",
+    "task": "Identify the units of the given Henry constant. Calculate concentration at 0.25 bar. Explain why the law cannot predict equilibration time.",
+    "question": "What is the concentration for the example?",
+    "options": [
+      "0.01 mol/L",
+      "0.04 mol/L",
+      "0.5 mol/L"
+    ],
+    "answer": 0,
+    "why": "Multiply 0.02 mol/(L·bar) by 0.5 bar.",
+    "objective": "Identify the units of the given Henry constant. Explain why the law cannot predict equilibration time.",
+    "misconception": "Henry constants use different conventions; verify units before calculating.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "mechanisms-heat-exchanger",
+    "title": "Heat exchanger effectiveness and energy balance",
+    "level": "Research",
+    "body": "A steady heat exchanger transfers energy between fluid streams without requiring them to mix. For a stream with approximately constant specific heat, its heat-capacity rate C is mass flow rate times specific heat. Neglecting heat loss to the environment and phase change, the heat lost by the hot stream equals that gained by the cold stream. The maximum possible heat transfer in the standard two-stream effectiveness model is Cmin times the difference between hot and cold inlet temperatures. Effectiveness is actual heat transfer divided by this maximum. It depends on geometry, flow configuration and thermal conductance; a simple energy balance alone cannot determine actual effectiveness.\n\nWorked example: For hot and cold capacity rates of 200 and 100 W/K and inlet temperatures of 80 and 20 °C, maximum heat transfer is 6000 W. At effectiveness 0.5, actual transfer is 3000 W.\n\nCase analysis: A fictional exchanger has a cold stream with smaller heat-capacity rate than its hot stream. Can the maximum transfer be calculated using the larger rate instead? No. The smaller heat-capacity rate constrains the maximum under the specified model.",
+    "example": "For hot and cold capacity rates of 200 and 100 W/K and inlet temperatures of 80 and 20 °C, maximum heat transfer is 6000 W. At effectiveness 0.5, actual transfer is 3000 W.",
+    "task": "Calculate the maximum heat transfer. Compute both outlet temperatures assuming constant heat capacities. Check that hot-stream energy loss equals cold-stream gain.",
+    "question": "What is actual heat transfer in the example?",
+    "options": [
+      "6000 W",
+      "3000 W",
+      "12000 W"
+    ],
+    "answer": 1,
+    "why": "Multiply maximum heat transfer of 6000 W by effectiveness 0.5.",
+    "objective": "Calculate the maximum heat transfer. Check that hot-stream energy loss equals cold-stream gain.",
+    "misconception": "Effectiveness is not identical to an exchanger's energy conservation balance.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "mechanisms-moral-disengagement",
+    "title": "Moral disengagement and responsibility attribution",
+    "level": "Research",
+    "body": "Albert Bandura's account of moral disengagement examines how people can suspend ordinary self-regulatory moral constraints through cognitive and social mechanisms. Examples include euphemistic labeling, displacement of responsibility, diffusion of responsibility and minimizing harmful consequences. These mechanisms may help explain why a person participates in conduct that conflicts with previously expressed standards. An explanation of behavior is not a justification of it, and identifying a mechanism in a hypothetical case is different from diagnosing a real person's mental state. Accountability can be strengthened by making individual decisions traceable, describing consequences accurately and allowing people to challenge questionable group norms.\n\nWorked example: A fictional committee labels an unfair exclusion as routine optimization and assumes no member is personally responsible because the decision was collective.\n\nCase analysis: A hypothetical team distributes a questionable task among many participants so each believes someone else is accountable. Which possible mechanism does this illustrate? Diffusion of responsibility: perceived accountability is spread across the group, potentially weakening individual self-regulation.",
+    "example": "A fictional committee labels an unfair exclusion as routine optimization and assumes no member is personally responsible because the decision was collective.",
+    "task": "Identify the euphemistic description in the committee case. Explain the distinction between diffusion and displacement of responsibility. Propose a procedure for transparent accountability.",
+    "question": "Which action most directly counters diffusion of responsibility?",
+    "options": [
+      "Assigning clear individual accountability",
+      "Using less precise labels",
+      "Concealing consequences"
+    ],
+    "answer": 0,
+    "why": "Explicit responsibility makes it harder to treat collective action as exempt from individual scrutiny.",
+    "objective": "Identify the euphemistic description in the committee case. Propose a procedure for transparent accountability.",
+    "misconception": "Explaining a mechanism does not excuse harmful conduct.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "mechanisms-amortized-array",
+    "title": "Dynamic arrays and amortized insertion cost",
+    "level": "Research",
+    "body": "A dynamic array maintains allocated capacity beyond its current number of stored elements. Appending typically writes one element, but when capacity is exhausted the implementation may allocate a larger array and copy existing elements. With geometric capacity growth, such as doubling, the total number of copies across many appends is bounded by a geometric series proportional to the number of elements inserted. Thus an individual append can cost linear time while the amortized cost per append is constant. Amortized analysis concerns a sequence of operations rather than probability or expected input distribution. Memory allocation costs and shrinking policies can affect practical performance.\n\nWorked example: Starting with capacity one, eight appends under doubling trigger copies of one, two and four existing elements, for seven copies in addition to eight new writes.\n\nCase analysis: A virtual data structure has one slow append that copies thousands of elements. Does that contradict the constant amortized bound? No. Occasional expensive operations are accounted for across the complete insertion sequence.",
+    "example": "Starting with capacity one, eight appends under doubling trigger copies of one, two and four existing elements, for seven copies in addition to eight new writes.",
+    "task": "Trace capacities for the first eight insertions. Count ordinary writes and copies separately. Explain why additive growth by one is less efficient.",
+    "question": "How many existing elements are copied in the eight-append example?",
+    "options": [
+      "8",
+      "7",
+      "16"
+    ],
+    "answer": 1,
+    "why": "Capacity grows at sizes one, two and four, so the copy count is 1+2+4=7.",
+    "objective": "Trace capacities for the first eight insertions. Explain why additive growth by one is less efficient.",
+    "misconception": "Amortized constant cost is not a worst-case bound for each operation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "mechanisms-inductor-energy",
+    "title": "Inductance and magnetic energy storage",
+    "level": "Research",
+    "body": "An ideal linear inductor relates its voltage to the rate of change of current through v=L di/dt under the passive sign convention. Inductance L depends on geometry and magnetic properties, and its SI unit is the henry. The instantaneous power absorbed is vi=L i di/dt, giving stored magnetic energy U=Li²/2 when integrating from zero current. A constant current through an ideal inductor produces zero voltage even while magnetic energy is stored. Real coils have resistance, parasitic capacitance and magnetic core losses; nonlinear magnetic materials can violate constant inductance assumptions. Current continuity under finite applied voltage follows directly from the ideal differential relation.\n\nWorked example: An ideal 0.2 H inductor carrying 3 A stores 0.5×0.2×9=0.9 J of magnetic energy.\n\nCase analysis: A simulated inductor carries a steady nonzero current. Must its ideal terminal voltage remain nonzero to maintain the stored energy? No. The ideal voltage depends on current change, which is zero for constant current.",
+    "example": "An ideal 0.2 H inductor carrying 3 A stores 0.5×0.2×9=0.9 J of magnetic energy.",
+    "task": "Compute the given stored energy. Double current and compute the energy ratio. Find the voltage for a current ramp of 5 A/s.",
+    "question": "How much energy is stored in the example?",
+    "options": [
+      "0.9 J",
+      "0.6 J",
+      "1.8 J"
+    ],
+    "answer": 0,
+    "why": "Apply one half times inductance times current squared.",
+    "objective": "Compute the given stored energy. Find the voltage for a current ramp of 5 A/s.",
+    "misconception": "Zero ideal voltage does not imply zero stored magnetic energy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "mechanisms-bottleneck-sampling",
+    "title": "Population bottlenecks and genetic diversity loss",
+    "level": "Research",
+    "body": "A population bottleneck is a substantial reduction in population size that can alter genetic diversity through sampling and genetic drift. Even if census size later recovers, alleles lost during the bottleneck do not automatically return. Under an ideal diploid Wright–Fisher model with constant effective size Ne and no mutation, migration or selection, expected heterozygosity declines by a factor 1−1/(2Ne) each generation. Effective population size is a modeling quantity that can differ from census size because of reproductive variation and demographic structure. Allelic richness and heterozygosity can respond differently, and observed low diversity alone does not uniquely identify a past bottleneck.\n\nWorked example: With effective size ten, initial expected heterozygosity 0.6 becomes 0.6×0.95=0.57 after one generation under the ideal model.\n\nCase analysis: A fictional population rebounds numerically after a brief bottleneck. Does the recovery in census size guarantee recovery of every lost allele? No. Lost variation requires sources such as mutation or migration to reappear; numerical growth alone does not restore it.",
+    "example": "With effective size ten, initial expected heterozygosity 0.6 becomes 0.6×0.95=0.57 after one generation under the ideal model.",
+    "task": "Compute the one-generation retention factor. Calculate expected heterozygosity after two generations at the same size. Explain why effective and census size can differ.",
+    "question": "What is expected heterozygosity after one modeled generation?",
+    "options": [
+      "0.57",
+      "0.6",
+      "0.3"
+    ],
+    "answer": 0,
+    "why": "The retention factor is 1−1/20=0.95; multiply by 0.6.",
+    "objective": "Compute the one-generation retention factor. Explain why effective and census size can differ.",
+    "misconception": "A demographic rebound is not necessarily a genetic recovery.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "mechanisms-unit-hydrograph",
+    "title": "Unit hydrographs and linear runoff response",
+    "level": "Research",
+    "body": "A unit hydrograph represents the direct runoff discharge response of a catchment to one unit depth of effective rainfall distributed uniformly over a specified duration and area. Under the conventional linear time-invariant approximation, responses to successive equal-duration rainfall pulses can be scaled and superposed. The resulting discrete convolution estimates a direct runoff hydrograph. Integrating discharge over time gives runoff volume, which should correspond to the effective rainfall volume under consistent units. Real catchments may respond nonlinearly as antecedent moisture, storage and routing conditions change. Baseflow and rainfall losses must be treated separately when applying this simplified model.\n\nWorked example: A hypothetical unit response is [0,2,1,0] in discharge units for one rainfall unit. Two simultaneous rainfall units produce [0,4,2,0] under linear scaling.\n\nCase analysis: A virtual catchment receives a second equal rainfall pulse one time step later. Can the second response simply be added without shifting its timing? No. The response to the later pulse must be shifted by one time step before superposition.",
+    "example": "A hypothetical unit response is [0,2,1,0] in discharge units for one rainfall unit. Two simultaneous rainfall units produce [0,4,2,0] under linear scaling.",
+    "task": "Scale the unit response by two. Shift a single unit response by one time step. Add original and shifted responses elementwise.",
+    "question": "What is the peak of the example response to two simultaneous units?",
+    "options": [
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "why": "Linear scaling doubles the original peak of two discharge units.",
+    "objective": "Scale the unit response by two. Add original and shifted responses elementwise.",
+    "misconception": "Linear superposition assumes consistent catchment response conditions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "mechanisms-income-substitution",
+    "title": "Substitution and income effects of price changes",
+    "level": "Research",
+    "body": "A change in the price of a good changes relative prices and the purchasing power of a fixed nominal income. The Hicksian substitution effect compares choices before and after the price change while compensating income to maintain the original utility level. Under standard consumer optimization, a fall in a good's own price cannot reduce its compensated demand. The income effect instead captures the change associated with purchasing power. For a normal good, higher real purchasing power tends to increase demand; for an inferior good it can reduce demand. In an exceptional Giffen case, the adverse income effect outweighs the substitution effect so uncompensated demand rises with price.\n\nWorked example: In a hypothetical household budget, a fall in the price of a normal staple makes it relatively cheaper and increases real purchasing power, so both effects weakly favor greater consumption of that staple.\n\nCase analysis: A fictional inferior good becomes cheaper, and the household can afford a broader range of alternatives. Must its income and substitution effects point in the same direction? No. The compensated substitution effect favors the cheaper good, while the income effect can oppose it for an inferior good.",
+    "example": "In a hypothetical household budget, a fall in the price of a normal staple makes it relatively cheaper and increases real purchasing power, so both effects weakly favor greater consumption of that staple.",
+    "task": "Draw a budget constraint before and after a price decrease. Explain the compensated comparison verbally. Distinguish normal and inferior good income effects.",
+    "question": "What does the Hicksian substitution effect hold fixed?",
+    "options": [
+      "Original utility level",
+      "Original nominal income",
+      "Original prices"
+    ],
+    "answer": 0,
+    "why": "Compensation preserves the original utility level while relative prices change.",
+    "objective": "Draw a budget constraint before and after a price decrease. Distinguish normal and inferior good income effects.",
+    "misconception": "Inferior goods are not automatically Giffen goods.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "mechanisms-measurement-invariance",
+    "title": "Measurement invariance and group comparisons",
+    "level": "Research",
+    "body": "Measurement invariance examines whether an instrument relates observed responses to an underlying construct comparably across groups or occasions. In a common factor-model framework, configural invariance concerns the same factor pattern, metric invariance concerns equality of factor loadings, and scalar invariance additionally concerns equality of intercepts for continuous indicators. Comparing latent means usually requires adequate scalar invariance or a defensible partial-invariance approach with identification conditions. Ordinal indicators use related but distinct threshold formulations. Good fit in each group separately does not prove comparability of measurement parameters. Researchers should examine model assumptions, substantive item interpretation and sensitivity to departures from invariance.\n\nWorked example: A fictional questionnaire item has the same relationship to an underlying skill in two groups but a systematically different intercept. The observed group mean difference can partly reflect that item offset rather than the latent skill.\n\nCase analysis: A hypothetical evaluator observes different raw questionnaire totals across two groups without checking how items function. Can the difference automatically be interpreted as a difference in the latent construct? No. Group-dependent item functioning or measurement parameters could contribute to the observed gap.",
+    "example": "A fictional questionnaire item has the same relationship to an underlying skill in two groups but a systematically different intercept. The observed group mean difference can partly reflect that item offset rather than the latent skill.",
+    "task": "Distinguish the three levels of invariance. Explain how an intercept difference can alter observed means. Propose a sensitivity check for a fictional questionnaire.",
+    "question": "Which level adds equality of intercepts in the stated continuous factor-model framework?",
+    "options": [
+      "Configural",
+      "Metric",
+      "Scalar"
+    ],
+    "answer": 2,
+    "why": "Scalar invariance adds intercept equality to the earlier factor-pattern and loading constraints.",
+    "objective": "Distinguish the three levels of invariance. Propose a sensitivity check for a fictional questionnaire.",
+    "misconception": "Reliable scores alone do not guarantee comparable measurement across groups.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Modus tollens and conditional reasoning",
+  "systems": "Branching processes and extinction probability",
+  "quant": "Forward Euler integration of differential equations",
+  "science": "Henry's law and dissolved gas equilibrium",
+  "build": "Heat exchanger effectiveness and energy balance",
+  "human": "Moral disengagement and responsibility attribution",
+  "compute": "Dynamic arrays and amortized insertion cost",
+  "physical": "Inductance and magnetic energy storage",
+  "bio": "Population bottlenecks and genetic diversity loss",
+  "earth": "Unit hydrographs and linear runoff response",
+  "economics": "Substitution and income effects of price changes",
+  "research": "Measurement invariance and group comparisons"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-mechanisms-measurement',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
