@@ -2209,6 +2209,396 @@
       ],
       "exercise": "Calculate the design effect. Calculate the variance-equivalent independent count. Find the standard error multiplier and explain one scope limitation.",
       "answer": "1+11×0.1=2.1. 240/2.1≈114.29. Multiply independent SE by √2.1≈1.449; unequal clusters or different estimands may need other methods."
+    },
+    {
+      "id": "rigor-cumulative-fatigue",
+      "field": "Engineering & design",
+      "title": "Cumulative damage and engineering uncertainty",
+      "intro": "Compare fictional exposure histories under a linear damage model without making claims about actual component safety.",
+      "sections": [
+        {
+          "heading": "A dimensionless accounting model",
+          "text": "Assign reference cycle counts Nᵢ to hypothetical loading categories and exposure counts nᵢ to the same categories. The linear damage index D=Σnᵢ/Nᵢ adds dimensionless fractions of the stipulated reference counts. It assumes that the contributions combine linearly. Such a phenomenological representation does not directly measure microscopic cracks, account for every interaction, or determine how a real component behaves. All quantities in this exercise are abstract and are not recommended operating conditions."
+        },
+        {
+          "heading": "Compare two fictional histories",
+          "text": "Let reference counts be 2000 and 10000. History A records 400 and 3000 cycles, while history B records 800 and 1000 cycles. The respective indices are 0.2+0.3 and 0.4+0.1, both equal to 0.5. This equality is conditional on the accounting rule. It says nothing about whether physical deterioration is equal, since the linear index omits sequence effects, variability and other factors that may change the response of actual materials."
+        },
+        {
+          "heading": "Sensitivity to the reference values",
+          "text": "If the second stipulated reference count changes to 6000, A gives 0.2+0.5=0.7, while B gives 0.4+1/6≈0.5667. Equal original indices therefore do not imply equivalent results under different assumptions. Sensitivity analysis records what happens when a parameter changes while the other inputs are fixed. A range of arbitrary reference values is not a measured uncertainty interval, and a precise numerical output cannot compensate for inadequate evidence supporting the inputs."
+        },
+        {
+          "heading": "Distinguish calculation from certification",
+          "text": "The nominal index of one in the linear rule cannot be treated as a universal physical failure criterion. Actual engineering assessment requires appropriate professional standards, material data, qualified inspection and verification of the relevant loading conditions. A report on this virtual exercise should state reference values, component contributions and limitations explicitly. It should not convert the index into predictions of remaining operating life or safety. The educational purpose is to examine the consequences and shortcomings of a model."
+        }
+      ],
+      "exercise": "Calculate the index for fictional history C with 600 and 2000 cycles under the original reference values. Recalculate when the second reference becomes 8000.",
+      "answer": "Original index 0.3+0.2=0.5. Revised index 0.3+0.25=0.55. The result is conditional on the model; no actual engineering safety conclusion follows."
+    },
+    {
+      "id": "rigor-agency-judgment",
+      "field": "Philosophy & human inquiry",
+      "title": "Stoic judgment and responsible agency",
+      "intro": "Examine the distinction between chosen conduct and uncertain outcomes, and compare ethical reasoning across contrasting circumstances.",
+      "sections": [
+        {
+          "heading": "Judgment and external circumstances",
+          "text": "Stoic ethics gives special importance to judgments, intentions and choices. External circumstances matter to practical deliberation, but their outcomes are not fully determined by an individual's will. This distinction is central to Epictetus's account of what is up to us. It does not imply that suffering is imaginary or that other people's needs should be ignored. Rather, ethical agency involves evaluating the reasons for conduct instead of equating personal worth exclusively with success or failure."
+        },
+        {
+          "heading": "Choice, influence and uncertainty",
+          "text": "Imagine a fictional team that prepares a careful presentation but experiences an unforeseeable interruption. Members can communicate honestly, adapt their plans and seek assistance. They may influence the audience through these choices, yet cannot guarantee its reaction. Separating direct choices, partial influence and uncertain outcomes is a useful modern analytical aid. It should not be attributed as an exact three-part formula to ancient Stoic texts. The distinction supports practical action without presuming complete control."
+        },
+        {
+          "heading": "Responsibility and prior information",
+          "text": "Suppose the same team knew about a recurring technical fault and chose to ignore a feasible preventive check. Its prior decision becomes relevant to the assessment of responsibility even though the interruption itself involves external circumstances. Recognizing uncertainty does not erase accountability for foreseeable risks or avoidable omissions. Conversely, an adverse outcome alone does not establish negligent judgment. Evaluate the information, obligations and alternatives available when a choice was made, separately from information that emerged later."
+        },
+        {
+          "heading": "Compare moral approaches",
+          "text": "A Stoic approach emphasizes character and the quality of judgment, while other accounts may emphasize consequences or duties. These approaches may recommend similar corrective action for different reasons. A rigorous philosophical comparison states each framework's premises, examines a challenging counterexample and identifies the resulting disagreements. Acceptance of uncertainty can coexist with collective efforts to change conditions and help other people. The exercise is an exploration of ethical reasoning, not a universal rule for resolving every personal difficulty."
+        }
+      ],
+      "exercise": "Compare an unavoidable interruption with one following an ignored warning. Identify choices, partial influence, uncertain outcomes and grounds for responsibility.",
+      "answer": "Both cases involve uncertain outcomes and opportunities for corrective conduct. Ignoring a known warning introduces an assessable prior decision. An unavoidable interruption does not establish negligence solely through its bad outcome. Consequences, duties and available evidence remain relevant."
+    },
+    {
+      "id": "rigor-cooperative-binding",
+      "field": "Life sciences",
+      "title": "Cooperative response and saturation curve identifiability",
+      "intro": "Study the normalized Hill expression and distinguish its mathematical parameters from microscopic biological mechanisms.",
+      "sections": [
+        {
+          "heading": "Normalize the expression",
+          "text": "The phenomenological Hill expression θ=Lʰ/(Kʰ+Lʰ) represents a fractional response with positive K and h and nonnegative concentration L. Setting x=L/K gives θ=xʰ/(1+xʰ), separating the concentration scale from the normalized shape. At x=1 the fraction is one half for every positive exponent. The function approaches zero as x approaches zero and approaches one at large x. These properties describe the chosen response model rather than establishing the actual mechanisms of any particular molecule."
+        },
+        {
+          "heading": "Compare reciprocal concentrations",
+          "text": "At normalized concentrations one half, one and two, the h=1 response gives one third, one half and two thirds. With h=2 the corresponding values are one fifth, one half and four fifths. For positive x the identity θ(1/x)=1−θ(x) follows directly from the formula. A larger exponent produces a sharper transition near the midpoint. The comparison is about modeled steepness, not a count of binding sites or evidence that a particular biological system has cooperative molecular interactions."
+        },
+        {
+          "heading": "Inspect a transformed relationship",
+          "text": "For responses strictly between zero and one, rearrangement yields θ/(1−θ)=xʰ. Taking logarithms gives ln[θ/(1−θ)]=h ln x. The slope of this relationship in the stipulated model is h, with the midpoint at ln x=0. Values exactly zero or one cannot be transformed this way, and errors near those boundaries may be magnified. This diagnostic relationship does not establish that an ordinary linear fit to transformed measurements is statistically appropriate in every setting."
+        },
+        {
+          "heading": "Evaluate model alternatives",
+          "text": "Similar response curves can arise from different microscopic processes, mixtures of populations or measurement limitations. Parameter estimation requires clear response definitions, independent observations and uncertainty analysis. Changing K shifts the concentration giving half response; changing h alters the normalized curve shape. Neither parameter alone establishes a biochemical mechanism. A defensible account describes the assumed model and competing explanations. These synthetic calculations do not interpret an individual's genetic characteristics, physiological status, diagnosis or treatment, and no laboratory manipulation is required."
+        }
+      ],
+      "exercise": "For L/K=3 compare h=1 and h=2. Then double K while holding L and h=2 fixed.",
+      "answer": "The responses are 3/4 and 9/10. Doubling K gives normalized concentration 1.5, so the h=2 response is 2.25/3.25=9/13≈0.6923."
+    },
+    {
+      "id": "rigor-isotope-mixing",
+      "field": "Earth & environmental systems",
+      "title": "Tracer conservation and identifiable source mixtures",
+      "intro": "Derive a two-source isotope fraction model, then examine sensitivity, incompatible observations and additional sources.",
+      "sections": [
+        {
+          "heading": "Conserve isotope amounts",
+          "text": "If source A supplies amount M_A of a relevant element with isotope fraction x_A and B supplies M_B with fraction x_B, their combined isotope amount is M_A x_A+M_B x_B. Dividing by total element amount yields x_M=fx_A+(1−f)x_B where f=M_A/(M_A+M_B). This model conserves the tracked isotope under stipulated assumptions of no losses, other inputs or fractionation. The mixing weight measures a fraction of the relevant element, not necessarily a fraction of the entire bulk material."
+        },
+        {
+          "heading": "Solve and reconstruct",
+          "text": "For fictional source fractions 0.20 and 0.50 and mixture fraction 0.32, solving gives f=(0.32−0.50)/(0.20−0.50)=0.60. Substitution reconstructs 0.32 from shares 0.60 and 0.40. A nonnegative mixture of two sources must lie between the source fractions because the weights sum to one. An outside value contradicts the simple model or its inputs; a negative calculated share should not be interpreted as an ordinary physical contribution without investigating the model assumptions."
+        },
+        {
+          "heading": "Sensitivity and underdetermination",
+          "text": "Holding source fractions fixed, the derivative of inferred f with respect to mixture fraction is 1/(x_A−x_B). When the source fractions approach one another, small errors in mixture fraction cause larger changes in the inferred share. If the fractions coincide, the equation contains no information about the share. With three sources, a sum constraint and one tracer equation generally leave at least one degree of freedom. Additional independent evidence or constraints are needed to identify all source contributions."
+        },
+        {
+          "heading": "Check the measurement convention",
+          "text": "Isotope measurements can be expressed through ratios, fractions or delta notation, and mixing relationships must account for the convention and elemental concentrations. A fraction of water or sediment is not automatically a fraction of its constituent element. Report the specified weights, units, sources and conservation assumptions before drawing an inference. The examples in this chapter use exact fictional isotope fractions to illustrate inverse problems. They do not establish an actual origin of environmental contamination, natural material or geographic samples."
+        }
+      ],
+      "exercise": "With source fractions 0.20 and 0.50, recalculate f at mixture fraction 0.33. Explain the result if the mixture is 0.55.",
+      "answer": "At 0.33, f=17/30≈0.5667. At 0.55, the observed fraction would exceed both sources, which is incompatible with a nonnegative two-source mixture under the stated assumptions."
+    },
+    {
+      "id": "rigor-risk-pooling",
+      "field": "Economics & decision science",
+      "title": "Shared losses, covariance and diversification limits",
+      "intro": "Analyze equal-sharing models of fictional losses and separate expected resource costs from variance reduction.",
+      "sections": [
+        {
+          "heading": "Define the sharing agreement",
+          "text": "Suppose n hypothetical participants have random losses Xᵢ and divide the sum equally. Their modeled individual exposure becomes the average of all losses. If each loss has finite mean μ, linearity of expectation gives expected average loss μ, regardless of dependence. Pooling therefore does not erase the expected underlying resource cost in this model. It changes the distribution of the amount each participant bears, conditional on equal sharing and the absence of expenses or other contractual conditions."
+        },
+        {
+          "heading": "Derive independent variance",
+          "text": "When all individual losses have variance σ² and are independent, the variance of the total is nσ². Dividing the total by n gives average variance σ²/n and standard deviation σ/√n. For four fictional losses of variance sixteen, the average variance is four and its standard deviation is two. The original standard deviation is four. This square-root relationship explains why doubling the count of independent participants does not halve standard deviation, even though it halves variance."
+        },
+        {
+          "heading": "Include common correlation",
+          "text": "If each pair of losses instead has common correlation ρ and equal variance σ², the average variance is σ²[1+(n−1)ρ]/n. For four losses with variance sixteen and correlation 0.25, this gives seven. At perfect positive dependence it remains sixteen. As the number of participants grows, persistent positive correlation prevents average variance from approaching zero in this particular model. Equal pairwise correlation is a restricted covariance structure rather than a general description of real shared losses."
+        },
+        {
+          "heading": "Separate mathematics from institutional assessment",
+          "text": "Real risk-sharing arrangements have eligibility rules, administrative costs, exclusions, incentives and solvency constraints. Participants may have unequal distributions and different preferences about risk. Reduced variance does not itself prove that an arrangement is affordable or equitable. A defensible evaluation identifies the sharing mechanism, loss definition, means and dependence assumptions, then explains which further information would be needed. The fictional model clarifies a statistical relationship and is not an evaluation or recommendation of an insurance or financial product."
+        }
+      ],
+      "exercise": "Calculate the average variance for nine fictional participants of individual variance 25 under independence and common correlation 0.25.",
+      "answer": "Under independence the variance is 25/9. Under common correlation 0.25 it is 25[1+8×0.25]/9=25/3. Both arrangements retain the original expected average loss under the stipulated rule."
+    },
+    {
+      "id": "counterexample-test",
+      "field": "Logic & reasoning",
+      "title": "Quantifiers, counterexamples and precise refutation",
+      "intro": "Learn to disprove a universal claim without accidentally refuting a different proposition.",
+      "sections": [
+        {
+          "heading": "Write the quantified proposition",
+          "text": "A universal statement asserts that every element in a specified domain has a property. Its logical negation says that at least one domain element lacks that property. A counterexample therefore needs to satisfy the original domain restrictions and fail the conclusion. One example meeting both requirements is sufficient to refute a universal mathematical statement. Examples outside the domain are irrelevant even if they look superficially similar. Explicit quantifiers make the scope of a claim and its possible negation easier to audit."
+        },
+        {
+          "heading": "Audit a conditional claim",
+          "text": "Consider the assertion that every positive integer divisible by four is divisible by eight. Twelve belongs to the premise because it equals four times three, but eight does not divide it, so it is a counterexample. Six is not a counterexample because it is not divisible by four. Sixteen meets both conditions and does not contradict the claim. Refuting the original statement does not imply that no positive integer divisible by four can also be divisible by eight."
+        },
+        {
+          "heading": "Prove a revised claim separately",
+          "text": "The reversed statement, that every integer divisible by eight is divisible by four, follows because an integer of the form 8k is also 4(2k). That is a general deduction, not a consequence of collecting examples. A counterexample may guide revision by exposing an omitted premise or reversed implication. Once the statement changes, its evidence must be evaluated again. Checking a finite collection of successful cases can motivate a conjecture but cannot prove an unrestricted universal statement about integers."
+        },
+        {
+          "heading": "Treat empirical exceptions responsibly",
+          "text": "An observation that appears to contradict a scientific model may indicate a genuine discrepancy, an incorrect measurement or violation of a background condition. Before interpreting an exception, record the model prediction, test conditions and actual observation. Verify the observation and distinguish a revised explanation from an attempt to insulate the original claim from criticism. Scientific evidence is not identical to a formal mathematical counterexample, but precise claims and transparent testing help make disagreement accountable in both forms of inquiry."
+        }
+      ],
+      "exercise": "Refute the claim that every integer with an even square is divisible by four; prove a weaker true implication.",
+      "answer": "Two has square four but is not divisible by four. If an integer has an even square it must be even: an odd integer 2k+1 has odd square 4k²+4k+1."
+    },
+    {
+      "id": "stock-flow-accounting",
+      "field": "Systems thinking",
+      "title": "Stocks, flows and conservation across changing intervals",
+      "intro": "Build an auditable stock-flow ledger and identify the meaning and limits of a mass-balance residual.",
+      "sections": [
+        {
+          "heading": "Define amounts and rates",
+          "text": "A stock measures an accumulated amount at a specified moment, while a flow measures an amount per unit time crossing a chosen boundary. Since their dimensions differ, they cannot be added without accounting for duration. A transfer between two internal compartments contributes oppositely to their separate ledgers but cancels when the boundary includes both compartments. Clear definitions of boundary, time interval and units are prerequisites for an interpretable conservation calculation rather than optional details added after the result."
+        },
+        {
+          "heading": "Construct the discrete ledger",
+          "text": "If a constant inflow I and outflow O act for duration Δt, the stock change is (I−O)Δt. Start a fictional inventory at forty units and consider intervals of two, three and one time units with net rates +5, −2 and +4. The accumulated changes are +10, −6 and +4. Intermediate stocks are fifty, forty-four and forty-eight. Summing the changes gives eight, which independently reconstructs the same final stock from its initial value."
+        },
+        {
+          "heading": "From discrete ledgers to integrals",
+          "text": "For a continuously varying differentiable ideal stock, the balance can be written dS/dt=I(t)−O(t). Integration yields the total change over the stated interval. A finite ledger using actual constant rates on each interval is exact; replacing unknown varying rates with sampled values introduces approximation. One instantaneous measurement does not establish the total flow without a justified assumption or numerical integration rule. A useful model explains how each interval average was obtained and keeps rate and amount units consistent."
+        },
+        {
+          "heading": "Interpret a residual cautiously",
+          "text": "If independently measured final stock differs from the prediction, define the residual as recorded minus predicted stock. An omitted transfer, unit mismatch, timing difference or measurement error could explain it. A residual does not uniquely determine the missing process. A negative modeled physical inventory may also indicate that the constraints omitted unmet demand or another state. Keep the original observations, model predictions and any corrections separate so the discrepancy remains reviewable. Conservation supplies a constraint on explanations rather than automatically identifying the correct mechanism."
+        }
+      ],
+      "exercise": "Start at 60 units. For three minutes gain 8 and lose 5 units/minute; for two minutes gain 1 and lose 7. Recorded ending stock is 59. Calculate predicted ending stock and residual.",
+      "answer": "The first interval adds nine; the second removes twelve. Predicted ending stock is 57. Recorded minus predicted is +2 units, requiring further evidence about accounting or measurement."
+    },
+    {
+      "id": "matrix-transformations",
+      "field": "Mathematics & statistics",
+      "title": "Linear maps, composition and geometric area",
+      "intro": "Interpret matrices through transformed directions, then use a determinant to check planar area scaling.",
+      "sections": [
+        {
+          "heading": "Interpret matrix columns",
+          "text": "A two-dimensional linear transformation is determined by the images of two independent basis vectors. In the standard Cartesian basis, the columns of its matrix give the transformed unit directions. For input coordinates x and y, the output is x times the first column plus y times the second. This geometric picture explains why a linear map preserves the origin. A nonzero translation cannot be represented by an ordinary two-dimensional linear map because it sends the zero vector to a nonzero point."
+        },
+        {
+          "heading": "Composition depends on order",
+          "text": "Let S scale horizontal coordinates by two and vertical coordinates by three, and let R rotate counterclockwise by ninety degrees. Applying S then R to (1,0) produces (0,2); applying R then S produces (0,3). With column vectors, RS denotes applying S first. The difference establishes noncommutativity for these particular maps. A quick test on explicit vectors is valuable when checking a composition convention, but equality on one vector alone does not establish equality of two general transformations."
+        },
+        {
+          "heading": "Track areas through determinants",
+          "text": "For a matrix with rows (a,b) and (c,d), its determinant is ad−bc. The absolute determinant measures how the represented linear map scales planar areas in standard orthonormal coordinates. A positive determinant preserves orientation and a negative one reverses orientation. The scaling matrix S has determinant six and the rotation R determinant one. Both compositions therefore scale area by six even though they act differently on coordinates. Determinant equality is not sufficient to establish that two maps are identical."
+        },
+        {
+          "heading": "Interpret singularity and lost information",
+          "text": "A two-dimensional map with zero determinant collapses planar area to zero and is not invertible. For example, (x,y)→(x,0) loses the second coordinate, so many distinct inputs have the same output. A nonzero determinant instead establishes invertibility in exact arithmetic. Near singularity, numerical recovery can be sensitive to errors; determinant magnitude alone is not a complete condition-number analysis. A report should state the bases, coordinate convention and relevant geometric interpretation rather than confusing symbolic invertibility with reliable numerical computation."
+        }
+      ],
+      "exercise": "Apply S and R to (2,1) in both orders. Compare the resulting coordinates and area scaling.",
+      "answer": "RS gives (−3,4). SR gives (−2,6). Both have determinant six and scale area by six, but the transformed coordinates differ."
+    },
+    {
+      "id": "theory-ideal-gas-state",
+      "field": "Scientific inquiry",
+      "title": "Ideal gas state ratios and thermodynamic scope",
+      "intro": "Apply an equation of state to stipulated endpoints without inferring unprovided process details or real equipment limits.",
+      "sections": [
+        {
+          "heading": "Define ideal equilibrium states",
+          "text": "The ideal gas equation PV=nRT relates pressure, volume, amount and absolute temperature for a represented equilibrium state. Units of pressure and volume must be compatible with the gas constant, and temperature must use an absolute scale. The equation is a model, not a claim that every real gas behaves ideally under all conditions. Molecular interactions and finite molecular volume can matter. The following comparisons use stipulated states and provide no instructions for physical equipment, containers or chemical handling."
+        },
+        {
+          "heading": "Derive ratios at fixed amount",
+          "text": "For two ideal equilibrium states with the same amount of gas, dividing their equations gives P₂/P₁=(T₂/T₁)(V₁/V₂). If absolute temperature doubles while volume triples, pressure becomes two thirds of its original value. If both temperature and volume double, pressure is unchanged. This ratio calculation avoids choosing a numerical gas constant, but still requires compatible units and explicitly fixed amount. A different constraint, such as changing the amount, changes the expression and must not be silently ignored."
+        },
+        {
+          "heading": "Absolute scale and numerical meaning",
+          "text": "A change from twenty degrees Celsius to forty degrees Celsius does not double absolute temperature. The corresponding kelvin values are approximately 293.15 and 313.15, so the ratio is about 1.0682. At fixed volume and amount, the ideal pressure ratio is also 1.0682. Temperature differences have the same numerical size in kelvin and Celsius, but ratios differ because their zero points differ. A thermodynamic proportionality involving absolute temperature must use the correct scale even when the original problem expresses temperatures in Celsius."
+        },
+        {
+          "heading": "Distinguish states from processes",
+          "text": "Two equilibrium endpoints do not generally determine the amount of heat or work exchanged along the path connecting them. Different processes can connect identical endpoints while involving different transfers. Additional information about the process and assumptions is necessary. A responsible model report records fixed quantities, ratios and the state equation, then distinguishes its mathematical prediction from physical verification. It must not interpret a stipulated ideal pressure comparison as an actual container rating, safe operating condition or experimental recommendation."
+        }
+      ],
+      "exercise": "At fixed amount, volume doubles and absolute temperature triples. Calculate the pressure ratio; then compare 300 K and 450 K at fixed volume.",
+      "answer": "The first pressure ratio is 3/2. The second is 450/300=1.5. The stated endpoint information does not determine heat, work or real equipment safety."
+    },
+    {
+      "id": "requirements-traceability",
+      "field": "Engineering & design",
+      "title": "Requirements traceability and accountable verification",
+      "intro": "Construct a clear evidence chain from a learner need to a requirement, a test and the actual recorded result.",
+      "sections": [
+        {
+          "heading": "Translate needs into conditions",
+          "text": "A need describes an outcome that matters to a stakeholder. A requirement turns part of that need into an observable condition with a stated scope. For example, a fictional offline notebook should restore saved text after reopening the same browser profile. That requirement does not promise cross-device synchronization. Give each requirement a stable identifier, acceptance criterion and constraints so that evidence can be connected to the exact claimed behavior, rather than vague assurances that the product works well."
+        },
+        {
+          "heading": "Build the traceability chain",
+          "text": "A simple matrix links need N1 to requirement R1, design element D1, test T1 and evidence E1. For local draft restoration, T1 enters a known text, reloads the page and compares the restored content. E1 should record the actual result and tested revision. A test file without a run is not passing evidence. Traceability makes missing links visible and supports later review when requirements, implementation or tested environments change. The quality of the chain depends on the quality of each recorded observation."
+        },
+        {
+          "heading": "Review coverage and test outcomes",
+          "text": "A requirement can have linked tests that fail or that cover only an ordinary case. The existence of a link does not establish successful verification. Important boundary conditions and failure paths may need additional tests. Review the reverse direction too: a component or test without a justified requirement may reveal an unnecessary feature or documentation gap. A recorded pass from an older revision does not automatically establish the same behavior after a material change. Evidence must identify the tested revision and scope."
+        },
+        {
+          "heading": "Validation is a separate question",
+          "text": "Verification addresses whether a specified requirement was met; validation addresses whether the system serves the intended need under relevant conditions. A local restoration test might pass while learners cannot easily discover their saved drafts. This usability concern needs its own evidence and acceptance criteria. A traceability matrix does not establish learning effectiveness, accessibility or security by itself. Report tested and untested behaviors explicitly and avoid equating source code completion with verified production availability or independently validated educational quality."
+        }
+      ],
+      "exercise": "Define save, restore and export requirements for a fictional notebook. Propose one test per requirement and the associated evidence.",
+      "answer": "Test saving known text, reopening and comparing the stored text, and exporting then parsing the file to compare its contents. Record actual outcomes, environment and tested revision separately for each requirement."
+    },
+    {
+      "id": "theory-lost-update",
+      "field": "Computer science & AI",
+      "title": "Concurrent interleavings and the lost-update invariant",
+      "intro": "Trace read-compute-write operations and distinguish a successful isolated test from a guarantee of concurrent correctness.",
+      "sections": [
+        {
+          "heading": "Decompose the operation",
+          "text": "An increment represented as one expression can require several lower-level operations: read a shared value, compute its successor and write the result. In a concurrent model, steps from multiple tasks can interleave. Another task may read the original value before the first write, so both computations produce the same successor. The behavior depends on the actual language, runtime, storage and memory semantics. The examples here stipulate simple abstract reads and writes rather than claiming a particular platform behaves this way."
+        },
+        {
+          "heading": "Compare serial and interleaved traces",
+          "text": "Start a counter at ten. Task A reads ten, task B reads ten, both compute eleven, and both write eleven. Final value is eleven even though two increments were intended. In a serial execution A completes its write before B reads, so B obtains eleven and writes twelve. Both tasks obey the same local algorithm, but their interaction changes the result. A successful single-task execution cannot establish the shared-state property required when competing operations are possible."
+        },
+        {
+          "heading": "Specify the required invariant",
+          "text": "For a counter starting at c with k successful unit increments and no other changes, the intended final value is c+k. Atomicity of an increment means that each successful update appears indivisible with respect to competing operations under the relevant semantics. Atomic primitives, appropriate isolation or locks may support such a property, but their actual guarantees differ. Specify the intended behavior before choosing an implementation, and distinguish the visible source syntax from the operation's guarantees in the storage or execution model."
+        },
+        {
+          "heading": "Test the schedule space",
+          "text": "An abstract checker can enumerate orders of task operations while preserving each task's internal order. Compare final states to the invariant and save a violating schedule when one exists. A real implementation can involve retries, errors, visibility rules or distributed operations that exceed the toy model. Finite tests can expose counterexamples and support confidence in a defined scope, but cannot automatically establish every possible execution correct. State the schedule model, tested conditions and remaining uncertainty when reporting results."
+        }
+      ],
+      "exercise": "Starting at seven, give a three-task interleaving that loses two increments, then a serial execution that preserves all three.",
+      "answer": "All three tasks read seven, calculate eight and write eight, so the first execution ends at eight. Serial increments produce eight, nine and ten. The intended invariant requires each successful update to contribute once."
+    },
+    {
+      "id": "harmonic-motion",
+      "field": "Physics & astronomy",
+      "title": "Simple harmonic motion and conserved mechanical energy",
+      "intro": "Derive the frequency of an ideal oscillator and independently check its energy balance.",
+      "sections": [
+        {
+          "heading": "Specify the linear model",
+          "text": "An ideal mass m attached to a linear spring of stiffness k experiences restoring force F=−kx, where displacement x is measured from equilibrium. Newton's second law gives m d²x/dt²=−kx. The sign indicates that the restoring force opposes displacement. The coefficient k/m has dimensions of inverse time squared. The ideal assumptions include constant parameters and the absence of damping or external forcing. This symbolic model is not a design or operating specification for actual mechanical equipment."
+        },
+        {
+          "heading": "Verify the candidate solution",
+          "text": "A function x(t)=A cos(ωt+φ) has second derivative −ω²x(t). Substituting into the governing equation gives ω²=k/m and therefore period T=2π√(m/k). Initial position and velocity determine amplitude and phase. In the ideal linear model, period does not depend on amplitude. Nonlinear restoring forces can produce different behavior and amplitude-dependent periods, so the result follows from the specified equation rather than representing every possible oscillator. Distinguish angular frequency from ordinary frequency measured in cycles per unit time."
+        },
+        {
+          "heading": "Derive conserved energy",
+          "text": "The mechanical energy E=mv²/2+kx²/2 has derivative v(m dv/dt+kx), which vanishes under the ideal equation of motion. At maximum displacement A, velocity vanishes and energy is kA²/2. At equilibrium displacement zero, speed reaches Aω, so the kinetic energy equals that same value. The system trades kinetic and potential energy without changing their sum. Conservation is a property of the ideal system boundary and does not imply that actual damped oscillations continue indefinitely."
+        },
+        {
+          "heading": "Compare parameter changes",
+          "text": "At fixed stiffness, quadrupling mass doubles the ideal period; at fixed mass, quadrupling stiffness halves it. These scaling relationships can be checked using the period equation without building a real oscillator. Damping, driving, nonlinear forces and changing system parameters require modified equations and potentially different interpretations. A useful report records the assumptions, units and initial conditions, checks the proposed solution and independently reconstructs energy. The calculation is educational and does not justify actual equipment or safety decisions."
+        }
+      ],
+      "exercise": "For m=2, k=8 and A=0.5 in compatible units, calculate angular frequency, period, maximum speed and energy.",
+      "answer": "Angular frequency is 2, period π, maximum speed 1 and total energy kA²/2=1. The kinetic energy at zero displacement is 2×1²/2=1, giving the same result."
+    },
+    {
+      "id": "gene-expression",
+      "field": "Life sciences",
+      "title": "Regulated expression as a two-pool balance",
+      "intro": "Connect a simplified RNA and protein balance with the distinction between genetic sequence, expression and biological function.",
+      "sections": [
+        {
+          "heading": "Separate sequence and expression",
+          "text": "Genetic sequences can contribute to functional RNA or protein products, but the presence of a sequence does not establish how much product a cell contains. For protein-coding expression, transcription produces RNA from DNA, and translation uses messenger RNA to assemble amino acids. Regulation can influence transcription, processing, translation and turnover. Cells with broadly similar genomic DNA may therefore exhibit very different expression patterns. A measured RNA quantity and an observed protein quantity are distinct sources of evidence about a biological system."
+        },
+        {
+          "heading": "Model an RNA pool",
+          "text": "Let M represent fictional RNA abundance, s a constant production rate and γM a first-order removal rate with positive γ. The balance dM/dt=s−γM gives steady amount s/γ. With s=12 arbitrary amount units per time unit and γ=0.4 per time unit, steady abundance is thirty. The calculation assumes a single homogeneous pool and fixed rates, omitting stochastic molecular events, dynamic regulation and changing conditions. It is a theoretical accounting model, not a procedure for modifying biological material."
+        },
+        {
+          "heading": "Add a protein balance",
+          "text": "Introduce P and a separate stipulated balance dP/dt=kM−δP, with positive removal coefficient δ. The steady protein amount is ks/(γδ). Using the preceding RNA amount thirty, production coefficient k=2 and removal coefficient δ=0.5 in compatible units, the modeled protein amount is 120. Changing δ can change protein abundance even when steady RNA remains constant. Thus an observed difference at one stage of expression does not automatically identify a corresponding change at another stage or its underlying mechanism."
+        },
+        {
+          "heading": "Evaluate what can be identified",
+          "text": "A steady abundance alone may be consistent with many production and removal rate combinations. Independent time-course information or other defensible evidence could help distinguish them. The chosen measurement, its units and biological context affect what may be inferred. A report should preserve the distinction between measured quantities and model-derived rates. These stipulated expressions teach dynamic accounting and identifiability, not interpretation of a person's genetic or medical status, clinical recommendations or instructions for physical manipulation of genes."
+        }
+      ],
+      "exercise": "For s=10, γ=0.5, k=3 and δ=0.25, calculate the steady quantities. Then double δ.",
+      "answer": "M*=20; P*=240. Doubling δ to 0.5 reduces the model protein amount to 120 with RNA unchanged at 20. The calculation is conditional on constant-rate balances."
+    },
+    {
+      "id": "comparative-advantage",
+      "field": "Economics & decision science",
+      "title": "Comparative advantage and potential gains from exchange",
+      "intro": "Calculate opportunity costs and identify an exchange ratio consistent with potential mutual gains in a fictional two-good model.",
+      "sections": [
+        {
+          "heading": "Represent the production possibilities",
+          "text": "Suppose producer A can make twelve food units or six cloth units in a fixed period, while producer B can make eight food units or eight cloth units. Assume constant linear trade-offs between each producer's endpoints. Absolute advantage compares maximum production of a particular good. Comparative advantage instead compares the opportunity cost of producing one more unit, expressed in forgone output of another good. These concepts describe stipulated production possibilities rather than a ranking of people's worth or actual market productivity."
+        },
+        {
+          "heading": "Compute reciprocal costs",
+          "text": "For A, producing one food unit costs half a cloth unit, and one cloth unit costs two food units. For B, one food costs one cloth and one cloth costs one food. A therefore has comparative advantage in food, and B in cloth. Opportunity costs depend on the model's trade-offs rather than simply on which producer can make more of each good. In this two-good linear example the reciprocal costs provide an independent check of the calculations for each producer."
+        },
+        {
+          "heading": "Find an exchange-rate interval",
+          "text": "An exchange of one food unit for three quarters of a cloth unit falls between A's cost of one half and B's cost of one cloth. A could receive more cloth for food than the cloth it forgoes in production, while B could obtain food at lower cloth cost than its own production requires. This illustrates potential production-cost gains under the stipulated conditions. Realized gains require feasible quantities, actual preferences and an agreement; the exchange ratio alone does not establish every participant's welfare."
+        },
+        {
+          "heading": "Address costs and distribution",
+          "text": "Actual trade and specialization involve adjustment costs, transport, changing technology, bargaining power and numerous goods. The simplified model shows a possible aggregate benefit but cannot establish that every worker or household benefits from a given policy. Institutions and ownership affect how gains and losses are distributed. A defensible comparison states production constraints, exchange terms and feasibility assumptions, then distinguishes descriptive calculations from ethical judgments. It avoids treating a fictional two-producer model as a forecast of real market outcomes or a universal policy recommendation."
+        }
+      ],
+      "exercise": "Producer C can make fifteen food or five cloth; D can make ten food or ten cloth. Calculate their food opportunity costs and a potential exchange ratio.",
+      "answer": "C's cost is 1/3 cloth per food; D's is one cloth per food. C has comparative advantage in food and D in cloth. One food for half a cloth lies strictly between their costs under the model."
+    },
+    {
+      "id": "theory-missing-data-mechanisms",
+      "field": "Research & knowledge",
+      "title": "Missing observations and partial identification",
+      "intro": "Calculate finite-group bounds under explicit score limits, then distinguish sensitivity scenarios from recovered observations.",
+      "sections": [
+        {
+          "heading": "Distinguish assumptions about missingness",
+          "text": "Missingness completely at random excludes dependence on relevant observed and unobserved values under the specified model. Missing at random allows dependence on observed information while excluding remaining dependence on missing values once that information is conditioned on. Missing not at random allows remaining dependence on unobserved values. These are assumptions about a data-generating process and generally cannot be read directly from an incomplete table. The method used to analyze missing observations must be supported by a defensible account of the problem."
+        },
+        {
+          "heading": "Calculate bounds without imputation",
+          "text": "Suppose a fictional group of twenty has ten observed scores of eighty and ten missing scores. Each score lies between zero and one hundred. The observed sum is eight hundred and the missing sum may range from zero to one thousand. Consequently the full-group mean lies between forty and ninety, without a missingness-model assumption. These bounds describe what is compatible with the supplied finite-group information. They are not a confidence interval for a population or a prediction of actual missing scores."
+        },
+        {
+          "heading": "Separate scenarios from observations",
+          "text": "Assuming a hypothetical mean of sixty for the missing scores produces a full-group mean of seventy. Assuming eighty gives eighty, and assuming one hundred gives ninety. These sensitivity scenarios express conditional results rather than discovered observations. If a conclusion changes across plausible scenarios, report the dependence on assumptions. Do not conceal the missing values by combining assumptions and observations into an indistinguishable table. A reader should be able to reconstruct each result from the observed totals and explicitly labeled hypothetical inputs."
+        },
+        {
+          "heading": "Collect relevant evidence ethically",
+          "text": "Information about recruitment, response processes and recorded characteristics may help explain missingness, provided privacy and consent are respected. Additional observations can narrow uncertainty but may not establish all assumptions about unobserved cases. Complete-case analysis, weighting and imputation involve distinct assumptions and possible limitations. Record the target quantity, counts of observed and missing units and chosen analysis procedures. A trustworthy report preserves actual observations and never invents measurements to fill gaps, whether the original study is fictional or real."
+        }
+      ],
+      "exercise": "In a group of thirty, twenty observed scores average seventy and ten are missing; all scores lie between zero and one hundred. Compute bounds and a scenario with missing mean fifty.",
+      "answer": "Observed sum is 1400. Full mean bounds are 1400/30≈46.67 and 2400/30=80. A stipulated missing mean of fifty gives (1400+500)/30≈63.33, not a recovered observation."
     }
   ],
   "projects": [
