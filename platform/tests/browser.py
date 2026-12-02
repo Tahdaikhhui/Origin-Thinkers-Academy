@@ -678,7 +678,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="Search algorithms and invariants",exact=True)).to_be_visible(timeout=15000)
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==168 and len({l["id"] for l in lessons})==168
+            assert len(lessons)==192 and len({l["id"] for l in lessons})==192
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
@@ -839,7 +839,7 @@ with TemporaryDirectory() as temp:
             isolated.goto(url+"#advanced/home")
             evidence=isolated.get_by_role("region",name="Curriculum Evidence Map")
             expect(evidence.locator(".resource-entry")).to_have_count(12)
-            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 168
+            assert evidence.locator("progress").evaluate_all("(es)=>es.reduce((n,e)=>n+e.max,0)") == 192
             isolated.goto(url+"#advanced/home")
             expect(isolated.locator(".thinking-grid button")).to_have_count(12)
             isolated.get_by_role("button",name="Formal reasoning",exact=True).click()
@@ -862,6 +862,16 @@ with TemporaryDirectory() as temp:
             assert "Intellectual challenge: The counterexample workshop" in isolated.get_by_label("My notes").input_value()
             isolated.reload()
             assert "Confidence: 75%" in isolated.get_by_label("My notes").input_value()
+            assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            isolated.goto(url+"#advanced/lesson/advanced%3Atheory-multiple-testing")
+            expect(isolated.locator("main h1")).to_have_text("Multiple comparisons and false-positive opportunities")
+            expect(isolated.locator(".lesson-reading")).to_contain_text("Bonferroni")
+            isolated.locator(".check-panel").get_by_role("radio",name="0.005",exact=True).check()
+            isolated.get_by_role("button",name="Check answer",exact=True).click()
+            expect(isolated.locator(".check-panel .feedback")).to_contain_text("Correct.")
+            isolated.get_by_label("My notes").fill("Family-wise target divided by ten tests is 0.005.")
+            isolated.reload()
+            expect(isolated.get_by_label("My notes")).to_have_value("Family-wise target divided by ten tests is 0.005.")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/library")
             isolated.get_by_label("Search lessons").fill("enzyme")
