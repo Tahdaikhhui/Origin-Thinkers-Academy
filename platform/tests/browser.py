@@ -669,6 +669,7 @@ with TemporaryDirectory() as temp:
             page.goto(url+"#advanced/home")
             expect(page.get_by_role("heading",name="Think beyond the obvious.")).to_be_visible()
             expect(page.locator(".advanced-domain")).to_have_count(12)
+            assert len(set(page.locator(".advanced-domain .discipline-mark").evaluate_all("(es)=>es.map(e=>e.dataset.discipline)")))==12
             page.locator(".advanced-domain").filter(has_text="Computer Science & AI").click()
             page.locator(".advanced-domain").filter(has_text="Representation & algorithms").click()
             expect(page.locator(".advanced-ordered li")).to_have_count(4)
@@ -676,6 +677,11 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="Bits, encoding and information",exact=True)).to_be_visible(timeout=15000)
             page.get_by_role("button",name="Next step →",exact=True).click()
             expect(page.get_by_role("heading",name="Search algorithms and invariants",exact=True)).to_be_visible(timeout=15000)
+            page.get_by_role("button",name="Back to previous page").click()
+            expect(page.get_by_role("heading",name="Bits, encoding and information",exact=True)).to_be_visible(timeout=15000)
+            page.get_by_role("button",name="Back to previous page").click()
+            expect(page.locator(".advanced-ordered li")).to_have_count(4)
+            expect(page.locator(".advanced-ordered .discipline-mark[data-discipline=compute]")).to_have_count(4)
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
             assert len(lessons)==192 and len({l["id"] for l in lessons})==192
@@ -831,7 +837,7 @@ with TemporaryDirectory() as temp:
             isolated.goto(url+"#advanced/home")
             expect(isolated.get_by_role("region",name="Origin Academic Library")).to_have_count(0)
             expect(isolated.locator(".advanced-portal")).to_have_count(6)
-            isolated.get_by_role("button",name="01 / ORIGIN Curriculum pathways").click()
+            isolated.locator(".advanced-portal").filter(has_text="Curriculum pathways").click()
             expect(isolated.locator("#advanced-pathways")).to_be_focused()
             evidence=isolated.get_by_role("region",name="Curriculum Evidence Map")
             expect(evidence.locator(".evidence-entry")).to_have_count(12)
@@ -944,7 +950,7 @@ with TemporaryDirectory() as temp:
             page.goto(url+"#advanced/lesson/advanced%3Aconfidence-interval")
             expect(page.get_by_role("heading",name="Learning objective",exact=True)).to_be_visible(timeout=15000)
             expect(page.get_by_role("heading",name="Common misconception",exact=True)).to_be_visible()
-            expect(page.get_by_role("link",name="Further reading · OpenStax ↗")).to_have_attribute("href","https://openstax.org/books/introductory-statistics-2e/pages/8-formula-review")
+            expect(page.get_by_role("link",name="Further reading · OpenStax ↗")).to_have_count(0)
             page.get_by_role("link",name="Subject atlas",exact=True).click()
             expect(page.get_by_role("heading",name="Explore connected disciplines")).to_be_visible()
             page.get_by_role("button",name="Mathematics & Models",exact=False).click()

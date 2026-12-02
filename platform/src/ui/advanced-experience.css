@@ -38,3 +38,21 @@
 @media(max-width:1100px){.advanced-gateway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.advanced-gateway-grid,.advanced-lesson-stages{grid-template-columns:1fr}.advanced-portal{min-height:240px}.app-shell.advanced .sidebar nav a{font-size:12px}.app-shell.advanced .lesson-card{grid-template-columns:36px minmax(0,1fr) 16px;padding:12px;gap:8px}.app-shell.advanced .lesson-symbol{width:36px;height:36px}}
 @media(prefers-reduced-motion:reduce){.app-shell.advanced .sidebar a,.advanced-portal{transition:none}}
+
+/* Discipline-specific sculptural emblems and contextual return bar */
+.app-shell.advanced .discipline-mark{display:inline-grid;place-items:center;width:66px;height:66px;flex:0 0 auto;position:relative;border-radius:16px;border:1px solid #60758f;background:radial-gradient(ellipse at 48% 24%,#38526d,#152439 68%);box-shadow:0 4px 0 #081321,inset 0 1px #ffffff20}
+.app-shell.advanced .discipline-mark svg{display:block;width:100%;height:100%;overflow:visible}
+.app-shell.advanced .discipline-mark-large{width:88px;height:88px}
+.app-shell.advanced .advanced-lesson-heading>.discipline-mark{float:right;margin:0 0 12px 12px}
+.app-shell.advanced .lesson-card{grid-template-columns:66px minmax(0,1fr) 20px;gap:16px;padding:16px}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain{background:linear-gradient(150deg,#233951,#142239);border-color:#58728c;box-shadow:0 5px 0 #091321,0 12px 22px #03071155}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=human]){background:linear-gradient(145deg,#48344e,#17233a)}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=quant]){background:linear-gradient(145deg,#4d4335,#17233a)}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=compute]){background:linear-gradient(145deg,#33496c,#17233a)}
+.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=bio]),.app-shell.advanced .advanced-domain-grid button.advanced-domain:has([data-discipline=earth]){background:linear-gradient(145deg,#294e49,#17233a)}
+.app-shell.advanced .advanced-ordered button{grid-template-columns:52px 26px minmax(0,1fr);align-items:center}.app-shell.advanced .advanced-ordered .discipline-mark{width:52px;height:52px;grid-row:span 2}.app-shell.advanced .advanced-ordered small{grid-column:3}
+.app-shell.advanced .advanced-return-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:0 0 22px;padding:8px 10px;border:1px solid #4f6682;border-radius:14px;background:linear-gradient(145deg,#223850,#142237);box-shadow:0 3px 0 #0a1424;color:var(--muted);font-size:13px}
+.app-shell.advanced .advanced-return-bar button{min-height:42px;padding:8px 12px;background:#304a63;color:#eff8ff;border-color:#7891aa;box-shadow:0 2px 0 #0a1423}
+.app-shell.advanced .advanced-return-bar a{padding:4px;text-decoration:underline;background:none;display:inline;color:var(--ink);font-size:13px}
+.app-shell.advanced .virtual-scroll{scrollbar-color:#67819b #132136}.app-shell.advanced .sidebar{scrollbar-color:#67819b #132136;scrollbar-width:thin}
+@media(max-width:620px){.app-shell.advanced .lesson-card{grid-template-columns:48px minmax(0,1fr) 12px;gap:8px;padding:12px}.app-shell.advanced .lesson-card .discipline-mark{width:48px;height:48px}.app-shell.advanced .advanced-lesson-heading>.discipline-mark{float:none}.app-shell.advanced .advanced-return-bar{gap:5px 8px}.app-shell.advanced .advanced-return-bar button{width:100%;justify-content:flex-start}}
