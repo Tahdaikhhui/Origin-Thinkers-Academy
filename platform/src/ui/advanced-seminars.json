@@ -1468,7 +1468,7 @@
         },
         {
           "heading": "Worked reasoning",
-          "text": "For an orthonormal basis e₁,…,eₙ, any vector v has representation Σ(v·eᵢ)eᵢ. In the plane, take e₁=(3/5,4/5) and e₂=(−4/5,3/5). Their dot product is zero and both have norm one. For v=(5,0), the coefficients are 3 and −4. Reconstruction gives 3e₁−4e₂=(5,0). If an orthogonal basis is not normalized, the coefficient along u is (v·u)/(u·u), not simply v·u."
+          "text": "For an orthonormal basis e₁,…,eₙ, any vector v has representation Σ(v·eᵢ)eᵢ. In the plane, take e₁=(3/5,4/5) and e₂=(−4/5,3/5). Their dot product is zero and both have norm one. For v=(5,0), the coefficients are 3 and −4. Reconstruction gives 3e₁−4e₂=(5,0). If an orthogonal basis is not normalized, the coefficient along u is (v·u)/(u·u), not simply v·u. Dividing by the squared norm compensates for the basis vector's length: multiplying a basis vector by two halves its coordinate without changing the represented component."
         },
         {
           "heading": "Energy and projection identities",
@@ -1663,6 +1663,58 @@
       ],
       "exercise": "Compute both changes and the difference-in-differences contrast. Compare earlier pre-period trends. Explain why matching earlier changes cannot establish parallel counterfactual trends after treatment.",
       "answer": "Changes 18 and 10; contrast 8. Both groups rose by 6 from the earlier period to pre. Pre-trend agreement is informative but future untreated trends are unobserved; differential shocks may occur."
+    },
+    {
+      "id": "depth-sediment-budget",
+      "field": "Earth & environmental systems",
+      "title": "Sediment storage, continuity and uncertainty",
+      "intro": "A virtual river reach provides a bounded example of mass conservation. Learn to distinguish net storage from the spatial processes responsible for it.",
+      "sections": [
+        {
+          "heading": "Draw the accounting boundary",
+          "text": "A sediment budget begins with a spatial boundary and an observation interval. Material can enter from upstream, tributaries or external sources and leave through the downstream boundary or removal processes. Erosion and deposition within the chosen boundary redistribute sediment among compartments. If the budget includes both the bed and the transported sediment, internal exchanges cancel from the total mass balance. If it covers only one compartment, those exchanges instead appear as signed source and sink terms."
+        },
+        {
+          "heading": "Derive the continuity equation",
+          "text": "Let S be stored sediment mass, I and O the total incoming and outgoing mass rates. With a fixed boundary and no other terms, dS/dt=I−O. If the rates are constant for a duration Δt, the storage change equals (I−O)Δt. Suppose upstream input is 80 units per day, tributary input 20 and export 110. Predicted storage decreases ten units per day. A change in export to 90 would instead increase storage by ten units per day."
+        },
+        {
+          "heading": "Treat a residual as evidence to investigate",
+          "text": "Suppose independent fictional storage measurements indicate a decrease of six units per day during the first scenario. Measured minus predicted change is four units per day. If input and export estimates have independent standard uncertainties of three and four units per day respectively, their difference has standard uncertainty five units per day, even before accounting for the storage measurement. This uncertainty does not prove that the residual is an omitted tributary, nor does it establish agreement with certainty."
+        },
+        {
+          "heading": "Interpret spatial and temporal limitations",
+          "text": "Net storage can remain constant while large amounts of material enter, leave and move internally. A short observation interval may not represent seasonal behavior, and mass and volume measurements require consistent conversion assumptions. Document the boundary, time interval, units, measurement definitions and omitted terms. Compare several independently specified observations before attributing a residual to a mechanism. This synthetic calculation teaches conservation and uncertainty, not site-specific river management, engineering design or flood forecasting."
+        }
+      ],
+      "exercise": "For inputs 80 and 20 units/day, export 110 on day one and 90 on the next three days, calculate the four-day change. If measured change is 24 units, find the residual.",
+      "answer": "Day one changes storage by −10; days two through four each add 10. Total change is 20 units; measured minus predicted is 4 units. An omitted flow or measurement uncertainty could explain the discrepancy."
+    },
+    {
+      "id": "depth-public-good",
+      "field": "Economics & decision science",
+      "title": "Collective benefit and the structure of contribution incentives",
+      "intro": "A fictional shared resource illustrates the difference between individual and collective marginal payoffs, and why institutional rules matter.",
+      "sections": [
+        {
+          "heading": "Separate consumption properties from provision",
+          "text": "A pure public good is nonrival and nonexcludable under the stated model. Nonrivalry means one person's consumption does not diminish the modeled benefit available to another. Nonexcludability means restricting access is infeasible or costly within the assumed institution. These properties concern how benefits are consumed, not whether production is costless. Provision may require scarce resources, and real services can become congested or have access restrictions. The definitions therefore depend on the chosen boundary and conditions."
+        },
+        {
+          "heading": "Construct an explicit payoff function",
+          "text": "Suppose N fictional participants each choose contribution cᵢ equal to zero or one. Every contribution costs its contributor one token and gives each participant benefit b. The payoff change relative to the starting endowment is bΣcⱼ−cᵢ. Holding other choices fixed, contributing changes the individual's payoff by b−1. Summing payoffs across participants gives (Nb−1)Σcⱼ. This simple linear expression separates a private incentive from the stipulated aggregate surplus created by an additional contribution."
+        },
+        {
+          "heading": "Locate the conflicting incentives",
+          "text": "For N=3 and b=0.4, contributing changes the contributor's payoff by −0.6, but increases the sum of modeled payoffs by 0.2. Zero contributions produce zero changes for all participants. If all three contribute, each obtains 1.2 in benefits and pays one, yielding 0.2 each and a combined gain of 0.6. Under the one-shot payoff-maximizing assumption, not contributing strictly dominates contributing, even though the all-contribute outcome is collectively preferable by the given payoff measure."
+        },
+        {
+          "heading": "Assess institutional alternatives with care",
+          "text": "A matching rule, repeated interaction, enforceable contribution agreement or different distribution of costs can change the incentive structure. Such interventions also have administrative costs, ethical constraints and potential distributional effects. They should be represented explicitly rather than presumed effective. The toy payoff model does not establish how real people behave, and aggregate token gains are not a complete measure of justice. A defensible analysis separates the arithmetic, behavioral assumptions, institutional feasibility and normative justification."
+        }
+      ],
+      "exercise": "For four hypothetical participants and per-person benefit 0.3, calculate private and collective marginal gains. Compare zero and four contributions.",
+      "answer": "Private gain is 0.3−1=−0.7. Collective gain per contribution is 4×0.3−1=0.2. Zero contributions yield zero aggregate change, while four produce 0.8 aggregate gain, or 0.2 per participant under equal contribution."
     }
   ],
   "projects": [
@@ -2916,6 +2968,88 @@
         "Counterfactual assumption explicit",
         "Alternative explanation examined",
         "No fabricated significance"
+      ]
+    },
+    {
+      "id": "depth-sediment-budget-project",
+      "anchor": "depth-sediment-budget",
+      "title": "A reproducible sediment-accounting investigation",
+      "fields": "Earth science · Systems · Statistics",
+      "brief": "Audit a synthetic sediment ledger using mass balance and explicit uncertainty assumptions.",
+      "links": [
+        "depth-sediment-budget",
+        "research-reservoir-residence",
+        "research-power-and-effects"
+      ],
+      "evidence": [
+        "Inputs 80 and 20 units/day; output 110 on day one and 90 on days two to four.",
+        "Measured four-day storage change 24 units.",
+        "Hypothetical independent standard uncertainties for one day's combined input and export: 3 and 4 units/day."
+      ],
+      "milestones": [
+        [
+          "Boundary and protocol",
+          "Define stored mass, flows and units; distinguish internal transfers."
+        ],
+        [
+          "Daily ledger",
+          "Calculate each day's storage change and cumulative total."
+        ],
+        [
+          "Independent verification",
+          "Reconcile summed inputs and outputs; compute the residual and one-day uncertainty."
+        ],
+        [
+          "Interpretation",
+          "Explain why a residual alone does not identify a physical process."
+        ]
+      ],
+      "rubric": [
+        "Correct signed flows and total",
+        "Independent reconciliation",
+        "Uncertainty assumptions explicit",
+        "No real-site engineering conclusion"
+      ]
+    },
+    {
+      "id": "depth-public-good-project",
+      "anchor": "depth-public-good",
+      "title": "A public-good contribution and institutions portfolio",
+      "fields": "Economics · Ethics · Systems",
+      "brief": "Compare private and collective contribution incentives across fictional groups, then evaluate institutional alternatives without asserting real behavior.",
+      "links": [
+        "depth-public-good",
+        "research-game-best-responses",
+        "analysis-distributive-justice"
+      ],
+      "evidence": [
+        "Group sizes 2,3,4; contribution cost one token.",
+        "Per-person benefit per contribution 0.3 or 0.6 tokens.",
+        "Binary choices and linear stipulated benefits; no actual participants."
+      ],
+      "milestones": [
+        [
+          "Payoff specification",
+          "Derive the individual and collective net changes per contribution."
+        ],
+        [
+          "Scenario matrix",
+          "Calculate all six combinations and identify when incentives conflict."
+        ],
+        [
+          "Institutional counterfactual",
+          "Introduce a hypothetical change to cost or benefit and recalculate its effects."
+        ],
+        [
+          "Ethical review",
+          "Discuss missing implementation costs, fairness and behavioral assumptions."
+        ]
+      ],
+      "rubric": [
+        "Correct marginal payoffs",
+        "All six cases checked",
+        "Coherent counterfactual",
+        "No empirical or policy overclaim"
       ]
     }
   ]

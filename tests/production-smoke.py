@@ -88,7 +88,7 @@ with sync_playwright() as p:
     expect(page.get_by_role("button",name="Check answer",exact=True)).to_be_visible()
     page.goto(url+"#advanced/home")
     expect(page.get_by_role("heading",name="Advanced Seminar Library")).to_be_visible()
-    expect(page.locator(".seminar-grid button")).to_have_count(64)
+    expect(page.locator(".seminar-grid button")).to_have_count(66)
     expect(page.locator(".dossier-grid button")).to_have_count(60)
     page.locator(".seminar-grid button").filter(has_text="Balance, rates and the logic of chemical equilibrium").click()
     expect(page.locator(".seminar-reading section")).to_have_count(4)
