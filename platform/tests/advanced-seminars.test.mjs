@@ -62,3 +62,5 @@ test("Intellectual development modules have valid unique curriculum links and si
  const skills=new Set(modules.map(m=>m.skill));assert.equal(skills.size,6);for(const s of skills)assert.equal(modules.filter(m=>m.skill===s).length,2);
  for(const m of modules){assert.ok(ids.has(m.lesson),m.lesson);assert.equal(m.options.length,3);assert.equal(new Set(m.options).size,3);assert.ok(Number.isInteger(m.answer)&&m.answer>=0&&m.answer<3);assert.ok(m.evidence.length>=2);for(const k of ["scenario","explanation","reason","transfer","criteria"])assert.ok(m[k].length>30,m.lesson+" "+k)}
 });
+
+test("Academic resource pilot has 14 distinct HTTPS links mapped to lessons in twelve disciplines",()=>{const rows=JSON.parse(readFileSync(new URL("../src/ui/advanced-resources.json",import.meta.url),"utf8"));assert.equal(rows.length,14);assert.equal(new Set(rows.map(r=>r.url)).size,14);assert.equal(new Set(rows.map(r=>r.domain)).size,12);for(const r of rows){assert.ok(ids.has(r.lesson),r.lesson);assert.equal(new URL(r.url).protocol,"https:");assert.ok(r.publisher&&r.activity&&r.checked&&r.access)}});

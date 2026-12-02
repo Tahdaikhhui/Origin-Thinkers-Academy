@@ -1,0 +1,3 @@
+# Academic resource and evidence pilot
+
+14 distinct official source URLs from OpenStax, MIT OpenCourseWare and Center for Open Science, located using public source search on 2026-12-02; each points to an existing curriculum lesson and includes an original reading prompt. External destination content is not mirrored or redistributed. Ongoing accessibility, licensing and availability checks remain necessary. The evidence map reports actual existing objective checks and note presence, not validated skill proficiency; no new storage or account system. Both static export targets retain the same content. Automated tests verify inventory and route links, not the availability of every external site in every learner's region.

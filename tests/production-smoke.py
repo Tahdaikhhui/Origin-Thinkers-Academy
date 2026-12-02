@@ -113,6 +113,8 @@ with sync_playwright() as p:
     expect(page.locator(".dossier-solution")).to_contain_text("Precision=3/5")
     page.goto(url+"#advanced/home")
     expect(page.get_by_role("heading",name="Intellectual Development Studio",exact=True)).to_be_visible()
+    expect(page.get_by_role("region",name="Origin Academic Library").locator(".resource-entry")).to_have_count(14)
+    expect(page.get_by_role("region",name="Curriculum Evidence Map").locator(".resource-entry")).to_have_count(12)
     expect(page.locator(".thinking-grid button")).to_have_count(12)
     page.get_by_role("button",name="Creative design",exact=True).click()
     expect(page.locator(".thinking-grid button")).to_have_count(2)

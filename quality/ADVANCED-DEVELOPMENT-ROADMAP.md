@@ -6,6 +6,8 @@
 - 18 extended introductory chapters; 14 seminar models.
 - 24 evidence investigations; 12 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
+- 14 curated external destinations across 12 disciplines (official source pages located on 2026-12-02; no copied material).
+- Curriculum Evidence Map counts existing lesson checks and notes; not a competency assessment.
 
 ## Release gates
 
