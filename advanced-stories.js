@@ -1282,3 +1282,189 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Within-cluster correlation increases the variance of the mean relative to independent sampling."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "mastery-de-morgan": {
+    "scene": "A fictional document filter includes records that are complete and approved.",
+    "prompt": "Which records are excluded by this rule?",
+    "reveal": "Any incomplete or unapproved record, including both failures."
+  },
+  "mastery-validity-soundness": {
+    "scene": "A fictional debate reaches a correct conclusion through faulty reasoning.",
+    "prompt": "Does this establish that the argument is sound?",
+    "reveal": "No. Validity and factual premises require separate examination."
+  },
+  "mastery-renewal-reward": {
+    "scene": "A fictional machine completes short and long production cycles.",
+    "prompt": "Why can an average of cycle-level rates be misleading?",
+    "reveal": "Longer cycles occupy a larger fraction of elapsed time."
+  },
+  "mastery-conservation-network": {
+    "scene": "A virtual distribution network reports inconsistent input and output totals.",
+    "prompt": "Does the mismatch identify a specific missing edge?",
+    "reveal": "No. Missing flows, storage or measurement errors may explain it."
+  },
+  "mastery-determinant-area": {
+    "scene": "A fictional coordinate transformation stretches one direction and shears another.",
+    "prompt": "Can the area ratio be calculated without tracing every point?",
+    "reveal": "Yes, the absolute determinant gives the planar area ratio."
+  },
+  "mastery-partial-derivatives": {
+    "scene": "A fictional cost model has two independently adjustable inputs.",
+    "prompt": "How can their separate local effects be compared?",
+    "reveal": "Differentiate each input while holding the other fixed."
+  },
+  "mastery-colligative-model": {
+    "scene": "A hypothetical property table compares solutes with different effective particle counts.",
+    "prompt": "Can equal molality give different modeled freezing shifts?",
+    "reveal": "Yes, the effective particle factor may differ."
+  },
+  "mastery-phase-rule": {
+    "scene": "A fictional pure substance has a two-phase coexistence curve.",
+    "prompt": "Can pressure and temperature vary independently while staying on that curve?",
+    "reveal": "No; the ordinary rule gives one degree of freedom."
+  },
+  "mastery-buckling-scaling": {
+    "scene": "Two virtual columns differ only in effective length.",
+    "prompt": "Why has the longer model a lower ideal stability scale?",
+    "reveal": "The ideal relationship contains inverse squared effective length."
+  },
+  "mastery-stress-concentration": {
+    "scene": "A virtual geometric transition amplifies a locally modeled stress.",
+    "prompt": "Does the average alone reveal the peak?",
+    "reveal": "No; the distribution or a stipulated concentration factor is needed."
+  },
+  "mastery-rawls-original-position": {
+    "scene": "A fictional committee designs school access before learning members' eventual roles.",
+    "prompt": "Why might that uncertainty alter the committee's reasoning?",
+    "reveal": "It encourages rules not tailored to a known personal advantage."
+  },
+  "mastery-kant-universalization": {
+    "scene": "A fictional researcher conceals unfavorable findings while claiming transparency.",
+    "prompt": "Why might this be criticized independently of short-term benefits?",
+    "reveal": "It relies on an assurance of honesty that the researcher does not honor."
+  },
+  "mastery-merge-sort": {
+    "scene": "A fictional archive sorts records that can share equal dates.",
+    "prompt": "How can original order among equal dates be preserved?",
+    "reveal": "Select the left sorted subsequence first on equal keys."
+  },
+  "mastery-heap-priority": {
+    "scene": "A simulated task queue retrieves the smallest priority repeatedly.",
+    "prompt": "Must every key be sorted before the smallest is available?",
+    "reveal": "No. The root-minimum property follows from the local invariant."
+  },
+  "mastery-angular-momentum": {
+    "scene": "A virtual rotating system changes moment of inertia without external torque.",
+    "prompt": "What happens to speed when inertia decreases?",
+    "reveal": "Angular speed increases in the stipulated constant-momentum model."
+  },
+  "mastery-snell-refraction": {
+    "scene": "A fictional ray approaches a boundary between two stipulated optical media.",
+    "prompt": "What does an inferred sine above one indicate?",
+    "reveal": "There is no real transmitted propagating angle under the ideal angular model."
+  },
+  "mastery-photosynthetic-limits": {
+    "scene": "A fictional plant model responds strongly at low light but less at higher light.",
+    "prompt": "Why does incremental response shrink?",
+    "reveal": "The stipulated saturating curve approaches its maximum asymptotically."
+  },
+  "mastery-predator-prey-model": {
+    "scene": "A virtual ecosystem has populations above or below modeled thresholds.",
+    "prompt": "Must both populations increase simultaneously?",
+    "reveal": "No. Their derivatives have different sign conditions."
+  },
+  "mastery-porosity-saturation": {
+    "scene": "A virtual porous material has many isolated voids.",
+    "prompt": "Does a large void volume ensure easy water movement?",
+    "reveal": "No. Flow depends on connectivity and pore geometry."
+  },
+  "mastery-isostatic-balance": {
+    "scene": "A virtual crustal column has elevation and a low-density root.",
+    "prompt": "Why can the root compensate added surface mass?",
+    "reveal": "It replaces denser modeled mantle with lower-density crust."
+  },
+  "mastery-consumer-producer-surplus": {
+    "scene": "A virtual market has buyers with varying willingness to pay.",
+    "prompt": "Is expenditure equal to consumer surplus?",
+    "reveal": "No. Surplus measures the excess of modeled willingness to pay over expenditure."
+  },
+  "mastery-price-discrimination-model": {
+    "scene": "A fictional seller faces two different stipulated demand schedules.",
+    "prompt": "Must the model yield equal prices across segments?",
+    "reveal": "No, distinct demand intercepts may give distinct benchmark prices."
+  },
+  "mastery-blinding-protocol": {
+    "scene": "A fictional interface comparison uses independent reviewers.",
+    "prompt": "Which information may be withheld during scoring?",
+    "reveal": "The condition label, when scoring does not require it."
+  },
+  "mastery-measurement-scales": {
+    "scene": "A fictional questionnaire uses ordered satisfaction labels numbered one to five.",
+    "prompt": "Do equal numerical steps establish equal differences in satisfaction?",
+    "reveal": "No. Ordering alone is insufficient."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "synthesis-diagonal-argument": {
+    "scene": "A fictional archivist claims a numbered catalog contains every infinite binary sequence.",
+    "prompt": "Can the proposed enumeration be contradicted without inspecting the full catalog?",
+    "reveal": "Define one sequence by flipping the bit at each diagonal position; it cannot equal any indexed row."
+  },
+  "synthesis-discrete-convolution": {
+    "scene": "A fictional sensor retains a diminishing contribution from earlier input pulses.",
+    "prompt": "Why can its output remain nonzero after the input returns to zero?",
+    "reveal": "Earlier inputs continue contributing through nonzero delayed impulse-response coefficients."
+  },
+  "synthesis-complex-rotation": {
+    "scene": "A virtual geometric representation applies successive quarter-turns to a point.",
+    "prompt": "What algebraic operation expresses a counterclockwise quarter-turn?",
+    "reveal": "Multiply by i, which sends (a,b) to (−b,a)."
+  },
+  "synthesis-equilibrium-temperature": {
+    "scene": "A fictional thermodynamic table gives positive reaction enthalpy and two temperatures.",
+    "prompt": "Can the equilibrium trend be inferred from the enthalpy sign?",
+    "reveal": "Yes, within the stipulated temperature model, positive standard enthalpy corresponds to increasing K."
+  },
+  "synthesis-sampling-aliasing": {
+    "scene": "A virtual measurement system records a seven-cycle-per-second cosine ten times per second.",
+    "prompt": "Could the same samples be explained by a lower-frequency cosine?",
+    "reveal": "Yes. A three-cycle-per-second cosine yields the same zero-phase samples."
+  },
+  "synthesis-is-ought": {
+    "scene": "A fictional board argues that its most popular teaching method should therefore become mandatory.",
+    "prompt": "Does popularity alone justify the obligation?",
+    "reveal": "No. A further normative principle connecting popularity to the obligation must be defended."
+  },
+  "synthesis-stable-matching": {
+    "scene": "A fictional assignment process tentatively holds preferred proposals while other applicants continue.",
+    "prompt": "Why are held proposals provisional rather than final immediately?",
+    "reveal": "A later preferred proposal may replace the current one, allowing the process to resolve competing preferences."
+  },
+  "synthesis-buoyancy": {
+    "scene": "A virtual block floats with part of its volume above a fictional fluid surface.",
+    "prompt": "Why is its submerged fraction linked to its average density?",
+    "reveal": "Its weight equals the weight of the fluid displaced by the submerged volume."
+  },
+  "synthesis-viability-selection": {
+    "scene": "A synthetic population begins with equal allele frequencies but one genotype has a lower stipulated survival weight.",
+    "prompt": "Must the allele frequencies remain equal after modeled survival?",
+    "reveal": "No. Differential survival changes the normalized representation of alleles."
+  },
+  "synthesis-seismic-travel": {
+    "scene": "A virtual seismic signal crosses two fictional layers along a stipulated path.",
+    "prompt": "Can different layer arrangements have the same total time?",
+    "reveal": "Yes. Distinct lengths and speeds can yield the same sum of travel times."
+  },
+  "synthesis-certainty-equivalent": {
+    "scene": "A fictional agent ranks a certain token amount and a lottery by square-root utility.",
+    "prompt": "Can the certain amount have lower wealth than the lottery's mean but equal modeled utility?",
+    "reveal": "Yes; a concave utility function can give that result."
+  },
+  "synthesis-bootstrap-resampling": {
+    "scene": "A fictional researcher has three observations and generates many resampled means.",
+    "prompt": "Has the researcher acquired additional independent data?",
+    "reveal": "No. The replicates are generated from the empirical distribution of the same observations."
+  }
+});

@@ -4101,3 +4101,757 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Uncertainty, insurance and collective risk",
   "research": "Sampling design and uncertainty"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-research-rigor',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original academic mastery expansion; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "mastery-de-morgan",
+    "title": "De Morgan's laws and negated conditions",
+    "level": "Research",
+    "body": "A conjunction A∧B holds only when both propositions hold. Its negation holds whenever at least one fails. De Morgan's laws are ¬(A∧B)≡¬A∨¬B and ¬(A∨B)≡¬A∧¬B. A four-row truth table establishes these equivalences independently of the subject matter. An inclusive disjunction permits both alternatives to hold, so negating it requires that both be false. In the condition requiring an approved and complete record, failure means the record is unapproved, incomplete, or both. Applying an additional requirement without checking the intended policy changes the logical expression rather than merely rewriting it. Distinguish the formal equivalence from the real-world accuracy of the predicates.\n\nWorked example: Negating approved AND complete gives unapproved OR incomplete. Both disjuncts must fail for the inclusive disjunction to fail.",
+    "example": "Negating approved AND complete gives unapproved OR incomplete.",
+    "task": "Construct the four truth assignments. Compare ¬(A∧B) with ¬A∨¬B in each row. Explain why ¬A∧¬B is too restrictive.",
+    "question": "Negate A or B.",
+    "options": [
+      "Not A and not B",
+      "Not A or not B",
+      "A and B"
+    ],
+    "answer": 0,
+    "why": "Both disjuncts must fail for the inclusive disjunction to fail.",
+    "objective": "Transform compound negations and verify logical equivalence.",
+    "misconception": "Negating a conjunction does not require both constituents to be false.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "mastery-validity-soundness",
+    "title": "Validity, soundness and the truth of premises",
+    "level": "Research",
+    "body": "Deductive validity concerns whether all premises could be true while the conclusion is false. A valid argument rules out such a counterexample; a sound argument is valid and has true premises. From all circles being polygons and a particular figure being a circle, the conclusion that it is a polygon follows in form, yet the first premise is false under ordinary geometric definitions. Conversely an invalid inference may accidentally reach a true conclusion. Testing validity therefore differs from checking facts. An argument using modus ponens preserves truth because P and P→Q jointly exclude ¬Q. Affirming the consequent does not preserve truth: Q may have other explanations.\n\nWorked example: All squares are rectangles; this figure is a square; therefore it is a rectangle. Soundness combines truth-preserving form and true premises.",
+    "example": "All squares are rectangles; this figure is a square; therefore it is a rectangle.",
+    "task": "Write the form of modus ponens. Construct a valid argument with a false premise. Construct an invalid argument with a true conclusion.",
+    "question": "What does soundness require?",
+    "options": [
+      "A popular conclusion",
+      "Validity and true premises",
+      "A true conclusion alone"
+    ],
+    "answer": 1,
+    "why": "Soundness combines truth-preserving form and true premises.",
+    "objective": "Separate logical validity from the truth of premises.",
+    "misconception": "A correct conclusion alone does not make an inference valid.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "mastery-renewal-reward",
+    "title": "Renewal cycles and long-run average reward",
+    "level": "Research",
+    "body": "A renewal model describes successive cycles that reset a system to a comparable starting state. For independent identically distributed positive cycle lengths T and suitable cycle rewards R with finite means, the long-run reward per unit time is E[R]/E[T]. This differs from E[R/T], because longer cycles occupy more elapsed time. A hypothetical machine has two equally likely cycle types: two time units yielding six outputs, or eight time units yielding eight outputs. Mean output is seven and mean duration five, so the modeled long-run rate is 1.4. Averaging the two individual rates gives two, an inappropriate equal weighting of cycle-specific rates. The model requires a defensible renewal definition.\n\nWorked example: Equal probabilities of (reward,time)=(6,2),(8,8) give rate 7/5. The cumulative reward is divided by cumulative elapsed time.",
+    "example": "Equal probabilities of (reward,time)=(6,2),(8,8) give rate 7/5.",
+    "task": "Compute mean reward and duration for equally likely cycles (4,1) and (8,5). Find their long-run rate. Compare with the average of the two individual rates.",
+    "question": "Which expression gives the long-run reward rate under the stated assumptions?",
+    "options": [
+      "E[R/T]",
+      "E[R]/E[T]",
+      "E[T]/E[R]"
+    ],
+    "answer": 1,
+    "why": "The cumulative reward is divided by cumulative elapsed time.",
+    "objective": "Compute a time-weighted long-run reward rate.",
+    "misconception": "An unweighted mean of rates can differ from the rate per elapsed time.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "mastery-conservation-network",
+    "title": "Flow conservation at junctions",
+    "level": "Research",
+    "body": "In a steady flow network, vertices are connected by edges carrying nonnegative rates. At an internal junction with no source, sink or storage change, the incoming rates sum to the outgoing rates. External supply and demand must appear explicitly in boundary balances. Summing the equations over several junctions cancels flows on edges internal to that chosen region, leaving only boundary flows and sources. This is a valuable method of auditing a ledger without knowing every internal process. If a fictional junction receives rates seven and five and sends nine through one outlet, another outlet must carry three under steady conditions. A residual may indicate missing flows, changing storage or inconsistent measurement rather than a unique fault.\n\nWorked example: Incoming 7+5 and outgoing 9+3 balance at 12. Both outputs must sum to 14.",
+    "example": "Incoming 7+5 and outgoing 9+3 balance at 12.",
+    "task": "Draw inputs 6 and 9 and outputs 4 and x. Solve for x under steady conditions. Explain how a storage increase of 2 per time unit changes the result.",
+    "question": "A steady junction receives 14 and sends 8 through one of two outlets. Find the other outlet.",
+    "options": [
+      "22",
+      "6",
+      "14"
+    ],
+    "answer": 1,
+    "why": "Both outputs must sum to 14.",
+    "objective": "Construct and audit conservation equations at junctions.",
+    "misconception": "A conservation residual does not identify a particular cause automatically.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "mastery-determinant-area",
+    "title": "Determinants and signed area scaling",
+    "level": "Research",
+    "body": "For a real two-by-two matrix with rows (a,b) and (c,d), its determinant ad−bc measures signed area scaling of the corresponding planar linear transformation. The absolute value gives the area of the parallelogram formed by the images of the coordinate unit vectors. Negative determinant reverses orientation, while zero means the columns are dependent and the image is lower-dimensional. For rows (2,1) and (0,3), the determinant is six, so the transformation multiplies planar areas by six. It need not multiply every length by six or preserve angles. Swapping the columns changes the determinant's sign without changing its absolute value. A composition multiplies the area scale factors of its constituent linear transformations.\n\nWorked example: Rows (2,1),(0,3) give determinant 6. A lower-dimensional image prevents a unique inverse.",
+    "example": "Rows (2,1),(0,3) give determinant 6.",
+    "task": "Compute determinant for rows (3,2),(1,4). Find the image area of a unit square. Swap the columns and compare the signed and absolute results.",
+    "question": "What does zero determinant imply for a planar linear transformation?",
+    "options": [
+      "Every length doubles",
+      "The transformation is not invertible",
+      "Orientation is reversed"
+    ],
+    "answer": 1,
+    "why": "A lower-dimensional image prevents a unique inverse.",
+    "objective": "Relate determinants to signed area and invertibility.",
+    "misconception": "Area scaling is not uniform length scaling.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "mastery-partial-derivatives",
+    "title": "Partial derivatives and local linear sensitivity",
+    "level": "Research",
+    "body": "A multivariable function may change differently in different input directions. A partial derivative with respect to x holds the other independent variables fixed. For f(x,y)=x²+3xy, the derivatives with respect to x and y are 2x+3y and 3x. At (2,1) they equal seven and six. For small changes, differentiability yields the first-order approximation Δf≈7Δx+6Δy. Higher-order terms can make the actual change differ. When the inputs must change together along a constraint, use the total derivative along that path rather than interpreting a partial derivative as the entire change. For y=2x, substitution gives f=7x² and total derivative 14x, illustrating how the constraint modifies the calculation.\n\nWorked example: At (2,1), Δx=0.1 with y fixed predicts a change of 0.7. Holding x fixed makes x² constant and 3xy linear in y.",
+    "example": "At (2,1), Δx=0.1 with y fixed predicts a change of 0.7.",
+    "task": "Find both partial derivatives at (2,1). Approximate change for Δx=0.1 and Δy=−0.1. Compute the exact change and compare it with the linear estimate.",
+    "question": "For f=x²+3xy, what is ∂f/∂y?",
+    "options": [
+      "2x+3y",
+      "3x",
+      "3y"
+    ],
+    "answer": 1,
+    "why": "Holding x fixed makes x² constant and 3xy linear in y.",
+    "objective": "Compute local sensitivities and distinguish partial and total change.",
+    "misconception": "A partial derivative does not automatically describe a constrained path.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "mastery-colligative-model",
+    "title": "Colligative properties and ideal freezing-point shifts",
+    "level": "Research",
+    "body": "In an ideal dilute solution, some equilibrium properties depend on the number of dissolved particles rather than their chemical identity alone. The ideal freezing-point depression relation ΔT_f=iK_fm uses molality m, a solvent-specific constant K_f and an effective particle factor i. Molality is the amount of solute per mass of solvent, not per volume of solution. For fictional K_f=2 temperature units per molal, i=1 and m=0.1, the depression is 0.2 temperature units. Doubling the ideal particle factor at fixed molality doubles the modeled depression. Association, interactions and concentrated mixtures can invalidate this simple expression. These are stipulated numerical data, not physical chemical preparation, handling or laboratory instructions.\n\nWorked example: K_f=2, i=1, m=0.1 gives ΔT_f=0.2. The ideal relation is linear in molality.",
+    "example": "K_f=2, i=1, m=0.1 gives ΔT_f=0.2.",
+    "task": "Use K_f=2.5, m=0.2, i=1. Repeat with i=2 and compare the values. Explain why the dilute approximation may fail.",
+    "question": "At fixed K_f and i, what happens if molality doubles?",
+    "options": [
+      "Depression halves",
+      "Depression doubles",
+      "Depression becomes zero"
+    ],
+    "answer": 1,
+    "why": "The ideal relation is linear in molality.",
+    "objective": "Calculate ideal colligative shifts with consistent units.",
+    "misconception": "Molality and molarity are distinct concentration measures.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "mastery-phase-rule",
+    "title": "Phase equilibrium and degrees of freedom",
+    "level": "Research",
+    "body": "A phase is a macroscopically homogeneous portion of a system. Components are the independent constituents needed to describe its composition under the specified equilibrium assumptions. For an ordinary nonreacting equilibrium with pressure and temperature variable, the Gibbs phase rule is F=C−P+2. Here F counts independent intensive variables that can vary locally while preserving the number of phases. A pure substance with one phase has two degrees of freedom, with two coexisting phases has one, and with three has zero. The phase rule does not give the fraction of material in each phase. Additional imposed constraints or special physical conditions modify the interpretation. This numerical phase-diagram exercise makes no claim about actual samples or chemical operations.\n\nWorked example: One component and three coexisting phases give F=0. F=1−2+2=1 under the stated rule.",
+    "example": "One component and three coexisting phases give F=0.",
+    "task": "Calculate F for C=1 and P=1,2,3. Calculate F for C=2 and P=2. Distinguish an intensive variable from the quantity of a phase.",
+    "question": "How many degrees of freedom does a one-component two-phase equilibrium have?",
+    "options": [
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "why": "F=1−2+2=1 under the stated rule.",
+    "objective": "Interpret the equilibrium phase-rule count.",
+    "misconception": "Degrees of freedom do not determine the amount of each phase.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "mastery-buckling-scaling",
+    "title": "Ideal column buckling and geometry dependence",
+    "level": "Research",
+    "body": "A slender compression member can lose stability through buckling before it reaches a simple material crushing limit. In the ideal Euler model for a straight elastic column, critical load is proportional to EI/L_eff², where E is elastic modulus, I is second moment of area and L_eff is effective length defined by the modeled end conditions. Comparing abstract members with equal EI and effective lengths in ratio two to one gives an ideal load-scale ratio of one quarter. The expression represents an ideal instability, not a real allowable load. Imperfections, material nonlinearity, load eccentricity and uncertain boundary conditions can change the result. These normalized comparisons are theoretical exercises, not instructions for dimensioning or using physical structures.\n\nWorked example: Doubling effective length with EI fixed reduces the ideal load scale by four. The expression scales with inverse squared effective length.",
+    "example": "Doubling effective length with EI fixed reduces the ideal load scale by four.",
+    "task": "Compare normalized lengths 1,2,3 with EI fixed. Compute the relative critical scales. Identify three omitted influences relevant to real model validity.",
+    "question": "If effective length triples with EI fixed, the ideal scale becomes what fraction?",
+    "options": [
+      "1/3",
+      "1/9",
+      "3"
+    ],
+    "answer": 1,
+    "why": "The expression scales with inverse squared effective length.",
+    "objective": "Analyze a normalized stability scaling relation.",
+    "misconception": "An ideal buckling equation does not certify an actual structure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "mastery-stress-concentration",
+    "title": "Stress concentration and nominal-model limitations",
+    "level": "Research",
+    "body": "A nominal stress calculation may average force over a reference area while ignoring how geometry redistributes local stress. In a linear elastic model, a theoretical stress concentration factor K_t compares a specified local peak with the corresponding nominal stress for the chosen geometry and loading assumptions. If fictional nominal stress is four and the stipulated factor is 2.5, the modeled local peak is ten in the same units. This does not determine failure: strength, loading history, material response, residual stress and the actual geometry are separate considerations. A concentration factor is conditional on the definition of reference stress and should not be transferred automatically between models. No physical load limit follows from the exercise.\n\nWorked example: Nominal stress 4 and K_t=2.5 give modeled peak 10. It is a dimensionless factor for a specified model.",
+    "example": "Nominal stress 4 and K_t=2.5 give modeled peak 10.",
+    "task": "Calculate peaks for nominal 3 and factors 1,2,3. Compare the amplification ratios. Explain why no actual safety judgment follows.",
+    "question": "What is K_t in the stated model?",
+    "options": [
+      "Ratio of peak to nominal stress",
+      "Material strength",
+      "Fatigue life"
+    ],
+    "answer": 0,
+    "why": "It is a dimensionless factor for a specified model.",
+    "objective": "Distinguish nominal averages and local stresses.",
+    "misconception": "A nominal stress value does not guarantee a uniform stress field.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "mastery-rawls-original-position",
+    "title": "Rawls's original position and impartial justification",
+    "level": "Research",
+    "body": "Rawls's original position is a hypothetical device for reasoning about principles of justice. Parties choose principles without knowing many particular facts about their eventual social positions, including their class or individual talents. The veil of ignorance seeks to reduce bargaining based on arbitrary personal advantages while retaining general knowledge relevant to the decision. It is not a historical meeting or evidence that actual people reach identical conclusions. Rawls's theory gives basic liberties a distinctive priority and addresses inequalities through further principles, including fair equality of opportunity and the difference principle. A simple maximum-minimum numerical allocation can illustrate one aspect but cannot substitute for the complete theory. A thought experiment requires argument about its premises and implications.\n\nWorked example: A fictional rule-maker designs an access policy without knowing their future role. The device removes particular bargaining advantages.",
+    "example": "A fictional rule-maker designs an access policy without knowing their future role.",
+    "task": "Identify information withheld in the thought experiment. Compare two rules assuming each affected position could be your own. Explain why hypothetical agreement is not observed consensus.",
+    "question": "What information is restricted by the veil of ignorance?",
+    "options": [
+      "Particular personal and social position",
+      "All knowledge of society",
+      "The capacity to reason"
+    ],
+    "answer": 0,
+    "why": "The device removes particular bargaining advantages.",
+    "objective": "Explain impartial justification and the role of a thought experiment.",
+    "misconception": "Rawls's theory is not merely a maximum-minimum numerical rule.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "mastery-kant-universalization",
+    "title": "Kantian universalization and respect for persons",
+    "level": "Research",
+    "body": "Kantian moral reasoning examines maxims, subjective principles of action, rather than only comparing predicted consequences. One formulation of the categorical imperative asks whether the maxim could be willed as a universal law. Another calls for treating humanity always as an end and never merely as a means. This does not prohibit all cooperative use of another person's services; it challenges actions that disregard rational agency or depend on deception and coercion. A fictional researcher promises accurate reporting but conceals contrary observations. The deception depends on others trusting an assurance the researcher does not honor. Evaluating a particular maxim requires careful formulation and consideration of the reasoning, not a mechanical slogan.\n\nWorked example: A false promise relies on the existence of trustworthy promises. It emphasizes respect for persons as rational agents.",
+    "example": "A false promise relies on the existence of trustworthy promises.",
+    "task": "Formulate the proposed maxim. Consider its universal adoption. Explain the consequences of concealment for informed agency.",
+    "question": "What is central to the humanity formulation?",
+    "options": [
+      "Maximize output regardless of consent",
+      "Treat persons never merely as means",
+      "Follow every social convention"
+    ],
+    "answer": 1,
+    "why": "It emphasizes respect for persons as rational agents.",
+    "objective": "Analyze a maxim through universalization and respect for agency.",
+    "misconception": "Respecting persons does not prohibit mutually agreed cooperation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "mastery-merge-sort",
+    "title": "Merge sort and divide-and-conquer verification",
+    "level": "Research",
+    "body": "Merge sort divides a sequence into smaller subsequences, recursively sorts them and merges sorted subsequences by selecting the smallest remaining front element. A merge invariant states that the output is sorted, contains exactly the consumed elements and precedes every remaining key in sorted order. Balanced splitting gives the recurrence T(n)=2T(n/2)+O(n), yielding O(n log n) time under the usual comparison model. A conventional array implementation uses additional storage, so this time bound does not imply constant auxiliary memory. Stability can be preserved by selecting from the left subsequence first on equal keys. Verification checks the sortedness, preservation of all input records and tie handling separately, rather than relying on a single example.\n\nWorked example: Merging [1,4] and [2,3] gives [1,2,3,4]. Each selection consumes an element without revisiting consumed records.",
+    "example": "Merging [1,4] and [2,3] gives [1,2,3,4].",
+    "task": "Split [5,2,4,1] and sort both halves. Trace the merge through successive front selections. State the invariant and check preservation of every element.",
+    "question": "Why is a merge linear in the combined input length?",
+    "options": [
+      "Each element is consumed once",
+      "Every pair is compared",
+      "Both inputs must have equal length"
+    ],
+    "answer": 0,
+    "why": "Each selection consumes an element without revisiting consumed records.",
+    "objective": "Trace stable merging and explain its complexity.",
+    "misconception": "O(n log n) time does not imply O(1) auxiliary memory.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "mastery-heap-priority",
+    "title": "Binary heaps and priority queue invariants",
+    "level": "Research",
+    "body": "A priority queue returns an element according to priority instead of insertion order. A binary min-heap is a complete binary tree where every parent key is no greater than its children's keys. This local invariant puts a minimum key at the root but does not sort the rest of the array. With zero-based indexing, children of index i occupy 2i+1 and 2i+2 when present. Insert at the next leaf and restore the invariant upward; after removing the root, replace it with the final leaf and restore downward. The complete tree has logarithmic height, bounding these standard operations. Searching for an arbitrary key can still require examining many nodes because sibling subtrees lack a full ordering.\n\nWorked example: Array [1,4,3,8,5] satisfies the min-heap invariant. Every root-to-descendant path is nondecreasing.",
+    "example": "Array [1,4,3,8,5] satisfies the min-heap invariant.",
+    "task": "Verify [1,4,3,8,5] against the parent–child rule. Insert key 2 and trace the upward swaps. Remove the minimum and trace the downward restoration.",
+    "question": "What does the min-heap invariant guarantee?",
+    "options": [
+      "The whole array is sorted",
+      "The root has a minimum key",
+      "All leaves are equal"
+    ],
+    "answer": 1,
+    "why": "Every root-to-descendant path is nondecreasing.",
+    "objective": "Verify a heap invariant and trace priority operations.",
+    "misconception": "A heap is not a globally sorted sequence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "mastery-angular-momentum",
+    "title": "Angular momentum and rotational conservation",
+    "level": "Research",
+    "body": "Angular momentum of a point particle about a specified origin is L=r×p, the cross product of displacement and linear momentum. Its time derivative equals net torque about the origin under standard inertial-frame assumptions. For rotation about a fixed principal axis, a simplified scalar relation is L=Iω, with moment of inertia I and angular speed ω. When external torque about that axis is zero, L stays constant. A virtual system changing I from four to two doubles angular speed from three to six. Rotational kinetic energy can change because internal work may be involved. This distinguishes conservation of angular momentum from a separate energy-accounting statement. The chosen axis and the modeled system boundary must remain consistent.\n\nWorked example: I=4, ω=3, I'=2 imply ω'=6 at constant L. Torque changes angular momentum.",
+    "example": "I=4, ω=3, I'=2 imply ω'=6 at constant L.",
+    "task": "Find L for I=6 and ω=2. Find ω after I changes to 3. Compare kinetic energies using Iω²/2.",
+    "question": "What is conserved under zero net external torque about the modeled axis?",
+    "options": [
+      "Angular momentum",
+      "Always rotational kinetic energy",
+      "Moment of inertia"
+    ],
+    "answer": 0,
+    "why": "Torque changes angular momentum.",
+    "objective": "Compute rotational scaling and distinguish momentum from energy.",
+    "misconception": "Conserved angular momentum does not automatically conserve rotational kinetic energy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "mastery-snell-refraction",
+    "title": "Refraction and the critical-angle condition",
+    "level": "Research",
+    "body": "Refraction describes a change of propagation direction across an interface between media with different wave speeds. For ideal isotropic transparent optical media, Snell's law is n₁ sin θ₁=n₂ sin θ₂, where angles are measured relative to the interface normal. When light enters a lower-index medium from a higher-index one, sufficiently large incident angles give no real transmitted propagating angle in the ideal model. The critical angle satisfies sin θ_c=n₂/n₁ when n₁>n₂. For a stipulated index pair 1.5 and 1.0 the angle is approximately 41.8 degrees. Actual interfaces may have absorption, imperfections and other effects. The angular equation does not describe the full reflected or transmitted intensity or an actual instrument's performance.\n\nWorked example: n₁=1.5,n₂=1 gives θ_c≈41.8°. The transmitted sine is smaller when n₂ exceeds n₁.",
+    "example": "n₁=1.5,n₂=1 gives θ_c≈41.8°.",
+    "task": "Use n₁=1.5,n₂=1 and incidence 30° to find sin θ₂. Find θ₂ and the critical angle. Compare with incidence 50° and interpret the boundary.",
+    "question": "For oblique entry into a higher-index medium, the ray bends which way?",
+    "options": [
+      "Toward the normal",
+      "Away from the normal",
+      "Parallel to the interface"
+    ],
+    "answer": 0,
+    "why": "The transmitted sine is smaller when n₂ exceeds n₁.",
+    "objective": "Compute refraction and identify the critical-angle domain.",
+    "misconception": "The stated critical-angle condition requires higher incident index.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "mastery-photosynthetic-limits",
+    "title": "Photosynthesis and limiting-resource response",
+    "level": "Research",
+    "body": "Photosynthesis converts light energy into chemical energy through coupled biochemical processes. A simplified light-response curve can illustrate initial increase and eventual saturation of a modeled photosynthetic rate under otherwise fixed conditions. The expression P(I)=P_max I/(K+I) uses a nonnegative light index I and half-saturation index K. At I=K the predicted rate is half its maximum; at I=2K it is two thirds rather than one. Actual photosynthesis depends on carbon dioxide, temperature, water availability, photochemistry and regulation, and high light can sometimes inhibit processes. The illustrative curve cannot identify a real limiting factor from one observed rate or guarantee a plant-growth outcome. Comparing curves requires keeping their modeled conditions consistent.\n\nWorked example: I=2K gives P/P_max=2/3. Substitution yields K/(2K).",
+    "example": "I=2K gives P/P_max=2/3.",
+    "task": "Calculate normalized response at I/K=0.5,1,2. Compare the rate increase per unit index over both intervals. List other factors absent from the curve.",
+    "question": "At I=K, what fraction of the modeled maximum is attained?",
+    "options": [
+      "1",
+      "1/2",
+      "1/4"
+    ],
+    "answer": 1,
+    "why": "Substitution yields K/(2K).",
+    "objective": "Interpret a saturating response and state its limits.",
+    "misconception": "Doubling light does not necessarily double photosynthetic rate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "mastery-predator-prey-model",
+    "title": "Predator–prey interactions and coupled growth",
+    "level": "Research",
+    "body": "The classical Lotka–Volterra model represents prey X and predator Y through dX/dt=aX−bXY and dY/dt=cXY−dY for positive coefficients. Interaction terms depend on the product of population sizes in this idealization. Positive equilibrium occurs at X*=d/c and Y*=a/b, where both derivatives vanish. Equilibrium does not establish that real populations settle there; the classical equations can exhibit persistent cycles. Resource limitation, migration, age structure, environmental variation and chance can alter actual dynamics. A useful initial analysis identifies the sign of each population's derivative and checks the stated parameter units. This is a hypothetical mathematical system rather than a calibrated ecological forecast, and real management decisions need independent ecological evidence.\n\nWorked example: a=2,b=0.5,c=0.25,d=1 give X*=4,Y*=4. For positive Y, cX−d must vanish.",
+    "example": "a=2,b=0.5,c=0.25,d=1 give X*=4,Y*=4.",
+    "task": "Derive positive equilibrium with a=2,b=0.5,c=0.25,d=1. Evaluate both rates at X=8,Y=2. Interpret the signs without forecasting an actual ecosystem.",
+    "question": "What is the positive prey equilibrium?",
+    "options": [
+      "a/b",
+      "d/c",
+      "c/d"
+    ],
+    "answer": 1,
+    "why": "For positive Y, cX−d must vanish.",
+    "objective": "Find positive equilibrium and assess coupled rate signs.",
+    "misconception": "A mathematical equilibrium is not necessarily an attracting state.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "mastery-porosity-saturation",
+    "title": "Porosity, saturation and stored-water accounting",
+    "level": "Research",
+    "body": "Porosity is the fraction of bulk material volume occupied by voids. If bulk volume is V and pore volume V_p, porosity is n=V_p/V. Water saturation S_w is the fraction of pore volume filled with water. In a simplified pore-space model, stored water volume equals S_w nV. Both fractions are dimensionless, while the stored amount has volume units. A virtual volume of 100 units with porosity 0.3 and saturation 0.5 contains 15 volume units of water. High porosity does not necessarily imply high permeability, because the connectivity and geometry of pores influence flow. A volume ledger cannot determine actual groundwater availability or flow rate without appropriate additional physical measurements.\n\nWorked example: n=0.3,S_w=0.5,V=100 yield water volume 15. Saturation is the water-filled fraction of available pore space.",
+    "example": "n=0.3,S_w=0.5,V=100 yield water volume 15.",
+    "task": "Use V=200,n=0.25,S_w=0.6 to find pore volume. Compute water and unfilled pore volumes. Explain why storage alone does not give flow rate.",
+    "question": "Water volume divided by pore volume defines what?",
+    "options": [
+      "Porosity",
+      "Water saturation",
+      "Permeability"
+    ],
+    "answer": 1,
+    "why": "Saturation is the water-filled fraction of available pore space.",
+    "objective": "Calculate stored water from two distinct fractions.",
+    "misconception": "Porosity and permeability are not interchangeable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "mastery-isostatic-balance",
+    "title": "Isostatic compensation and ideal density balance",
+    "level": "Research",
+    "body": "Isostasy concerns gravitational balance of crustal columns supported by denser underlying material over suitable spatial scales and times. A simplified Airy-type model allows thicker crust to have a deeper low-density root. Above a common compensation depth, elevation h with crustal density ρ_c adds mass ρ_c h per unit area. Root thickness r replacing mantle density ρ_m with crustal density reduces mass by (ρ_m−ρ_c)r. Equating the changes gives r=ρ_c h/(ρ_m−ρ_c) for positive density contrast. This is a conditional equal-column-mass model, excluding elastic support, lateral density variation and transient mantle dynamics. The result does not identify actual crustal structure from topography alone or establish a site-specific geological forecast.\n\nWorked example: Normalized densities 2.7 and 3.3 give r/h=4.5. Density contrast is in the denominator.",
+    "example": "Normalized densities 2.7 and 3.3 give r/h=4.5.",
+    "task": "Use normalized densities 2.8 and 3.4 with h=1. Compute r and verify the mass balance. Name two mechanisms absent from the simple compensation model.",
+    "question": "What happens to the modeled root ratio if positive density contrast decreases with crustal density fixed?",
+    "options": [
+      "Decreases",
+      "Increases",
+      "Becomes zero"
+    ],
+    "answer": 1,
+    "why": "Density contrast is in the denominator.",
+    "objective": "Derive a compensation relation from equal modeled column mass.",
+    "misconception": "Elevation alone does not uniquely establish crustal structure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "mastery-consumer-producer-surplus",
+    "title": "Consumer and producer surplus in a linear market",
+    "level": "Research",
+    "body": "In a simplified competitive market with comparable monetary units and no external effects, consumer surplus is the difference between willingness to pay and expenditure on purchased units. Producer surplus is revenue minus the modeled variable opportunity cost represented by supply, and need not equal profit if fixed costs exist. For inverse demand P_D=20−q and supply P_S=4+q, equilibrium quantity is eight and price twelve. The consumer surplus triangle has area 8×(20−12)/2=32, and the producer triangle also has area 32. These quantities are conditional on the specified partial-equilibrium model. They do not settle distributional questions, omitted external costs or the legitimacy of real institutions.\n\nWorked example: Demand 20−q and supply 4+q intersect at q=8,p=12. The area measures willingness to pay in excess of expenditure.",
+    "example": "Demand 20−q and supply 4+q intersect at q=8,p=12.",
+    "task": "Solve equilibrium for demand 30−q and supply 6+q. Calculate both surplus triangles. Explain the relevance of fixed costs to producer profit.",
+    "question": "How is consumer surplus represented?",
+    "options": [
+      "Area below demand and above price for purchased units",
+      "Seller revenue",
+      "Total expenditure"
+    ],
+    "answer": 0,
+    "why": "The area measures willingness to pay in excess of expenditure.",
+    "objective": "Derive surplus areas and distinguish producer surplus from profit.",
+    "misconception": "A larger total surplus does not automatically establish fairness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "mastery-price-discrimination-model",
+    "title": "Separated demand segments and pricing benchmarks",
+    "level": "Research",
+    "body": "A stylized third-degree price-discrimination model permits different uniform prices in separately identifiable segments, assuming resale is prevented and each segment has its own demand. For P_i=a_i−b_iq_i and constant marginal cost c, an interior segment optimum satisfies a_i−2b_iq_i=c. Fictional segments A with price 20−q and B with price 12−q and cost four have quantities eight and four, prices twelve and eight. These values maximize the stipulated segment profit expressions under their assumptions. They do not establish that real segmentation is lawful, ethical or profitable. Actual data privacy, consumer welfare, competitive conditions and institutional constraints require separate evaluation; the benchmark is an economic derivation, not business or investment advice.\n\nWorked example: A=20−q,B=12−q,c=4 give prices 12 and 8. The segment marginal revenue condition follows from the profit derivative.",
+    "example": "A=20−q,B=12−q,c=4 give prices 12 and 8.",
+    "task": "Use demand A=18−q,B=10−q,c=2. Calculate the modeled segment quantities and prices. Explain missing ethical, legal and competitive information.",
+    "question": "What equals marginal cost at an interior segment optimum?",
+    "options": [
+      "Segment marginal revenue",
+      "Segment demand price",
+      "Total revenue"
+    ],
+    "answer": 0,
+    "why": "The segment marginal revenue condition follows from the profit derivative.",
+    "objective": "Derive segmented-demand benchmarks and explain their scope.",
+    "misconception": "Revenue arithmetic alone cannot establish the appropriateness of segmentation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "mastery-blinding-protocol",
+    "title": "Blinding, outcome assessment and measurement bias",
+    "level": "Research",
+    "body": "Blinding means keeping specified people unaware of assigned conditions or relevant study information when feasible. Participants, intervention providers, assessors and analysts may have different information, so the term double-blind alone can be ambiguous. Outcome-assessor blinding can reduce opportunities for expectations about treatment to influence subjective scoring, but cannot eliminate every bias. In a fictional learning-interface comparison, independent assessors can score anonymized answers without knowing the interface label, while participants may know their interface. Allocation concealment before assignment addresses a distinct potential source of selection bias. A protocol should identify roles, information withheld, possible clues and how unblinding will be recorded. A proposed procedure is not evidence that blinding actually succeeded.\n\nWorked example: A fictional assessor scores anonymized answers without condition labels. Role-specific description identifies the actual mechanisms addressed.",
+    "example": "A fictional assessor scores anonymized answers without condition labels.",
+    "task": "List participants, providers, assessors and analysts separately. Propose a hypothetical role-specific blinded scoring workflow. Identify possible clues that could reveal assignment.",
+    "question": "How should a report describe blinding?",
+    "options": [
+      "Name the roles and information withheld",
+      "Use double-blind without elaboration",
+      "Assume no bias remains"
+    ],
+    "answer": 0,
+    "why": "Role-specific description identifies the actual mechanisms addressed.",
+    "objective": "Distinguish blinding roles and allocation concealment.",
+    "misconception": "A blinded assessor does not guarantee blinded participants or absence of bias.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "mastery-measurement-scales",
+    "title": "Measurement scales and permissible comparisons",
+    "level": "Research",
+    "body": "A measurement scale determines which comparisons and transformations preserve the meaning of recorded values. Nominal categories distinguish labels without inherent ordering. Ordinal measurements establish order but not equal spacing between categories. An interval scale supports meaningful differences while allowing a change of origin, as in Celsius temperature under the usual linear conversion. A ratio scale also has a meaningful zero for ratio comparisons, as in ideal length measurements. A fictional survey coded one through five does not thereby establish equal latent differences between response categories. Numeric labels may be reordered or recoded in ways consistent with an underlying scale. Statistical summaries therefore require justification by the measurement model and intended inference.\n\nWorked example: 20°C is not twice 10°C on an absolute thermodynamic scale. Ordinal scale positions need not have equal distances.",
+    "example": "20°C is not twice 10°C on an absolute thermodynamic scale.",
+    "task": "Classify category labels, ranks, Celsius temperature and length. Explain permissible transformations for each. Describe one limitation of averaging ordered category codes.",
+    "question": "Which scale guarantees order but not equal intervals?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Ratio"
+    ],
+    "answer": 1,
+    "why": "Ordinal scale positions need not have equal distances.",
+    "objective": "Identify scale assumptions before making arithmetic comparisons.",
+    "misconception": "Numerical labels do not automatically define equal measurement intervals.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Logic, validity and formal inference",
+  "systems": "Long-run dynamics and network conservation",
+  "quant": "Linear transformations and multivariable calculus",
+  "science": "Solution properties and phase equilibrium",
+  "build": "Mechanical stability and model limitations",
+  "human": "Justice, duty and moral agency",
+  "compute": "Algorithmic decomposition and priority structures",
+  "physical": "Rotational and optical mechanics",
+  "bio": "Resource response and coupled ecology",
+  "earth": "Earth material storage and gravitational balance",
+  "economics": "Market welfare and pricing structures",
+  "research": "Measurement design and bias control"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-academic-mastery',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original synthesis lessons; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "synthesis-diagonal-argument",
+    "title": "Diagonal arguments and limits of enumeration",
+    "level": "Research",
+    "body": "A diagonal argument constructs an object that differs from every entry in a proposed complete list. Suppose each row of an infinite list is an infinite binary sequence, and the nth entry of row n is either zero or one. Construct a new sequence by choosing its nth entry to be the opposite of that diagonal entry. It differs from row one at position one, from row two at position two, and generally from row n at position n. Therefore the proposed list cannot contain every infinite binary sequence. The proof uses an arbitrary alleged enumeration, not a finite experiment or an assumption that every collection must be listable. It establishes a specific impossibility concerning the set of all infinite binary sequences.",
+    "example": "For the finite square of rows 001, 110, 101, flipping the diagonal 011 gives 100, which differs from each listed row in its own indexed position.",
+    "task": "For rows 010, 111, 000, extract and flip the three diagonal bits. Verify the constructed sequence differs from each row at its corresponding position. Explain why the arbitrary-index argument extends to any proposed enumeration of infinite sequences.",
+    "question": "Why is the newly constructed infinite sequence absent from the proposed list?",
+    "options": [
+      "It differs from each row at that row's index",
+      "It contains more digits than any row",
+      "The rows must all be identical"
+    ],
+    "answer": 0,
+    "why": "For any natural-number index n, the constructed nth bit contradicts the nth bit of row n.",
+    "objective": "Explain diagonal construction and the logical scope of its conclusion.",
+    "misconception": "A finite demonstration is an illustration, not a proof that infinite sequences are uncountable.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "synthesis-discrete-convolution",
+    "title": "Discrete impulse responses and convolution",
+    "level": "Research",
+    "body": "A causal discrete-time linear time-invariant model represents output as a weighted sum of present and past inputs. An impulse response h[k] describes how a unit input at time zero contributes to later outputs, with h[k]=0 for negative k in a causal model. If the system starts at rest and the response has three nonzero coefficients, its output is y[t]=h[0]x[t]+h[1]x[t−1]+h[2]x[t−2], taking unavailable past inputs as zero. This sum is a discrete convolution. In a virtual system with coefficients 1, 0.5 and 0.25, two unit inputs at successive times produce overlapping responses. Superposition is the assumption that permits adding these contributions; nonlinear saturation or changing response coefficients invalidate the same calculation.",
+    "example": "For x=[1,1,0,0] and h=[1,0.5,0.25], the output is [1,1.5,0.75,0.25].",
+    "task": "Use h=[2,1] and x=[1,3,0]. Compute y[0], y[1], and y[2] using the causal formula. Explain why clipping an output at a fixed maximum breaks the general superposition rule.",
+    "question": "What allows separate input responses to be added in this model?",
+    "options": [
+      "Linearity and the specified initial state",
+      "Every coefficient being one",
+      "Output having the same length as input"
+    ],
+    "answer": 0,
+    "why": "Linearity supplies superposition, and the starting state has no extra contribution.",
+    "objective": "Compute discrete convolution and identify linearity and time-invariance assumptions.",
+    "misconception": "Overlapping responses do not imply nonlinear interaction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "synthesis-complex-rotation",
+    "title": "Complex numbers and planar rotations",
+    "level": "Research",
+    "body": "A complex number z=a+bi combines two real coordinates with the defining relation i²=−1. Addition combines coordinates, while multiplication follows distributivity and that defining relation. Multiplication by i maps (a,b) to (−b,a), a counterclockwise quarter-turn in the standard plane. More generally, multiplying by cos θ+i sin θ rotates the vector by angle θ without changing its magnitude, because this multiplier has magnitude one. This representation connects algebraic multiplication to geometric transformations. For z=3+4i, multiplication by i gives −4+3i, whose magnitude is still five. Multipliers with magnitude other than one combine scaling and rotation. The zero complex number has no uniquely defined direction angle.",
+    "example": "(1+i)(1−i)=1−i²=2, a positive real number.",
+    "task": "Multiply 2−i by i and then by i again. Calculate magnitudes before and after each transformation. Explain the geometric result of multiplying by −1.",
+    "question": "What is i(2+3i)?",
+    "options": [
+      "3+2i",
+      "−3+2i",
+      "2−3i"
+    ],
+    "answer": 1,
+    "why": "Distribute i to obtain 2i+3i²=−3+2i.",
+    "objective": "Connect complex multiplication with rotation and magnitude.",
+    "misconception": "Multiplication by i is not a reflection across the imaginary axis.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "synthesis-equilibrium-temperature",
+    "title": "Temperature dependence of equilibrium constants",
+    "level": "Research",
+    "body": "The thermodynamic equilibrium constant depends on temperature for a specified reaction and consistent standard-state convention. The van 't Hoff relation is d ln K/dT=ΔrH°/(RT²), where T is absolute temperature, R is the gas constant and ΔrH° is the standard reaction enthalpy at that temperature. If the enthalpy is approximately constant over a stipulated interval, integration gives ln(K₂/K₁)=−ΔrH°/R(1/T₂−1/T₁). A positive enthalpy therefore predicts increasing K with increasing T under this approximation; a negative enthalpy predicts the opposite. The sign concerns equilibrium tendencies, not the speed of approach, and the constant-enthalpy approximation can deteriorate over wide temperature ranges. This is a paper-only relation using hypothetical thermodynamic values, not a physical reaction procedure.",
+    "example": "For hypothetical ΔrH°/R=1200 K, T₁=300 K and T₂=400 K, ln(K₂/K₁)=1, so K₂/K₁=e.",
+    "task": "Use ΔrH°/R=600 K and T₁=300 K,T₂=400 K. Find ln(K₂/K₁) and the ratio. Repeat after changing the enthalpy sign and explain why neither ratio predicts a reaction rate.",
+    "question": "Under the stated approximation, what happens to K as absolute temperature increases when ΔrH° is positive?",
+    "options": [
+      "K increases",
+      "K decreases",
+      "K is necessarily unchanged"
+    ],
+    "answer": 0,
+    "why": "The derivative of ln K with respect to T is positive for positive enthalpy.",
+    "objective": "Determine the direction and magnitude of a modeled equilibrium shift.",
+    "misconception": "A larger equilibrium constant does not establish a faster reaction.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "synthesis-sampling-aliasing",
+    "title": "Sampling frequency and aliasing",
+    "level": "Research",
+    "body": "Sampling records values of a continuous signal at discrete times. For ideal equally spaced samples at frequency f_s, sinusoidal frequencies separated by integer multiples of f_s can produce indistinguishable sample values. In particular, the real cosines at frequencies f and f_s−f have identical values at every integer sample index because cos(2πn−α)=cos α. Under appropriate band-limited conditions, sampling above twice the highest frequency supports ideal reconstruction; this statement is not a guarantee for arbitrary signals, finite records or noisy instruments. A virtual sampler running at ten samples per second cannot distinguish zero-phase cosines at three and seven cycles per second from their samples alone. Practical measurement design needs explicit bandwidth and appropriate filtering assumptions, not merely a fast-looking numerical rate.",
+    "example": "At integer n, cos(2π·3n/10)=cos(2π·7n/10).",
+    "task": "Compare the first four cosine samples at 2 Hz and 8 Hz using a 10 Hz sample rate. Explain the identity that makes the two sequences equal. State the ideal bandwidth assumption necessary before interpreting a reconstructed signal.",
+    "question": "Which frequency can alias to 3 Hz at 10 samples per second for the stipulated cosine model?",
+    "options": [
+      "7 Hz",
+      "4 Hz",
+      "5 Hz"
+    ],
+    "answer": 0,
+    "why": "7=10−3, so their zero-phase real cosine samples coincide.",
+    "objective": "Explain aliasing and distinguish sampling from faithful reconstruction.",
+    "misconception": "More recorded samples do not eliminate aliasing if the sampling assumptions remain inadequate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "synthesis-is-ought",
+    "title": "Hume's is–ought distinction and normative premises",
+    "level": "Research",
+    "body": "David Hume famously draws attention to a transition in moral reasoning from descriptions of what is the case to statements about what ought to be the case. The central lesson for argument analysis is that a normative conclusion needs a defensible normative connection; descriptive premises alone should not silently be treated as sufficient justification. Suppose a fictional institute reports that a policy increases the average number of completed lessons. The additional conclusion that the policy ought to be adopted requires an evaluative premise, such as a commitment to educational benefit subject to fairness, accuracy and reasonable costs. Competing normative premises may change the conclusion without contradicting the empirical observation. This distinction does not make factual evidence irrelevant to moral reasoning; it clarifies how evidence and values work together.",
+    "example": "A higher completion count is descriptive; prioritizing completion over every other consideration is normative.",
+    "task": "Identify the descriptive premise and normative conclusion. Formulate a plausible bridging principle and a competing principle. Explain what additional evidence would matter under each principle.",
+    "question": "What additional element is missing when an argument moves from a numerical benefit to a claim that a policy ought to be adopted?",
+    "options": [
+      "A longer spreadsheet",
+      "A justified normative premise",
+      "An assumption that facts never matter"
+    ],
+    "answer": 1,
+    "why": "The evaluative connection must be defended rather than inferred silently from the number.",
+    "objective": "Identify an implicit normative premise and distinguish its role from empirical evidence.",
+    "misconception": "The is–ought distinction does not mean facts are irrelevant to ethics.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "synthesis-stable-matching",
+    "title": "Stable matching and deferred acceptance",
+    "level": "Research",
+    "body": "A matching problem assigns members of two groups to one another under specified preferences. In the classical equal-size one-to-one model with complete strict rankings, a matching is stable when no unmatched pair prefer each other to their assigned partners. The deferred-acceptance procedure lets unmatched proposers approach their highest-ranked remaining option. Each receiver tentatively retains its preferred proposal so far and rejects others; rejected proposers continue down their lists. Since no proposer repeats a rejected proposal and there are finitely many pairs, the procedure terminates. A blocking pair cannot remain at termination: if a proposer prefers a receiver to the final partner, that receiver previously rejected the proposer or replaced them with a preferred option. Stability does not imply equal satisfaction, every kind of fairness or maximum total utility.",
+    "example": "A prefers X then Y; B prefers X then Y; X prefers B then A; Y prefers A then B. Proposals from A and B to X leave B tentatively at X and A subsequently at Y.",
+    "task": "Trace the supplied example with A and B as proposers. Check both unmatched pairs for blocking conditions. Explain why the algorithm's stability property does not determine whether its underlying preference data are fair.",
+    "question": "What makes a pair blocking in the stated model?",
+    "options": [
+      "Both are unmatched to each other and both prefer each other to their assigned partners",
+      "Their rankings have different lengths",
+      "One participant alone prefers a change"
+    ],
+    "answer": 0,
+    "why": "Both members must prefer the proposed reassignment to their current partners.",
+    "objective": "Trace deferred acceptance and check for blocking pairs.",
+    "misconception": "Stability is not a guarantee of equal welfare or universal fairness.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "synthesis-buoyancy",
+    "title": "Buoyancy and displaced-fluid equilibrium",
+    "level": "Research",
+    "body": "In a static fluid under uniform gravitational acceleration, pressure increases with depth. The resulting net pressure force on a submerged object has an upward component equal to the weight of displaced fluid under the standard Archimedes model. For fluid density ρ, displaced volume V_d and gravitational acceleration g, the buoyant force is ρgV_d. An object floating at rest with no other vertical forces satisfies equality of its weight and buoyant force. If it has uniform average density ρ_o and total volume V, the submerged fraction is ρ_o/ρ when the object can float partially submerged. This simplified balance does not settle stability against tipping, the effects of currents, waves or actual load capacity. Those require geometry and further physical evidence.",
+    "example": "A hypothetical object of average density 600 kg/m³ in fluid of density 1000 kg/m³ has an ideal submerged volume fraction of 0.6.",
+    "task": "For normalized densities 0.75 and 1, find the submerged fraction. Repeat for object density 1.1 and explain why partial floating is impossible in the simple model. Distinguish vertical force balance from rotational stability.",
+    "question": "What determines the ideal buoyant force for fixed fluid density and gravity?",
+    "options": [
+      "The displaced fluid volume",
+      "The object's color",
+      "Its total volume regardless of how much is submerged"
+    ],
+    "answer": 0,
+    "why": "The modeled force equals the weight of displaced fluid.",
+    "objective": "Derive a vertical force balance and distinguish floating equilibrium from stability.",
+    "misconception": "Buoyant equilibrium alone does not prove an object is stable against tipping.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "synthesis-viability-selection",
+    "title": "Viability selection and allele-frequency change",
+    "level": "Research",
+    "body": "In a simplified diploid population model, genotype frequencies before selection can be written p², 2pq and q² when random union of gametes with allele frequencies p and q=1−p is assumed. Let stipulated relative survival weights for AA, Aa and aa be w_AA, w_Aa and w_aa. After survival, each genotype frequency is multiplied by its weight and divided by the mean weight so the new frequencies sum to one, provided the mean is positive. The resulting allele A frequency is the AA frequency plus half the heterozygote frequency. Differential survival can change allele frequency even if reproduction before selection produced the Hardy–Weinberg proportions. This is a deterministic hypothetical population calculation; finite sampling, reproduction, environment and changing fitness may alter actual dynamics.",
+    "example": "For p=q=0.5 and survival weights 1,1,0.5, the mean weight is 0.875 and post-selection A frequency is 4/7.",
+    "task": "Start from p=q=0.5 and weights 1,0.5,1. Calculate the mean weight and normalize all three genotype frequencies. Compute the resulting A frequency and explain the symmetry.",
+    "question": "How is the post-selection A frequency obtained from genotype frequencies?",
+    "options": [
+      "Frequency(AA)+0.5 frequency(Aa)",
+      "Frequency(AA)+Frequency(Aa)",
+      "Frequency(aa)"
+    ],
+    "answer": 0,
+    "why": "Each AA individual contributes two A alleles, each Aa one, and each aa none.",
+    "objective": "Calculate normalized genotype weights and infer allele frequency in a stipulated model.",
+    "misconception": "Selection weights are not genotype frequencies and do not by themselves imply genetic health or value.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "synthesis-seismic-travel",
+    "title": "Seismic travel times and layered velocity models",
+    "level": "Research",
+    "body": "Seismic travel-time reasoning relates a wave's arrival time to the propagation path and speed along that path. In a homogeneous region with constant speed v, a straight path of length L takes time L/v. In a stipulated piecewise homogeneous model with known segments, total time is the sum of segment travel times. A hypothetical direct path with three kilometers at 3 km/s followed by six kilometers at 6 km/s takes two seconds. Dividing total distance by total time gives an effective path speed of 4.5 km/s, not the unweighted average of local speeds in every case. Real seismic rays may bend at boundaries, and distinct internal structures can produce similar observed travel times. A simple time ledger is not a full inversion of Earth structure or an earthquake prediction.",
+    "example": "Two specified path segments of 4 km at 2 km/s and 8 km at 4 km/s give total travel time 4 s.",
+    "task": "Calculate time for segments 3 km at 3 km/s and 6 km at 6 km/s. Find the effective speed along the full path. Construct another two-segment hypothetical model with the same total length and time.",
+    "question": "What is the travel time along known segments of different speeds?",
+    "options": [
+      "Sum of length divided by speed for each segment",
+      "Total length divided by the sum of speeds",
+      "Average of the segment speeds"
+    ],
+    "answer": 0,
+    "why": "Travel times add along the prescribed path.",
+    "objective": "Compute piecewise travel times and explain why inference of structure can be nonunique.",
+    "misconception": "One arrival time does not uniquely determine a subsurface velocity structure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "synthesis-certainty-equivalent",
+    "title": "Expected utility and certainty-equivalent reasoning",
+    "level": "Research",
+    "body": "Expected utility represents preferences over uncertain outcomes under a specified utility function and probability model. It differs from the expected monetary or token payoff whenever utility is nonlinear. In a fictional model with utility u(w)=√w for nonnegative final wealth w, an equally likely lottery between 25 and 81 tokens has expected wealth 53 but expected utility (5+9)/2=7. The certainty equivalent is the certain wealth with utility seven, namely 49 tokens. The difference 53−49 is the risk premium for that stipulated preference and lottery. Concavity expresses risk aversion over wealth in this model; it does not describe every person's actual preferences, and changing initial wealth or the utility function can change the result. These are abstract economic choices, not advice about actual investments or gambling.",
+    "example": "An equal chance of 25 and 81 tokens has expected wealth 53 and certainty equivalent 49 with square-root utility.",
+    "task": "For equal outcomes 16 and 64 tokens, find expected wealth. Compute expected square-root utility and its certainty equivalent. Find the difference between expected wealth and certainty equivalent and explain its dependence on the utility assumption.",
+    "question": "Which quantity is inverted through the utility function to obtain the certainty equivalent?",
+    "options": [
+      "Expected utility",
+      "The maximum possible payoff",
+      "The probability of the higher payoff"
+    ],
+    "answer": 0,
+    "why": "The certain outcome is chosen to have the same utility as the lottery's expected utility.",
+    "objective": "Distinguish expected payoff, expected utility and certainty equivalent.",
+    "misconception": "Equal expected payoff does not imply equal expected utility under a nonlinear model.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "synthesis-bootstrap-resampling",
+    "title": "Bootstrap resampling and sampling uncertainty",
+    "level": "Research",
+    "body": "The nonparametric bootstrap approximates a statistic's sampling variability by treating the empirical distribution of observed data as a stand-in for the unknown population distribution. In the simplest independent identically distributed setting, each bootstrap sample draws n observations with replacement from the original n observations. Recomputing a statistic across many such samples provides an empirical distribution of bootstrap statistics. Consider observed values 1, 3 and 5. A valid bootstrap sample is 1, 1, 5, whose mean is 7/3; repetition and omission of original values are allowed. The bootstrap does not create new independent observations, and its accuracy depends on the statistic, sample size and assumptions. Dependent data, complex designs and irregular statistics may require specialized methods or invalidate naive resampling. Monte Carlo repetition reduces simulation noise, not the original data's sampling bias.",
+    "example": "From observations 1,3,5, sample [5,5,1] with replacement has mean 11/3.",
+    "task": "Use observations 2 and 6 and enumerate the four ordered samples of size two drawn with replacement. Compute their means and probabilities. Find the mean of the bootstrap distribution and explain what it represents.",
+    "question": "Which procedure defines a simple nonparametric bootstrap sample of size n?",
+    "options": [
+      "Draw n times with replacement from the observed sample",
+      "Take n new participants automatically",
+      "Permute all n values without replacement"
+    ],
+    "answer": 0,
+    "why": "Replacement allows each observed value to recur or be omitted.",
+    "objective": "Construct bootstrap replicates and distinguish resampling variation from new evidence.",
+    "misconception": "Increasing bootstrap repetitions does not increase the number of originally observed independent units.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Constructive logical limits",
+  "systems": "Dynamic input–output models",
+  "quant": "Algebraic and geometric representations",
+  "science": "Thermodynamic equilibrium and temperature",
+  "build": "Measurement and signal fidelity",
+  "human": "Empirical evidence and moral justification",
+  "compute": "Matching algorithms and formal guarantees",
+  "physical": "Fluid mechanics and force balances",
+  "bio": "Population genetics and differential survival",
+  "earth": "Geophysical signals and model inversion",
+  "economics": "Uncertain outcomes and preference models",
+  "research": "Resampling and uncertainty"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-academic-synthesis',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
