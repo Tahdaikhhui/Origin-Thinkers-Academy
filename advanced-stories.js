@@ -1906,3 +1906,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Yes. Selection on admission, a common effect, can induce an association absent in the wider population."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "structure-necessary-sufficient": {
+    "scene": "A hypothetical admission rule requires a submitted form, but some submitted applications are rejected.",
+    "prompt": "Does submitting the form guarantee admission?",
+    "reveal": "No. The form is necessary under the rule, but additional requirements can make it insufficient."
+  },
+  "structure-percolation": {
+    "scene": "A virtual network retains most of its edges but loses the only bridge between two clusters.",
+    "prompt": "Must the two clusters remain connected because most edges survived?",
+    "reveal": "No. Connectivity depends on where the losses occur, not solely on the fraction of surviving edges."
+  },
+  "structure-bisection": {
+    "scene": "A virtual solver finds opposite signs on either side of a discontinuity.",
+    "prompt": "Does the sign change alone guarantee a zero?",
+    "reveal": "No. The intermediate value guarantee requires continuity throughout the interval."
+  },
+  "structure-chromatography-retention": {
+    "scene": "A simulated chromatogram displays two substances at the same apparent retention factor.",
+    "prompt": "Does that prove they are chemically identical?",
+    "reveal": "No. Co-migration is possible, so identification requires additional supporting evidence."
+  },
+  "structure-thermal-expansion": {
+    "scene": "A hypothetical bridge member is heated while a movement joint allows its full free expansion.",
+    "prompt": "Does this ideal freely expanding member necessarily develop axial thermal stress?",
+    "reveal": "No. Free expansion is accommodated without the axial restraint stress predicted for a fully fixed member."
+  },
+  "structure-akrasia": {
+    "scene": "A hypothetical learner stops studying after discovering that a family member urgently needs assistance.",
+    "prompt": "Does this necessarily exemplify akrasia?",
+    "reveal": "No. New relevant reasons may rationally change the learner's practical judgment."
+  },
+  "structure-segment-tree": {
+    "scene": "A virtual dashboard requires both repeated interval totals and frequent changes to individual values.",
+    "prompt": "Must each update rebuild every stored interval?",
+    "reveal": "No. A point update only recomputes the affected leaf and its ancestors."
+  },
+  "structure-capacitor-energy": {
+    "scene": "A virtual isolated charged capacitor has its capacitance increased while charge remains fixed.",
+    "prompt": "Does its voltage increase?",
+    "reveal": "No. With fixed Q, V=Q/C decreases when capacitance increases."
+  },
+  "structure-kin-selection": {
+    "scene": "A fictional population contains relatives that compete intensely for limited local breeding opportunities.",
+    "prompt": "Can relatedness alone establish that a costly helping trait will spread?",
+    "reveal": "No. Net benefits, costs and the structure of competition must also be accounted for."
+  },
+  "structure-infiltration": {
+    "scene": "A fictional catchment receives a gentle storm after prolonged wet weather has saturated the soil.",
+    "prompt": "Does rainfall below a dry-soil infiltration capacity guarantee no runoff?",
+    "reveal": "No. Saturation can limit additional storage and generate runoff under different conditions."
+  },
+  "structure-deadweight-loss": {
+    "scene": "A hypothetical analyst counts all tax revenue as destroyed social surplus.",
+    "prompt": "Is that correct in conventional competitive-market surplus accounting?",
+    "reveal": "No. Revenue is a transfer to government; deadweight loss measures the net gains from trade that disappear."
+  },
+  "structure-attrition-bias": {
+    "scene": "A fictional study reports identical dropout percentages in both randomized arms.",
+    "prompt": "Does this alone establish an unbiased complete-case comparison?",
+    "reveal": "No. The characteristics and likely outcomes of missing participants may differ despite identical proportions."
+  }
+});

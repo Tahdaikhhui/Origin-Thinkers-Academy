@@ -6637,3 +6637,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Purchasing power parity and basket-based comparisons",
   "research": "Collider bias and conditioning on common effects"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-constraints-evidence',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original structure and explanation lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "structure-necessary-sufficient",
+    "title": "Necessary and sufficient conditions",
+    "level": "Research",
+    "body": "A necessary condition must hold whenever the target claim holds, while a sufficient condition guarantees that target claim. If P implies Q, P is sufficient for Q and Q is necessary for P. Neither implication in the reverse direction follows automatically. A condition can be necessary without being sufficient, sufficient without being necessary, both, or neither. To establish equivalence, prove both directional implications separately. Counterexamples are especially useful when evaluating reversed implications, because a single case satisfying the proposed premise but not its conclusion disproves the universal implication. Natural-language expressions such as only if and if must be translated carefully before evaluating a proof.\n\nWorked example: Being divisible by four is sufficient for being even, but is not necessary: six is even without being divisible by four.\n\nCase analysis: A hypothetical admission rule requires a submitted form, but some submitted applications are rejected. Does submitting the form guarantee admission? No. The form is necessary under the rule, but additional requirements can make it insufficient.",
+    "example": "Being divisible by four is sufficient for being even, but is not necessary: six is even without being divisible by four.",
+    "task": "Express the admission rule symbolically. Construct a case where Q holds without P. Identify what additional implication would establish equivalence.",
+    "question": "If P implies Q, which statement follows?",
+    "options": [
+      "Q is sufficient for P",
+      "Q is necessary for P",
+      "P and Q are always equivalent"
+    ],
+    "answer": 1,
+    "why": "Whenever P holds, Q must hold; this makes Q necessary for P.",
+    "objective": "Express the admission rule symbolically. Identify what additional implication would establish equivalence.",
+    "misconception": "Do not confuse a necessary condition with a guarantee.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "structure-percolation",
+    "title": "Network percolation and connectivity transitions",
+    "level": "Research",
+    "body": "Percolation studies how connected structures emerge when sites or bonds are randomly occupied. In bond percolation, edges of a specified underlying graph are independently retained with probability p in the simplest model. On large lattices, a critical probability separates regimes with and without an infinite connected component under standard definitions. Finite networks exhibit gradual probability changes rather than an exact infinite-system transition. The threshold depends on topology and the occupancy process. Correlated failures, directed connections and spatial constraints can alter connectivity substantially. Percolation illustrates why the existence of many functioning components does not automatically imply a functioning path across the whole system.\n\nWorked example: On a three-edge chain with independent retention probability 0.8, the probability that its endpoints remain connected is 0.8³=0.512.\n\nCase analysis: A virtual network retains most of its edges but loses the only bridge between two clusters. Must the two clusters remain connected because most edges survived? No. Connectivity depends on where the losses occur, not solely on the fraction of surviving edges.",
+    "example": "On a three-edge chain with independent retention probability 0.8, the probability that its endpoints remain connected is 0.8³=0.512.",
+    "task": "Draw the three-edge chain. Calculate its endpoint connectivity at p=0.5. Compare with two independent parallel single-edge routes between endpoints.",
+    "question": "What is endpoint connectivity probability on a three-edge chain at p=0.8?",
+    "options": [
+      "0.8",
+      "0.512",
+      "0.24"
+    ],
+    "answer": 1,
+    "why": "All three independent edges must survive, so multiply their retention probabilities.",
+    "objective": "Draw the three-edge chain. Compare with two independent parallel single-edge routes between endpoints.",
+    "misconception": "A finite-network connectivity probability is not itself an infinite-lattice threshold.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "structure-bisection",
+    "title": "Bisection and certified root brackets",
+    "level": "Research",
+    "body": "The bisection method locates a zero of a continuous real function on an interval whose endpoint values have opposite signs. The intermediate value theorem guarantees at least one root in the interval. Evaluating the midpoint permits retaining a half-interval that still brackets a sign change, unless the midpoint itself is a root. Each iteration halves the interval width. After n halving steps, the width is the original width divided by 2ⁿ, and the midpoint's distance from some bracketed root is at most half that width. Bisection requires continuity and a valid initial bracket, but does not require a derivative or guarantee identification of every root.\n\nWorked example: For f(x)=x²−3 on [1,2], f(1.5)=−0.75, so the first retained bracket is [1.5,2].\n\nCase analysis: A virtual solver finds opposite signs on either side of a discontinuity. Does the sign change alone guarantee a zero? No. The intermediate value guarantee requires continuity throughout the interval.",
+    "example": "For f(x)=x²−3 on [1,2], f(1.5)=−0.75, so the first retained bracket is [1.5,2].",
+    "task": "Perform three bisection steps for x²−3. Calculate the final interval width. State a guaranteed midpoint error bound.",
+    "question": "What is bracket width after four halvings of an interval of width two?",
+    "options": [
+      "0.5",
+      "0.125",
+      "0.25"
+    ],
+    "answer": 1,
+    "why": "The width is 2/2⁴=0.125.",
+    "objective": "Perform three bisection steps for x²−3. State a guaranteed midpoint error bound.",
+    "misconception": "A sign-changing bracket for a discontinuous function need not contain a root.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "structure-chromatography-retention",
+    "title": "Chromatographic retention and relative migration",
+    "level": "Research",
+    "body": "Chromatography separates constituents through differences in their interactions with a mobile phase and a stationary phase. In a simple planar chromatographic experiment, the retention factor Rf is the distance traveled by a component spot from the origin divided by the distance traveled by the solvent front from that origin. Under ideal measurement conditions this ratio lies between zero and one. Components that interact differently with the phases can migrate different distances. Rf is conditional on the solvent composition, stationary phase and experimental conditions, rather than an invariant molecular identifier. Identical migration does not establish identical chemical identity, because different substances may co-migrate.\n\nWorked example: A fictional spot travels 3 cm while the solvent front moves 6 cm, giving Rf=0.50; another spot traveling 4.5 cm has Rf=0.75.\n\nCase analysis: A simulated chromatogram displays two substances at the same apparent retention factor. Does that prove they are chemically identical? No. Co-migration is possible, so identification requires additional supporting evidence.",
+    "example": "A fictional spot travels 3 cm while the solvent front moves 6 cm, giving Rf=0.50; another spot traveling 4.5 cm has Rf=0.75.",
+    "task": "Draw the origin, two spots and solvent front. Compute the two example retention factors. Explain why changing the mobile phase may change the factors.",
+    "question": "What is Rf when a spot travels 2 cm and the front travels 8 cm?",
+    "options": [
+      "0.25",
+      "4",
+      "0.75"
+    ],
+    "answer": 0,
+    "why": "Divide the spot distance by the solvent-front distance.",
+    "objective": "Draw the origin, two spots and solvent front. Explain why changing the mobile phase may change the factors.",
+    "misconception": "Retention factor depends on the experimental system.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "structure-thermal-expansion",
+    "title": "Thermal expansion and constrained thermal stress",
+    "level": "Research",
+    "body": "For small temperature changes in a homogeneous isotropic solid, linear thermal expansion can be approximated by ΔL=αLΔT, where α is the coefficient of linear expansion. An unconstrained member can change length without the axial stress associated with restraining that expansion. In the ideal one-dimensional linearly elastic model, fully preventing thermal expansion requires mechanical strain −αΔT, giving stress −EαΔT under a tensile-positive convention. Heating thus produces compressive stress in that ideal constrained case. Real structures may accommodate movement through joints, deformation or creep, and material coefficients can vary with temperature. Buckling and other failure modes require separate analysis.\n\nWorked example: A 2 m member with α=12×10⁻⁶ K⁻¹ heated by 50 K freely lengthens by 0.0012 m, or 1.2 mm.\n\nCase analysis: A hypothetical bridge member is heated while a movement joint allows its full free expansion. Does this ideal freely expanding member necessarily develop axial thermal stress? No. Free expansion is accommodated without the axial restraint stress predicted for a fully fixed member.",
+    "example": "A 2 m member with α=12×10⁻⁶ K⁻¹ heated by 50 K freely lengthens by 0.0012 m, or 1.2 mm.",
+    "task": "Compute the example free expansion. Calculate ideal restrained stress for E=200 GPa. Explain the sign of stress under heating.",
+    "question": "What is the free expansion in the example?",
+    "options": [
+      "12 mm",
+      "1.2 mm",
+      "0.12 mm"
+    ],
+    "answer": 1,
+    "why": "Multiply 2 by 12×10⁻⁶ and 50 to obtain 0.0012 m.",
+    "objective": "Compute the example free expansion. Explain the sign of stress under heating.",
+    "misconception": "The fully restrained stress equation assumes linear elasticity and complete axial restraint.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "structure-akrasia",
+    "title": "Akrasia and weakness of practical judgment",
+    "level": "Research",
+    "body": "Akrasia concerns acting against one's own better practical judgment, a problem discussed in ancient Greek philosophy and later philosophy of action. Aristotle's account in the Nicomachean Ethics investigates how someone can possess relevant knowledge yet fail to exercise it effectively in action under the influence of appetite or emotion. This differs from simply changing one's mind after receiving new reasons. Contemporary approaches distinguish judgment, motivation, intention and self-control, and disagree about whether genuinely contrary action is possible under particular definitions of rational agency. Understanding a failure of action requires attention to the agent's actual beliefs and circumstances rather than assuming every abandoned plan reflects weakness of will.\n\nWorked example: A fictional learner sincerely judges that completing a scheduled study session is better overall, yet knowingly abandons it for a tempting distraction without revising that judgment.\n\nCase analysis: A hypothetical learner stops studying after discovering that a family member urgently needs assistance. Does this necessarily exemplify akrasia? No. New relevant reasons may rationally change the learner's practical judgment.",
+    "example": "A fictional learner sincerely judges that completing a scheduled study session is better overall, yet knowingly abandons it for a tempting distraction without revising that judgment.",
+    "task": "Identify the learner's judgment and actual choice. Distinguish a revised judgment from contrary action. Compare two explanations involving motivation and attention.",
+    "question": "What distinguishes the standard akrasia problem?",
+    "options": [
+      "Acting contrary to one's better practical judgment",
+      "Revising judgment in light of new evidence",
+      "Having no available action"
+    ],
+    "answer": 0,
+    "why": "Akrasia concerns a conflict between action and the agent's better judgment, not merely a changed plan.",
+    "objective": "Identify the learner's judgment and actual choice. Compare two explanations involving motivation and attention.",
+    "misconception": "Not every failure to follow a plan constitutes akrasia.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "structure-segment-tree",
+    "title": "Segment trees and range aggregation",
+    "level": "Research",
+    "body": "A segment tree recursively partitions an indexed sequence into intervals and stores an aggregate for each interval. For range sums, each parent stores the sum of its children's values, and the identity element for an empty interval is zero. Queries combine stored aggregates from disjoint covered segments without scanning every element. A point update changes a leaf and recomputes the aggregates along its path to the root. A conventional balanced segment tree supports construction in linear time, point updates and interval aggregation in logarithmic time, and linear storage. The aggregate operation must be associative for the usual decomposition to be valid; ordering also matters when the operation is not commutative.\n\nWorked example: For [2,5,1,4], the two child intervals have sums seven and five, and the root stores twelve. Changing index two from one to three increases the root to fourteen.\n\nCase analysis: A virtual dashboard requires both repeated interval totals and frequent changes to individual values. Must each update rebuild every stored interval? No. A point update only recomputes the affected leaf and its ancestors.",
+    "example": "For [2,5,1,4], the two child intervals have sums seven and five, and the root stores twelve. Changing index two from one to three increases the root to fourteen.",
+    "task": "Draw the binary interval tree for four values. Trace the update of index two. Evaluate the inclusive range from index one to three after the update.",
+    "question": "What is the updated root sum in the example?",
+    "options": [
+      "12",
+      "16",
+      "14"
+    ],
+    "answer": 2,
+    "why": "The changed leaf increases by two, so the full sum increases from twelve to fourteen.",
+    "objective": "Draw the binary interval tree for four values. Evaluate the inclusive range from index one to three after the update.",
+    "misconception": "An arbitrary nonassociative operation cannot be combined as though it were a sum.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "structure-capacitor-energy",
+    "title": "Capacitance and stored electric field energy",
+    "level": "Research",
+    "body": "Capacitance relates the magnitude of charge stored on an ideal capacitor to its potential difference through Q=CV for a linear capacitor. In the parallel-plate approximation, capacitance is εA/d for uniform dielectric permittivity ε, plate area A and separation d, neglecting edge effects. Charging requires work because the voltage rises as charge accumulates. Integrating V=dW/dQ=Q/C gives stored energy U=Q²/(2C)=CV²/2. Whether charge or voltage remains fixed when the geometry changes depends on the circuit connection. A capacitor connected to an ideal voltage source behaves differently from an isolated charged capacitor.\n\nWorked example: For a 10 μF capacitor at 12 V, Q=120 μC and stored energy is 0.5×10×10⁻⁶×144=0.00072 J.\n\nCase analysis: A virtual isolated charged capacitor has its capacitance increased while charge remains fixed. Does its voltage increase? No. With fixed Q, V=Q/C decreases when capacitance increases.",
+    "example": "For a 10 μF capacitor at 12 V, Q=120 μC and stored energy is 0.5×10×10⁻⁶×144=0.00072 J.",
+    "task": "Calculate charge and energy for the given capacitor. Double capacitance while keeping charge fixed and recalculate voltage. Compare energy before and after in that ideal fixed-charge scenario.",
+    "question": "What is stored energy in the example?",
+    "options": [
+      "0.72 J",
+      "0.00072 J",
+      "0.0072 J"
+    ],
+    "answer": 1,
+    "why": "The energy is half the capacitance in farads multiplied by the squared voltage.",
+    "objective": "Calculate charge and energy for the given capacitor. Compare energy before and after in that ideal fixed-charge scenario.",
+    "misconception": "Fixed charge and fixed voltage are different constraints.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "structure-kin-selection",
+    "title": "Kin selection and inclusive fitness reasoning",
+    "level": "Research",
+    "body": "Kin selection describes evolutionary processes in which genetic relatedness affects the selection of social traits. In a simplified additive model, Hamilton's rule rb>c gives a condition under which an actor's costly action that benefits a recipient can be favored, where r is the relevant genetic relatedness coefficient, b is the recipient's fitness benefit and c is the actor's fitness cost. The quantities refer to reproductive fitness consequences in a specified model, not moral worth or conscious intentions. Relatedness alone does not guarantee cooperation, because costs, benefits, local competition and ecological context can change selection. More complex social interactions require models that specify their assumptions explicitly.\n\nWorked example: With r=0.5, recipient benefit b=3 and actor cost c=1 in consistent fitness units, rb=1.5 exceeds the cost in the simple model.\n\nCase analysis: A fictional population contains relatives that compete intensely for limited local breeding opportunities. Can relatedness alone establish that a costly helping trait will spread? No. Net benefits, costs and the structure of competition must also be accounted for.",
+    "example": "With r=0.5, recipient benefit b=3 and actor cost c=1 in consistent fitness units, rb=1.5 exceeds the cost in the simple model.",
+    "task": "Compute the illustrative weighted benefit. Find the threshold benefit when r=0.25 and c=1. Discuss why local competition could alter the net effect.",
+    "question": "Does the illustrative Hamilton inequality hold?",
+    "options": [
+      "Yes, because 1.5>1",
+      "No, because 0.5<1",
+      "Only if r equals one"
+    ],
+    "answer": 0,
+    "why": "The relatedness-weighted benefit is 0.5×3=1.5, which exceeds the cost.",
+    "objective": "Compute the illustrative weighted benefit. Discuss why local competition could alter the net effect.",
+    "misconception": "An evolutionary explanation does not prescribe a moral obligation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "structure-infiltration",
+    "title": "Soil infiltration and runoff generation",
+    "level": "Research",
+    "body": "Infiltration is the entry of water into soil from the surface. Infiltration capacity is the maximum rate at which the soil can accept water under specified conditions. If rainfall intensity exceeds this capacity and surface storage is negligible, the excess may contribute to infiltration-excess runoff. Saturation-excess runoff can occur even when rainfall intensity is modest if the soil is already saturated and cannot accommodate additional water. Actual infiltration depends on soil texture, structure, antecedent moisture, vegetation, compaction and preferential flow. A constant-capacity model is useful for introductory water accounting but cannot reproduce every storm or soil profile.\n\nWorked example: In a hypothetical uniform one-hour storm at 20 mm/h over soil with constant capacity 12 mm/h, the model predicts 12 mm infiltration and 8 mm potential excess runoff.\n\nCase analysis: A fictional catchment receives a gentle storm after prolonged wet weather has saturated the soil. Does rainfall below a dry-soil infiltration capacity guarantee no runoff? No. Saturation can limit additional storage and generate runoff under different conditions.",
+    "example": "In a hypothetical uniform one-hour storm at 20 mm/h over soil with constant capacity 12 mm/h, the model predicts 12 mm infiltration and 8 mm potential excess runoff.",
+    "task": "Calculate the rainfall, infiltrated and excess depths. Repeat for two hours under identical assumed rates. Identify two processes omitted from this simple balance.",
+    "question": "What is the potential excess depth in the example?",
+    "options": [
+      "8 mm",
+      "12 mm",
+      "20 mm"
+    ],
+    "answer": 0,
+    "why": "Subtract the modeled infiltration depth of twelve from rainfall depth twenty.",
+    "objective": "Calculate the rainfall, infiltrated and excess depths. Identify two processes omitted from this simple balance.",
+    "misconception": "Infiltration-excess and saturation-excess runoff are distinct mechanisms.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "structure-deadweight-loss",
+    "title": "Deadweight loss and foregone gains from trade",
+    "level": "Research",
+    "body": "Deadweight loss is a reduction in total economic surplus relative to a specified efficient benchmark. In a competitive market with no externalities and standard supply and demand assumptions, a per-unit tax creates a wedge between the price paid by buyers and the price received by sellers. Some mutually beneficial trades no longer occur. Tax revenue is a transfer in conventional surplus accounting, whereas the surplus lost from those foregone trades is deadweight loss. For linear curves and an interior equilibrium, the loss is half the tax wedge times the reduction in traded quantity. Taxes that correct external harms require a different welfare benchmark and can improve efficiency.\n\nWorked example: A fictional market trades 100 units before a tax and 80 afterward. A tax wedge of 4 monetary units gives a triangular deadweight loss of 0.5×4×20=40.\n\nCase analysis: A hypothetical analyst counts all tax revenue as destroyed social surplus. Is that correct in conventional competitive-market surplus accounting? No. Revenue is a transfer to government; deadweight loss measures the net gains from trade that disappear.",
+    "example": "A fictional market trades 100 units before a tax and 80 afterward. A tax wedge of 4 monetary units gives a triangular deadweight loss of 0.5×4×20=40.",
+    "task": "Draw linear supply and demand with a tax wedge. Calculate revenue and deadweight loss separately. Identify which trades no longer take place.",
+    "question": "What is the modeled deadweight loss in the example?",
+    "options": [
+      "320",
+      "40",
+      "80"
+    ],
+    "answer": 1,
+    "why": "The loss triangle has base twenty and height four, giving forty.",
+    "objective": "Draw linear supply and demand with a tax wedge. Identify which trades no longer take place.",
+    "misconception": "Revenue collected is not identical to deadweight loss.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "structure-attrition-bias",
+    "title": "Differential attrition and missing follow-up outcomes",
+    "level": "Research",
+    "body": "Attrition occurs when participants leave a longitudinal study or do not supply follow-up measurements. Even after randomized assignment, analysis restricted to observed outcomes can be biased if retention depends on treatment, outcome-related characteristics or both. Equal dropout proportions across groups do not by themselves guarantee comparable retained populations. Investigators should report missingness by group, examine available baseline characteristics, describe assumptions behind their analyses and explore plausible sensitivity scenarios. Methods such as weighting or imputation can help under appropriate assumptions but cannot recover unobserved outcomes without limitations. The target estimand and the process producing missing measurements must remain explicit.\n\nWorked example: A hypothetical trial randomizes 100 people per group; twenty intervention participants and ten comparison participants lack follow-up. Retention is eighty versus ninety percent, but these rates do not identify the missing outcomes.\n\nCase analysis: A fictional study reports identical dropout percentages in both randomized arms. Does this alone establish an unbiased complete-case comparison? No. The characteristics and likely outcomes of missing participants may differ despite identical proportions.",
+    "example": "A hypothetical trial randomizes 100 people per group; twenty intervention participants and ten comparison participants lack follow-up. Retention is eighty versus ninety percent, but these rates do not identify the missing outcomes.",
+    "task": "Calculate both retention rates in the example. Describe one possible outcome-dependent dropout mechanism. Specify an extreme-case sensitivity calculation for a binary outcome.",
+    "question": "What does a difference in retention rates establish by itself?",
+    "options": [
+      "The exact treatment effect",
+      "A potential missingness concern",
+      "The direction of all bias"
+    ],
+    "answer": 1,
+    "why": "Differential retention flags a potential problem without identifying missing outcomes or the direction of bias.",
+    "objective": "Calculate both retention rates in the example. Specify an extreme-case sensitivity calculation for a binary outcome.",
+    "misconception": "Randomization does not automatically remove bias introduced by selective post-assignment missingness.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Necessary and sufficient conditions",
+  "systems": "Network percolation and connectivity transitions",
+  "quant": "Bisection and certified root brackets",
+  "science": "Chromatographic retention and relative migration",
+  "build": "Thermal expansion and constrained thermal stress",
+  "human": "Akrasia and weakness of practical judgment",
+  "compute": "Segment trees and range aggregation",
+  "physical": "Capacitance and stored electric field energy",
+  "bio": "Kin selection and inclusive fitness reasoning",
+  "earth": "Soil infiltration and runoff generation",
+  "economics": "Deadweight loss and foregone gains from trade",
+  "research": "Differential attrition and missing follow-up outcomes"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-structure-explanation',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
