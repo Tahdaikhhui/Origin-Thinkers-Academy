@@ -21,3 +21,11 @@
 .origin-brand-lockup .origin-emblem{object-fit:contain;filter:drop-shadow(0 3px 3px #182c6935)}
 
 .ib-discovery-frame{display:block;width:100%;height:clamp(520px,78dvh,1050px);border:1px solid #3d7499;border-radius:16px;background:#071323;margin:0 0 12px;box-shadow:0 8px 35px #07152245}
+
+/* Keep the archive logo and gateway return distinct from its wrapping tools. */
+body>header{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand gateway" "tools tools";align-items:center;gap:12px}
+body>header>.brand{grid-area:brand;min-width:0;max-width:100%}
+body>header>nav{grid-area:tools;display:flex;flex-wrap:wrap;min-width:0;max-width:100%;gap:4px 8px}
+body>header>nav a{min-height:44px;display:inline-flex;align-items:center;max-width:100%;overflow-wrap:anywhere}
+body>header>.switch{grid-area:gateway;justify-self:end;text-align:center;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:480px){body>header{grid-template-columns:minmax(0,1fr);grid-template-areas:"brand" "gateway" "tools"}body>header>.switch{justify-self:start}body>header>nav a{font-size:13px}}

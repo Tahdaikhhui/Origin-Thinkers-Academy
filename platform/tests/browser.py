@@ -6,6 +6,31 @@ from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from threading import Thread
 import sys,json
 from playwright.sync_api import sync_playwright,expect
+def audit_header(page, route):
+    # Test the exported document, not just the source header or modern shell.
+    header=page.locator("body>header")
+    expect(header).to_be_visible()
+    controls=header.locator("a:visible, button:visible")
+    assert controls.count()>0,route
+    for width in [320,390,600,768,1024,1440,1920]:
+        page.set_viewport_size({"width":width,"height":900})
+        issues=controls.evaluate_all("""es=>{
+          const boxes=es.map(e=>({name:e.innerText||e.getAttribute('aria-label')||e.tagName,r:e.getBoundingClientRect()}));
+          const errors=[];
+          for(let i=0;i<boxes.length;i++){
+            const {name,r}=boxes[i];
+            if(r.left < -1 || r.right > innerWidth+1 || r.width<1 || r.height<1)errors.push("outside viewport: "+name);
+            for(let j=i+1;j<boxes.length;j++){
+              const s=boxes[j].r;
+              if(Math.min(r.right,s.right)-Math.max(r.left,s.left)>1 && Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top)>1)errors.push("overlap: "+name+" / "+boxes[j].name);
+            }
+          }
+          return errors;
+        }""")
+        assert not issues,(route,width,issues)
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),(route,width,"document overflow")
+    page.set_viewport_size({"width":390,"height":844})
+
 OUT=Path(__file__).resolve().parents[1]/"out"
 prefix=sys.argv[1] if len(sys.argv)>1 else ""
 with TemporaryDirectory() as temp:
@@ -702,7 +727,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.get_by_label("My notes")).to_have_value("Inquiry: The reading lamp acceptance review\n1. R1 pass, R2 fail, R3 pass.")
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             isolated.goto(url+"#advanced/home")
-            expect(isolated.locator(".seminar-grid button")).to_have_count(12)
+            expect(isolated.locator(".seminar-grid button")).to_have_count(18)
             isolated.locator(".seminar-grid button").filter(has_text="Balance, rates and the logic of chemical equilibrium").click()
             expect(isolated.get_by_role("article",name="Academic chapter")).to_be_visible()
             isolated.get_by_role("button",name="Academic chapter ↓").click()
@@ -849,6 +874,40 @@ with TemporaryDirectory() as temp:
             assert page.locator(".brand img").get_attribute("src").endswith("mark-junior.svg")
             expect(page.get_by_role("heading",name="Letter A",exact=True)).to_be_visible()
             expect(page.locator("canvas.writing-canvas")).to_be_visible()
+            # Cross-workspace audit of the actual root/subpath export.
+            audit=b.new_page(viewport={"width":1440,"height":900},service_workers="block")
+            audit_errors=[]
+            audit.on("pageerror",lambda e:audit_errors.append(str(e)))
+            def failed_local(response):
+                if response.url.startswith(url) and response.status>=400 and response.request.resource_type in ("document","script","stylesheet"):
+                    audit_errors.append(str(response.status)+" "+response.url)
+            audit.on("response",failed_local)
+            for route in ["legacy/#journey","legacy/#learn","legacy/#lesson/decompose","legacy/#atlas","legacy/#thinking","legacy/#lab","legacy/#dilemmas","legacy/#notebook","legacy/junior/#alphabet/letter-a","studio/index.html?scope=advanced#labs","studio/index.html?scope=advanced#research","studio/index.html#intelligence","institution/index.html#projects","institution/index.html#assessment","institution/index.html#educators","institution/index.html#institutions"]:
+                audit.goto(url+route)
+                expect(audit.locator("main h1")).to_be_visible(timeout=15000)
+                audit_header(audit,route)
+            audit.goto(url+"legacy/#journey")
+            expect(audit.get_by_role("heading",name="Learning command centre")).to_be_visible()
+            expect(audit.locator("body>header>.button")).to_have_count(0)
+            legacy_nav=audit.get_by_role("navigation",name="Main navigation")
+            expect(legacy_nav.get_by_role("link")).to_have_count(5)
+            expect(legacy_nav.get_by_role("link",name="Origin Gateway",exact=True)).to_have_attribute("href","../#academy")
+            legacy_nav.get_by_role("link",name="Origin Gateway",exact=True).click()
+            expect(audit.get_by_role("heading",name="Origin Gateway",exact=True)).to_be_visible(timeout=15000)
+            assert "/legacy/" not in audit.url
+            audit.goto(url+"legacy/#learn")
+            audit.get_by_label("Level",exact=True).select_option("Research")
+            cards=audit.locator(".lesson-card")
+            assert cards.count()>0
+            assert cards.locator(".eyebrow").evaluate_all("(es)=>es.every(e=>e.textContent.endsWith('Research'))")
+            audit.goto(url+"legacy/#lesson/does-not-exist")
+            expect(audit.get_by_role("heading",name="Lesson not found",exact=True)).to_be_visible()
+            audit.get_by_role("link",name="Return to curriculum").click()
+            expect(audit.get_by_role("heading",name="Curriculum atlas",exact=True)).to_be_visible()
+            audit.goto(url+"legacy/#advanced/lesson/%")
+            expect(audit.get_by_role("heading",name="Lesson not found",exact=True)).to_be_visible()
+            assert not audit_errors,audit_errors
+            audit.close()
             page.goto(url+"#junior-archive/math")
             expect(page.get_by_role("heading",name="Visual mathematics studio")).to_be_visible()
             page.get_by_role("button",name="Select 7",exact=True).click()

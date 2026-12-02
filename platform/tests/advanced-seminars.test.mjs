@@ -11,8 +11,8 @@ const ids=new Set(catalog.map(l=>l.legacyId));
 const model=id=>models.find(m=>m.id===id);
 const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,actual+" != "+expected);
 test("Seminar inventory and all links are present in actual Advanced catalog",()=>{
- assert.equal(seminars.chapters.length,12);assert.equal(models.length,14);assert.equal(seminars.projects.length,6);
- assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,12);assert.equal(new Set(models.map(m=>m.id)).size,14);
+ assert.equal(seminars.chapters.length,18);assert.equal(models.length,14);assert.equal(seminars.projects.length,6);
+ assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,18);assert.equal(new Set(models.map(m=>m.id)).size,14);
  assert.ok(seminars.chapters.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));
  assert.ok(models.every(m=>ids.has(m.id)&&m.derivation.length===4));
  assert.ok(seminars.projects.every(p=>ids.has(p.anchor)&&p.links.every(id=>ids.has(id))&&p.milestones.length===4&&p.rubric.length===4));

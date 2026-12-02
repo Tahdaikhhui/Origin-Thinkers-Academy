@@ -35,5 +35,20 @@ for(const name of ["junior-intelligence.mjs","junior-playground.mjs","junior-pla
 for(const name of ["intelligence.html","intelligence-shell.css","intelligence-bootstrap.mjs","discovery.html","discovery-bootstrap.mjs"]){for(const root of [resolve(platform,"public/junior"),resolve(legacy,"junior")]){mkdirSync(root,{recursive:true});copyFileSync(resolve(repo,"junior",name),resolve(root,name))}}
 const assets=["index.html","app.js","style.css","origin-founder.webp","origin-suin.webp","mark.svg","mark-junior.svg","mark-advanced.svg","orbit.svg",...advanced,"advanced-stories.js","thinking-content.js","thinking-studio.js","guided-practice.js","inspiration-data.js","inspiration-board.js","journey.js","junior/index.html","junior/app.js","junior/junior.css","junior/writing.js",...junior];
 for(const name of new Set(assets)){if(!existsSync(resolve(repo,name))){if(name==="journey.js")continue;throw Error("Missing legacy asset "+name)}const dest=resolve(legacy,name);mkdirSync(dirname(dest),{recursive:true});copyFileSync(resolve(repo,name),dest)}
-for(const [name,relativeHome] of [["index.html","../#academy"],["junior/index.html","../../#academy"]]){const dest=resolve(legacy,name);let html=readFileSync(dest,"utf8");if(name==="index.html")html=html.replace("<nav class=\"origin-index-nav origin-public-nav\" aria-label=\"Main navigation\">","<a class=\"button\" href=\""+relativeHome+"\">Origin Gateway ↗</a><nav class=\"origin-index-nav origin-public-nav\" aria-label=\"Main navigation\">");else html=html.replace("class=\"switch\" href=\"../index.html#academy\"","class=\"switch\" href=\""+relativeHome+"\"");writeFileSync(dest,html)}
+// Exported legacy workspaces retain their study navigation; public destinations lead
+// directly to the modern application. Do not inject a fourth masthead child.
+for(const [name,relativeHome] of [["index.html","../"],["junior/index.html","../../"]]){
+ const dest=resolve(legacy,name);let html=readFileSync(dest,"utf8");
+ if(name==="index.html"){
+  const marker='<nav class="origin-index-nav origin-public-nav" aria-label="Main navigation">';
+  if(!html.includes(marker))throw Error("Legacy public navigation not found");
+  html=html.replace(/<nav class="origin-index-nav origin-public-nav" aria-label="Main navigation">[\s\S]*?<\/nav>/,nav=>nav.replace(/href="#(home|academy|knowledge|frontier|network)"/g,(_,route)=>'href="'+relativeHome+'#'+route+'"'));
+  html=html.replace('class="brand origin-brand-link" href="#home"','class="brand origin-brand-link" href="'+relativeHome+'#home"');
+ }else{
+  html=html.replace('class="switch" href="../index.html#academy"','class="switch" href="'+relativeHome+'#academy"');
+  html=html.replace('href="../index.html#inspiration"','href="'+relativeHome+'#inspiration"');
+ }
+ writeFileSync(dest,html);
+}
+
 console.log("Catalog inventory:",JSON.stringify({total:manifest.total,counts:manifest.counts,kinds:manifest.kinds,chunks:manifest.chunks.length,revision:manifest.revision}));
