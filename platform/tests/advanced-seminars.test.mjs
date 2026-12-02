@@ -11,8 +11,8 @@ const ids=new Set(catalog.map(l=>l.legacyId));
 const model=id=>models.find(m=>m.id===id);
 const close=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,actual+" != "+expected);
 test("Seminar inventory and all links are present in actual Advanced catalog",()=>{
- assert.equal(seminars.chapters.length,12);assert.equal(models.length,8);assert.equal(seminars.projects.length,6);
- assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,12);assert.equal(new Set(models.map(m=>m.id)).size,8);
+ assert.equal(seminars.chapters.length,12);assert.equal(models.length,14);assert.equal(seminars.projects.length,6);
+ assert.equal(new Set(seminars.chapters.map(c=>c.id)).size,12);assert.equal(new Set(models.map(m=>m.id)).size,14);
  assert.ok(seminars.chapters.every(c=>ids.has(c.id)&&c.sections.length===4&&c.sections.every(s=>s.text.split(/\s+/).length>55)));
  assert.ok(models.every(m=>ids.has(m.id)&&m.derivation.length===4));
  assert.ok(seminars.projects.every(p=>ids.has(p.anchor)&&p.links.every(id=>ids.has(id))&&p.milestones.length===4&&p.rubric.length===4));
@@ -35,4 +35,13 @@ test("Analytical benchmarks and boundary cases",()=>{
 test("Seeded binomial experiment is reproducible and count-preserving",()=>{
  const a=sampleBinomial(100,.5,137),b=sampleBinomial(100,.5,137);assert.deepEqual(a,b);assert.equal(a.bins.reduce((x,y)=>x+y,0),200);assert.ok(Math.abs(a.mean-.5)<.04);assert.ok(a.sd>.025&&a.sd<.08);
  assert.throws(()=>sampleBinomial(0,.5,137));assert.throws(()=>sampleBinomial(100,2,137));
+});
+
+test("Methods laboratories match independent numerical benchmarks and boundaries",()=>{
+ const d=model("methods-delayed-feedback");close(d.evaluate(3,.5)[0],0);close(d.evaluate(3,.5)[1],.125);close(d.evaluate(0,1)[0],1);
+ const q=model("methods-quadrature");close(q.evaluate(4,2)[0],1.75);close(q.evaluate(4,2)[1],8/3);assert.ok(q.evaluate(24,2)[0]>q.evaluate(4,2)[0]);
+ const decay=model("methods-decay-kinetics");close(decay.evaluate(8,4)[0],20);close(decay.evaluate(8,4)[1],60);close(decay.evaluate(0,4)[0],80);
+ close(model("methods-thermal-mixing").evaluate(1,60)[0],40);close(model("methods-thermal-mixing").evaluate(1/3,60)[0],30);
+ close(model("methods-phase-interference").evaluate(180,2)[0],0);close(model("methods-phase-interference").evaluate(90,2)[0],2*Math.SQRT2);
+ close(model("methods-saturation-kinetics").evaluate(2,2)[0],6);close(model("methods-saturation-kinetics").evaluate(4,2)[0],8);
 });

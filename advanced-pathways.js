@@ -1844,3 +1844,489 @@ globalThis.ORIGIN_ADVANCED_PATHS=plans.map(d=>({track:d.track,title:TRACKS.find(
     "review": "original; independent review pending"
   }
 ];LESSONS.push(...added);const titles={"reason":"Formal logic & probabilistic inference","systems":"Network flows & dynamic stability","quant":"Calculus & statistical modeling","science":"Chemical and transport processes","build":"Verification & reliability engineering","human":"Ethics & cognitive science","compute":"Graph algorithms & robust learning","physical":"Oscillations & thermal radiation","bio":"Population genetics & assay design","earth":"Carbon & watershed accounting","economics":"Economic incidence & time valuation","research":"Preregistration & reproducible computation"};for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-depth',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Authored methods expansion. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "methods-conditional-proof",
+    "title": "Conditional proof and countermodels",
+    "level": "Applied",
+    "body": "A conditional proof establishes a conclusion under an explicitly stated assumption. In classical propositional logic, an implication is false precisely when its antecedent is true and its consequent false. An argument is invalid if there exists an assignment satisfying all premises while falsifying its conclusion. In a finite propositional truth table, checking every assignment can establish validity. A single supportive assignment cannot. In scientific reasoning, the truth of the premises must also be investigated; a formally valid inference may still rest on an inaccurate description of the world.",
+    "example": "P implies Q, and Q is true. This does not entail P: choose P false and Q true.",
+    "task": "Build the truth table for P implies Q, not Q; determine whether not P follows.",
+    "question": "Which assignment refutes the converse?",
+    "options": [
+      "P false and Q true",
+      "P true and Q true",
+      "P true and Q false"
+    ],
+    "answer": 0,
+    "why": "It makes the original implication and Q true while P is false.",
+    "objective": "Construct and interpret countermodels.",
+    "misconception": "A conclusion supported by one example is not necessarily a valid inference.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "reason",
+    "id": "methods-likelihood-ratios",
+    "title": "Likelihood ratios and dependent evidence",
+    "level": "Research",
+    "body": "Odds express a probability p as p divided by one minus p. A likelihood ratio compares the probabilities of an observation under competing hypotheses. Bayes' rule in odds form multiplies prior odds by the likelihood ratio to obtain posterior odds. For a sequence of observations, use the appropriate conditional likelihoods; multiplying marginal ratios is justified only by suitable conditional independence assumptions. Reports derived from the same measurement are not independent confirmations. A transparent calculation states the hypotheses, prior, evidence model and dependence assumptions rather than hiding them inside a confidence score.",
+    "example": "Prior odds 1:4 and likelihood ratio 4 yield posterior odds 1:1, corresponding to probability 0.5.",
+    "task": "Compare two conditionally independent results with likelihood ratio 4 to a duplicated report of the first result.",
+    "question": "What probability corresponds to odds 1:2?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3"
+    ],
+    "answer": 1,
+    "why": "There is one favorable part out of three total parts.",
+    "objective": "Update odds and account for dependence.",
+    "misconception": "Duplicated evidence need not increase confidence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "methods-queue-averages",
+    "title": "Queues and Little's law",
+    "level": "Applied",
+    "body": "Little's law relates the long-run average number in a stable system L, average throughput λ and average time spent W by L = λW, under appropriate averaging conditions. All quantities must refer to the same boundary and population of items. It does not require a particular service-time distribution, but is not a prediction of individual waiting times. If arrival rates persistently exceed service capacity, queues can grow and a steady-state calculation may be inappropriate. Compare actual throughput and occupancy before designing interventions.",
+    "example": "A desk completes 12 visits per hour; the average visit lasts 0.25 hour. Average occupancy is three.",
+    "task": "Compare two desks with the same throughput but mean visits of 15 and 25 minutes. State which measurements would reveal waiting rather than service time.",
+    "question": "Throughput is 20 items/hour and mean time is 0.2 hour. What is L?",
+    "options": [
+      "0.01",
+      "100",
+      "4"
+    ],
+    "answer": 2,
+    "why": "The product is four items on average.",
+    "objective": "Relate steady-state occupancy, time and throughput.",
+    "misconception": "Little's law does not predict every individual's wait.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "methods-delayed-feedback",
+    "title": "Delayed feedback and oscillation",
+    "level": "Research",
+    "body": "A feedback controller adjusts a system in response to the difference between a measured state and its target. If the measurement is delayed, a response may continue after the current error has changed sign. Consider a discrete teaching model e(n+1)=e(n)−g e(n−1), with stipulated gain g and initial errors e(0)=e(1)=1. A sequence of computed states helps distinguish convergence, oscillation and growing error. The sign of the correction does not itself establish stability. Actual controllers require a system model, measurement assumptions and verification under operating conditions.",
+    "example": "With g=0.5 the sequence starts 1, 1, 0.5, 0, −0.25, −0.25.",
+    "task": "Compute eight updates at gains 0.25 and 1.25; compare whether magnitudes shrink or grow.",
+    "question": "If current error is 0.5, preceding error 1, and gain 0.5, what is next?",
+    "options": [
+      "0",
+      "0.25",
+      "1"
+    ],
+    "answer": 0,
+    "why": "Substitution gives 0.5−0.5×1=0.",
+    "objective": "Analyze a delayed correction recurrence.",
+    "misconception": "Negative feedback does not guarantee stability.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "methods-quadrature",
+    "title": "Riemann sums and numerical integration",
+    "level": "Applied",
+    "body": "Integration represents accumulated change when a rate varies across an interval. Divide an interval into equal subintervals of width Δx, evaluate the function at selected points, and sum the products f(xᵢ)Δx. For a continuous function on a closed bounded interval, these Riemann sums converge to the definite integral as the partition becomes finer. On an increasing function, left and right endpoint sums provide lower and upper bounds respectively. Midpoint estimates may be more accurate but are not always bounds. An approximation should include a justified accuracy assessment.",
+    "example": "For f(x)=x² on [0,2], four equal subintervals give left sum 1.75 and right sum 3.75; exact integral is 8/3.",
+    "task": "Compute the midpoint estimate with four and eight subintervals and compare absolute errors.",
+    "question": "For f(x)=x² on [0,2] with two subintervals, what is the left sum?",
+    "options": [
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "why": "Width is one; the left endpoints are zero and one.",
+    "objective": "Calculate and assess numerical integral estimates.",
+    "misconception": "A smaller step size is not by itself a certificate of accuracy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "methods-group-weights",
+    "title": "Weighted means and subgroup aggregation",
+    "level": "Research",
+    "body": "An overall arithmetic mean must account for the sizes of the groups being combined. For disjoint groups with means mᵢ and counts nᵢ, the combined mean is Σnᵢmᵢ/Σnᵢ, provided the same measurement is used. An unweighted mean of group means assigns equal importance to each group, which may answer a different question. Frequency weights, survey weights and precision weights have distinct interpretations. A combined average can hide subgroup patterns, and changing the proportions of groups can change the aggregate even if their separate means remain fixed.",
+    "example": "Ten observations average 60 and thirty average 80. The combined mean is 75, not 70.",
+    "task": "Construct two tables with unchanged subgroup means but different group counts; compare overall means.",
+    "question": "Five observations average 4 and fifteen average 8. What is the combined mean?",
+    "options": [
+      "6",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "why": "The weighted total is 140, divided by 20.",
+    "objective": "Choose appropriate aggregation weights.",
+    "misconception": "Averaging group means equally is not generally equivalent to averaging observations.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "methods-decay-kinetics",
+    "title": "First-order change and half-life",
+    "level": "Applied",
+    "body": "A first-order decay model assumes the rate of decrease of an amount N is proportional to the amount remaining: dN/dt=−kN, with constant positive k. Separation and integration yield N(t)=N₀ exp(−kt). Half-life is ln(2)/k. Equal half-life intervals remove equal fractions, not equal absolute amounts. The relationship is a useful idealization, but not a universal description of every decreasing process. State the time units, initial amount, and whether any additional sources or background signals exist. Use observations to test the model rather than assuming every decrease is exponential.",
+    "example": "An initial 80 units with a four-hour half-life leaves 40 after four hours and 20 after eight.",
+    "task": "Tabulate remaining amount and amount lost over three half-life intervals; compare the successive losses.",
+    "question": "What fraction remains after three half-lives?",
+    "options": [
+      "1/8",
+      "1/3",
+      "1/6"
+    ],
+    "answer": 0,
+    "why": "The remaining fraction is (1/2)³.",
+    "objective": "Derive and interpret exponential decay.",
+    "misconception": "Half-life is not the loss of a constant absolute amount.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "methods-thermal-mixing",
+    "title": "Thermal mixing and heat capacity",
+    "level": "Applied",
+    "body": "When two objects exchange heat in a thermally isolated system without phase changes, the energy lost by the warmer object equals the energy gained by the cooler one. For constant specific heat c, a temperature change ΔT corresponds to an energy change mcΔT. Setting the sum to zero gives a weighted mean of starting temperatures, with heat capacities mc as weights. The model assumes negligible container heat capacity and no energy exchange with the surroundings. Temperature and total thermal energy describe different quantities; identical temperatures do not imply identical stored energy.",
+    "example": "One kilogram at 60°C mixed with three kilograms of the same material at 20°C gives 30°C in the ideal model.",
+    "task": "Find final temperature when the heat capacities are in ratio 2:1 and starting temperatures are 50°C and 20°C. Check the range.",
+    "question": "Equal heat capacities start at 10°C and 50°C. What is final temperature?",
+    "options": [
+      "40°C",
+      "30°C",
+      "60°C"
+    ],
+    "answer": 1,
+    "why": "Equal heat-capacity weights give the arithmetic mean.",
+    "objective": "Use energy conservation to model mixing.",
+    "misconception": "Temperature cannot generally be averaged without thermal weights.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "methods-tolerance-stacks",
+    "title": "Dimensional tolerances and worst-case clearance",
+    "level": "Applied",
+    "body": "Manufactured parts vary from their nominal dimensions. A tolerance specifies allowed values, not a probability distribution. For a linear assembly dimension D=A+B−C, worst-case bounds use the allowed extreme values with the signs of each term. No independence or normal-distribution assumption is needed for those bounds. A statistical tolerance analysis instead requires a justified distribution and dependence model. Design review should connect each dimensional requirement to an actual function and a suitable inspection method. Nominal fit is not sufficient if permitted extremes can prevent assembly.",
+    "example": "A=20±0.2 mm and B=10±0.1 mm give A+B between 29.7 and 30.3 mm.",
+    "task": "Calculate minimum clearance C−A−B for C=31±0.2 mm; compare with a required 0.4 mm.",
+    "question": "Maximum of 10±0.1 mm plus 5±0.2 mm?",
+    "options": [
+      "15.1 mm",
+      "14.7 mm",
+      "15.3 mm"
+    ],
+    "answer": 2,
+    "why": "Add upper bounds 10.1 and 5.2.",
+    "objective": "Calculate worst-case assembly bounds.",
+    "misconception": "A tolerance is not automatically a standard deviation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "methods-conversion-chains",
+    "title": "Efficiency in energy conversion chains",
+    "level": "Applied",
+    "body": "Efficiency is useful output energy divided by input energy for a stated boundary and interval. When stages operate in series and each useful output becomes the next input, their efficiencies multiply. Energy not counted as useful output may leave the intended pathway as heat, sound or other forms; energy is conserved across an adequately defined boundary. Efficiency differs from power and total consumption. Compare designs at equivalent useful outputs and operating conditions. Even a higher efficiency may accompany higher total consumption if demand or operating duration increases.",
+    "example": "A 100 J input passes through efficiencies 0.8 and 0.75, producing 60 J useful output.",
+    "task": "Compare upgrading either stage to 0.9; calculate output and losses, and identify the larger gain.",
+    "question": "Two consecutive 90% stages retain what percentage?",
+    "options": [
+      "81%",
+      "90%",
+      "180%"
+    ],
+    "answer": 0,
+    "why": "Multiply 0.9 by 0.9.",
+    "objective": "Compute and interpret conversion efficiency.",
+    "misconception": "Sequential efficiencies do not add.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "methods-epistemic-virtue",
+    "title": "Intellectual humility and justified belief",
+    "level": "Foundation",
+    "body": "Intellectual humility is the willingness to recognize the limits of one's knowledge and revise beliefs when reasons warrant revision. It does not require treating every claim as equally justified. A learner may hold a conclusion confidently while acknowledging its assumptions and possible counterevidence. Intellectual courage, honesty, care and fair consideration support inquiry but do not replace verification. Productive disagreement separates the evidence for a claim from a person's status or sincerity. A reasoned response to criticism can retain the parts of a conclusion that remain supported while correcting the parts that do not.",
+    "example": "A learner finds a counterexample and narrows a claim rather than discarding every previous finding.",
+    "task": "Write a claim, state what evidence could change your confidence, then distinguish a relevant criticism from an irrelevant attack.",
+    "question": "Which action demonstrates intellectual humility?",
+    "options": [
+      "Accept every view equally",
+      "Revise when warranted by evidence",
+      "Refuse all judgments"
+    ],
+    "answer": 1,
+    "why": "Humility supports justified but revisable judgments.",
+    "objective": "Practice calibrated confidence and fair revision.",
+    "misconception": "Humility does not mean abandoning justified beliefs.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "methods-decision-framing",
+    "title": "Framing and decision consistency",
+    "level": "Applied",
+    "body": "A framing effect occurs when equivalent descriptions of a choice produce different judgments. Gain and loss frames may describe identical numerical outcomes while emphasizing different aspects. Such observations challenge assumptions about description-invariant preferences. A change in one person's choice is not sufficient to diagnose irrationality: participants may infer different contexts or interpret uncertainty differently. A careful study presents genuinely equivalent choices, balances assignment across conditions and avoids confusing presentation with changed information. Record choice distributions and uncertainty, and do not extrapolate from a small convenience sample to all people.",
+    "example": "Saving 60 of 100 units and losing 40 describe the same binary allocation.",
+    "task": "Construct equivalent gain and loss descriptions; propose a comparison study and a check that participants interpreted them consistently.",
+    "question": "What must be held constant to isolate framing?",
+    "options": [
+      "Only word order",
+      "Every person's preference",
+      "Underlying outcomes and probabilities"
+    ],
+    "answer": 2,
+    "why": "If outcomes or probabilities differ, the underlying choices differ.",
+    "objective": "Distinguish descriptions from decision structure.",
+    "misconception": "Different descriptions are not always equivalent if they change facts.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "methods-hash-collisions",
+    "title": "Hash tables and collision handling",
+    "level": "Applied",
+    "body": "A hash function maps keys into a finite set of bucket indices. When possible keys outnumber buckets, some keys must collide. Separate chaining stores multiple keys in one bucket; open addressing examines alternative positions under a probing rule. With suitable hashing and load assumptions, expected lookup performance can be good, although worst-case performance can be worse. Equality of hash values does not imply equality of keys. A correct implementation compares actual keys and handles insertion, lookup, deletion and resizing consistently. Test both ordinary input and deliberately colliding keys.",
+    "example": "Using h(k)=k mod 5, the keys 2, 7 and 12 all map to bucket 2.",
+    "task": "Trace the insertion and lookup of 3, 8, 13 and 4 in five buckets; record chain lengths.",
+    "question": "What is h(17) when h(k)=k mod 5?",
+    "options": [
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "why": "The remainder of 17 divided by five is two.",
+    "objective": "Trace collision handling and full-key comparison.",
+    "misconception": "Matching hash values do not establish matching keys.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "methods-threshold-evaluation",
+    "title": "Classifier thresholds and error trade-offs",
+    "level": "Research",
+    "body": "A binary classifier can convert scores into predictions using a threshold. Lowering that threshold expands or preserves the set predicted positive. For fixed labeled examples, both true and false positive counts can therefore increase or stay unchanged. Precision equals TP/(TP+FP) when predicted positives exist; recall equals TP/(TP+FN) when actual positives exist. Precision need not change monotonically. A suitable threshold depends on error costs, intended use and evaluation population. Scores are not necessarily calibrated probabilities. Evaluate on held-out data and report the underlying counts.",
+    "example": "Positive scores 0.9,0.7,0.3; negative scores 0.8,0.4,0.2. At threshold 0.6: TP=2, FP=1, FN=1, TN=2.",
+    "task": "Compute matrices at thresholds 0.2, 0.6 and 0.85; compare precision and recall where defined.",
+    "question": "Recall at threshold 0.6?",
+    "options": [
+      "1/3",
+      "2/3",
+      "1"
+    ],
+    "answer": 1,
+    "why": "Two of the three actual positives are recovered.",
+    "objective": "Evaluate thresholds and distinguish error types.",
+    "misconception": "Lower thresholds do not guarantee higher precision.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "methods-geometric-flux",
+    "title": "Geometric spreading and inverse-square flux",
+    "level": "Applied",
+    "body": "An ideal isotropic point source emitting constant power P distributes it over a sphere of area 4πr² at distance r. In a lossless medium its flux is P/(4πr²). Doubling distance reduces flux to one quarter while total power crossing a sphere stays the same. The model assumes effectively pointlike isotropic emission and no attenuation. Extended sources, directed beams and absorbing media can differ. Distinguish intrinsic source power from detector power, which also depends on detector area and orientation. State the reference distance before comparing ratios.",
+    "example": "A detector reads eight relative flux units at d. At 2d the ideal flux is two units.",
+    "task": "Calculate relative flux at distance ratios 0.5, 1, 2 and 3; discuss detector area.",
+    "question": "At three times the reference distance, what fraction remains?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/9"
+    ],
+    "answer": 2,
+    "why": "The dependence is inverse square.",
+    "objective": "Derive and apply geometric flux scaling.",
+    "misconception": "Lower observed flux does not prove lower source power.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "methods-phase-interference",
+    "title": "Superposition and two-wave interference",
+    "level": "Research",
+    "body": "In a linear wave model, total displacement is the sum of individual displacements. Two sinusoidal waves of amplitude A and equal frequency with phase difference φ combine as A sin θ+A sin(θ+φ)=2A cos(φ/2) sin(θ+φ/2). The magnitude of the resulting amplitude is the absolute value of 2A cos(φ/2). Equal phases reinforce and opposite phases cancel at the modeled point. Local cancellation does not imply energy destruction; energy transfer and spatial distribution depend on the physical system and sources. The model assumes linear superposition.",
+    "example": "For A=1 cm and φ=π, the ideal combined displacement is zero at the selected point.",
+    "task": "Compare phase differences 0, π/2 and π, and sketch the resulting amplitudes.",
+    "question": "A=2 cm, φ=0. What is the resultant amplitude?",
+    "options": [
+      "4 cm",
+      "2 cm",
+      "0 cm"
+    ],
+    "answer": 0,
+    "why": "Identical in-phase displacements add to twice the amplitude.",
+    "objective": "Apply linear superposition and phase relationships.",
+    "misconception": "Destructive interference does not destroy energy.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "methods-saturation-kinetics",
+    "title": "Enzyme saturation and initial reaction rates",
+    "level": "Applied",
+    "body": "The Michaelis–Menten model describes an initial reaction velocity v=Vmax[S]/(Km+[S]) under specific kinetic assumptions. When substrate concentration equals Km, velocity is half Vmax. Increasing substrate produces diminishing gains as the modeled rate approaches saturation. Km is a kinetic parameter and is not universally a binding dissociation constant. Rate measurements need appropriate conditions, controlled enzyme concentration and temperature. A saturation curve alone does not uniquely establish a molecular mechanism. The following exercise uses dimensionless teaching quantities, not an actual experimental protocol or a medical recommendation.",
+    "example": "With Vmax=12 and Km=2, substrate level two gives velocity six.",
+    "task": "Compute velocities at substrate levels 0, 1, 2, 4 and 8, and explain the limit.",
+    "question": "At [S]=3Km, what fraction of Vmax is predicted?",
+    "options": [
+      "1/3",
+      "3/4",
+      "1/4"
+    ],
+    "answer": 1,
+    "why": "Substituting gives 3/(1+3)=3/4.",
+    "objective": "Interpret a saturation relationship.",
+    "misconception": "Doubling substrate does not always double velocity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "methods-screening-evidence",
+    "title": "Screening evidence and population base rates",
+    "level": "Research",
+    "body": "A screening result's interpretation depends on prevalence and on sensitivity and specificity in the relevant population. Sensitivity is the probability of a positive result among cases; specificity is the probability of a negative result among noncases. Positive predictive value is the fraction of positive results belonging to cases. For a rare condition, a modest false-positive rate can produce more false positives than true positives. Actual population estimates need suitable validation and uncertainty analysis. Invented teaching figures cannot establish an individual diagnosis or substitute for professional evaluation.",
+    "example": "Of 1000 fictional people, 20 have a condition. At 90% sensitivity and specificity, expected positives include 18 true and 98 false positives.",
+    "task": "Repeat at 10% prevalence with the same rates; compare predictive values and explain the changed denominator.",
+    "question": "Expected false positives in the original example?",
+    "options": [
+      "18",
+      "2",
+      "98"
+    ],
+    "answer": 2,
+    "why": "Ten percent of 980 noncases is 98.",
+    "objective": "Calculate expected screening counts and explain base rates.",
+    "misconception": "Sensitivity is not the probability of a condition given a positive test.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "methods-residence-scale",
+    "title": "Reservoirs and residence-time scales",
+    "level": "Applied",
+    "body": "A reservoir stores material while flows enter and leave. Under steady-state conditions with stock S and constant total outflow Q, the ratio S/Q is an inventory-based residence-time scale. In an ideal well-mixed constant-volume reservoir, an initial conservative tracer pulse decays exponentially as it is replaced by tracer-free inflow. Actual reservoirs can have multiple pathways, stagnant zones and varying flows, producing a distribution of travel times. The inventory divided by outflow is not the exact age of every particle. State the boundary, units and steady-state assumption before using the estimate.",
+    "example": "A reservoir contains 1200 L with balanced inflow and outflow of 100 L/h. Its scale is 12 hours.",
+    "task": "Compare the residence-time scale after doubling volume versus doubling outflow, and describe a limitation of complete mixing.",
+    "question": "For 900 L and 150 L/h, what is S/Q?",
+    "options": [
+      "6 h",
+      "0.167 h",
+      "1050 h"
+    ],
+    "answer": 0,
+    "why": "Volume divided by flow has units of time.",
+    "objective": "Estimate residence-time scales and qualify them.",
+    "misconception": "Residence time does not guarantee identical travel time for all particles.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "methods-trophic-transfer",
+    "title": "Ecological energy flow and trophic transfer",
+    "level": "Applied",
+    "body": "An ecological energy budget accounts for rates of energy entering, moving through and leaving a defined system. If production P at one trophic level contributes fraction e to production at the next level, a simple chain has Pnext=eP. Repeated equal transfer fractions yield geometric decline. Actual fractions depend on organisms, food webs and measurement conventions; no single percentage applies universally. Production rates must have matching units and time intervals. Energy flows through ecosystems while materials may cycle. A food web can include multiple paths rather than a single sequence.",
+    "example": "A toy chain begins at 1000 production units/year. Transfer fractions 0.2 and 0.1 yield 200 and 20.",
+    "task": "Compare two chains with different transfer fractions and discuss why energy budgets cannot alone determine population sizes.",
+    "question": "Two transfers each retain 20%. What fraction remains?",
+    "options": [
+      "20%",
+      "4%",
+      "40%"
+    ],
+    "answer": 1,
+    "why": "The product of two fractions of 0.2 is 0.04.",
+    "objective": "Track energy transfer and acknowledge variable efficiencies.",
+    "misconception": "There is no universal fixed transfer percentage.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "methods-contribution-margin",
+    "title": "Break-even and contribution margin",
+    "level": "Applied",
+    "body": "In a simple linear cost model, fixed cost F remains constant over a specified output range, variable cost v is constant per unit, and revenue per unit is p. Profit is (p−v)q−F. If p exceeds v, break-even quantity is F/(p−v), rounded upward when units are indivisible and the aim is nonnegative profit. If margin is nonpositive with positive fixed cost, increasing quantity cannot produce break-even in this model. Demand, capacity, taxes and nonlinear costs may invalidate the assumptions. A conditional calculation is not evidence of commercial viability.",
+    "example": "F=120 tokens, p=10 and v=4 give break-even 20 units.",
+    "task": "Compare variable costs 4 and 6; assess both when expected demand is only 18 units.",
+    "question": "F=100, p=8, v=3. What is break-even quantity?",
+    "options": [
+      "12.5",
+      "33.33",
+      "20"
+    ],
+    "answer": 2,
+    "why": "Fixed cost divided by contribution margin gives 100/5.",
+    "objective": "Calculate break-even under linear assumptions.",
+    "misconception": "Revenue is not profit or guaranteed demand.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "methods-regret-decisions",
+    "title": "Scenario decisions and minimax regret",
+    "level": "Research",
+    "body": "A payoff table specifies the outcome of each feasible action under each scenario. Regret is the difference between the best available payoff in that scenario and the payoff for a selected action. Minimax regret chooses an action with the smallest maximum regret over the listed scenarios. It does not require scenario probabilities, but depends on the included scenarios and alternatives. Expected value answers a different question using probability weights. Neither rule automatically represents a person's values, risk tolerance or constraints. Compare them transparently and distinguish assumed payoffs from evidence.",
+    "example": "A yields 80 or 10, B yields 50 or 40. Scenario maxima are 80 and 40; both actions have maximum regret 30.",
+    "task": "Add C yielding 65 or 30. Calculate regrets for every action; compare with expected value at equal probabilities.",
+    "question": "Maximum regret for C?",
+    "options": [
+      "15",
+      "10",
+      "30"
+    ],
+    "answer": 0,
+    "why": "Regrets are 15 and 10, so the maximum is 15.",
+    "objective": "Construct and interpret a regret table.",
+    "misconception": "Minimax regret is not expected-value maximization.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "methods-calibration-bias",
+    "title": "Repeatability, systematic bias and calibration",
+    "level": "Applied",
+    "body": "Repeatability concerns agreement among measurements made under specified repeated conditions. A precise instrument can consistently report a biased value; precision alone does not establish accuracy. Compare readings against suitable references, state units and resolution, and distinguish systematic offsets from random variation. Calibration may identify a relationship between readings and reference values but cannot remove every uncertainty. Averaging repeated readings may reduce independent random error without removing systematic bias. A credible measurement record identifies reference uncertainty, environmental conditions and the limits of any correction applied.",
+    "example": "A fictional scale reads 10.2,10.2,10.3 g for a stipulated reference of 10.0 g. Mean is about 10.233 g.",
+    "task": "Calculate estimated offset, propose a second reference point, and explain why one correction might not apply across a range.",
+    "question": "Tightly clustered readings exceed a known reference. What follows?",
+    "options": [
+      "Necessary accuracy",
+      "Possible systematic bias despite repeatability",
+      "Identical future readings"
+    ],
+    "answer": 1,
+    "why": "Repeatability and reference agreement are distinct.",
+    "objective": "Separate random variation from systematic bias.",
+    "misconception": "Averaging does not automatically remove systematic offset.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "methods-causal-graphs",
+    "title": "Causal diagrams and confounding",
+    "level": "Research",
+    "body": "A directed acyclic graph represents hypothesized causal relations among variables. A confounder is a common cause of an exposure and an outcome that can create associations not attributable solely to the exposure's effect. Adjusting for suitable pre-exposure common causes may block noncausal paths under specified assumptions. Adjusting indiscriminately can introduce bias, for example when conditioning on a collider caused by two other variables. A graph expresses assumptions rather than proving them. Study design, measurement validity and sensitivity to unmeasured causes determine how credible a causal interpretation is.",
+    "example": "Prior achievement influences tutoring enrollment and later scores in a fictional study. An unadjusted difference mixes selection and possible effects.",
+    "task": "Draw the hypothesized arrows, describe an adjustment strategy and identify an unmeasured variable that could invalidate it.",
+    "question": "A common cause of exposure and outcome is called what here?",
+    "options": [
+      "Only an outcome",
+      "A collider by definition",
+      "A confounder"
+    ],
+    "answer": 2,
+    "why": "A common cause can create a noncausal association.",
+    "objective": "Represent confounding and distinguish association from causal claims.",
+    "misconception": "Controlling every available variable is not always appropriate.",
+    "review": "original; independent review pending"
+  }
+];
+const names={"reason":"Proof and evidence updating","systems":"Queueing and delayed feedback","quant":"Numerical methods and aggregation","science":"Kinetics and thermal balance","build":"Tolerances and energy conversion","human":"Intellectual judgment and framing","compute":"Data structures and classifier evaluation","physical":"Radiation and interference","bio":"Enzyme kinetics and screening evidence","earth":"Reservoirs and ecological energy","economics":"Viability and scenario decisions","research":"Measurement and causal inference"};
+LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

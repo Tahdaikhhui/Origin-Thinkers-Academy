@@ -653,7 +653,7 @@ with TemporaryDirectory() as temp:
             expect(page.get_by_role("heading",name="Search algorithms and invariants",exact=True)).to_be_visible(timeout=15000)
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
             lessons=[l for c in manifest["chunks"] if c["academy"]=="advanced" for l in json.loads((OUT/"catalog"/c["content"]).read_text())]
-            assert len(lessons)==144 and len({l["id"] for l in lessons})==144
+            assert len(lessons)==168 and len({l["id"] for l in lessons})==168
             isolated=b.new_page(viewport={"width":390,"height":844},service_workers="block")
             isolated.route("**/catalog/**",lambda route: route.fulfill(status=404,body="Catalog unavailable for regression test"))
             isolated.goto(url+"#advanced/home")
@@ -723,6 +723,21 @@ with TemporaryDirectory() as temp:
             isolated.get_by_role("button",name="Simulate 200 independent samples").click()
             expect(isolated.locator(".sample-result")).to_contain_text("200 samples")
             expect(isolated.locator(".sampling-bars>div")).to_have_count(10)
+            isolated.goto(url+"#advanced/home")
+            isolated.get_by_role("button",name="Interactive models · 14").click()
+            expect(isolated.locator(".seminar-grid button")).to_have_count(14)
+            isolated.locator(".seminar-grid button").filter(has_text="Numerical integration convergence").click()
+            expect(isolated.locator("main h1")).to_have_text("Riemann sums and numerical integration")
+            lab=isolated.locator("#seminar-model")
+            expect(lab.locator(".seminar-results strong").first).to_have_text("1.75")
+            lab.get_by_role("slider",name="Subintervals",exact=True).fill("8")
+            expect(lab.locator(".seminar-results strong").first).to_have_text("2.1875")
+            lab.get_by_role("button",name="Open mathematical derivation").click()
+            expect(lab.locator(".seminar-derivation li")).to_have_count(4)
+            lab.get_by_role("button",name="Save model observation").click()
+            assert "Model observation: Numerical integration convergence" in isolated.get_by_label("My notes").input_value()
+            isolated.reload()
+            assert "Numerical integration convergence" in isolated.get_by_label("My notes").input_value()
             isolated.goto(url+"#advanced/home")
             isolated.get_by_role("button",name="Capstone projects · 6").click()
             expect(isolated.locator(".seminar-grid button")).to_have_count(6)
