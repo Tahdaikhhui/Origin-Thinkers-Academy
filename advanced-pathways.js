@@ -4855,3 +4855,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Uncertain outcomes and preference models",
   "research": "Resampling and uncertainty"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-academic-synthesis',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original integrated inquiry lessons; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "integrated-equivalence-relations",
+    "title": "Equivalence relations and partitions",
+    "level": "Research",
+    "body": "An equivalence relation on a set is reflexive, symmetric and transitive. Reflexivity means each element is related to itself. Symmetry means that if a is related to b, then b is related to a. Transitivity means that a relation from a to b and from b to c implies a relation from a to c. These properties ensure that the equivalence classes form a partition: every element belongs to exactly one class, and two classes are either identical or disjoint. Congruence of integers modulo three is an example, because two integers are related when their difference is divisible by three. Merely sharing a neighbor in a graph need not satisfy transitivity, so a similarity rule is not automatically an equivalence relation.",
+    "example": "For integers 0 through 8, congruence modulo three gives classes {0,3,6}, {1,4,7}, and {2,5,8}.",
+    "task": "Partition integers 0 through 11 by remainder modulo four. Prove transitivity using divisibility of differences. Give a counterexample to transitivity for the relation |a−b|≤1.",
+    "question": "Which property requires a relation from a to c whenever a relates to b and b relates to c?",
+    "options": [
+      "Reflexivity",
+      "Transitivity",
+      "Symmetry"
+    ],
+    "answer": 1,
+    "why": "Transitivity allows two successive relations to imply a third.",
+    "objective": "Verify equivalence-relation axioms and reconstruct their partitions.",
+    "misconception": "Symmetric similarity alone does not establish an equivalence relation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "integrated-state-observability",
+    "title": "State observability and hidden variables",
+    "level": "Research",
+    "body": "A dynamical system can contain internal state variables that are not directly measured. Observability asks whether the initial state can be recovered from a sequence of measured outputs when the model and relevant inputs are known. In a two-dimensional discrete linear model x(t+1)=Ax(t), y(t)=Cx(t), two successive measurements give y(0)=Cx(0) and y(1)=CAx(0). If the matrix formed by stacking C and CA has rank two, the initial state is uniquely recoverable from these two outputs. For a model measuring the first coordinate while the update transfers the second coordinate into the first, a later measurement reveals previously hidden information. A model with an isolated, unmeasured second coordinate does not have this property. Observability under exact arithmetic does not guarantee reliable estimation from noisy data.",
+    "example": "For A with rows (1,1),(0,1) and C=(1,0), y(0)=3 and y(1)=8 imply initial coordinates (3,5).",
+    "task": "Use A with rows (1,2),(0,1), C=(1,0), and outputs 4 and 10. Solve for both initial coordinates and verify the next measurement. Replace A with the identity and explain why the second coordinate becomes unrecoverable.",
+    "question": "Which property ensures that two outputs uniquely determine two initial coordinates in this model?",
+    "options": [
+      "Both outputs are positive",
+      "The stacked measurement matrix has rank two",
+      "The state transition is constant"
+    ],
+    "answer": 1,
+    "why": "Full column rank means no nonzero state difference produces the same two measurements.",
+    "objective": "Recover a hidden state from successive exact observations and identify the model conditions.",
+    "misconception": "A variable can be unmeasured directly yet recoverable from dynamics.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "integrated-rank-nullity",
+    "title": "Matrix rank, null space and rank–nullity",
+    "level": "Research",
+    "body": "A linear map from an n-dimensional vector space sends input vectors into an image subspace. Its rank is the dimension of that image. Its null space is the set of vectors mapped to zero, and its nullity is the dimension of that subspace. The rank–nullity theorem states that rank plus nullity equals n for finite-dimensional linear maps. A matrix with two rows and three columns can have rank at most two, so its null space has dimension at least one. For rows (1,0,1) and (0,1,1), the homogeneous equations give x=-z and y=-z, producing a one-dimensional null space spanned by (-1,-1,1). The two independent image directions give rank two. This dimension accounting does not specify numerical conditioning or the behavior of nonlinear maps.",
+    "example": "The matrix with rows (1,0,1),(0,1,1) has rank two, nullity one, and a three-dimensional domain.",
+    "task": "Solve the homogeneous equations for rows (1,2,0),(0,1,1). Give a spanning vector for the null space and verify it by multiplication. Explain why the rank is two and check rank plus nullity.",
+    "question": "A linear map from R⁵ has rank three. What is its nullity?",
+    "options": [
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "why": "Rank plus nullity equals the dimension of the domain, five.",
+    "objective": "Determine image and null-space dimensions and verify their relationship.",
+    "misconception": "Rank–nullity uses the input dimension, not the number of output coordinates.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "integrated-chemical-potential",
+    "title": "Chemical potential and ideal mixture equilibrium",
+    "level": "Research",
+    "body": "Chemical potential is a partial molar Gibbs energy: it describes the change of a system's Gibbs energy when the amount of a component changes at fixed temperature, pressure and amounts of other components. In a simple ideal gas mixture, the chemical potential of component i has the form μ_i=μ_i°+RT ln(p_i/p°), with absolute temperature T and positive partial pressure p_i. The logarithm requires a dimensionless ratio. When the same component can move between two suitable regions at equal temperature, equilibrium requires equality of its chemical potential, not necessarily equality of its concentration across arbitrary phases. A difference in chemical potential provides a thermodynamic driving tendency, but does not determine a transport rate. The ideal gas expression is a bounded theoretical model rather than a procedure for handling any physical chemical substance.",
+    "example": "In two hypothetical ideal gas regions at the same temperature and standard-state convention, a partial-pressure ratio of two gives a chemical-potential difference RT ln 2.",
+    "task": "Use dimensionless partial pressures 1 and 4 at the same T. Find the chemical-potential difference in units of RT. Explain why this result does not establish the speed of equilibration.",
+    "question": "At fixed temperature, what happens to the ideal gas chemical potential when partial pressure doubles?",
+    "options": [
+      "It rises by RT ln 2",
+      "It doubles in absolute value",
+      "It remains unchanged"
+    ],
+    "answer": 0,
+    "why": "The difference follows from the logarithm of the pressure ratio.",
+    "objective": "Interpret chemical potential differences under a specified ideal mixture model.",
+    "misconception": "Equal concentrations across arbitrary phases do not necessarily imply equal chemical potentials.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "integrated-quantization-resolution",
+    "title": "Quantization, resolution and measurement error",
+    "level": "Research",
+    "body": "A digital measurement system commonly maps a continuous input into discrete representable levels. For an ideal uniform quantizer with step size Δ, rounding to the nearest representable level gives an error whose magnitude is at most Δ/2, provided the input is within the modeled non-saturating range and ties are handled consistently. Resolution describes the spacing of representable levels, not the full accuracy of the instrument. Calibration offset, gain error, drift, noise and clipping can add other discrepancies. A hypothetical quantizer with levels separated by 0.2 units maps an input of 1.13 to 1.2, producing a signed rounding error of +0.07. Increasing the number of levels over the same interval reduces the quantization spacing but does not necessarily eliminate systematic error.",
+    "example": "With representable levels 0,0.25,0.50,0.75,1.00, a value of 0.62 rounds to 0.50, with signed error −0.12.",
+    "task": "Round 0.13, 0.37 and 0.91 to the nearest level on a 0.2-unit grid. Calculate each signed rounding error and compare absolute errors with Δ/2. Explain how a fixed positive calibration offset would change the measurement model.",
+    "question": "What is the maximum absolute rounding error for an ideal non-saturating uniform quantizer with step 0.4?",
+    "options": [
+      "0.4",
+      "0.2",
+      "0.8"
+    ],
+    "answer": 1,
+    "why": "Nearest-level rounding stays within half a step.",
+    "objective": "Calculate nearest-level errors and distinguish resolution from accuracy.",
+    "misconception": "More resolution does not automatically correct systematic calibration error.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "integrated-contractualism",
+    "title": "Contractualism and reasonable rejection",
+    "level": "Research",
+    "body": "A contractualist approach to moral reasoning evaluates principles governing conduct by asking whether they could be reasonably rejected by people affected by them. In the influential account developed by T. M. Scanlon, interpersonal justification has a central role: the question is not merely whether an action produces the largest total benefit or whether everyone actually agrees. The reasons of individuals must be considered, including the burdens imposed by a proposed principle and the alternatives available. Suppose a fictional learning institution can save staff time by refusing every request for accessibility adjustments. The aggregate convenience is relevant, but the resulting burden on an excluded learner raises a distinct question of justification. Reasonable rejection is a normative standard, not an opinion poll, and disagreements about reasons require argument rather than a mechanical vote.",
+    "example": "A rule's small benefit to many people does not automatically settle whether a severe burden on one person is justifiable.",
+    "task": "State the competing scheduling principles precisely. Identify serious individual burdens and relevant reasons for each alternative. Explain why a majority vote does not by itself settle the moral question.",
+    "question": "What is central to the contractualist approach described here?",
+    "options": [
+      "Actual unanimous agreement on every decision",
+      "Principles that people could not reasonably reject",
+      "Maximizing a numerical sum regardless of individual burdens"
+    ],
+    "answer": 1,
+    "why": "The approach evaluates the justification of principles to individuals affected by them.",
+    "objective": "Compare interpersonal justification with an aggregate-benefit argument.",
+    "misconception": "Reasonable rejection is not equivalent to any expressed dislike.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "integrated-strongly-connected-components",
+    "title": "Strongly connected components in directed graphs",
+    "level": "Research",
+    "body": "In a directed graph, vertex u reaches v when there is a directed path from u to v. Two vertices belong to the same strongly connected component if each reaches the other, allowing a zero-length path from a vertex to itself. Mutual reachability is an equivalence relation: reflexivity follows from the zero-length path, symmetry is built into the condition, and transitivity follows by concatenating directed paths in both directions. Contracting each component into a single vertex produces a condensation graph that is acyclic. A directed cycle among distinct contracted components would imply mutual reachability and therefore contradict their distinctness. Algorithms such as Kosaraju's and Tarjan's identify these components in linear time in the numbers of vertices and edges for standard adjacency-list representations. This structure differs from weak connectivity, which disregards edge direction.",
+    "example": "Edges A→B, B→A, B→C and C→D give strongly connected components {A,B}, {C}, {D}.",
+    "task": "Use edges A→B, B→C, C→A, C→D, D→E, E→D. List mutual-reachability classes and construct the condensation graph. Explain what changes after adding E→A.",
+    "question": "Why is the condensation graph necessarily acyclic?",
+    "options": [
+      "All original graphs are acyclic",
+      "A cycle between distinct components would make them mutually reachable",
+      "Every vertex has only one outgoing edge"
+    ],
+    "answer": 1,
+    "why": "A cycle would merge those components by the definition of mutual reachability.",
+    "objective": "Find strongly connected components and reason about the condensation graph.",
+    "misconception": "A directed path in only one direction does not establish strong connectivity.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "integrated-doppler-acoustic",
+    "title": "Acoustic Doppler shifts and relative motion",
+    "level": "Research",
+    "body": "The acoustic Doppler effect concerns a change in observed frequency caused by motion of a source or receiver relative to the medium carrying sound. In a simplified one-dimensional model, let c be the sound speed in a stationary medium, v_o the observer's velocity toward the source and v_s the source's velocity toward the observer, with consistent signs and subsonic motion. The observed frequency is f_o=f_s(c+v_o)/(c−v_s). A moving observer encounters wavefronts at a different rate, whereas a moving source changes their spacing. These mechanisms give different expressions when only one object moves. The formula is not the relativistic Doppler equation for light. Real acoustic measurements can involve wind, reflected paths and changing geometry, which are absent from this idealized model.",
+    "example": "With normalized c=100, source frequency 200, stationary observer and approaching source speed 20, the ideal observed frequency is 250.",
+    "task": "Use c=100 and f_s=200 with an approaching observer speed of 20 and stationary source. Compare with a stationary observer and approaching source speed of 20. Explain why the two results differ despite equal closing speeds.",
+    "question": "For a stationary source, what happens as the observer moves toward it in the stated ideal medium?",
+    "options": [
+      "Observed frequency increases",
+      "Observed frequency decreases",
+      "Observed frequency is always unchanged"
+    ],
+    "answer": 0,
+    "why": "The numerator c+v_o increases when the signed observer velocity is positive.",
+    "objective": "Distinguish moving-source and moving-observer effects and calculate ideal frequency ratios.",
+    "misconception": "Equal closing speeds do not necessarily produce identical classical acoustic shifts.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "integrated-cell-cycle-checkpoints",
+    "title": "Cell-cycle checkpoints and conditional progression",
+    "level": "Research",
+    "body": "The eukaryotic cell cycle includes periods of growth, DNA replication and cell division, commonly described as G1, S, G2 and M phases in cycling cells. Progression is regulated by networks of proteins and signals that coordinate events and respond to cellular conditions. Checkpoints can delay progression when relevant requirements are not satisfied, such as certain forms of DNA damage or problems in chromosome attachment. They are regulatory mechanisms, not conscious decisions or perfect guarantees against every error. Some cells enter noncycling states, and real regulation varies among organisms and cell types. A simplified state-transition diagram can distinguish whether a phase is allowed to advance from whether all relevant biological mechanisms have been measured. Losing one modeled gate may change progression without establishing the full behavior of a real cell.",
+    "example": "In an abstract cycle G1→S→G2→M, a hypothetical gate delaying G2→M leaves the state at G2 until its specified condition is satisfied.",
+    "task": "Draw the four principal cycling phases in sequence. Describe a hypothetical gate that delays entry into M phase. Explain why a simplified gate cannot represent all biological regulation.",
+    "question": "Which phase is conventionally associated with DNA replication in the standard cycling-cell model?",
+    "options": [
+      "G1",
+      "S",
+      "M"
+    ],
+    "answer": 1,
+    "why": "S phase is the DNA synthesis phase.",
+    "objective": "Describe regulated cell-cycle transitions and distinguish checkpoints from perfect guarantees.",
+    "misconception": "A checkpoint does not prove that every form of damage or error is detected.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "integrated-radiometric-decay",
+    "title": "Radiometric dating and decay-model assumptions",
+    "level": "Research",
+    "body": "Radioactive decay provides a mathematical basis for some geological dating methods when an appropriate isotope system and its history are known. In an ideal closed parent-isotope model with decay constant λ, remaining parent amount is P(t)=P₀ exp(−λt). The half-life is ln 2/λ. If the initial parent amount is known, the elapsed time follows from t=ln(P₀/P)/λ. Real radiometric dating often uses measured parent and daughter isotopes and must address initial daughter content, mineral history, closure and analytical uncertainty. A parent fraction of one quarter represents two half-lives only under the stated ideal decay assumptions. It does not establish when a rock formed if the isotope system was reset or exchanged material. The following exercise uses fictional isotope fractions and does not involve actual radioactive materials.",
+    "example": "A stipulated parent fraction of 1/8 and half-life of 10 time units give an elapsed time of 30 units in the ideal model.",
+    "task": "Use a hypothetical half-life of 8 units and remaining fraction 1/4. Find the elapsed time and verify the exponential relation. Describe how parent loss after closure could undermine the interpretation.",
+    "question": "How many half-lives correspond to a remaining parent fraction of 1/16?",
+    "options": [
+      "2",
+      "4",
+      "16"
+    ],
+    "answer": 1,
+    "why": "Four successive halvings give 1/16.",
+    "objective": "Calculate elapsed model time and identify the assumptions required for dating.",
+    "misconception": "A mathematical decay age is not automatically the age of every geological event.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "integrated-binding-price-ceiling",
+    "title": "Price ceilings and constrained market allocation",
+    "level": "Research",
+    "body": "A price ceiling sets an upper bound on the legal transaction price in a specified market. In a simple competitive partial-equilibrium model, a ceiling below the unconstrained equilibrium price can create excess quantity demanded over quantity supplied at that price. Suppose inverse demand is P_D=20−q and inverse supply is P_S=4+q. Equilibrium occurs at quantity eight and price twelve. At a ceiling of ten, quantity demanded is ten and quantity supplied is six, leaving a modeled excess demand of four. This does not determine who receives the six units or how actual sellers and buyers respond. Allocation rules, quality changes, search costs, enforcement and longer-run adjustments can matter. Welfare conclusions depend on how units are allocated and on the assumptions used; the numerical shortage is only a stylized benchmark.",
+    "example": "At a ceiling of ten with the given linear demand and supply, the modeled difference Q_D−Q_S is four units.",
+    "task": "Use demand P=30−q and supply P=6+q to find equilibrium. Find quantities demanded and supplied at a ceiling of 14. Calculate excess demand and explain why allocation remains unspecified.",
+    "question": "When is a price ceiling binding in the elementary competitive model?",
+    "options": [
+      "When it is above the unconstrained equilibrium price",
+      "When it is below the unconstrained equilibrium price",
+      "Whenever it is written in a rule"
+    ],
+    "answer": 1,
+    "why": "A lower ceiling prevents the model from reaching its unconstrained equilibrium price.",
+    "objective": "Derive a binding-ceiling benchmark and separate excess demand from allocation.",
+    "misconception": "A shortage calculation does not identify which individuals receive available units.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "integrated-factorial-design",
+    "title": "Factorial experiments and interaction contrasts",
+    "level": "Research",
+    "body": "A two-factor experiment can vary two conditions simultaneously rather than studying each only in isolation. In a balanced two-by-two design with two levels of factors A and B, let the four population or fictional cell means be m00, m10, m01 and m11. The average effect contrast for A is [(m10−m00)+(m11−m01)]/2. The interaction contrast is (m11−m01)−(m10−m00), measuring how the effect of A differs across B levels on the chosen additive outcome scale. A nonzero contrast indicates nonadditivity in those means, not automatically statistical significance or a specific causal mechanism. Randomization, sampling uncertainty, protocol adherence and the outcome scale determine how observed contrasts may be interpreted. The example uses stipulated means, not experimental observations.",
+    "example": "For cell means 10,14,12,20 in order 00,10,01,11, A effects are 4 and 8, average contrast 6, and interaction contrast 4.",
+    "task": "Use cell means m00=8,m10=11,m01=10,m11=17. Compute both conditional effects of A and their average. Compute the interaction contrast and explain why cell means alone do not quantify its uncertainty.",
+    "question": "What does the interaction contrast measure on the specified additive scale?",
+    "options": [
+      "The difference between the two conditional effects of A",
+      "Only the average of all four means",
+      "The sample size of the experiment"
+    ],
+    "answer": 0,
+    "why": "It subtracts A's effect at B=0 from its effect at B=1.",
+    "objective": "Compute factorial effect contrasts and distinguish interaction from significance.",
+    "misconception": "An interaction contrast alone does not provide uncertainty or establish causation.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Relations and logical structure",
+  "systems": "Hidden states and dynamic measurements",
+  "quant": "Linear maps and dimension accounting",
+  "science": "Thermodynamic potential and equilibrium",
+  "build": "Digital measurement and error budgets",
+  "human": "Interpersonal moral justification",
+  "compute": "Directed networks and decomposition",
+  "physical": "Wave propagation and motion",
+  "bio": "Regulatory transitions in living systems",
+  "earth": "Geological time and isotope models",
+  "economics": "Market constraints and allocation",
+  "research": "Experimental contrasts and interactions"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-integrated-inquiry',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

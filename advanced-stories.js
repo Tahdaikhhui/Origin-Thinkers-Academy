@@ -1468,3 +1468,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "No. The replicates are generated from the empirical distribution of the same observations."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "integrated-equivalence-relations": {
+    "scene": "A fictional record archive groups serial numbers by their remainder after division by four.",
+    "prompt": "Can a record belong to two different remainder classes?",
+    "reveal": "No; each integer has exactly one remainder from zero through three."
+  },
+  "integrated-state-observability": {
+    "scene": "A fictional machine exposes only one display reading, although its internal model has two coordinates.",
+    "prompt": "Can its second coordinate be inferred without opening the machine?",
+    "reveal": "Yes in a suitable observable model, using the known update law and successive readings."
+  },
+  "integrated-rank-nullity": {
+    "scene": "A virtual mapping converts three independent control coordinates into two measured quantities.",
+    "prompt": "Why can multiple inputs produce the same output?",
+    "reveal": "A nonzero null-space direction can be added without changing the image."
+  },
+  "integrated-chemical-potential": {
+    "scene": "Two fictional gas regions contain the same component under the same temperature and standard-state convention.",
+    "prompt": "Which region has higher modeled chemical potential if its partial pressure is larger?",
+    "reveal": "The region with larger partial pressure, because the logarithm is increasing."
+  },
+  "integrated-quantization-resolution": {
+    "scene": "A virtual instrument reports a value rounded to the nearest tenth but has an unknown offset.",
+    "prompt": "Does displaying more decimal places establish better accuracy?",
+    "reveal": "No. Smaller rounding steps do not remove the unknown offset."
+  },
+  "integrated-contractualism": {
+    "scene": "A fictional academy is choosing between two scheduling rules, one of which prevents a small group from participating.",
+    "prompt": "What does a contractualist analysis ask beyond the total convenience of each rule?",
+    "reveal": "Whether the burden imposed on affected individuals is reasonably justifiable in light of available alternatives."
+  },
+  "integrated-strongly-connected-components": {
+    "scene": "A fictional service dependency graph contains two services that can reach each other and a downstream service that cannot return.",
+    "prompt": "Do all three services belong to one strongly connected component?",
+    "reveal": "No. The downstream service is separate unless it can reach back."
+  },
+  "integrated-doppler-acoustic": {
+    "scene": "A virtual receiver moves toward a stationary periodic sound source.",
+    "prompt": "Why does its observed frequency rise?",
+    "reveal": "It encounters successive wavefronts at a greater rate."
+  },
+  "integrated-cell-cycle-checkpoints": {
+    "scene": "A fictional cell-cycle simulator pauses a cell before its next modeled transition.",
+    "prompt": "Does the pause prove that the cell will repair every possible defect?",
+    "reveal": "No. The gate only represents a specified regulatory condition in the simplified model."
+  },
+  "integrated-radiometric-decay": {
+    "scene": "A fictional mineral model retains one quarter of its original parent isotope.",
+    "prompt": "What must be true before interpreting the two-half-life result as a geological age?",
+    "reveal": "The initial condition, relevant closure history and decay model must be justified."
+  },
+  "integrated-binding-price-ceiling": {
+    "scene": "A fictional exchange limits its price below the modeled equilibrium.",
+    "prompt": "Does the demand curve alone determine how many units will be supplied?",
+    "reveal": "No. The supply curve and any relevant allocation rules must also be considered."
+  },
+  "integrated-factorial-design": {
+    "scene": "A fictional teaching experiment varies worked examples and feedback together.",
+    "prompt": "Could the benefit of examples differ depending on whether feedback is present?",
+    "reveal": "Yes. A factorial interaction contrast represents that difference on a specified scale."
+  }
+});
