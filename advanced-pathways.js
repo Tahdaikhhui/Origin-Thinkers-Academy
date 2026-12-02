@@ -3330,3 +3330,517 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Quantitative welfare analysis",
   "research": "Experimental design and exact inference"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-analytic-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original disciplinary depth expansion; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "depth-inclusion-exclusion",
+    "title": "Inclusion–exclusion and overlapping evidence",
+    "level": "Research",
+    "body": "An inclusive logical disjunction is true when at least one of its propositions is true, including the case in which both are true. Counting the members of two finite sets therefore requires attention to their intersection. If every member of A and B is counted separately, the elements lying in both sets have been counted twice. Subtract the intersection once to recover the size of the union. This connects a logical distinction to a quantitative counting rule. For finite sets, |A∪B|=|A|+|B|−|A∩B|. In a fictional library, 24 learners use a mathematics module, 19 use a science module and 8 use both. Exactly 35 use at least one, not 43. With three sets, subtract all pairwise intersections from the sum of individual sizes, then add back the triple intersection. An element present in all three was counted three times and subtracted three times, so it must be restored once.",
+    "example": "24+19−8=35 distinct learners.",
+    "task": "Calculate the union size. Calculate how many members belong to A only. Explain why the triple intersection is added back.",
+    "question": "If A contains 20 members, B contains 15 and their overlap is 5, what is the union size?",
+    "options": [
+      "30",
+      "35",
+      "40"
+    ],
+    "answer": 0,
+    "why": "Subtract the five double-counted members.",
+    "objective": "Distinguish inclusive disjunction from mutually exclusive categories and audit overlapping counts.",
+    "misconception": "Adding category counts is valid only when their overlaps are appropriately accounted for.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "depth-queue-utilization",
+    "title": "Queue utilization and nonlinear waiting",
+    "level": "Research",
+    "body": "A service system receives requests and processes them using limited capacity. In an ideal single-server M/M/1 model, arrivals follow a Poisson process with rate λ and independent service durations are exponentially distributed with mean 1/μ. The utilization ρ=λ/μ is dimensionless. A stationary distribution with finite mean queue length requires λ below μ. This is a highly specific stochastic model; a system with scheduled arrivals, batching or multiple servers need not obey the same waiting formula. Under those assumptions the stationary mean time in the system, including service, is W=1/(μ−λ). Mean waiting before service is Wq=W−1/μ. Consider a fictional server with μ=12 requests per hour and λ=8. Its mean total time is a quarter hour and its mean queue wait is one sixth hour. Raising λ to ten doubles total time to half an hour even though demand rises by only one quarter. This nonlinear relationship follows from the denominator approaching zero.",
+    "example": "λ=8,μ=12 per hour yields W=15 minutes and Wq=10 minutes.",
+    "task": "Calculate each utilization. Find total mean time and mean queue wait for each. Explain why the formula does not apply at λ=15.",
+    "question": "Under M/M/1 assumptions, λ=9 and μ=12 give total mean time of what?",
+    "options": [
+      "5 minutes",
+      "20 minutes",
+      "45 minutes"
+    ],
+    "answer": 1,
+    "why": "1/(12−9) hour equals 20 minutes.",
+    "objective": "Calculate utilization and distinguish queue delay from total system time under stated assumptions.",
+    "misconception": "Spare average capacity does not guarantee negligible waiting.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "depth-orthogonal-basis",
+    "title": "Orthogonal bases and vector decomposition",
+    "level": "Research",
+    "body": "A basis of a finite-dimensional vector space is a set of linearly independent vectors spanning that space. Coordinates describe how a vector is written in the chosen basis, not a different underlying vector. In a Euclidean space, two vectors are orthogonal when their dot product equals zero. An orthonormal basis is both orthogonal and composed of unit vectors. These properties simplify coordinate calculation, because dotting a vector with one basis vector removes contributions from every other basis direction. For an orthonormal basis e₁,…,eₙ, any vector v has representation Σ(v·eᵢ)eᵢ. In the plane, take e₁=(3/5,4/5) and e₂=(−4/5,3/5). Their dot product is zero and both have norm one. For v=(5,0), the coefficients are 3 and −4. Reconstruction gives 3e₁−4e₂=(5,0). If an orthogonal basis is not normalized, the coefficient along u is (v·u)/(u·u), not simply v·u.",
+    "example": "v=(5,0) has coefficients 3 and −4 in the stated rotated orthonormal basis.",
+    "task": "Verify orthogonality. Compute the two expansion coefficients. Reconstruct v and compare its squared norm with coefficient contributions.",
+    "question": "What is the dot product of distinct orthonormal basis vectors?",
+    "options": [
+      "1",
+      "−1",
+      "0"
+    ],
+    "answer": 2,
+    "why": "Orthogonality means zero dot product.",
+    "objective": "Compute coordinates in an orthogonal basis and verify reconstruction.",
+    "misconception": "Orthogonal vectors need not have unit length.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "depth-reaction-order",
+    "title": "Reaction order and initial-rate inference",
+    "level": "Research",
+    "body": "A reaction-rate law describes how a measured rate depends on specified concentrations under a particular model and conditions. A simple empirical form is r=k[A]ᵐ[B]ⁿ, where the exponents are reaction orders. They are not automatically equal to stoichiometric coefficients; a proposed mechanism may imply a rate law, but empirical evidence is needed to evaluate it. The units of k depend on the total order and on the units used for concentration and rate. To infer an exponent from ideal initial-rate data, compare cases changing one concentration while holding other factors fixed. If doubling A at fixed B multiplies rate by four, the assumed power-law model gives 2ᵐ=4 and m=2. If doubling B at fixed A doubles rate, n=1. A third independent condition helps test the fitted relationship. This is a theoretical analysis of fictional rate measurements, not a procedure for preparing or conducting chemical reactions.",
+    "example": "Doubling A and quadrupling rate gives m=2.",
+    "task": "Find m and n. Determine k in the stipulated units. Predict the rate at A=2,B=3 and describe a needed independent check.",
+    "question": "If tripling B triples rate at fixed A, what is its inferred order?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "why": "3ⁿ=3 implies n=1.",
+    "objective": "Derive power-law orders from controlled hypothetical rate ratios.",
+    "misconception": "Reaction order does not generally follow directly from the balanced chemical equation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "depth-elastic-deformation",
+    "title": "Stress, strain and linear elastic models",
+    "level": "Research",
+    "body": "In a simplified uniform bar under axial loading, engineering stress is force F divided by the original cross-sectional area A. Engineering strain is change in length ΔL divided by original length L₀ and is dimensionless. In a uniaxial linear elastic idealization, stress σ=Eε, where E is Young's modulus. This relation describes a limited regime of reversible material response, not all possible loading conditions or material behavior. Geometry and boundary conditions affect whether the uniform approximation is appropriate. Combining the definitions yields ΔL=FL₀/(AE) within that idealized regime. For a fictional normalized bar with F=20, L₀=2, A=4 and E=1000 in consistent units, the extension is 0.01 length units. Doubling area at fixed force halves the predicted extension; doubling length doubles it. These proportionalities do not establish load capacity. Buckling, fracture, stress concentration, fatigue and nonlinearity are separate phenomena that the simplified equation does not represent.",
+    "example": "F=20,L₀=2,A=4,E=1000 gives ΔL=0.01.",
+    "task": "Calculate stress and strain for the first bar. Calculate extension for both bars. Explain why no safety conclusion follows.",
+    "question": "What quantity is dimensionless?",
+    "options": [
+      "Stress",
+      "Strain",
+      "Young's modulus"
+    ],
+    "answer": 1,
+    "why": "Strain is a ratio of lengths.",
+    "objective": "Calculate stress and strain and explain the limits of linear elastic predictions.",
+    "misconception": "A small calculated elastic extension does not certify a structure as safe.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "depth-collective-ranking",
+    "title": "Collective preference cycles and social choice",
+    "level": "Research",
+    "body": "An individual's ranking of alternatives can be complete and transitive while pairwise majority aggregation across individuals produces a cycle. Consider three fictional voters choosing among A, B and C. Voter one ranks A above B above C; voter two ranks B above C above A; voter three ranks C above A above B. Each individual ranking is internally consistent. A collective comparison applies a different decision rule, so its properties require separate analysis. Comparing A with B, voters one and three prefer A. Comparing B with C, voters one and two prefer B. Comparing C with A, voters two and three prefer C. The majority relation therefore cycles A over B over C over A. This does not mean every voting method fails or that actual voters are irrational. It shows that a particular aggregation rule need not produce a transitive collective ranking. Alternative rules make different normative and procedural trade-offs.",
+    "example": "A beats B, B beats C, and C beats A in the specified profile.",
+    "task": "Calculate the winner of each pairwise comparison. Calculate all three positional scores. Explain why choosing a tie-break or agenda rule involves additional procedural assumptions.",
+    "question": "What does the majority cycle demonstrate?",
+    "options": [
+      "All voters are irrational",
+      "Pairwise majority aggregation can be nontransitive",
+      "No collective decision is possible"
+    ],
+    "answer": 1,
+    "why": "The aggregation rule can generate a cycle despite individually transitive rankings.",
+    "objective": "Identify a majority cycle and distinguish individual preferences from collective rankings.",
+    "misconception": "Transitive individual rankings do not guarantee transitive pairwise majority outcomes.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "depth-topological-order",
+    "title": "Topological sorting and dependency constraints",
+    "level": "Research",
+    "body": "A directed graph represents ordered relationships as edges from one vertex to another. In a dependency graph an edge u→v can mean that u must precede v. A topological ordering is a list of all vertices in which every directed edge points from an earlier vertex to a later one. Such an ordering exists exactly when the finite directed graph is acyclic. Multiple valid orderings may exist, so an algorithm should not assume there is a unique schedule. Kahn's algorithm begins with the vertices of indegree zero, meaning no remaining incoming dependencies. Remove one such vertex, append it to the ordering, and decrement the indegrees of its outgoing neighbors. Repeat until all vertices are removed or no eligible vertex remains. If vertices remain with no zero-indegree vertex, the remaining graph contains a directed cycle. With adjacency lists and a suitable queue, each vertex and edge is processed a constant number of times, giving O(V+E) time.",
+    "example": "For A→C, B→C and C→D, both A,B,C,D and B,A,C,D are valid.",
+    "task": "Track initial indegrees and each removal. Verify the resulting order against every edge. Add D→A and explain what changes.",
+    "question": "Which vertex may Kahn's algorithm remove next?",
+    "options": [
+      "A remaining vertex of indegree zero",
+      "Any vertex of maximum indegree",
+      "Only a vertex with no outgoing edges"
+    ],
+    "answer": 0,
+    "why": "It has no remaining prerequisites.",
+    "objective": "Construct and verify a topological order or identify a cycle.",
+    "misconception": "A topological ordering is not necessarily unique or a shortest path.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "depth-thermal-conduction",
+    "title": "Thermal conduction and steady heat flux",
+    "level": "Research",
+    "body": "Thermal conduction transfers energy through a material in response to a temperature gradient. Fourier's law in one dimension writes heat flux q=−k dT/dx, with k the thermal conductivity. Heat flux is power per unit area, and the negative sign indicates transfer toward lower temperature. In a steady plane layer of uniform conductivity with fixed boundary temperatures and no internal heat generation, the temperature profile is linear under the idealized one-dimensional assumptions. For a layer of thickness L and area A, the magnitude of steady conductive power is kAΔT/L. It is convenient to define thermal resistance R=L/(kA), giving power ΔT/R. For two ideal layers in series with identical area and no contact resistance, the same steady power passes through both and their resistances add. The temperature difference across each is proportional to its resistance. This is a simplified transport model, not a complete building or equipment assessment.",
+    "example": "R₁=2,R₂=3 K/W and ΔT=10 K yield power 2 W.",
+    "task": "Calculate steady power. Calculate each layer's temperature drop and interface temperature from the hot side. Explain which assumptions would fail in transient heating.",
+    "question": "In a series steady-state model, what is the total thermal resistance?",
+    "options": [
+      "R₁R₂",
+      "R₁+R₂",
+      "R₁−R₂"
+    ],
+    "answer": 1,
+    "why": "The temperature drops add at common power.",
+    "objective": "Calculate steady conductive power and series thermal resistance.",
+    "misconception": "A higher conductivity does not necessarily mean a larger total heat transfer without considering geometry and boundary conditions.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "depth-diversity-index",
+    "title": "Species diversity and effective species numbers",
+    "level": "Research",
+    "body": "Species richness counts the distinct species recorded in a sample, while evenness concerns how abundance is distributed among them. Two communities can contain the same number of species but differ strongly in dominance. A probability-based diversity measure uses relative abundances pᵢ, which sum to one when the sampled individuals are classified consistently. Shannon diversity with natural logarithms is H=−Σpᵢln pᵢ, with a zero term interpreted by continuity. The effective number of equally abundant species is exp(H). Four equally abundant species give H=ln4 and effective number four. A community with proportions 0.7,0.1,0.1,0.1 has the same richness but H≈0.9404 and effective number approximately 2.56. The transformation helps interpret an index as the number of equally abundant species that would produce the same entropy. It is not a direct measure of ecological health or the value of any species.",
+    "example": "Equal proportions 0.25 give effective diversity four.",
+    "task": "Calculate proportions and richness for both. Compute Shannon diversity using natural logarithms. Compute effective diversity and explain a sampling limitation.",
+    "question": "Which community has maximum Shannon diversity among four species?",
+    "options": [
+      "All four equally abundant",
+      "One overwhelmingly dominant",
+      "Exactly one species present"
+    ],
+    "answer": 0,
+    "why": "Uniform relative abundance maximizes entropy for fixed richness.",
+    "objective": "Compare richness, evenness and effective diversity using synthetic abundances.",
+    "misconception": "Equal richness does not establish equal diversity or ecological condition.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "depth-sediment-budget",
+    "title": "Sediment continuity and channel storage",
+    "level": "Research",
+    "body": "A sediment budget tracks material entering, leaving and accumulating inside a specified control volume over a chosen period. If mass is conserved and all relevant source and sink terms are accounted for, change in stored mass equals inputs minus outputs. Erosion and deposition within the control volume redistribute material but do not create or destroy total sediment mass. Their effect on storage depends on whether the boundary is drawn around the whole system or just a particular compartment. For a fictional channel reach, upstream input is 120 mass units per day, tributary input 30 and downstream export 100. With no other sources or sinks, net storage increases by 50 per day. Over four days at constant rates the increase is 200 units. If the downstream export is only estimated, uncertainty in the difference can be large relative to the net change. A mass-balance residual indicates missing terms or measurement inconsistency, not automatically a specific transport mechanism.",
+    "example": "120+30−100=50 mass units per day.",
+    "task": "Calculate the predicted storage change. Find the residual measured minus predicted. Give two possible explanations without claiming a mechanism is established.",
+    "question": "Which term belongs in the storage equation?",
+    "options": [
+      "Input minus output",
+      "Input plus output regardless of direction",
+      "Output divided by input"
+    ],
+    "answer": 0,
+    "why": "Conservation uses signed boundary flows.",
+    "objective": "Construct a sediment control-volume balance and diagnose unexplained residuals.",
+    "misconception": "A change in storage does not uniquely identify where erosion or deposition occurred.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "depth-public-good",
+    "title": "Public goods and voluntary contribution incentives",
+    "level": "Research",
+    "body": "A pure public good is characterized by nonrival consumption and nonexcludability within a specified model. Nonrival means one person's use does not reduce the available benefit to others; nonexcludability means withholding access from noncontributors is infeasible or costly. These properties can make private willingness to contribute differ from the collective benefit of provision. Real goods often exhibit partial rivalry or excludability, so the categories describe modeled properties rather than fixed labels. Consider two fictional individuals each choosing whether to contribute one token. Each token contributed generates 0.75 token of benefit for each person. A contributor pays one token and receives 0.75 from their own contribution, so the private marginal net change is −0.25, holding the other person's choice fixed. The combined benefit of a contribution is 1.5 and its cost is one, a net gain of 0.5. This difference illustrates an incentive problem, not a claim about every actual participant's motivations.",
+    "example": "Private net −0.25 and collective net +0.5 per contribution.",
+    "task": "Find the private net change from contributing. Find the combined net change per contribution. Compare total net benefit when zero versus all three contribute.",
+    "question": "Which property means one person's use does not reduce another person's benefit?",
+    "options": [
+      "Nonrivalry",
+      "Excludability",
+      "Scarcity of every unit"
+    ],
+    "answer": 0,
+    "why": "Nonrival consumption permits shared benefit.",
+    "objective": "Distinguish private marginal incentive from collective surplus in a public-good model.",
+    "misconception": "A socially beneficial contribution need not be individually profitable under a given incentive structure.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "depth-difference-in-differences",
+    "title": "Difference-in-differences and comparison trends",
+    "level": "Research",
+    "body": "Difference-in-differences compares a change over time in a group exposed to an intervention with the change in a comparison group. In the simplest two-group, two-period setup, the estimate is (treated post minus treated pre) minus (comparison post minus comparison pre). The motivation is that a before–after change alone may include broader influences unrelated to the intervention. The method does not automatically remove every source of confounding, and its causal interpretation requires design assumptions. Suppose fictional treated group means are 50 before and 62 after, while comparison group means are 48 before and 55 after. The treated change is 12 and comparison change is 7, so the difference-in-differences contrast is 5. Under a suitable parallel-trends assumption for untreated potential outcomes, the comparison change approximates the treated group's counterfactual change. Without this assumption, the same arithmetic remains descriptive but need not identify an intervention effect.",
+    "example": "(62−50)−(55−48)=5.",
+    "task": "Compute both changes and the difference-in-differences contrast. Compare earlier pre-period trends. Explain why matching earlier changes cannot establish parallel counterfactual trends after treatment.",
+    "question": "Which assumption is central to the simple causal interpretation?",
+    "options": [
+      "The groups have exactly equal initial means",
+      "The untreated potential outcomes would follow parallel trends",
+      "The treatment group never changes"
+    ],
+    "answer": 1,
+    "why": "Parallel untreated trends support the counterfactual comparison.",
+    "objective": "Calculate a two-period difference-in-differences contrast and identify its causal assumptions.",
+    "misconception": "Subtracting a comparison trend does not prove causality without assumptions.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Counting and logical structure",
+  "systems": "Capacity, variability and service systems",
+  "quant": "Linear algebra and geometric reasoning",
+  "science": "Kinetics and model discrimination",
+  "build": "Material response and design limitations",
+  "human": "Institutions, preference aggregation and fairness",
+  "compute": "Graph algorithms and formal verification",
+  "physical": "Transport physics and conservation",
+  "bio": "Ecological measurement and interpretation",
+  "earth": "Earth surface transport and mass balances",
+  "economics": "Collective provision and institutional economics",
+  "research": "Quasi-experimental causal reasoning"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-disciplinary-depth',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original inquiry methods expansion; independent academic review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "inquiry-conditional-independence",
+    "title": "Conditional independence and evidence factorization",
+    "level": "Research",
+    "body": "Two events A and B are conditionally independent given C with positive probability when P(A∩B|C)=P(A|C)P(B|C). The condition matters: dependence can arise when a population combines distinct subgroups, even when events are independent within every subgroup. Conversely conditioning on a shared consequence can create an association. Independence is a property of the specified probability model and should not be confused with disjointness, which means two events cannot occur together. Consider two equally common fictional environments. In the first, events A and B independently have probability 0.8 each; in the second they independently have probability 0.2 each. The marginal probabilities of both events are 0.5, but the joint probability is (0.64+0.04)/2=0.34 rather than 0.25. They are conditionally independent within each environment but not marginally independent. Multiplying marginal probabilities would understate the chance of observing both in this mixture.",
+    "example": "Marginal P(A)=P(B)=0.5, joint 0.34.",
+    "task": "Compute each marginal probability. Compute the pooled joint probability. Compare with the marginal product and state what can be concluded.",
+    "question": "What is P(A∩B|C) under conditional independence?",
+    "options": [
+      "P(A|C)+P(B|C)",
+      "P(A|C)P(B|C)",
+      "Always zero"
+    ],
+    "answer": 1,
+    "why": "Conditional independence factorizes the conditional joint probability.",
+    "objective": "Distinguish conditional from marginal independence through explicit factorization.",
+    "misconception": "Independence within groups does not imply independence after pooling groups.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "inquiry-competing-time-scales",
+    "title": "Competing time scales and coupled relaxation",
+    "level": "Research",
+    "body": "A system can approach equilibrium through several mechanisms operating at different characteristic rates. Consider two independent deviations x and y satisfying dx/dt=−ax and dy/dt=−by, where both rates are positive and have units of inverse time. Each deviation decays exponentially, x(t)=x₀e^(−at) and y(t)=y₀e^(−bt). The time constants are 1/a and 1/b. A single measured total can conceal these different contributions, so interpreting one observed decay rate requires a model of the components. Take x₀=y₀=1, a=2 and b=0.2 per time unit. At t=1, x≈0.1353 while y≈0.8187. Their sum is about 0.954, not the result of simply averaging the two rate constants. At late times the slower component dominates this particular positive sum. If initial amplitudes or measurement signs differ, cancellation or different apparent behavior can occur. Time-scale separation is an approximation with a stated range of validity, not a guarantee that fast components are always irrelevant.",
+    "example": "Rates 2 and 0.2 give time constants 0.5 and 5.",
+    "task": "Calculate time constants. Calculate x,y and total at t=4. Identify the dominant component and state why the approximation is conditional.",
+    "question": "Which rate has the larger time constant?",
+    "options": [
+      "2 per unit time",
+      "0.2 per unit time",
+      "Both equal"
+    ],
+    "answer": 1,
+    "why": "Time constant is the reciprocal of the positive decay rate.",
+    "objective": "Compare exponential time constants and explain when a slow component dominates.",
+    "misconception": "A sum of exponentials is generally not one exponential with the average rate.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "inquiry-covariance-correlation",
+    "title": "Covariance, correlation and linear dependence",
+    "level": "Research",
+    "body": "Covariance measures the average product of two centered deviations. In a finite equally weighted population, cov(X,Y)=Σ(xᵢ−μx)(yᵢ−μy)/n. A positive value means large values tend to occur together in this centered product sense, while a negative value indicates opposite signs tend to occur together. Covariance has units equal to the product of the variables' units. Correlation standardizes it by dividing by both positive standard deviations, producing a dimensionless measure between −1 and 1. For x=(1,2,3), y=(2,4,6), the centered vectors are (−1,0,1) and (−2,0,2). Their population covariance is 4/3; their standard deviations are √(2/3) and √(8/3), giving correlation one. Adding a constant to a variable does not alter centered deviations. Multiplying one variable by a negative constant reverses the correlation sign. Zero correlation does not imply independence in general, because nonlinear dependence can leave the centered product average equal to zero.",
+    "example": "x=(−1,0,1), y=x² gives covariance zero.",
+    "task": "Compute both means. Compute population covariance. Explain why independence does not follow.",
+    "question": "What happens to correlation when one nonconstant variable is multiplied by −2?",
+    "options": [
+      "Its sign reverses",
+      "It doubles",
+      "It becomes zero"
+    ],
+    "answer": 0,
+    "why": "Standardization removes magnitude scaling, while the negative multiplier reverses the sign.",
+    "objective": "Calculate and interpret population covariance and correlation, including nonlinear counterexamples.",
+    "misconception": "Zero correlation does not generally establish independence.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "inquiry-gibbs-equilibrium",
+    "title": "Gibbs energy and reaction equilibrium",
+    "level": "Research",
+    "body": "At fixed temperature and pressure, the Gibbs energy G=H−TS is a thermodynamic potential. For a specified chemical reaction, the reaction Gibbs energy describes how the system Gibbs energy changes with reaction extent under the relevant conditions. In a simple model it is ΔrG=ΔrG°+RT ln Q, where Q is the dimensionless reaction quotient built from activities. The standard change and actual change are distinct: actual composition influences the thermodynamic driving force. At equilibrium under the stated assumptions, ΔrG=0 and Q=K, so ΔrG°=−RT ln K. Substituting gives ΔrG=RT ln(Q/K). With positive absolute temperature, Q<K implies negative reaction Gibbs energy for the forward direction, while Q>K implies positive. This predicts thermodynamic tendency in the represented model, not speed, practical yield under every condition or safety. Activities and reaction definitions must be consistent; this is a paper-only calculation.",
+    "example": "Q/K=0.5 gives ΔrG/(RT)=ln(0.5)≈−0.693.",
+    "task": "Calculate the three normalized Gibbs energy changes. Classify forward, equilibrium and reverse tendencies. Explain why the result does not specify reaction speed.",
+    "question": "What is ΔrG when Q=K?",
+    "options": [
+      "RT",
+      "Zero",
+      "Always positive"
+    ],
+    "answer": 1,
+    "why": "The logarithm of one is zero.",
+    "objective": "Relate a reaction quotient to equilibrium through the sign of Gibbs energy.",
+    "misconception": "Thermodynamic favorability is not a guarantee of rapid reaction or safe operation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "inquiry-fault-tree-common-cause",
+    "title": "Fault trees and common-cause failure",
+    "level": "Research",
+    "body": "A fault tree describes combinations of modeled events that lead to an undesired system condition. An OR gate means at least one input event suffices, while an AND gate requires all its inputs. For independent events with probabilities p and q over the same specified mission, the probability of their AND is pq and their OR is p+q−pq. These formulas are not valid substitutions for dependence analysis: common environmental or shared resource failures can affect several components simultaneously. Suppose two redundant virtual modules fail independently with conditional probability 0.1 when a shared resource is available. A separate common-cause event with probability 0.02 disables both modules. If that event does not occur, redundancy fails only when both modules independently fail, giving total failure probability 0.02+0.98×0.01=0.0298. The naive value 0.01 omits the shared dependency. This is a stipulated mission model, not a real reliability certification, and the assumptions must be documented.",
+    "example": "Common-cause probability 0.02 yields total modeled failure 0.0298.",
+    "task": "Calculate the conditional redundant failure probability. Combine with the shared event. Compare with ignoring the shared event and explain the limitation.",
+    "question": "For independent p=0.1 and q=0.2, what is their AND probability?",
+    "options": [
+      "0.3",
+      "0.02",
+      "0.28"
+    ],
+    "answer": 1,
+    "why": "The joint probability is the product under independence.",
+    "objective": "Calculate fault-tree event probabilities with an explicit common-cause term.",
+    "misconception": "Redundancy does not automatically eliminate shared failure mechanisms.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "inquiry-virtue-practical-wisdom",
+    "title": "Virtue ethics and practical wisdom",
+    "level": "Research",
+    "body": "Virtue ethics evaluates action partly through the qualities of character and judgment involved in living well. In an Aristotelian framework, practical wisdom concerns deliberating well about what to do in particular circumstances. It is not merely technical skill at selecting effective means, because the worth of the ends and the morally relevant features of a situation also matter. Virtues are cultivated dispositions rather than single isolated performances, and their application cannot always be reduced to a mechanical rule. Consider a fictional team member who discovers an error in a shared report. Honesty supports acknowledging it; courage may be needed when disclosure is uncomfortable; care suggests explaining the error without needless humiliation. A virtuous response is not simply the arithmetic midpoint between silence and maximal disclosure. It requires attention to responsibilities, foreseeable effects and the people involved. Other ethical frameworks may justify similar actions through duties or consequences, but their reasoning need not be identical.",
+    "example": "Correction can be honest, responsible and considerate without concealing the error.",
+    "task": "Identify relevant virtues and competing considerations. Compare private correction before publication with knowingly leaving the error. Describe a changed circumstance that could require a different response.",
+    "question": "What is practical wisdom chiefly concerned with?",
+    "options": [
+      "Deliberating well about action in concrete circumstances",
+      "Maximizing a numerical score only",
+      "Following every impulse"
+    ],
+    "answer": 0,
+    "why": "Practical wisdom concerns good judgment about action and ends.",
+    "objective": "Explain how practical wisdom integrates character, circumstances and ethical reasons.",
+    "misconception": "Virtue is not a fixed numerical midpoint or a single successful act.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "inquiry-prefix-codes",
+    "title": "Prefix codes and uniquely decodable representation",
+    "level": "Research",
+    "body": "A binary prefix code assigns a finite bit string to each symbol so that no assigned codeword is a prefix of another. This property permits immediate decoding by traversing a binary tree from the root until a leaf is reached, then returning to the root for the next symbol. Without a prefix condition, some codes may still be uniquely decodable, but immediate parsing is not guaranteed. Code validity must be checked separately from expected length and actual implementation overhead. Consider symbols A,B,C with probabilities 0.5,0.25,0.25 and codewords 0,10,11. Expected length is 0.5×1+0.25×2+0.25×2=1.5 bits. Its entropy is also 1.5 bits for this particular source, so it attains the usual lower bound. Encoding ABC produces 01011, which can be parsed unambiguously as 0|10|11. Changing probabilities can make the same code less efficient; finite encoded files also require information about codebook and framing.",
+    "example": "A=0,B=10,C=11 gives ABC=01011.",
+    "task": "Check that the code is prefix-free. Decode the received bits. Calculate expected code length.",
+    "question": "Which proposed code is prefix-free?",
+    "options": [
+      "0,01,1",
+      "0,10,11",
+      "1,11,111"
+    ],
+    "answer": 1,
+    "why": "No member of the second set begins another member.",
+    "objective": "Check prefix validity, decode strings and calculate expected code length.",
+    "misconception": "A code with short individual words is not automatically prefix-free.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "inquiry-polarization-intensity",
+    "title": "Polarization and Malus's law",
+    "level": "Research",
+    "body": "Linear polarization describes a transverse electromagnetic wave whose electric field oscillates along a fixed direction in an ideal description. An ideal linear polarizer transmits the electric-field component along its transmission axis. For linearly polarized incident light at angle θ to that axis, the transmitted field amplitude is proportional to cos θ. Intensity is proportional to squared amplitude under the same propagation conditions, leading to Malus's law I=I₀ cos²θ for an ideal analyzer. At θ=0 degrees, ideal transmission equals incident intensity; at 90 degrees it is zero. At 60 degrees, cos θ=0.5, so transmitted intensity is one quarter of the incident value, not one half. An ideal first polarizer applied to unpolarized light transmits half on average under the standard isotropic polarization assumption. Subsequent polarizers act on the newly polarized transmitted light. Actual components have imperfect extinction and losses, so this mathematical law is a reference model.",
+    "example": "At 60°, I/I₀=cos²60°=1/4.",
+    "task": "Calculate all four transmitted intensities. Explain the difference between amplitude and intensity. Insert an ideal 45° polarizer between aligned input and a 90° analyzer; calculate final intensity.",
+    "question": "At 45°, what is the ideal transmitted intensity fraction?",
+    "options": [
+      "0.5",
+      "√2/2",
+      "0.25"
+    ],
+    "answer": 0,
+    "why": "Squaring cos 45° gives one half.",
+    "objective": "Compute ideal polarization intensity and distinguish field amplitude from intensity.",
+    "misconception": "Intensity does not generally scale linearly with the projected electric-field amplitude.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "inquiry-osmotic-potential",
+    "title": "Osmosis and water potential",
+    "level": "Research",
+    "body": "Osmosis describes net movement of solvent across a selectively permeable boundary in response to differences in solvent chemical potential. For dilute aqueous systems, an idealized water potential combines a pressure contribution and a negative solute contribution. At the same temperature, adding impermeant dissolved solute can lower water potential relative to pure water. Water tends to move from higher to lower water potential through a suitable membrane, while pressure differences can oppose that tendency. In a simple ideal dilute model with negligible gravitational terms, the solute contribution is approximately −iCRT, where i describes the effective number of dissolved particles per formula unit, C is concentration and T absolute temperature. The pressure contribution can offset this term. A fictional pair of compartments has water potentials −0.2 and −0.5 in the same units; the initial tendency is from −0.2 toward −0.5 if the membrane permits water and the assumptions hold. This is not a description of every biological membrane.",
+    "example": "Water potential −0.2 is higher than −0.5.",
+    "task": "Calculate both total potentials. Determine the modeled initial direction. Find the pressure contribution in A that equalizes potentials.",
+    "question": "When total water potentials are equal, what is the ideal net tendency?",
+    "options": [
+      "Always toward the more concentrated side",
+      "No net water flow under the stated model",
+      "Always outward from both compartments"
+    ],
+    "answer": 1,
+    "why": "Equal water potentials remove the modeled driving gradient.",
+    "objective": "Determine the direction of ideal water movement from combined pressure and solute contributions.",
+    "misconception": "Water movement cannot always be predicted from solute concentration alone.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "inquiry-radiative-forcing-response",
+    "title": "Radiative imbalance and climate response time",
+    "level": "Research",
+    "body": "A global energy-balance model represents temperature response through a simplified energy budget. Let T be a temperature anomaly, F a prescribed radiative forcing, λ a positive restoring coefficient and C an effective heat capacity per unit area. The linear model C dT/dt=F−λT describes storage of energy when forcing exceeds the modeled increase in outgoing flux. Its parameters summarize processes rather than resolve geographical variation, atmospheric circulation or ocean layers. For constant F and initial T=0, the model solution is T(t)=F/λ[1−exp(−λt/C)]. The equilibrium anomaly is F/λ and the characteristic time is C/λ. A hypothetical forcing of 2 W/m² and restoring coefficient 1 W/(m² K) give equilibrium 2 K. After one time constant the model reaches about 1.264 K. Increasing effective heat capacity delays the approach without changing equilibrium in this model, whereas changing λ alters both quantities.",
+    "example": "F=2,λ=1 gives equilibrium 2 K; at one τ the anomaly is ≈1.264 K.",
+    "task": "Find equilibrium anomaly for both. Calculate time constants. Compare anomalies at t=2 in each model.",
+    "question": "Which parameter determines equilibrium together with F in this model?",
+    "options": [
+      "C only",
+      "λ",
+      "Time alone"
+    ],
+    "answer": 1,
+    "why": "The stationary condition is F=λT.",
+    "objective": "Distinguish modeled equilibrium warming from transient response and effective heat capacity.",
+    "misconception": "A slower initial response does not necessarily imply a smaller modeled equilibrium change.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "inquiry-monopoly-markup",
+    "title": "Monopoly output and marginal revenue",
+    "level": "Research",
+    "body": "A simple single-price monopoly model represents a seller facing a downward-sloping demand curve. Revenue is price times quantity, so increasing quantity can lower the price received on earlier units. Marginal revenue is the derivative of total revenue with respect to quantity, not generally the demand price. If price is P(q)=a−bq with b positive, total revenue is aq−bq² and marginal revenue is a−2bq. With constant marginal cost c and no additional binding constraint, an interior profit maximum satisfies a−2bq=c, giving q=(a−c)/(2b) when a>c. The competitive benchmark under the same simplified assumptions satisfies price equal to marginal cost, q=(a−c)/b. For a=20,b=1,c=4, monopoly output is 8 with price 12, while the benchmark quantity is 16 with price 4. These are stipulated model outcomes, not a forecast for actual firms or an assessment of market legality.",
+    "example": "P=20−q implies MR=20−2q.",
+    "task": "Calculate monopoly output and price. Calculate the competitive benchmark quantity. Find the triangular modeled welfare loss.",
+    "question": "For P=30−2q, what is marginal revenue?",
+    "options": [
+      "30−4q",
+      "30−2q",
+      "30q−2q²"
+    ],
+    "answer": 0,
+    "why": "Differentiate total revenue 30q−2q².",
+    "objective": "Derive linear-demand marginal revenue and compare ideal output benchmarks.",
+    "misconception": "Marginal revenue is not equal to price for a downward-sloping single-price demand curve.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "inquiry-interrater-agreement",
+    "title": "Inter-rater agreement and chance correction",
+    "level": "Research",
+    "body": "When two raters classify the same units into categories, observed agreement is the proportion of units receiving the same label. This proportion can be high when a category is overwhelmingly common, even if the raters' classifications provide little independent information. Cohen's kappa compares observed agreement with an expected agreement calculated from the raters' marginal label frequencies under an independent-assignment reference model. For two categories, κ=(pₒ−pₑ)/(1−pₑ), when the denominator is positive. Suppose two fictional raters classify 100 items: both say positive for 40, both negative for 40, and disagree in each direction for 10. Observed agreement is 0.8. Each rater uses positive and negative labels equally, giving expected agreement 0.5²+0.5²=0.5. Kappa is (0.8−0.5)/(1−0.5)=0.6. Agreement is not validity; both raters may apply the same mistaken rule. Category prevalence, design and ambiguity affect interpretation.",
+    "example": "80% observed, 50% chance-reference agreement gives κ=0.6.",
+    "task": "Calculate observed agreement and both marginal positive rates. Compute expected agreement from marginal rates. Calculate kappa and identify a validity limitation.",
+    "question": "When pₒ equals pₑ and pₑ<1, what is kappa?",
+    "options": [
+      "1",
+      "0",
+      "Undefined in all cases"
+    ],
+    "answer": 1,
+    "why": "The numerator is zero and the denominator is positive.",
+    "objective": "Calculate observed and chance-reference agreement and distinguish reliability from validity.",
+    "misconception": "High agreement between raters does not prove accurate classification.",
+    "review": "original; independent review pending"
+  }
+],names={
+  "reason": "Dependence and probabilistic inference",
+  "systems": "Dynamic response and model reduction",
+  "quant": "Multivariate statistical structure",
+  "science": "Thermodynamic driving forces",
+  "build": "Reliability logic and dependency auditing",
+  "human": "Character, judgment and ethical deliberation",
+  "compute": "Algorithms and information representation",
+  "physical": "Wave orientation and optical measurement",
+  "bio": "Membrane transport and thermodynamic gradients",
+  "earth": "Climate dynamics and energy storage",
+  "economics": "Market structure and welfare benchmarks",
+  "research": "Measurement reliability and coding protocols"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-inquiry-methods',title:names[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

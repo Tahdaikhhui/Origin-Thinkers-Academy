@@ -1093,3 +1093,129 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Under the sharp null, outcomes remain fixed while assignment labels vary."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "depth-inclusion-exclusion": {
+    "scene": "A fictional library report counts learners in three overlapping study groups.",
+    "prompt": "Why might the sum of the group totals exceed the number of people?",
+    "reveal": "One person can belong to several groups; inclusion–exclusion counts each union member once."
+  },
+  "depth-queue-utilization": {
+    "scene": "A hypothetical help desk has an average service rate only slightly above its arrival rate.",
+    "prompt": "Does a modest increase in demand necessarily produce a modest increase in waiting?",
+    "reveal": "No. The ideal M/M/1 delay increases nonlinearly as utilization approaches one."
+  },
+  "depth-orthogonal-basis": {
+    "scene": "A fictional data representation rotates its coordinate axes without changing the underlying vector.",
+    "prompt": "Can the coordinates change while the vector remains the same?",
+    "reveal": "Yes. A basis changes the representation, not the underlying geometric vector."
+  },
+  "depth-reaction-order": {
+    "scene": "A fictional initial-rate table contains three concentration combinations.",
+    "prompt": "What does a fourfold rate increase after doubling one concentration imply in the stipulated power-law model?",
+    "reveal": "It implies second order in that concentration if other factors are fixed."
+  },
+  "depth-elastic-deformation": {
+    "scene": "A virtual bar is compared with a second bar of twice the cross-sectional area.",
+    "prompt": "What happens to its ideal extension if all other modeled quantities remain fixed?",
+    "reveal": "It halves according to FL₀/(AE)."
+  },
+  "depth-collective-ranking": {
+    "scene": "A fictional three-person committee has three consistent but different rankings.",
+    "prompt": "Can majority preference be cyclic?",
+    "reveal": "Yes, each pairwise comparison can have a different majority coalition."
+  },
+  "depth-topological-order": {
+    "scene": "A fictional project has tasks with prerequisite relationships.",
+    "prompt": "What indicates that no dependency-respecting ordering exists?",
+    "reveal": "A directed cycle makes it impossible to place every prerequisite before its dependent."
+  },
+  "depth-thermal-conduction": {
+    "scene": "A hypothetical two-layer slab has one layer with twice the thermal resistance of the other.",
+    "prompt": "Which layer has the larger temperature drop under steady ideal heat flow?",
+    "reveal": "The layer with twice the resistance has twice the temperature drop."
+  },
+  "depth-diversity-index": {
+    "scene": "Two fictional survey plots each contain four species, but one is strongly dominated by a single species.",
+    "prompt": "Does equal richness require equal Shannon diversity?",
+    "reveal": "No. The distribution of relative abundances changes the index."
+  },
+  "depth-sediment-budget": {
+    "scene": "A virtual river reach receives more sediment than is exported during a stipulated interval.",
+    "prompt": "What must happen to stored sediment if all boundary terms are complete?",
+    "reveal": "Its mass increases by the difference between inflow and outflow."
+  },
+  "depth-public-good": {
+    "scene": "Two fictional participants benefit from a shared resource regardless of who contributes.",
+    "prompt": "Can each prefer not to contribute even when joint contribution raises combined welfare?",
+    "reveal": "Yes, if private benefit is below individual cost but total benefit exceeds it."
+  },
+  "depth-difference-in-differences": {
+    "scene": "A fictional program is introduced while both participating and comparison groups improve.",
+    "prompt": "How can the comparison trend change the estimated contrast?",
+    "reveal": "Subtract its improvement from the treated group's improvement."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "inquiry-conditional-independence": {
+    "scene": "A synthetic archive pools reports from two environments with different event rates.",
+    "prompt": "Can independent observations within each environment become associated when pooled?",
+    "reveal": "Yes. Mixing environments changes marginal joint probabilities."
+  },
+  "inquiry-competing-time-scales": {
+    "scene": "A fictional sensor combines fast and slow relaxing signals.",
+    "prompt": "Which component tends to persist longer?",
+    "reveal": "The one with the larger time constant, assuming a nonzero initial contribution."
+  },
+  "inquiry-covariance-correlation": {
+    "scene": "A virtual dataset has perfectly symmetric curved dependence.",
+    "prompt": "Can the linear correlation be zero even when one variable determines the other?",
+    "reveal": "Yes. A symmetric nonlinear relation can have zero covariance."
+  },
+  "inquiry-gibbs-equilibrium": {
+    "scene": "A fictional reversible reaction has a quotient below its equilibrium constant.",
+    "prompt": "What does the sign of its reaction Gibbs energy indicate?",
+    "reveal": "The modeled forward direction lowers Gibbs energy under the stated conditions."
+  },
+  "inquiry-fault-tree-common-cause": {
+    "scene": "A virtual redundant service relies on a single common resource.",
+    "prompt": "Does duplicating modules remove the shared resource's failure contribution?",
+    "reveal": "No. Both modules can still be disabled by the shared event."
+  },
+  "inquiry-virtue-practical-wisdom": {
+    "scene": "A fictional student discovers a collaborator's mistake shortly before a presentation.",
+    "prompt": "Why might honest correction require judgment rather than automatic public criticism?",
+    "reveal": "The duty to correct, effects on others and context all matter."
+  },
+  "inquiry-prefix-codes": {
+    "scene": "A virtual archive encodes several symbols using variable-length bit strings.",
+    "prompt": "Why must the decoder know where each codeword ends?",
+    "reveal": "Prefix-free codewords permit immediate parsing without guessing boundaries."
+  },
+  "inquiry-polarization-intensity": {
+    "scene": "A virtual optical analyzer rotates relative to a linearly polarized incident wave.",
+    "prompt": "Does halving the field amplitude halve the intensity?",
+    "reveal": "No; under the ideal relation intensity falls to one quarter."
+  },
+  "inquiry-osmotic-potential": {
+    "scene": "A virtual membrane separates two compartments with different solute and pressure contributions.",
+    "prompt": "Can pressure reverse the tendency suggested by solute concentration?",
+    "reveal": "Yes. The total water potential, not the solute term alone, determines the modeled tendency."
+  },
+  "inquiry-radiative-forcing-response": {
+    "scene": "A fictional climate model doubles effective heat capacity at unchanged forcing and restoring coefficient.",
+    "prompt": "Does its final equilibrium anomaly change?",
+    "reveal": "No; the time constant doubles while equilibrium remains F/λ."
+  },
+  "inquiry-monopoly-markup": {
+    "scene": "A fictional single-price seller lowers price to increase sales.",
+    "prompt": "Why does marginal revenue differ from the price of the extra unit?",
+    "reveal": "The lower price also applies to earlier units in the stipulated single-price model."
+  },
+  "inquiry-interrater-agreement": {
+    "scene": "Two fictional coders label the same records and use similar category proportions.",
+    "prompt": "Does their agreement alone establish the labels are correct?",
+    "reveal": "No. Shared errors or unclear definitions can produce agreement without validity."
+  }
+});

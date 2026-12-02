@@ -830,3 +830,273 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "A p-value is not the posterior probability that the null hypothesis holds."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:depth-inclusion-exclusion": {
+    "goal": "Distinguish inclusive disjunction from mutually exclusive categories and audit overlapping counts.",
+    "steps": [
+      "Calculate the union size.",
+      "Calculate how many members belong to A only.",
+      "Explain why the triple intersection is added back."
+    ],
+    "transfer": "Calculate how many learners are in exactly two groups.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Adding category counts is valid only when their overlaps are appropriately accounted for."
+  },
+  "advanced:depth-queue-utilization": {
+    "goal": "Calculate utilization and distinguish queue delay from total system time under stated assumptions.",
+    "steps": [
+      "Calculate each utilization.",
+      "Find total mean time and mean queue wait for each.",
+      "Explain why the formula does not apply at λ=15."
+    ],
+    "transfer": "Compare λ=10 with service capacities 15 and 20 per hour.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Spare average capacity does not guarantee negligible waiting."
+  },
+  "advanced:depth-orthogonal-basis": {
+    "goal": "Compute coordinates in an orthogonal basis and verify reconstruction.",
+    "steps": [
+      "Verify orthogonality.",
+      "Compute the two expansion coefficients.",
+      "Reconstruct v and compare its squared norm with coefficient contributions."
+    ],
+    "transfer": "Normalize u and w and recompute the coordinates of v.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Orthogonal vectors need not have unit length."
+  },
+  "advanced:depth-reaction-order": {
+    "goal": "Derive power-law orders from controlled hypothetical rate ratios.",
+    "steps": [
+      "Find m and n.",
+      "Determine k in the stipulated units.",
+      "Predict the rate at A=2,B=3 and describe a needed independent check."
+    ],
+    "transfer": "Explain how changing temperature across rows could confound inference of reaction order.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Reaction order does not generally follow directly from the balanced chemical equation."
+  },
+  "advanced:depth-elastic-deformation": {
+    "goal": "Calculate stress and strain and explain the limits of linear elastic predictions.",
+    "steps": [
+      "Calculate stress and strain for the first bar.",
+      "Calculate extension for both bars.",
+      "Explain why no safety conclusion follows."
+    ],
+    "transfer": "Find how the extension changes if both length and area double.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A small calculated elastic extension does not certify a structure as safe."
+  },
+  "advanced:depth-collective-ranking": {
+    "goal": "Identify a majority cycle and distinguish individual preferences from collective rankings.",
+    "steps": [
+      "Calculate the winner of each pairwise comparison.",
+      "Calculate all three positional scores.",
+      "Explain why choosing a tie-break or agenda rule involves additional procedural assumptions."
+    ],
+    "transfer": "Replace voter 3's ranking with A>C>B and recompute pairwise results.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Transitive individual rankings do not guarantee transitive pairwise majority outcomes."
+  },
+  "advanced:depth-topological-order": {
+    "goal": "Construct and verify a topological order or identify a cycle.",
+    "steps": [
+      "Track initial indegrees and each removal.",
+      "Verify the resulting order against every edge.",
+      "Add D→A and explain what changes."
+    ],
+    "transfer": "Find a second valid ordering for the original graph using a different tie rule.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A topological ordering is not necessarily unique or a shortest path."
+  },
+  "advanced:depth-thermal-conduction": {
+    "goal": "Calculate steady conductive power and series thermal resistance.",
+    "steps": [
+      "Calculate steady power.",
+      "Calculate each layer's temperature drop and interface temperature from the hot side.",
+      "Explain which assumptions would fail in transient heating."
+    ],
+    "transfer": "Double both layer resistances and compare steady power.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A higher conductivity does not necessarily mean a larger total heat transfer without considering geometry and boundary conditions."
+  },
+  "advanced:depth-diversity-index": {
+    "goal": "Compare richness, evenness and effective diversity using synthetic abundances.",
+    "steps": [
+      "Calculate proportions and richness for both.",
+      "Compute Shannon diversity using natural logarithms.",
+      "Compute effective diversity and explain a sampling limitation."
+    ],
+    "transfer": "Compare two samples with identical relative abundances but different total counts.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Equal richness does not establish equal diversity or ecological condition."
+  },
+  "advanced:depth-sediment-budget": {
+    "goal": "Construct a sediment control-volume balance and diagnose unexplained residuals.",
+    "steps": [
+      "Calculate the predicted storage change.",
+      "Find the residual measured minus predicted.",
+      "Give two possible explanations without claiming a mechanism is established."
+    ],
+    "transfer": "Compute four-day storage change if output drops to 90 after the first day.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A change in storage does not uniquely identify where erosion or deposition occurred."
+  },
+  "advanced:depth-public-good": {
+    "goal": "Distinguish private marginal incentive from collective surplus in a public-good model.",
+    "steps": [
+      "Find the private net change from contributing.",
+      "Find the combined net change per contribution.",
+      "Compare total net benefit when zero versus all three contribute."
+    ],
+    "transfer": "Find the per-person benefit threshold at which a contribution breaks even privately.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "A socially beneficial contribution need not be individually profitable under a given incentive structure."
+  },
+  "advanced:depth-difference-in-differences": {
+    "goal": "Calculate a two-period difference-in-differences contrast and identify its causal assumptions.",
+    "steps": [
+      "Compute both changes and the difference-in-differences contrast.",
+      "Compare earlier pre-period trends.",
+      "Explain why matching earlier changes cannot establish parallel counterfactual trends after treatment."
+    ],
+    "transfer": "Recompute if the comparison post mean is 62 and interpret the descriptive contrast.",
+    "criteria": "Show your calculations or reasoning, verify the result independently, and explain the assumptions and limits of the conclusion.",
+    "hint": "Subtracting a comparison trend does not prove causality without assumptions."
+  }
+});
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:inquiry-conditional-independence": {
+    "goal": "Distinguish conditional from marginal independence through explicit factorization.",
+    "steps": [
+      "Compute each marginal probability.",
+      "Compute the pooled joint probability.",
+      "Compare with the marginal product and state what can be concluded."
+    ],
+    "transfer": "Repeat when both strata have event probability 0.6 and explain the difference.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Independence within groups does not imply independence after pooling groups."
+  },
+  "advanced:inquiry-competing-time-scales": {
+    "goal": "Compare exponential time constants and explain when a slow component dominates.",
+    "steps": [
+      "Calculate time constants.",
+      "Calculate x,y and total at t=4.",
+      "Identify the dominant component and state why the approximation is conditional."
+    ],
+    "transfer": "Find the time at which x and y become equal for these initial values and rates.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "A sum of exponentials is generally not one exponential with the average rate."
+  },
+  "advanced:inquiry-covariance-correlation": {
+    "goal": "Calculate and interpret population covariance and correlation, including nonlinear counterexamples.",
+    "steps": [
+      "Compute both means.",
+      "Compute population covariance.",
+      "Explain why independence does not follow."
+    ],
+    "transfer": "Replace y with −3x+5 and compute the resulting correlation.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Zero correlation does not generally establish independence."
+  },
+  "advanced:inquiry-gibbs-equilibrium": {
+    "goal": "Relate a reaction quotient to equilibrium through the sign of Gibbs energy.",
+    "steps": [
+      "Calculate the three normalized Gibbs energy changes.",
+      "Classify forward, equilibrium and reverse tendencies.",
+      "Explain why the result does not specify reaction speed."
+    ],
+    "transfer": "Compare the magnitude of normalized Gibbs energy for reciprocal Q/K ratios.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Thermodynamic favorability is not a guarantee of rapid reaction or safe operation."
+  },
+  "advanced:inquiry-fault-tree-common-cause": {
+    "goal": "Calculate fault-tree event probabilities with an explicit common-cause term.",
+    "steps": [
+      "Calculate the conditional redundant failure probability.",
+      "Combine with the shared event.",
+      "Compare with ignoring the shared event and explain the limitation."
+    ],
+    "transfer": "Set the independent module probabilities to zero while preserving the shared event and interpret.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Redundancy does not automatically eliminate shared failure mechanisms."
+  },
+  "advanced:inquiry-virtue-practical-wisdom": {
+    "goal": "Explain how practical wisdom integrates character, circumstances and ethical reasons.",
+    "steps": [
+      "Identify relevant virtues and competing considerations.",
+      "Compare private correction before publication with knowingly leaving the error.",
+      "Describe a changed circumstance that could require a different response."
+    ],
+    "transfer": "Compare a virtue-based justification with a duty-based justification for correcting the same report.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Virtue is not a fixed numerical midpoint or a single successful act."
+  },
+  "advanced:inquiry-prefix-codes": {
+    "goal": "Check prefix validity, decode strings and calculate expected code length.",
+    "steps": [
+      "Check that the code is prefix-free.",
+      "Decode the received bits.",
+      "Calculate expected code length."
+    ],
+    "transfer": "Compute expected length when the four symbols instead have equal probability; compare with fixed two-bit coding.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "A code with short individual words is not automatically prefix-free."
+  },
+  "advanced:inquiry-polarization-intensity": {
+    "goal": "Compute ideal polarization intensity and distinguish field amplitude from intensity.",
+    "steps": [
+      "Calculate all four transmitted intensities.",
+      "Explain the difference between amplitude and intensity.",
+      "Insert an ideal 45° polarizer between aligned input and a 90° analyzer; calculate final intensity."
+    ],
+    "transfer": "Calculate ideal final intensity for unpolarized input through two ideal polarizers at a relative angle of 60°.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Intensity does not generally scale linearly with the projected electric-field amplitude."
+  },
+  "advanced:inquiry-osmotic-potential": {
+    "goal": "Determine the direction of ideal water movement from combined pressure and solute contributions.",
+    "steps": [
+      "Calculate both total potentials.",
+      "Determine the modeled initial direction.",
+      "Find the pressure contribution in A that equalizes potentials."
+    ],
+    "transfer": "Explain how permeability to a solute could change the long-run comparison.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Water movement cannot always be predicted from solute concentration alone."
+  },
+  "advanced:inquiry-radiative-forcing-response": {
+    "goal": "Distinguish modeled equilibrium warming from transient response and effective heat capacity.",
+    "steps": [
+      "Find equilibrium anomaly for both.",
+      "Calculate time constants.",
+      "Compare anomalies at t=2 in each model."
+    ],
+    "transfer": "Explain how doubling λ at fixed C and F changes equilibrium and time constant.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "A slower initial response does not necessarily imply a smaller modeled equilibrium change."
+  },
+  "advanced:inquiry-monopoly-markup": {
+    "goal": "Derive linear-demand marginal revenue and compare ideal output benchmarks.",
+    "steps": [
+      "Calculate monopoly output and price.",
+      "Calculate the competitive benchmark quantity.",
+      "Find the triangular modeled welfare loss."
+    ],
+    "transfer": "Compare benchmark outcomes when marginal cost rises to 10.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "Marginal revenue is not equal to price for a downward-sloping single-price demand curve."
+  },
+  "advanced:inquiry-interrater-agreement": {
+    "goal": "Calculate observed and chance-reference agreement and distinguish reliability from validity.",
+    "steps": [
+      "Calculate observed agreement and both marginal positive rates.",
+      "Compute expected agreement from marginal rates.",
+      "Calculate kappa and identify a validity limitation."
+    ],
+    "transfer": "Explain why kappa is undefined when both raters classify every item into the same single category.",
+    "criteria": "Show the reasoning, verify the answer independently, and identify model assumptions and interpretation limits.",
+    "hint": "High agreement between raters does not prove accurate classification."
+  }
+});
