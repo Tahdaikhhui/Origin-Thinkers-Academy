@@ -689,10 +689,14 @@ with TemporaryDirectory() as temp:
             page.get_by_role("link",name="Library",exact=True).click()
             page.get_by_label("Discipline").select_option("Ethics & Civilization")
             page.get_by_label("Search lessons").fill("cognitive")
+            assert "q=cognitive" in page.url and "domain=Ethics" in page.url
             expect(page.locator(".lesson-card .discipline-mark[data-discipline=human]").first).to_be_visible()
             page.locator(".lesson-card").first.click()
             expect(page.locator(".advanced-lesson-heading .discipline-mark[data-discipline=human]")).to_be_visible()
             page.get_by_role("button",name="Back to previous page").click()
+            expect(page.get_by_label("Search lessons")).to_have_value("cognitive")
+            expect(page.get_by_label("Discipline")).to_have_value("Ethics & Civilization")
+            page.reload()
             expect(page.get_by_label("Search lessons")).to_have_value("cognitive")
             expect(page.get_by_label("Discipline")).to_have_value("Ethics & Civilization")
             # Exercise every Advanced lesson while remote catalog delivery is unavailable.
