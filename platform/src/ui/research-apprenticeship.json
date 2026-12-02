@@ -1,0 +1,338 @@
+[
+  {
+    "id": "archive",
+    "lesson": "research-bayesian-evidence",
+    "title": "Evidence under competing explanations",
+    "brief": "An archive receives two reports about one marker. Determine whether the reports are independent and whether the stated evidence supports a bounded conclusion.",
+    "evidence": [
+      "Prior for unusual class: 0.10; marker probability under unusual class: 0.80; under ordinary class: 0.20.",
+      "Report B copies report A; contrast this with a genuinely independent marker with the same likelihood ratio.",
+      "Alternative archive prior: 0.50. All rates are hypothetical."
+    ],
+    "tasks": [
+      "Write competing hypotheses and the independence assumption before calculation.",
+      "Calculate odds and posterior for one marker, copied report and independent second marker. Include both priors.",
+      "Independently reconstruct the results using a hypothetical population of 1000 documents for one marker; compare with odds.",
+      "State what the evidence supports and what would be needed to authenticate an actual document.",
+      "Identify uncertainty in prior and likelihood assumptions and describe an ethical provenance check."
+    ],
+    "benchmarks": [
+      "One marker at prior 0.10 gives 4/13; copying does not change it; independent second marker gives 16/25.",
+      "At prior 0.50, probabilities are 0.80 and 16/17 after one and two independent markers.",
+      "The frequency representation gives 80 unusual and 180 ordinary marked documents, hence 80/260."
+    ],
+    "criteria": [
+      "Distinguishes copied and independent evidence",
+      "Calculations are traceable and agree across representations",
+      "Conclusion is conditional on hypothetical assumptions"
+    ]
+  },
+  {
+    "id": "feedback",
+    "lesson": "research-fixed-point-stability",
+    "title": "Stability, robustness and model verification",
+    "brief": "Compare simulated feedback rules using a prespecified acceptance threshold, then audit the limits of the conclusion.",
+    "evidence": [
+      "xₙ₊₁=10+a(xₙ−10); starts 6 and 14; a=0.6, −0.6, 1.2.",
+      "Acceptance: absolute deviation below 0.5 by step 8.",
+      "Additional nonlinear model F(x)=10+0.6(x−10)+0.2(x−10)²."
+    ],
+    "tasks": [
+      "State a prediction for each affine rule and the acceptance criterion.",
+      "Calculate signed deviations for steps 0–8 for both starts; compare with the laboratory.",
+      "Check e₈=4a⁸ for start 14; analyze F at x=10 and at x=14 without asserting global stability.",
+      "Choose a rule meeting the specified simulated criterion and explain alternation.",
+      "Describe why delays, saturation and nonlinear regions require further verification."
+    ],
+    "benchmarks": [
+      "At step 8, contraction cases have magnitude 4×0.6⁸≈0.0672; expansion has magnitude ≈17.20.",
+      "F'(10)=0.6, but F(14)=15.6, farther from ten than before.",
+      "The nonlinear example supports local rather than global analysis."
+    ],
+    "criteria": [
+      "Prespecified test applied consistently",
+      "Independent formula agrees with simulated values",
+      "Local versus global claims are distinguished"
+    ]
+  },
+  {
+    "id": "fit",
+    "lesson": "research-least-squares",
+    "title": "Model fit versus predictive validity",
+    "brief": "Use a small synthetic calibration dataset to derive a fitted slope, check an unseen point and explain a model failure.",
+    "evidence": [
+      "Training pairs (1,2), (2,3), (3,5); test pair (4,5).",
+      "Model y=bx; comparison slope 1.5; loss is sum of squared residuals.",
+      "The origin constraint is an assumption, not measured evidence."
+    ],
+    "tasks": [
+      "Specify objective, training/test split and permitted model.",
+      "Compute fitted slope and training residuals; compare with slope 1.5.",
+      "Check residual orthogonality and recompute squared loss independently.",
+      "Calculate test error for both slopes; distinguish training optimum from test performance.",
+      "Describe a more informative sample and an intercept alternative."
+    ],
+    "benchmarks": [
+      "b=23/14; training residuals 5/14, −4/14, 1/14; squared loss 3/14.",
+      "At b=1.5 training loss 0.5; at x=4 predictions are 46/7 and 6, so absolute errors are 11/7 and 1.",
+      "The training optimum is not the better predictor on this one test point."
+    ],
+    "criteria": [
+      "Correct objective and derivation",
+      "Independent residual check and held-out evaluation",
+      "No causal or generalization claim from four points"
+    ]
+  },
+  {
+    "id": "equilibrium",
+    "lesson": "research-buffer-equilibrium",
+    "title": "A chemical equilibrium sensitivity study",
+    "brief": "Investigate ideal acid-base ratios with paper-only calculations. No chemical preparation, handling or physical experiments are required.",
+    "evidence": [
+      "pKa=5; initial equal amounts a=0.10 or 0.20 mol.",
+      "Stipulated conversion c=0, 0.01, 0.02, 0.04 mol from base to acid.",
+      "Approximation pH=5+log₁₀[(a−c)/(a+c)]."
+    ],
+    "tasks": [
+      "Predict which hypothetical reservoir changes less and define the allowed range.",
+      "Tabulate the two ratios and pH values at every conversion.",
+      "Verify conserved total 2a and reproduce one logarithm using the equilibrium relation.",
+      "Interpret sensitivity at equal initial pH and different total amounts.",
+      "Explain depletion, activity corrections and why actual safety or pH cannot be inferred."
+    ],
+    "benchmarks": [
+      "At c=0.02, a=0.10 predicts ≈4.824 and a=0.20 predicts ≈4.913.",
+      "Both totals are conserved under the stipulated conversion; c<a keeps the ratio positive.",
+      "At c=0 both predict pH 5; when a component is depleted the model is unsuitable."
+    ],
+    "criteria": [
+      "Mass balance and logarithms are correct",
+      "Same perturbation compared for both reservoirs",
+      "Explicitly paper-only and model-limited"
+    ]
+  },
+  {
+    "id": "design",
+    "lesson": "research-design-tolerance-stack",
+    "title": "Verification of a virtual assembly",
+    "brief": "Create a design verification dossier for a fictional clearance specification using deterministic worst-case bounds.",
+    "evidence": [
+      "Opening A=30.0±0.10 mm; insert B=29.8±0.15 mm.",
+      "Required minimum clearance 0.05 mm.",
+      "Candidate changes: nominal opening 30.10 mm or insert tolerance ±0.05 mm."
+    ],
+    "tasks": [
+      "Define acceptance rule and dimensional assumptions.",
+      "Calculate nominal, minimum and maximum clearance for baseline and candidates.",
+      "Enumerate four extreme dimension combinations for each design and reconcile with interval bounds.",
+      "Select an acceptable candidate under stipulated dimensions; compare changes without inventing cost data.",
+      "Distinguish a deterministic guarantee in the model from physical validation and statistical variation."
+    ],
+    "benchmarks": [
+      "Baseline range −0.05 to 0.45 mm.",
+      "Opening 30.10 gives 0.05 to 0.55 mm; tighter insert tolerance gives 0.05 to 0.35 mm.",
+      "Both candidates meet the mathematical minimum exactly; neither has an additional design margin."
+    ],
+    "criteria": [
+      "Correct extreme-case enumeration",
+      "Criterion applied to all candidate bounds",
+      "No unsupported physical certification"
+    ]
+  },
+  {
+    "id": "framing",
+    "lesson": "research-moral-framing",
+    "title": "Normative reasoning and framing audit",
+    "brief": "Construct an ethical reasoning memorandum separating descriptive responses from normative conclusions.",
+    "evidence": [
+      "Policy retains access for 80 of 100 learners; the equivalent loss frame says 20 lose access.",
+      "Constructed response counts: 65/100 agree with gain frame; 45/100 with loss frame.",
+      "No real participants, random assignment or demographic information."
+    ],
+    "tasks": [
+      "Specify a normative principle and descriptive hypothesis independently.",
+      "Calculate the response-rate difference and assess the two equivalent policy descriptions.",
+      "Test the principle using an altered distribution where losses fall on learners lacking alternatives.",
+      "Revise the principle or defend a relevant distinction; separate calculations from value judgments.",
+      "Propose a consent-respecting hypothetical research design and avoid claims about real people."
+    ],
+    "benchmarks": [
+      "Constructed difference is 20 percentage points, not a demonstrated causal effect.",
+      "The two original descriptions have identical stipulated consequences.",
+      "A changed distribution can be morally relevant even with identical totals; justify the principle rather than assuming agreement."
+    ],
+    "criteria": [
+      "Normative and descriptive claims kept separate",
+      "A meaningful counterexample is considered",
+      "Ethical limits and reasonable disagreement acknowledged"
+    ]
+  },
+  {
+    "id": "algorithm",
+    "lesson": "research-dynamic-programming",
+    "title": "Reproducible algorithm comparison",
+    "brief": "Prove a recurrence, implement a reproducible table, and challenge a locally greedy rule.",
+    "evidence": [
+      "Arrival costs [3,1,4,2,7,1]; moves +1 or +2; start 0 and end 6.",
+      "Second fixture [3,0,1,2,7,1]; greedy breaks ties toward the shorter move.",
+      "Additional constraint: at most one two-step move."
+    ],
+    "tasks": [
+      "Define inputs, state, recurrence, base cases and tie rule.",
+      "Compute the DP table and greedy route for both fixtures; record costs and paths.",
+      "Enumerate feasible paths for the short fixtures or write exhaustive pseudocode; compare optimal values.",
+      "Explain any greedy failure and extend the state to count two-step moves.",
+      "Record complexity and assumptions; identify a test where invalid state compression would fail."
+    ],
+    "benchmarks": [
+      "First DP table [0,3,1,5,3,10,4]; optimum 0→2→4→6 costs 4.",
+      "Second fixture optimum cost 3; greedy route 0→2→3→4→6 costs 4.",
+      "Enumerate every feasible sequence of one- or two-step moves totaling six to verify the optimum; add a move counter for the constrained variant."
+    ],
+    "criteria": [
+      "Recurrence proved from feasible predecessors",
+      "Optimality checked independently; no invented counterexample",
+      "Constraint captured in expanded state"
+    ]
+  },
+  {
+    "id": "waves",
+    "lesson": "research-standing-wave-modes",
+    "title": "Modal frequencies and calibration",
+    "brief": "Build a spectral analysis from ideal predictions and fictional rounded readings.",
+    "evidence": [
+      "Fixed ends; L=1 m; v=12 m/s; n=1,2,3,4.",
+      "Fictional measured frequencies 6.1,11.9,18.2,23.8 Hz.",
+      "Display rounds to 0.1 Hz; unknown stiffness and support effects."
+    ],
+    "tasks": [
+      "Derive allowed wavelengths and frequencies; define residual sign.",
+      "Tabulate predictions and residuals; fit frequency per mode through the origin.",
+      "Recompute slope using dot products and verify residual orthogonality.",
+      "Compare fitted and nominal speeds at fixed length; interpret deviations.",
+      "Distinguish rounding from unknown systematic model error and propose a hypothetical verification."
+    ],
+    "benchmarks": [
+      "Ideal frequencies 6,12,18,24; residuals 0.1,−0.1,0.2,−0.2 Hz.",
+      "Σny=179.7; Σn²=30; slope=5.99 Hz per mode.",
+      "Fitted ideal speed=11.98 m/s; the fictional values cannot establish a real instrument calibration."
+    ],
+    "criteria": [
+      "Correct spectral derivation and fitted slope",
+      "Independent arithmetic verification",
+      "Measurement and model limits clearly stated"
+    ]
+  },
+  {
+    "id": "ecology",
+    "lesson": "research-population-logistic",
+    "title": "Ecological model comparison",
+    "brief": "Analyze hypothetical density dependence and distinguish total growth from per-capita growth.",
+    "evidence": [
+      "r=0.4/time; K=200; N=0,50,100,150,200,250.",
+      "Comparison exponential growth rate rN.",
+      "Alternative K=300, same r."
+    ],
+    "tasks": [
+      "Predict growth signs and maximum; state ideal continuous assumptions.",
+      "Compute logistic and exponential rates at all six states.",
+      "Derive maximum by differentiation and check with symmetric states around K/2.",
+      "Compare the two carrying capacities and discuss why the same rate need not imply the same mechanism.",
+      "Identify observations and uncertainty needed before fitting an actual ecological model."
+    ],
+    "benchmarks": [
+      "Logistic rates 0,15,20,15,0,−25; exponential rates 0,20,40,60,80,100.",
+      "Maximum at K/2 with rate rK/4; K=300 gives maximum 30 at N=150.",
+      "Continuous deterministic model does not represent demographic randomness."
+    ],
+    "criteria": [
+      "Correct growth table and maximum",
+      "Analytical and numerical results agree",
+      "No real ecological forecast or management advice"
+    ]
+  },
+  {
+    "id": "reservoir",
+    "lesson": "research-reservoir-residence",
+    "title": "Environmental mass-balance investigation",
+    "brief": "Compare well-mixed fictional reservoirs and test the conservation equation against a limiting case.",
+    "evidence": [
+      "V=600 m³; Q=60 or 120 m³/day; C₀=8; inlet concentration 2.",
+      "C(t)=2+6exp(−Qt/600); t=0,10,20 days.",
+      "No internal tracer production or decay."
+    ],
+    "tasks": [
+      "Define mass, flow, concentration and conservation boundary.",
+      "Tabulate concentration and total mass for both flows; calculate τ.",
+      "Verify the initial condition and long-run limit; independently recompute at one time.",
+      "Explain why doubling throughput changes the rate of approach but not final concentration.",
+      "Describe incomplete mixing and required measurements; avoid water safety claims."
+    ],
+    "benchmarks": [
+      "τ=10 and 5 days; for Q=60, concentrations at 10 and 20 are ≈4.207 and 2.812.",
+      "For Q=120, concentrations ≈2.812 and 2.110; mass=600C.",
+      "Both approach concentration 2, not zero."
+    ],
+    "criteria": [
+      "Consistent units and mass accounting",
+      "Initial and limiting conditions checked",
+      "Model limits and no real safety determination"
+    ]
+  },
+  {
+    "id": "strategy",
+    "lesson": "research-game-best-responses",
+    "title": "Strategic incentives and collective outcomes",
+    "brief": "Compare pure equilibria in a fictional cooperation game and analyze a possible institutional change.",
+    "evidence": [
+      "C,C=(4,4); C,W=(1,6); W,C=(6,1); W,W=(2,2).",
+      "Revision changes withholding against cooperation from 6 to 3 for both players.",
+      "Stipulated preferences; no actual behavioral evidence."
+    ],
+    "tasks": [
+      "Identify actions, payoffs and information assumptions.",
+      "Tabulate best responses and pure equilibria before and after revision.",
+      "Check each of the four profiles for a profitable unilateral deviation.",
+      "Compare total payoffs and explain why equilibrium alone does not establish fairness.",
+      "Propose a hypothetical incentive mechanism and discuss ethical constraints and missing preferences."
+    ],
+    "benchmarks": [
+      "Original game: W strictly dominates C; W,W is unique.",
+      "Revised game: C,C and W,W are both equilibria.",
+      "Collective payoff at C,C is 8 versus 4 at W,W; this is not a proof of moral desirability."
+    ],
+    "criteria": [
+      "Both payoff matrices checked profile by profile",
+      "Equilibrium and welfare distinguished",
+      "Normative claim separate from stipulated utility"
+    ]
+  },
+  {
+    "id": "precision",
+    "lesson": "research-power-and-effects",
+    "title": "Research precision and design memorandum",
+    "brief": "Plan a synthetic comparative study around an estimand and meaningful uncertainty, not a significance threshold alone.",
+    "evidence": [
+      "Two independent groups; known common σ=12 score units.",
+      "Compare n=36 and 144 per group; normal-model interval half-width 1.96σ√(2/n).",
+      "Minimally important difference for this fictional design is 4 score units."
+    ],
+    "tasks": [
+      "State estimand, meaningful effect, proposed design and assumptions.",
+      "Calculate both standard errors and interval half-widths.",
+      "Independently verify variance of the difference and the fourfold-size relationship.",
+      "Discuss precision relative to the 4-point target; distinguish precision from power.",
+      "Address ethical study design, clustering, missingness and independent replication."
+    ],
+    "benchmarks": [
+      "SE≈2.828 and 1.414; half-widths≈5.54 and 2.77.",
+      "Quadrupling n halves standard error under assumptions.",
+      "Precision does not itself determine power without a specific test and alternative, or establish causality."
+    ],
+    "criteria": [
+      "Estimand and assumptions specified",
+      "Numerical precision and scaling verified",
+      "No claim that nonsignificance proves no effect"
+    ]
+  }
+]

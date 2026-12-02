@@ -6,6 +6,7 @@
 - 42 extended chapters; 34 seminar models with observation ledgers.
 - 36 evidence investigations; 18 interdisciplinary capstones.
 - 12 intellectual development modules (36 tasks).
+- 12 research apprenticeship assignments with 60 structured notebook prompts, 36 verification benchmarks and 36 self-review criteria. Separate local research drafts and portable JSON exports. Self-review is not an independently assessed competency.
 - Curriculum Evidence Map counts existing lesson checks and notes; not a competency assessment.
 
 ## Release gates
