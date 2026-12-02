@@ -1717,3 +1717,66 @@ Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
     "reveal": "Yes. Common weights help isolate the chosen composition adjustment."
   }
 });
+
+Object.assign(globalThis.ORIGIN_ADVANCED_STORIES,{
+  "applied-case-exhaustion": {
+    "scene": "A fictional proof editor reads an argument covering only positive and negative numbers.",
+    "prompt": "Has every real number been covered?",
+    "reveal": "No. Zero remains unexamined; its omission leaves the universal conclusion unproved."
+  },
+  "applied-flow-cut": {
+    "scene": "A simulated distribution network has only one outgoing source link of capacity four.",
+    "prompt": "Can downstream routes deliver six units continuously?",
+    "reveal": "No. The cut around the source limits all feasible throughput to four units."
+  },
+  "applied-roots-unity": {
+    "scene": "A fictional phase clock requires three equally spaced states.",
+    "prompt": "Would a ninety-degree increment close the three-state cycle?",
+    "reveal": "No. Three equal increments of one hundred and twenty degrees complete the full rotation."
+  },
+  "applied-partial-pressures": {
+    "scene": "A virtual gas vessel doubles oxygen mole fraction while holding total pressure fixed.",
+    "prompt": "What happens to oxygen partial pressure?",
+    "reveal": "It doubles under the ideal model, because the pressure contribution is proportional to mole fraction."
+  },
+  "applied-forced-resonance": {
+    "scene": "A fictional instrument mount vibrates near its undamped natural frequency.",
+    "prompt": "Does greater damping leave the response unchanged?",
+    "reveal": "No. Increasing damping raises the denominator and reduces amplitude at that frequency."
+  },
+  "applied-epistemic-injustice": {
+    "scene": "A fictional committee rejects a sound observation because the observer belongs to a stereotyped group.",
+    "prompt": "Would equal evidential standards help address the problem?",
+    "reveal": "Yes, although wider institutional practices may also require examination."
+  },
+  "applied-disjoint-set": {
+    "scene": "A virtual connectivity checker inserts links into an undirected graph.",
+    "prompt": "Can equal representatives establish connectivity after these insertions?",
+    "reveal": "Yes, in this insertion-only model equal representatives denote the same connected component."
+  },
+  "applied-torque-equilibrium": {
+    "scene": "A virtual balanced beam has unequal weights on opposite sides.",
+    "prompt": "Must the force magnitudes be equal?",
+    "reveal": "No. Opposing moments can balance unequal forces if their perpendicular moment arms differ appropriately."
+  },
+  "applied-allometric-scaling": {
+    "scene": "A simulated collection compares geometrically similar organisms of differing sizes.",
+    "prompt": "Does the larger organism automatically have the same area per unit mass?",
+    "reveal": "No. Under the stated geometric and density assumptions, this ratio decreases with size."
+  },
+  "applied-critical-refraction": {
+    "scene": "A hypothetical survey diagram labels an angle relative to the horizontal interface.",
+    "prompt": "Is that the standard angle for Snell's law?",
+    "reveal": "No. Measure the incident angle from the normal, perpendicular to the interface."
+  },
+  "applied-segmented-pricing": {
+    "scene": "A virtual seller cannot prevent high-price customers buying through the cheaper segment.",
+    "prompt": "Can the seller assume markets remain separate?",
+    "reveal": "No. Arbitrage can undermine the pricing arrangement and invalidate the separated-market model."
+  },
+  "applied-regression-discontinuity": {
+    "scene": "A hypothetical eligibility administrator selectively revises scores around the cutoff.",
+    "prompt": "Is a visible outcome jump automatically causal?",
+    "reveal": "No. Manipulation can undermine continuity and comparability near the cutoff."
+  }
+});

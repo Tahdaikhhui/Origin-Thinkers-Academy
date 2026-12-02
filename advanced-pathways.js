@@ -5866,3 +5866,260 @@ LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const it
   "economics": "Price-level adjustment",
   "research": "Composition-adjusted inference"
 };LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-frontier-completion',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();
+
+/* Original applied reasoning lessons; independent review pending. */
+(()=>{const added=[
+  {
+    "track": "reason",
+    "id": "applied-case-exhaustion",
+    "title": "Proof by exhaustive cases",
+    "level": "Research",
+    "body": "To prove a universal statement by cases, partition the allowed inputs into cases that together cover every possibility. Establish the desired conclusion separately under each case assumption. Cases can overlap without invalidating the proof, but gaps invalidate its claim to completeness. Parity is exhaustive for integers since division by two always leaves remainder zero or one. Considering only positive and negative real inputs, by contrast, overlooks zero. The method can prove a claim about infinitely many inputs without examining each separately, provided the argument in every case is general.\n\nWorked example: For integer n, n(n+1) is even: if n is even its first factor is even; otherwise the second factor is even.\n\nCase analysis: A fictional proof editor reads an argument covering only positive and negative numbers. Has every real number been covered? No. Zero remains unexamined; its omission leaves the universal conclusion unproved.",
+    "example": "For integer n, n(n+1) is even: if n is even its first factor is even; otherwise the second factor is even.",
+    "task": "Show the two parity cases for n(n+1). Explain why the cases cover all integers. Prove n²+n+2 is even using the earlier result.",
+    "question": "What must the cases do?",
+    "options": [
+      "Cover every permissible input",
+      "Have equal sizes",
+      "Use different conclusions"
+    ],
+    "answer": 0,
+    "why": "Every possible input must belong to at least one proven case.",
+    "objective": "Show the two parity cases for n(n+1). Prove n²+n+2 is even using the earlier result.",
+    "misconception": "Representative examples cannot replace exhaustive reasoning.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "systems",
+    "id": "applied-flow-cut",
+    "title": "Flow networks and cut constraints",
+    "level": "Research",
+    "body": "A directed flow network specifies a nonnegative capacity for each edge and requires conservation at intermediate vertices. A source supplies flow and a sink receives it. A cut partitions vertices into a source side and a sink side. Because net throughput across the cut equals the network flow value, the sum of forward crossing capacities is an upper bound. Backward flow cannot increase that bound. In a finite standard single-source single-sink network, the maximum-flow minimum-cut theorem states that the maximum feasible flow equals the capacity of a minimum cut.\n\nWorked example: Two edge-disjoint routes with bottlenecks three and two can carry five units, and cutting their bottleneck edges proves no greater total is possible.\n\nCase analysis: A simulated distribution network has only one outgoing source link of capacity four. Can downstream routes deliver six units continuously? No. The cut around the source limits all feasible throughput to four units.",
+    "example": "Two edge-disjoint routes with bottlenecks three and two can carry five units, and cutting their bottleneck edges proves no greater total is possible.",
+    "task": "Draw two disjoint routes with capacities 4,3 and 2,5. Find a cut of capacity five. Construct a flow of five units.",
+    "question": "Which quantity bounds feasible flow?",
+    "options": [
+      "Any source-sink cut capacity",
+      "The largest single edge",
+      "Number of vertices"
+    ],
+    "answer": 0,
+    "why": "Conservation equates net flow through any separating cut to the total flow, bounded by forward capacity.",
+    "objective": "Draw two disjoint routes with capacities 4,3 and 2,5. Construct a flow of five units.",
+    "misconception": "A network's largest edge need not equal its maximum flow.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "quant",
+    "id": "applied-roots-unity",
+    "title": "Roots of unity and equally spaced phases",
+    "level": "Research",
+    "body": "The nth roots of unity are complex numbers whose nth power is one, for a positive integer n. In polar form, multiplication multiplies moduli and adds arguments. Every such root must therefore have modulus one and argument θ satisfying nθ equal to an integer multiple of 2π. The n distinct solutions have angles 2πk/n for integers k from zero through n−1. They form a regular polygon on the unit circle. Multiplying by the root of smallest positive argument cycles around that polygon, returning to the initial point after n steps.\n\nWorked example: The fourth roots are 1, i, −1 and −i; each has fourth power one, and multiplication by i rotates them by ninety degrees.\n\nCase analysis: A fictional phase clock requires three equally spaced states. Would a ninety-degree increment close the three-state cycle? No. Three equal increments of one hundred and twenty degrees complete the full rotation.",
+    "example": "The fourth roots are 1, i, −1 and −i; each has fourth power one, and multiplication by i rotates them by ninety degrees.",
+    "task": "Draw six equally spaced points on the unit circle. Raise the root at sixty degrees to its sixth power. Identify the real roots.",
+    "question": "What is the angular spacing of six roots?",
+    "options": [
+      "30 degrees",
+      "60 degrees",
+      "120 degrees"
+    ],
+    "answer": 1,
+    "why": "Divide the full 360-degree circle by six to obtain sixty degrees.",
+    "objective": "Draw six equally spaced points on the unit circle. Identify the real roots.",
+    "misconception": "Angles are distinct modulo a full rotation.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "science",
+    "id": "applied-partial-pressures",
+    "title": "Ideal gas mixtures and partial pressure",
+    "level": "Research",
+    "body": "For an ideal gas mixture the pressure contribution from species i equals nᵢRT/V, where nᵢ is its amount, T is absolute temperature, and V is the shared volume. Summing the contributions gives total pressure P, so partial pressure also equals xᵢP where xᵢ is mole fraction. The model neglects intermolecular interactions and is most appropriate for dilute gases away from condensation. Mole fraction generally differs from mass fraction because substances have different molar masses. Mixtures with the same total pressure can consequently have very different partial pressures and composition.\n\nWorked example: An ideal mixture of two moles nitrogen and one mole oxygen at ninety kilopascals has nitrogen and oxygen partial pressures of sixty and thirty kilopascals respectively.\n\nCase analysis: A virtual gas vessel doubles oxygen mole fraction while holding total pressure fixed. What happens to oxygen partial pressure? It doubles under the ideal model, because the pressure contribution is proportional to mole fraction.",
+    "example": "An ideal mixture of two moles nitrogen and one mole oxygen at ninety kilopascals has nitrogen and oxygen partial pressures of sixty and thirty kilopascals respectively.",
+    "task": "Find mole fractions for one mole helium and four moles argon. Calculate their partial pressures at 150 kPa. Verify their sum equals total pressure.",
+    "question": "What is partial pressure at x=0.2 and P=100 kPa?",
+    "options": [
+      "5 kPa",
+      "20 kPa",
+      "80 kPa"
+    ],
+    "answer": 1,
+    "why": "The ideal partial pressure is mole fraction times total pressure, so 0.2 × 100 = 20 kPa.",
+    "objective": "Find mole fractions for one mole helium and four moles argon. Verify their sum equals total pressure.",
+    "misconception": "Mass fraction cannot replace mole fraction in Dalton's ideal law.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "build",
+    "id": "applied-forced-resonance",
+    "title": "Forced oscillation and mechanical resonance",
+    "level": "Research",
+    "body": "A linear oscillator of mass m, stiffness k and viscous damping c obeys m x″+c x′+kx=F₀ cos(ωt). Its steady displacement amplitude equals F₀ divided by √((k−mω²)²+(cω)²). The undamped natural angular frequency is √(k/m). Near this frequency, inertial and restoring terms nearly cancel and lightly damped systems may respond strongly. Damping dissipates energy and limits response. The frequency of maximum displacement is not necessarily exactly the undamped natural frequency. The model assumes linear behavior and cannot by itself predict structural damage or nonlinear failure.\n\nWorked example: For m=1 kg, k=100 N/m, c=2 N·s/m and force amplitude four newtons, the response at ten radians per second is 4/20=0.2 m.\n\nCase analysis: A fictional instrument mount vibrates near its undamped natural frequency. Does greater damping leave the response unchanged? No. Increasing damping raises the denominator and reduces amplitude at that frequency.",
+    "example": "For m=1 kg, k=100 N/m, c=2 N·s/m and force amplitude four newtons, the response at ten radians per second is 4/20=0.2 m.",
+    "task": "Compute amplitude at ω=10 for c=2. Repeat for c=4 with the same force. Compare and identify model assumptions.",
+    "question": "For m=1 and k=100, what is the undamped angular frequency?",
+    "options": [
+      "100 rad/s",
+      "1 rad/s",
+      "10 rad/s"
+    ],
+    "answer": 2,
+    "why": "The angular frequency is √(100/1)=10 radians per second.",
+    "objective": "Compute amplitude at ω=10 for c=2. Compare and identify model assumptions.",
+    "misconception": "Peak displacement frequency and undamped natural frequency can differ.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "human",
+    "id": "applied-epistemic-injustice",
+    "title": "Epistemic injustice and credibility",
+    "level": "Research",
+    "body": "Miranda Fricker distinguishes injustices that affect people in their capacity as knowers. Testimonial injustice occurs when identity prejudice produces an unfair credibility deficit. Hermeneutical injustice concerns structural disadvantages in making significant experiences intelligible through shared interpretive resources. Not every disagreement or inaccurate credibility judgment qualifies as testimonial injustice: identity prejudice is central to this account. Similarly a missing technical term is not necessarily a hermeneutical injustice. Responsible evaluation considers evidence, recognizes possible prejudice, and remains open to correction without abandoning legitimate standards of reliability or accepting unsupported claims automatically.\n\nWorked example: In a hypothetical workshop, two equally supported reports receive different credibility solely because of prejudice against one speaker's social identity; this illustrates testimonial injustice.\n\nCase analysis: A fictional committee rejects a sound observation because the observer belongs to a stereotyped group. Would equal evidential standards help address the problem? Yes, although wider institutional practices may also require examination.",
+    "example": "In a hypothetical workshop, two equally supported reports receive different credibility solely because of prejudice against one speaker's social identity; this illustrates testimonial injustice.",
+    "task": "Identify evidence and irrelevant identity assumptions in the case. Design an alternative evaluation procedure. Contrast ordinary disagreement with this injustice.",
+    "question": "What distinguishes testimonial injustice?",
+    "options": [
+      "Any disagreement",
+      "Identity-prejudicial credibility deficit",
+      "Any technical mistake"
+    ],
+    "answer": 1,
+    "why": "Fricker's account requires an unfair credibility deficit attributable to identity prejudice.",
+    "objective": "Identify evidence and irrelevant identity assumptions in the case. Contrast ordinary disagreement with this injustice.",
+    "misconception": "Fair credibility does not require accepting every assertion.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "compute",
+    "id": "applied-disjoint-set",
+    "title": "Disjoint-set structures and connectivity",
+    "level": "Research",
+    "body": "A disjoint-set structure represents a collection of elements partitioned into nonoverlapping components. Initially each element can belong to its own singleton component. Find returns a representative of a component; union merges two components when their representatives differ. Tree implementations often use roots as representatives. Path compression redirects visited nodes toward their root without changing component membership. Union by rank or size restricts tree growth by attaching appropriate smaller trees to larger ones. Together these techniques yield very small amortized operation costs. Standard union-find supports incremental connectivity but not arbitrary component splitting.\n\nWorked example: Beginning with four singletons A, B, C and D, union(A,B) followed by union(B,C) creates components {A,B,C} and {D}, with A and C sharing a representative.\n\nCase analysis: A virtual connectivity checker inserts links into an undirected graph. Can equal representatives establish connectivity after these insertions? Yes, in this insertion-only model equal representatives denote the same connected component.",
+    "example": "Beginning with four singletons A, B, C and D, union(A,B) followed by union(B,C) creates components {A,B,C} and {D}, with A and C sharing a representative.",
+    "task": "Draw four singleton trees. Trace A-B, C-D and then B-C unions. Check whether A and D share a root.",
+    "question": "Which operation merges components?",
+    "options": [
+      "Find",
+      "Union",
+      "Path compression alone"
+    ],
+    "answer": 1,
+    "why": "Union merges distinct sets; find and compression do not merge them.",
+    "objective": "Draw four singleton trees. Check whether A and D share a root.",
+    "misconception": "Representatives can change without losing component membership.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "physical",
+    "id": "applied-torque-equilibrium",
+    "title": "Torque, moment arms and rotational equilibrium",
+    "level": "Research",
+    "body": "Torque about a chosen point is the vector cross product of displacement from that point to the force application point and the force. Its magnitude is rF sin θ, or force multiplied by the perpendicular moment arm. Planar problems assign opposite signs to clockwise and counterclockwise moments. A stationary rigid body in static equilibrium requires both zero net force and zero net torque; torque balance alone does not guarantee force balance. Taking moments about a support can eliminate an unknown reaction whose line of action passes through that support. The ideal rigid-body model neglects deformation.\n\nWorked example: A downward twenty-newton force 0.3 metres right of a pivot gives clockwise torque six newton metres. Ten newtons 0.6 metres left produces equal counterclockwise torque.\n\nCase analysis: A virtual balanced beam has unequal weights on opposite sides. Must the force magnitudes be equal? No. Opposing moments can balance unequal forces if their perpendicular moment arms differ appropriately.",
+    "example": "A downward twenty-newton force 0.3 metres right of a pivot gives clockwise torque six newton metres. Ten newtons 0.6 metres left produces equal counterclockwise torque.",
+    "task": "Calculate the two moments in the example. Find the upward support force neglecting beam weight. Explain why torque balance alone is insufficient.",
+    "question": "What is the moment of a perpendicular 15 N force at 0.4 m?",
+    "options": [
+      "37.5 N·m",
+      "6 N·m",
+      "15.4 N·m"
+    ],
+    "answer": 1,
+    "why": "A perpendicular moment is force times distance, 15 × 0.4 = 6 N·m.",
+    "objective": "Calculate the two moments in the example. Explain why torque balance alone is insufficient.",
+    "misconception": "The moment arm is perpendicular to the force's line of action.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "bio",
+    "id": "applied-allometric-scaling",
+    "title": "Allometric scaling and biological proportions",
+    "level": "Research",
+    "body": "Allometry describes how a biological characteristic changes with another, commonly using a power relationship Y=aMᵇ. Logarithms transform this into a linear relationship log Y=log a+b log M when the model is appropriate. Under geometric similarity, length scales with the cube root of volume and surface area with the two-thirds power of volume. Constant density then gives a two-thirds surface-area exponent relative to mass. Actual organisms can change body shape, composition and behavior as size changes, so empirical exponents need not match geometric predictions. A fitted exponent is descriptive and cannot establish a mechanism alone.\n\nWorked example: Under geometric similarity an eightfold increase in mass doubles linear dimensions and quadruples surface area, cutting surface area per unit mass in half.\n\nCase analysis: A simulated collection compares geometrically similar organisms of differing sizes. Does the larger organism automatically have the same area per unit mass? No. Under the stated geometric and density assumptions, this ratio decreases with size.",
+    "example": "Under geometric similarity an eightfold increase in mass doubles linear dimensions and quadruples surface area, cutting surface area per unit mass in half.",
+    "task": "Draw cubes with sides one and two. Calculate their surface areas and volumes. Compare the ratios.",
+    "question": "An eightfold volume increase produces what area factor?",
+    "options": [
+      "Eight",
+      "Two",
+      "Four"
+    ],
+    "answer": 2,
+    "why": "A factor of eight in volume doubles lengths, so area grows by four.",
+    "objective": "Draw cubes with sides one and two. Compare the ratios.",
+    "misconception": "Empirical biological scaling is not automatically a universal mechanism.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "earth",
+    "id": "applied-critical-refraction",
+    "title": "Critical refraction and layered seismic models",
+    "level": "Research",
+    "body": "In an ideal two-layer seismic model, Snell's law gives sin θ₁/v₁=sin θ₂/v₂ for a wave crossing a planar interface. Angles are measured from the normal. If the lower layer is faster, the refracted angle increases. The critical incident angle occurs when the refracted angle reaches ninety degrees, giving sin θc=v₁/v₂. Under suitable conditions a critically refracted head wave travels along the interface and returns energy toward the surface. Its arrival times can constrain layer velocities and depths. Interpretation must consider noise, geometry and alternative subsurface structures rather than treating the simplest model as unique.\n\nWorked example: With upper and lower velocities two and four kilometres per second respectively, the critical angle has sine one half and therefore equals thirty degrees.\n\nCase analysis: A hypothetical survey diagram labels an angle relative to the horizontal interface. Is that the standard angle for Snell's law? No. Measure the incident angle from the normal, perpendicular to the interface.",
+    "example": "With upper and lower velocities two and four kilometres per second respectively, the critical angle has sine one half and therefore equals thirty degrees.",
+    "task": "Draw an interface with its normal. Calculate the example's critical angle. Explain why a faster lower layer is required here.",
+    "question": "What is the critical angle for velocities two and four?",
+    "options": [
+      "60 degrees",
+      "30 degrees",
+      "90 degrees"
+    ],
+    "answer": 1,
+    "why": "The angle is arcsin(2/4), which equals thirty degrees.",
+    "objective": "Draw an interface with its normal. Explain why a faster lower layer is required here.",
+    "misconception": "A layered model is not a unique reconstruction of the subsurface.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "economics",
+    "id": "applied-segmented-pricing",
+    "title": "Market segmentation and third-degree price discrimination",
+    "level": "Research",
+    "body": "Third-degree price discrimination involves charging different prices to identifiable customer groups for the same product when resale or arbitrage is limited. A seller with market power and common constant marginal cost can maximize profit under standard interior conditions by setting marginal revenue equal to marginal cost in each separated market. Different demand sensitivities may sustain different prices. Segmentation costs, substitution, fairness and applicable rules complicate the model. Price differences that merely reflect different costs are not necessarily discrimination in the economic sense. Welfare effects depend on total output, distribution and the chosen comparison benchmark.\n\nWorked example: For fictional inverse demands P₁=20−Q₁ and P₂=14−Q₂ and marginal cost four, interior quantities are eight and five, giving prices twelve and nine.\n\nCase analysis: A virtual seller cannot prevent high-price customers buying through the cheaper segment. Can the seller assume markets remain separate? No. Arbitrage can undermine the pricing arrangement and invalidate the separated-market model.",
+    "example": "For fictional inverse demands P₁=20−Q₁ and P₂=14−Q₂ and marginal cost four, interior quantities are eight and five, giving prices twelve and nine.",
+    "task": "Derive both marginal revenue expressions. Set each equal to marginal cost and solve. Calculate both prices.",
+    "question": "What condition holds at each interior optimum?",
+    "options": [
+      "Price equals fixed cost",
+      "Marginal revenue equals marginal cost",
+      "Quantities must be equal"
+    ],
+    "answer": 1,
+    "why": "At an interior profit maximum, the marginal contribution from another unit in each market is zero: marginal revenue equals marginal cost.",
+    "objective": "Derive both marginal revenue expressions. Calculate both prices.",
+    "misconception": "Different prices alone do not show whether total welfare rises.",
+    "review": "original; independent review pending"
+  },
+  {
+    "track": "research",
+    "id": "applied-regression-discontinuity",
+    "title": "Regression discontinuity and local causal inference",
+    "level": "Research",
+    "body": "A sharp regression discontinuity design assigns treatment according to whether a running variable crosses a known threshold. Researchers estimate the discontinuity in the conditional mean outcome by comparing fitted trends immediately below and above that threshold. If potential outcome means would otherwise vary continuously there and treatment assignment changes sharply, the jump identifies a local causal effect under the model. Sorting near the threshold, simultaneous policy changes and inappropriate extrapolation threaten interpretation. Researchers should inspect assignment rules, report bandwidth and functional form choices, and examine sensitivity rather than treating a visible discontinuity as automatic proof of causation.\n\nWorked example: In a fictional program, applicants scoring at least fifty receive a service. Fitted local limits of sixty-two below and sixty-seven above give an estimated discontinuity of five units.\n\nCase analysis: A hypothetical eligibility administrator selectively revises scores around the cutoff. Is a visible outcome jump automatically causal? No. Manipulation can undermine continuity and comparability near the cutoff.",
+    "example": "In a fictional program, applicants scoring at least fifty receive a service. Fitted local limits of sixty-two below and sixty-seven above give an estimated discontinuity of five units.",
+    "task": "Define the running variable and assignment rule. Compute the fitted discontinuity. Describe two threats to continuity.",
+    "question": "Where is the effect identified under standard assumptions?",
+    "options": [
+      "Across all applicants",
+      "At the cutoff",
+      "Only at the highest score"
+    ],
+    "answer": 1,
+    "why": "The continuity argument identifies the contrast locally at the threshold.",
+    "objective": "Define the running variable and assignment rule. Describe two threats to continuity.",
+    "misconception": "A local estimate need not generalize to applicants far from the threshold.",
+    "review": "original; independent review pending"
+  }
+],titles={
+  "reason": "Proof by exhaustive cases",
+  "systems": "Flow networks and cut constraints",
+  "quant": "Roots of unity and equally spaced phases",
+  "science": "Ideal gas mixtures and partial pressure",
+  "build": "Forced oscillation and mechanical resonance",
+  "human": "Epistemic injustice and credibility",
+  "compute": "Disjoint-set structures and connectivity",
+  "physical": "Torque, moment arms and rotational equilibrium",
+  "bio": "Allometric scaling and biological proportions",
+  "earth": "Critical refraction and layered seismic models",
+  "economics": "Market segmentation and third-degree price discrimination",
+  "research": "Regression discontinuity and local causal inference"
+};LESSONS.push(...added);for(const d of globalThis.ORIGIN_ADVANCED_PATHS){const items=added.filter(l=>l.track===d.track);d.paths.push({id:d.track+'-applied-reasoning',title:titles[d.track],lessons:items.map(({id,title,level})=>({id,title,level}))})}})();

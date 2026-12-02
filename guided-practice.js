@@ -2174,3 +2174,138 @@ Object.assign(globalThis.ORIGIN_GUIDES,{
     "hint": "Standardized and crude rates are different quantities."
   }
 });
+
+Object.assign(globalThis.ORIGIN_GUIDES,{
+  "advanced:applied-case-exhaustion": {
+    "goal": "Show the two parity cases for n(n+1). Prove n²+n+2 is even using the earlier result.",
+    "steps": [
+      "Show the two parity cases for n(n+1).",
+      "Explain why the cases cover all integers.",
+      "Prove n²+n+2 is even using the earlier result."
+    ],
+    "transfer": "Prove |x|²=x² for every real x using sign cases.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Representative examples cannot replace exhaustive reasoning."
+  },
+  "advanced:applied-flow-cut": {
+    "goal": "Draw two disjoint routes with capacities 4,3 and 2,5. Construct a flow of five units.",
+    "steps": [
+      "Draw two disjoint routes with capacities 4,3 and 2,5.",
+      "Find a cut of capacity five.",
+      "Construct a flow of five units."
+    ],
+    "transfer": "Insert a shared source edge of capacity four and prove the new maximum.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "A network's largest edge need not equal its maximum flow."
+  },
+  "advanced:applied-roots-unity": {
+    "goal": "Draw six equally spaced points on the unit circle. Identify the real roots.",
+    "steps": [
+      "Draw six equally spaced points on the unit circle.",
+      "Raise the root at sixty degrees to its sixth power.",
+      "Identify the real roots."
+    ],
+    "transfer": "Show that the three cube roots of unity sum to zero.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Angles are distinct modulo a full rotation."
+  },
+  "advanced:applied-partial-pressures": {
+    "goal": "Find mole fractions for one mole helium and four moles argon. Verify their sum equals total pressure.",
+    "steps": [
+      "Find mole fractions for one mole helium and four moles argon.",
+      "Calculate their partial pressures at 150 kPa.",
+      "Verify their sum equals total pressure."
+    ],
+    "transfer": "Contrast mass and mole fractions for equal moles of helium and argon.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Mass fraction cannot replace mole fraction in Dalton's ideal law."
+  },
+  "advanced:applied-forced-resonance": {
+    "goal": "Compute amplitude at ω=10 for c=2. Compare and identify model assumptions.",
+    "steps": [
+      "Compute amplitude at ω=10 for c=2.",
+      "Repeat for c=4 with the same force.",
+      "Compare and identify model assumptions."
+    ],
+    "transfer": "Find natural frequency after quadrupling mass with unchanged stiffness.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Peak displacement frequency and undamped natural frequency can differ."
+  },
+  "advanced:applied-epistemic-injustice": {
+    "goal": "Identify evidence and irrelevant identity assumptions in the case. Contrast ordinary disagreement with this injustice.",
+    "steps": [
+      "Identify evidence and irrelevant identity assumptions in the case.",
+      "Design an alternative evaluation procedure.",
+      "Contrast ordinary disagreement with this injustice."
+    ],
+    "transfer": "Construct a fictional example of structural interpretive disadvantage.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Fair credibility does not require accepting every assertion."
+  },
+  "advanced:applied-disjoint-set": {
+    "goal": "Draw four singleton trees. Check whether A and D share a root.",
+    "steps": [
+      "Draw four singleton trees.",
+      "Trace A-B, C-D and then B-C unions.",
+      "Check whether A and D share a root."
+    ],
+    "transfer": "Explain why deleting an edge is not supported by ordinary union-find alone.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Representatives can change without losing component membership."
+  },
+  "advanced:applied-torque-equilibrium": {
+    "goal": "Calculate the two moments in the example. Explain why torque balance alone is insufficient.",
+    "steps": [
+      "Calculate the two moments in the example.",
+      "Find the upward support force neglecting beam weight.",
+      "Explain why torque balance alone is insufficient."
+    ],
+    "transfer": "Find the opposing force at 0.2 m needed to balance 12 N·m.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "The moment arm is perpendicular to the force's line of action."
+  },
+  "advanced:applied-allometric-scaling": {
+    "goal": "Draw cubes with sides one and two. Compare the ratios.",
+    "steps": [
+      "Draw cubes with sides one and two.",
+      "Calculate their surface areas and volumes.",
+      "Compare the ratios."
+    ],
+    "transfer": "Derive the area exponent for a constant-density sphere.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Empirical biological scaling is not automatically a universal mechanism."
+  },
+  "advanced:applied-critical-refraction": {
+    "goal": "Draw an interface with its normal. Explain why a faster lower layer is required here.",
+    "steps": [
+      "Draw an interface with its normal.",
+      "Calculate the example's critical angle.",
+      "Explain why a faster lower layer is required here."
+    ],
+    "transfer": "Repeat for velocities three and six and compare.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "A layered model is not a unique reconstruction of the subsurface."
+  },
+  "advanced:applied-segmented-pricing": {
+    "goal": "Derive both marginal revenue expressions. Calculate both prices.",
+    "steps": [
+      "Derive both marginal revenue expressions.",
+      "Set each equal to marginal cost and solve.",
+      "Calculate both prices."
+    ],
+    "transfer": "Repeat for marginal cost six and explain one limitation.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "Different prices alone do not show whether total welfare rises."
+  },
+  "advanced:applied-regression-discontinuity": {
+    "goal": "Define the running variable and assignment rule. Describe two threats to continuity.",
+    "steps": [
+      "Define the running variable and assignment rule.",
+      "Compute the fitted discontinuity.",
+      "Describe two threats to continuity."
+    ],
+    "transfer": "Design a sensitivity check using alternative bandwidths.",
+    "criteria": "Show the argument or calculation, verify the result and identify the assumptions and limitations.",
+    "hint": "A local estimate need not generalize to applicants far from the threshold."
+  }
+});
