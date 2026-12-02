@@ -709,6 +709,7 @@ with TemporaryDirectory() as temp:
             expect(isolated.locator(".academic-school")).to_have_count(4)
             expect(isolated.locator(".academic-inventory-grid strong").first).to_have_text("500")
             isolated.locator(".advanced-domain").filter(has_text="Computer Science & AI").click()
+            expect(isolated.get_by_role("region",name="Discipline academic depth")).to_be_visible()
             expect(isolated.get_by_role("button",name="All lessons by level",exact=True)).to_be_visible()
             isolated.get_by_role("button",name="All lessons by level",exact=True).click()
             expect(isolated.locator(".academic-sequence li")).to_have_count(42)
@@ -722,6 +723,7 @@ with TemporaryDirectory() as temp:
             isolated.get_by_role("button",name="← All disciplines",exact=True).click()
             expect(isolated.locator(".academic-school")).to_have_count(4)
             assert isolated.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            depth_ids={"completion-modus-ponens","mechanisms-branching-process","completion-gram-schmidt","completion-beer-lambert","dynamics-cantilever-deflection","completion-procedural-justice","completion-dijkstra-weighted","structure-capacitor-energy","completion-metapopulation","completion-ocean-ekman","completion-cournot-competition","completion-meta-analysis"}
             for lesson in lessons:
                 isolated.evaluate("(id)=>{location.hash='#advanced/lesson/'+encodeURIComponent(id)}",lesson["id"])
                 expect(isolated.locator("main h1")).to_have_text(lesson["title"],timeout=10000)
@@ -732,6 +734,12 @@ with TemporaryDirectory() as temp:
                 expect(isolated.get_by_role("heading",name="Try an investigation")).to_be_visible()
                 expect(isolated.get_by_role("button",name="Check answer",exact=True)).to_be_visible()
                 assert isolated.locator(".lesson-reading").inner_text().strip()
+                if lesson["id"].removeprefix("advanced:") in depth_ids:
+                    seminar=isolated.get_by_role("article",name="Extended disciplinary seminar")
+                    expect(seminar).to_be_visible()
+                    expect(seminar.locator("table")).to_be_visible()
+                    seminar.get_by_role("button",name="Reveal seminar solution").click()
+                    expect(seminar.locator(".depth-solution")).to_be_visible()
             isolated.goto(url+"advanced/#lesson/decompose")
             expect(isolated.locator("main h1")).to_have_text(target["title"])
             isolated.get_by_role("radio").nth(target["answer"]).check()

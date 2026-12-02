@@ -1,0 +1,533 @@
+[
+  {
+    "track": "reason",
+    "lesson": "completion-modus-ponens",
+    "title": "Sound arguments and countermodels",
+    "method": "Formal proof",
+    "theory": "A conditional P→Q is false exactly when P is true and Q false. Restricting the truth table to rows where P→Q and P hold leaves only Q=true. This proves validity, not soundness, which additionally requires true premises. Conversely P→Q and Q do not imply P: a countermodel satisfies both premises but falsifies the conclusion.",
+    "worked": "If a valid token opens a gate, an open gate could result from an alternative mechanism. P=false,Q=true satisfies the reversed inference's premises.",
+    "challenge": "Construct a countermodel for P→Q, ¬P, therefore ¬Q.",
+    "solution": "P=false,Q=true: both premises hold while ¬Q fails.",
+    "limit": "Classical material implication does not cover every pragmatic meaning of a conditional.",
+    "headers": [
+      "P",
+      "Q",
+      "P→Q"
+    ],
+    "table": [
+      [
+        "T",
+        "T",
+        "T"
+      ],
+      [
+        "T",
+        "F",
+        "F"
+      ],
+      [
+        "F",
+        "T",
+        "T"
+      ],
+      [
+        "F",
+        "F",
+        "T"
+      ]
+    ],
+    "visual": "matrix",
+    "values": [],
+    "outcomes": [
+      "Formalize premises",
+      "Construct countermodels",
+      "Assess factual soundness"
+    ]
+  },
+  {
+    "track": "systems",
+    "lesson": "mechanisms-branching-process",
+    "title": "Extinction and fixed-point iteration",
+    "method": "Stochastic dynamics",
+    "theory": "Conditioning on offspring count gives qₙ₊₁=G(qₙ) with q₀=0 for one initial ancestor. The sequence is nondecreasing and bounded by one. Its limit is the smallest fixed point because each iterate stays below any nonnegative fixed point. Mean offspring count classifies growth regimes but the full distribution determines extinction probability.",
+    "worked": "For G(s)=1/3+2s²/3, iterations give 0, 1/3, 11/27 and approximately 0.444. Roots of 2q²−3q+1=0 are 1/2 and 1; the limit is 1/2.",
+    "challenge": "Find extinction probability for three independent ancestors.",
+    "solution": "(1/2)³=1/8; survival of at least one lineage has probability 7/8.",
+    "limit": "Requires independent lineages and a common fixed offspring distribution.",
+    "headers": [
+      "Generation",
+      "Extinction probability"
+    ],
+    "table": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0.3333"
+      ],
+      [
+        "2",
+        "0.4074"
+      ],
+      [
+        "3",
+        "0.4440"
+      ]
+    ],
+    "visual": "line",
+    "values": [
+      0,
+      0.3333333333333333,
+      0.4074074074074074,
+      0.4439871970736168
+    ],
+    "outcomes": [
+      "State stochastic assumptions",
+      "Solve fixed-point conditions",
+      "Separate expectation and outcomes"
+    ]
+  },
+  {
+    "track": "quant",
+    "lesson": "completion-gram-schmidt",
+    "title": "Orthogonal projection and least squares",
+    "method": "Linear algebra",
+    "theory": "For nonzero u, minimize F(a)=‖v−au‖². Expanding and differentiating gives F′(a)=−2u·v+2a(u·u). The positive quadratic coefficient guarantees a unique minimum at a=(u·v)/(u·u). The residual satisfies u·(v−au)=0. Gram–Schmidt applies this decomposition successively; nearly dependent vectors can cause floating-point loss of orthogonality.",
+    "worked": "u=(2,1), v=(1,3): a=5/5=1, projection=(2,1), residual=(−1,2), squared residual length 5.",
+    "challenge": "Project (3,4) onto (1,2) and verify orthogonality.",
+    "solution": "a=11/5, projection=(11/5,22/5), residual=(4/5,−2/5); dot product is zero.",
+    "limit": "Euclidean inner product and nonzero direction assumed.",
+    "headers": [
+      "Vector",
+      "x",
+      "y"
+    ],
+    "table": [
+      [
+        "u",
+        "2",
+        "1"
+      ],
+      [
+        "v",
+        "1",
+        "3"
+      ],
+      [
+        "Projection",
+        "2",
+        "1"
+      ],
+      [
+        "Residual",
+        "−1",
+        "2"
+      ]
+    ],
+    "visual": "vectors",
+    "values": [],
+    "outcomes": [
+      "Derive from explicit objectives",
+      "Verify with substitution",
+      "Identify numerical limitations"
+    ]
+  },
+  {
+    "track": "science",
+    "lesson": "completion-beer-lambert",
+    "title": "Spectroscopic calibration and residuals",
+    "method": "Quantitative chemistry",
+    "theory": "For blank-corrected A=kc, minimizing Σ(Aᵢ−kcᵢ)² yields k=ΣcᵢAᵢ/Σcᵢ². A forced zero intercept needs measurement justification. Residuals reveal departures from the model, not their unique causes. A small set of calibration points cannot establish universal linearity; unequal measurement error variances may motivate weighted fitting.",
+    "worked": "Fictional c=1,2,3 mmol/L and A=0.10,0.21,0.29 give k=1.39/14≈0.09929 per mmol/L; at c=2 predicted A=0.19857, residual +0.01143.",
+    "challenge": "Estimate concentration for A=0.25. Why avoid extrapolation?",
+    "solution": "c≈2.52 mmol/L, inside the calibration range. Linearity outside it is untested.",
+    "limit": "Fictional data; not laboratory observations.",
+    "headers": [
+      "Concentration (mmol/L)",
+      "Observed A",
+      "Fitted A"
+    ],
+    "table": [
+      [
+        "1",
+        "0.100",
+        "0.0993"
+      ],
+      [
+        "2",
+        "0.210",
+        "0.1986"
+      ],
+      [
+        "3",
+        "0.290",
+        "0.2979"
+      ]
+    ],
+    "visual": "line",
+    "values": [
+      0.1,
+      0.21,
+      0.29
+    ],
+    "outcomes": [
+      "Connect measurements to calibration",
+      "Inspect residuals",
+      "Report units and uncertainty"
+    ]
+  },
+  {
+    "track": "build",
+    "lesson": "dynamics-cantilever-deflection",
+    "title": "Stiffness and design sensitivity",
+    "method": "Structural mechanics",
+    "theory": "The ideal cantilever deflection δ=FL³/(3EI) becomes 4FL³/(Ebh³) for a rectangular section. Doubling span increases deflection eightfold, whereas doubling depth reduces it eightfold if other variables remain fixed. At fixed cross-sectional area, width decreases as depth increases; the scaling differs. Stiffness and strength are separate criteria.",
+    "worked": "F=10 N,L=1 m,EI=1000 N·m² gives 3.333 mm. Half span gives 0.417 mm; double EI gives 1.667 mm.",
+    "challenge": "Double depth at fixed rectangular area. Find the change in I and δ.",
+    "solution": "Width halves; I grows fourfold, ideal deflection falls to one quarter.",
+    "limit": "Educational small-deflection model, not structural safety verification.",
+    "headers": [
+      "Variant",
+      "Deflection (mm)"
+    ],
+    "table": [
+      [
+        "Original",
+        "3.333"
+      ],
+      [
+        "Half span",
+        "0.417"
+      ],
+      [
+        "Double stiffness",
+        "1.667"
+      ]
+    ],
+    "visual": "bar",
+    "values": [
+      3.3333333333333335,
+      0.4166666666666667,
+      1.6666666666666667
+    ],
+    "outcomes": [
+      "Translate requirements into constraints",
+      "Compare sensitivity",
+      "Distinguish stiffness and strength"
+    ]
+  },
+  {
+    "track": "human",
+    "lesson": "completion-procedural-justice",
+    "title": "Fair procedures and contested outcomes",
+    "method": "Normative analysis",
+    "theory": "Procedural justice concerns the process rather than only its result. Identical treatment may disadvantage applicants without equivalent access. Discretion can address individual needs but may introduce favoritism. A reasoned assessment separates descriptive facts from normative judgments, identifies affected interests and evaluates objections. Fair procedure alone is insufficient if its governing criteria are unjust.",
+    "worked": "Two fictional scholarship procedures produce the same allocation; A publishes criteria and permits factual corrections, B does neither.",
+    "challenge": "Revise A to support applicants without internet access and explain one tension.",
+    "solution": "Offline submission with identical criteria and auditable receipts can improve access. Equivalent deadlines and review support consistency. Other defensible solutions exist.",
+    "limit": "Normative comparison, not a universal fairness score.",
+    "headers": [
+      "Criterion",
+      "Procedure A",
+      "Procedure B"
+    ],
+    "table": [
+      [
+        "Published criteria",
+        "Yes",
+        "No"
+      ],
+      [
+        "Factual correction",
+        "Available",
+        "Unavailable"
+      ],
+      [
+        "Same allocation",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "visual": "matrix",
+    "values": [],
+    "outcomes": [
+      "Separate facts and values",
+      "Evaluate affected parties",
+      "Address credible objections"
+    ]
+  },
+  {
+    "track": "compute",
+    "lesson": "completion-dijkstra-weighted",
+    "title": "Shortest paths and the greedy invariant",
+    "method": "Algorithm verification",
+    "theory": "Suppose a cheaper route to the unsettled vertex u of minimum tentative distance exists. On that route the first unsettled vertex v follows a finalized vertex; relaxation would give v a tentative distance no larger than the prefix cost. Nonnegative weights ensure that prefix costs no more than the full route, contradicting the minimum choice of u. This justifies finalization; negative weights defeat the argument.",
+    "worked": "A→B=5,A→C=1,C→B=2,B→D=1,C→D=7. After A, B=5,C=1; after C, B=3,D=8; after B, D=4.",
+    "challenge": "Give finalization order and shortest route to D.",
+    "solution": "A,C,B,D; A→C→B→D costs four.",
+    "limit": "Requires nonnegative weights and correct relaxation.",
+    "headers": [
+      "Finalized",
+      "dist(B)",
+      "dist(C)",
+      "dist(D)"
+    ],
+    "table": [
+      [
+        "A",
+        "5",
+        "1",
+        "∞"
+      ],
+      [
+        "C",
+        "3",
+        "1",
+        "8"
+      ],
+      [
+        "B",
+        "3",
+        "1",
+        "4"
+      ],
+      [
+        "D",
+        "3",
+        "1",
+        "4"
+      ]
+    ],
+    "visual": "network",
+    "values": [],
+    "outcomes": [
+      "Trace algorithm state",
+      "Prove invariants",
+      "Test boundary cases"
+    ]
+  },
+  {
+    "track": "physical",
+    "lesson": "structure-capacitor-energy",
+    "title": "Capacitance and energy boundaries",
+    "method": "Electrostatic energy",
+    "theory": "U=Q²/(2C)=CV²/2 describes identical field energy using different variables. Increasing C at fixed Q lowers U; at fixed V it raises U. The latter requires charge transfer from a source. Complete energy accounting must include the source and mechanical work when geometry changes. Distinguish the controlled variable before using either formula.",
+    "worked": "C=10 μF,V=12 V,Q=120 μC,U=0.72 mJ. Doubling C gives 0.36 mJ at fixed Q or 1.44 mJ at fixed V.",
+    "challenge": "Find charge and energy supplied by the ideal source at fixed voltage.",
+    "solution": "ΔQ=120 μC; VΔQ=1.44 mJ. Field energy grows by 0.72 mJ; the remaining energy is accounted for by mechanical transfer in the ideal quasistatic setup.",
+    "limit": "Ideal linear capacitance; losses and parasitics omitted.",
+    "headers": [
+      "Condition",
+      "Field energy (mJ)"
+    ],
+    "table": [
+      [
+        "Initial",
+        "0.72"
+      ],
+      [
+        "Fixed charge",
+        "0.36"
+      ],
+      [
+        "Fixed voltage",
+        "1.44"
+      ]
+    ],
+    "visual": "bar",
+    "values": [
+      0.72,
+      0.36,
+      1.44
+    ],
+    "outcomes": [
+      "State system boundaries",
+      "Apply conservation laws",
+      "Check units and constraints"
+    ]
+  },
+  {
+    "track": "bio",
+    "lesson": "completion-metapopulation",
+    "title": "Equilibrium and habitat occupancy",
+    "method": "Ecological dynamics",
+    "theory": "The Levins model dp/dt=p[(c−e)−cp] has equilibria zero and, when c>e, p*=1−e/c. The derivative c−e−2cp equals −(c−e) at the positive equilibrium, establishing local attraction. This deterministic result does not describe the extinction probability of finite patch systems. Heterogeneous habitat and connectivity can change predictions.",
+    "worked": "c=0.4,e=0.1 gives p*=0.75. At p=0.25, growth is 0.05 per time unit; at p=0.9 it is −0.054.",
+    "challenge": "Change e to 0.2 and determine equilibrium stability.",
+    "solution": "p*=0.5; derivative −0.2 per time unit, giving local attraction.",
+    "limit": "Equivalent patches and simplified deterministic mixing assumed.",
+    "headers": [
+      "Occupancy",
+      "Rate"
+    ],
+    "table": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0.25",
+        "0.05"
+      ],
+      [
+        "0.50",
+        "0.05"
+      ],
+      [
+        "0.75",
+        "0"
+      ],
+      [
+        "1",
+        "−0.10"
+      ]
+    ],
+    "visual": "signed",
+    "values": [
+      0,
+      0.05,
+      0.05,
+      0,
+      -0.1
+    ],
+    "outcomes": [
+      "Connect mechanisms to observations",
+      "Analyze model stability",
+      "Evaluate alternative explanations"
+    ]
+  },
+  {
+    "track": "earth",
+    "lesson": "completion-ocean-ekman",
+    "title": "Wind stress and integrated transport",
+    "method": "Geophysical modeling",
+    "theory": "Ideal steady Ekman transport magnitude is τ/(ρf) using positive magnitudes. Its units m²/s describe volume flow per unit width, not current speed. The change of sign of the Coriolis parameter reverses transport direction across hemispheres. Near f=0 the model fails rather than predicting infinite actual flow. Coastal upwelling additionally depends on shoreline orientation and mass continuity.",
+    "worked": "τ=0.1 N/m²,ρ=1000 kg/m³ and Coriolis magnitudes 0.5,1,2 ×10⁻⁴ s⁻¹ give 2,1,0.5 m²/s.",
+    "challenge": "For northward wind stress in the Northern Hemisphere, which direction is transport?",
+    "solution": "Eastward, to the right of north; whether offshore depends on coastline orientation.",
+    "limit": "Ideal steady model away from equator, not an ocean forecast.",
+    "headers": [
+      "Coriolis magnitude (10⁻⁴ s⁻¹)",
+      "Transport (m²/s)"
+    ],
+    "table": [
+      [
+        "0.5",
+        "2"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "0.5"
+      ]
+    ],
+    "visual": "bar",
+    "values": [
+      2,
+      1,
+      0.5
+    ],
+    "outcomes": [
+      "Track environmental flows",
+      "Interpret physical units",
+      "Distinguish models from observations"
+    ]
+  },
+  {
+    "track": "economics",
+    "lesson": "completion-cournot-competition",
+    "title": "Comparative statics of strategic output",
+    "method": "Economic modeling",
+    "theory": "For inverse demand P=a−b(q₁+q₂), common marginal cost c and b>0, profit before fixed costs is (a−c−bqᵢ−bqⱼ)qᵢ. Differentiation gives a−c−2bqᵢ−bqⱼ and second derivative −2b. Symmetry yields q=(a−c)/(3b) for a>c and P=(a+2c)/3. Comparative statics describe the model, not necessarily observed causal effects.",
+    "worked": "a=100,b=1,c=10 gives q=30,P=40, variable profit 900. At c=25, q=25,P=50, profit 625.",
+    "challenge": "Evaluate c=40 and state one omitted factor.",
+    "solution": "q=20,P=60, variable profit 400; product differentiation or entry may change predictions.",
+    "limit": "Hypothetical output and price, not market forecasts.",
+    "headers": [
+      "Marginal cost",
+      "Output per firm",
+      "Market price"
+    ],
+    "table": [
+      [
+        "10",
+        "30",
+        "40"
+      ],
+      [
+        "25",
+        "25",
+        "50"
+      ],
+      [
+        "40",
+        "20",
+        "60"
+      ]
+    ],
+    "visual": "line",
+    "values": [
+      30,
+      25,
+      20
+    ],
+    "outcomes": [
+      "Derive constrained decisions",
+      "Compare equilibria",
+      "Separate theory and causal evidence"
+    ]
+  },
+  {
+    "track": "research",
+    "lesson": "completion-meta-analysis",
+    "title": "Precision weighting and study influence",
+    "method": "Statistical inference",
+    "theory": "Minimizing Σwᵢ(θᵢ−θ)² gives θ̂=Σwᵢθᵢ/Σwᵢ. For independent unbiased estimates of a common effect with known variances vᵢ, wᵢ=1/vᵢ gives pooled variance 1/Σwᵢ. Precision weighting cannot eliminate systematic bias. Sensitivity analysis reveals influence; excluding a study requires scientific justification rather than a preferred result.",
+    "worked": "Estimates 2,5 with variances 1,4 yield pooled 2.6, variance 0.8. Adding estimate 10 with variance 100 gives 3.35/1.26≈2.659.",
+    "challenge": "Exclude the first study and recalculate. Is its influence proof of bias?",
+    "solution": "(0.25×5+0.01×10)/0.26≈5.192. Influence does not prove bias.",
+    "limit": "Common effect, independence and variance assumptions require assessment.",
+    "headers": [
+      "Study",
+      "Estimate",
+      "Variance",
+      "Weight"
+    ],
+    "table": [
+      [
+        "A",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "B",
+        "5",
+        "4",
+        "0.25"
+      ],
+      [
+        "C",
+        "10",
+        "100",
+        "0.01"
+      ]
+    ],
+    "visual": "bar",
+    "values": [
+      1,
+      0.25,
+      0.01
+    ],
+    "outcomes": [
+      "Specify estimands",
+      "Quantify uncertainty",
+      "Distinguish influence and bias"
+    ]
+  }
+]
