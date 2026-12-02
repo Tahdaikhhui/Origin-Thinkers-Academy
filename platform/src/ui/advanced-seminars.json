@@ -1819,6 +1819,214 @@
       ],
       "exercise": "Calculate observed agreement and both marginal positive rates. Compute expected agreement from marginal rates. Calculate kappa and identify a validity limitation.",
       "answer": "pₒ=0.8; both positive rates=0.4. pₑ=0.4²+0.6²=0.52. κ=0.28/0.48=7/12≈0.583; shared labeling errors could remain."
+    },
+    {
+      "id": "inquiry-competing-time-scales",
+      "field": "Systems thinking",
+      "title": "Separating fast and slow relaxation mechanisms",
+      "intro": "Compare exponential time constants and explain when a slow component dominates. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A system can approach equilibrium through several mechanisms operating at different characteristic rates. Consider two independent deviations x and y satisfying dx/dt=−ax and dy/dt=−by, where both rates are positive and have units of inverse time. Each deviation decays exponentially, x(t)=x₀e^(−at) and y(t)=y₀e^(−bt). The time constants are 1/a and 1/b. A single measured total can conceal these different contributions, so interpreting one observed decay rate requires a model of the components. Take x₀=y₀=1, a=2 and b=0.2 per time unit. At t=1, x≈0.1353 while y≈0.8187. Their sum is about 0.954, not the result of simply averaging the two rate constants. At late times the slower component dominates this particular positive sum. If initial amplitudes or measurement signs differ, cancellation or different apparent behavior can occur. Time-scale separation is an approximation with a stated range of validity, not a guarantee that fast components are always irrelevant."
+        },
+        {
+          "heading": "Recover the component equations",
+          "text": "For two positive decay rates a and b, the independent modes have solutions x=x₀ exp(−at) and y=y₀ exp(−bt). Their time constants are 1/a and 1/b. If the observed signal is their sum, its instantaneous fractional decay rate is (ax+by)/(x+y) whenever the denominator is nonzero. This quantity depends on time and on the initial amplitudes. It is generally not the arithmetic mean of the two rates."
+        },
+        {
+          "heading": "Derive a reduction criterion",
+          "text": "Assume x₀=2, y₀=1, a=1 and b=0.25. The ratio of fast to slow contribution is 2 exp(−0.75t). They become equal at ln2/0.75, approximately 0.924 time units. To neglect the fast term under a stated relative tolerance of one tenth, solve 2 exp(−0.75t)≤0.1. The threshold is ln20/0.75, approximately 3.994. This makes a model reduction conditional on a quantitative accuracy criterion rather than on the label fast."
+        },
+        {
+          "heading": "Examine alternative observation mechanisms",
+          "text": "A measurement could instead weight the two states differently or combine them with opposite signs. In the latter case the observed signal can vanish even when neither state is near equilibrium. The fractional rate then becomes undefined at the cancellation point. Interactions between states may also invalidate the independent-mode assumption. A model comparison should document observation weights, initial conditions, the time interval and residuals, and use independent measurements before assigning a fitted decay component to a real mechanism."
+        }
+      ],
+      "exercise": "Calculate the fast and slow contributions at t=4 and compare their ratio with the one-tenth tolerance.",
+      "answer": "x=2e⁻⁴≈0.03663, y=e⁻¹≈0.36788. Ratio=2e⁻³≈0.09957, below 0.1. The tolerance is satisfied in this ideal observation model."
+    },
+    {
+      "id": "inquiry-gibbs-equilibrium",
+      "field": "Scientific inquiry",
+      "title": "Composition, equilibrium and the thermodynamic direction of change",
+      "intro": "Relate a reaction quotient to equilibrium through the sign of Gibbs energy. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "At fixed temperature and pressure, the Gibbs energy G=H−TS is a thermodynamic potential. For a specified chemical reaction, the reaction Gibbs energy describes how the system Gibbs energy changes with reaction extent under the relevant conditions. In a simple model it is ΔrG=ΔrG°+RT ln Q, where Q is the dimensionless reaction quotient built from activities. The standard change and actual change are distinct: actual composition influences the thermodynamic driving force. At equilibrium under the stated assumptions, ΔrG=0 and Q=K, so ΔrG°=−RT ln K. Substituting gives ΔrG=RT ln(Q/K). With positive absolute temperature, Q<K implies negative reaction Gibbs energy for the forward direction, while Q>K implies positive. This predicts thermodynamic tendency in the represented model, not speed, practical yield under every condition or safety. Activities and reaction definitions must be consistent; this is a paper-only calculation."
+        },
+        {
+          "heading": "Check the definition of the reaction",
+          "text": "The quotient Q is built using activities with exponents from the specified reaction equation. It is dimensionless under the chosen standard-state convention. Reversing the reaction replaces Q with its reciprocal and similarly replaces the equilibrium constant K with its reciprocal. Therefore the logarithm of Q/K changes sign. Multiplying a reaction by a positive number scales its normalized Gibbs energy by that number, so the reaction convention must accompany the reported value."
+        },
+        {
+          "heading": "Compare three stipulated compositions",
+          "text": "Let K=4 and consider Q equal to one, four and sixteen. The ratios Q/K are one quarter, one and four. Taking natural logarithms gives approximately minus 1.386, zero and plus 1.386. At positive absolute temperature these signs distinguish forward tendency, equilibrium and reverse tendency in the stated model. Reciprocal ratios have opposite logarithms of equal magnitude. None of these hypothetical values establishes a rate, reaction mechanism or operationally safe experimental condition."
+        },
+        {
+          "heading": "Separate the equilibrium model from kinetics",
+          "text": "Real activity coefficients may differ from concentration approximations, and a system can contain several coupled reactions or phases. The equilibrium constant also depends on temperature and the specified standard states. A thermodynamically favorable direction does not determine the speed of approach or whether a proposed physical procedure is feasible. A defensible report identifies the reaction convention, temperature assumption and source of the quotient values, and treats the worked numbers as paper-only thermodynamic accounting."
+        }
+      ],
+      "exercise": "For K=10 compare Q=2 and Q=50; compute normalized Gibbs energies and interpret signs.",
+      "answer": "ln(0.2)=−ln5≈−1.609; ln5≈+1.609. The signs indicate opposite local thermodynamic tendencies under the stated assumptions, not reaction rates."
+    },
+    {
+      "id": "inquiry-fault-tree-common-cause",
+      "field": "Engineering & design",
+      "title": "A reliability model with explicitly shared dependencies",
+      "intro": "Calculate fault-tree event probabilities with an explicit common-cause term. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A fault tree describes combinations of modeled events that lead to an undesired system condition. An OR gate means at least one input event suffices, while an AND gate requires all its inputs. For independent events with probabilities p and q over the same specified mission, the probability of their AND is pq and their OR is p+q−pq. These formulas are not valid substitutions for dependence analysis: common environmental or shared resource failures can affect several components simultaneously. Suppose two redundant virtual modules fail independently with conditional probability 0.1 when a shared resource is available. A separate common-cause event with probability 0.02 disables both modules. If that event does not occur, redundancy fails only when both modules independently fail, giving total failure probability 0.02+0.98×0.01=0.0298. The naive value 0.01 omits the shared dependency. This is a stipulated mission model, not a real reliability certification, and the assumptions must be documented."
+        },
+        {
+          "heading": "Define a fault tree before multiplying probabilities",
+          "text": "A fault tree describes combinations of specified events that imply a system-level event. The event definition must include an observation interval or mission and the operating assumptions. An AND gate represents the intersection of all its input events, and an OR gate represents their union. The logic remains valid regardless of probability dependence; multiplication is an additional probabilistic assumption. Two modules can have different names and still share an essential resource or a common environmental exposure."
+        },
+        {
+          "heading": "Partition the shared-event cases",
+          "text": "Let C be a common-cause event with probability c, and suppose that absent C the two module failures are conditionally independent with probabilities p and q. Failure is C or the intersection of no C with both individual failures. These cases are mutually exclusive, giving c+(1−c)pq. The conditional independence assumption is confined to the second branch. With c=0.05, p=0.2 and q=0.1, the modeled total is 0.069."
+        },
+        {
+          "heading": "Investigate sensitivity and model limits",
+          "text": "If individual failure probabilities are reduced to zero in this model, the common-cause term remains c. Reducing individual probabilities is therefore not equivalent to addressing shared dependencies. In an actual reliability investigation, event frequencies and conditional dependence need evidence; changing operating conditions, maintenance, detection and failure definitions may alter the model. The calculation helps structure a review, but it cannot establish a real safety level, a guaranteed service lifetime or a certified engineering design."
+        }
+      ],
+      "exercise": "At p=q=0.1 compare c=0.02 and c=0.1; state the lower bound as p and q approach zero.",
+      "answer": "Totals 0.0298 and 0.109. In the ideal model the lower bounds are 0.02 and 0.1 respectively, because the common-cause branch remains."
+    },
+    {
+      "id": "inquiry-virtue-practical-wisdom",
+      "field": "Philosophy & human inquiry",
+      "title": "Character and the exercise of practical judgment",
+      "intro": "Explain how practical wisdom integrates character, circumstances and ethical reasons. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Virtue ethics evaluates action partly through the qualities of character and judgment involved in living well. In an Aristotelian framework, practical wisdom concerns deliberating well about what to do in particular circumstances. It is not merely technical skill at selecting effective means, because the worth of the ends and the morally relevant features of a situation also matter. Virtues are cultivated dispositions rather than single isolated performances, and their application cannot always be reduced to a mechanical rule. Consider a fictional team member who discovers an error in a shared report. Honesty supports acknowledging it; courage may be needed when disclosure is uncomfortable; care suggests explaining the error without needless humiliation. A virtuous response is not simply the arithmetic midpoint between silence and maximal disclosure. It requires attention to responsibilities, foreseeable effects and the people involved. Other ethical frameworks may justify similar actions through duties or consequences, but their reasoning need not be identical."
+        },
+        {
+          "heading": "Dispositions and actions",
+          "text": "Virtues concern cultivated dispositions toward good action rather than isolated favorable outcomes. An honest action performed accidentally or purely for personal gain does not necessarily establish an honest character. An Aristotelian account connects the cultivation of character with deliberation about the ends of action and the relevant features of circumstances. This is different from treating a virtue as a fixed score or an automatic rule that mechanically decides every conflict between responsibilities."
+        },
+        {
+          "heading": "Examine a fictional scholarly error",
+          "text": "Suppose a student discovers a serious factual error in a shared report before submission. The collaborator can be contacted and the mistake can be corrected transparently. A virtue-based argument considers honesty, courage, fairness and care, while recognizing that needless humiliation is not required for accountability. If the error could cause immediate harm or correction is repeatedly refused, the circumstances change. Explain why the revised situation may justify broader disclosure rather than applying the original decision without examination."
+        },
+        {
+          "heading": "Compare reasons without conflating frameworks",
+          "text": "A duty-based analysis may emphasize obligations not to submit false information, whereas a consequentialist analysis may examine foreseeable outcomes of correction and concealment. A virtue-based analysis emphasizes character and practical wisdom. These frameworks can support the same action for different reasons, and sometimes diverge. A thoughtful memorandum distinguishes the stipulated facts, relevant values and alternative interpretations, then responds to a plausible objection without claiming that one fictional example resolves every moral disagreement."
+        }
+      ],
+      "exercise": "Defend a proportionate correction of the report and reconsider the reasoning if the collaborator refuses to correct it.",
+      "answer": "Identify duties and virtues supporting correction, distinguish private communication from concealment, and explain why repeated refusal changes the relevant circumstances. A defensible response gives reasons rather than a universal rule."
+    },
+    {
+      "id": "inquiry-polarization-intensity",
+      "field": "Physics & astronomy",
+      "title": "Field projections and the intensity transmitted by an analyzer",
+      "intro": "Compute ideal polarization intensity and distinguish field amplitude from intensity. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Linear polarization describes a transverse electromagnetic wave whose electric field oscillates along a fixed direction in an ideal description. An ideal linear polarizer transmits the electric-field component along its transmission axis. For linearly polarized incident light at angle θ to that axis, the transmitted field amplitude is proportional to cos θ. Intensity is proportional to squared amplitude under the same propagation conditions, leading to Malus's law I=I₀ cos²θ for an ideal analyzer. At θ=0 degrees, ideal transmission equals incident intensity; at 90 degrees it is zero. At 60 degrees, cos θ=0.5, so transmitted intensity is one quarter of the incident value, not one half. An ideal first polarizer applied to unpolarized light transmits half on average under the standard isotropic polarization assumption. Subsequent polarizers act on the newly polarized transmitted light. Actual components have imperfect extinction and losses, so this mathematical law is a reference model."
+        },
+        {
+          "heading": "From geometry to a physical quantity",
+          "text": "For a linearly polarized ideal plane wave, the electric field oscillates along a fixed transverse direction. An ideal analyzer transmits the component along its transmission axis. The amplitude becomes E₀ cosθ when the angle to the incident polarization is θ. In the same propagation medium, intensity is proportional to squared amplitude. The ratio therefore becomes cos²θ. A negative projected amplitude does not produce a negative intensity; the square removes the sign."
+        },
+        {
+          "heading": "Track the polarization direction between analyzers",
+          "text": "After an ideal analyzer, the transmitted light is polarized along that analyzer's axis. Each subsequent projection must therefore use the relative angle to the immediately preceding axis. With input intensity 100, an analyzer at forty-five degrees transmits 50. A second analyzer at ninety degrees relative to the original input is forty-five degrees from the first, and transmits 25. Without the intermediate analyzer, a directly crossed ideal analyzer would transmit zero."
+        },
+        {
+          "heading": "State the optical approximation",
+          "text": "Unpolarized incident light does not have a single fixed linear polarization direction. Under the usual isotropic polarization average, an ideal first polarizer transmits half its intensity. Real light can be partially or elliptically polarized, and real analyzers may have imperfect extinction, wavelength-dependent response and other losses. A sound measurement analysis specifies the initial polarization, angle convention, instrument response and uncertainty. These virtual calculations illustrate projection and do not establish measured performance of any physical optical apparatus."
+        }
+      ],
+      "exercise": "Unpolarized light of intensity 120 passes through an ideal polarizer and a second at sixty degrees to the first. Find the final intensity.",
+      "answer": "First transmission is 60; second is 60 cos²60°=15. The overall fraction is one eighth."
+    },
+    {
+      "id": "inquiry-osmotic-potential",
+      "field": "Life sciences",
+      "title": "Solute and pressure contributions to water potential",
+      "intro": "Determine the direction of ideal water movement from combined pressure and solute contributions. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "Osmosis describes net movement of solvent across a selectively permeable boundary in response to differences in solvent chemical potential. For dilute aqueous systems, an idealized water potential combines a pressure contribution and a negative solute contribution. At the same temperature, adding impermeant dissolved solute can lower water potential relative to pure water. Water tends to move from higher to lower water potential through a suitable membrane, while pressure differences can oppose that tendency. In a simple ideal dilute model with negligible gravitational terms, the solute contribution is approximately −iCRT, where i describes the effective number of dissolved particles per formula unit, C is concentration and T absolute temperature. The pressure contribution can offset this term. A fictional pair of compartments has water potentials −0.2 and −0.5 in the same units; the initial tendency is from −0.2 toward −0.5 if the membrane permits water and the assumptions hold. This is not a description of every biological membrane."
+        },
+        {
+          "heading": "Identify the thermodynamic driving gradient",
+          "text": "Osmosis is the net movement of solvent across a selectively permeable membrane in response to a solvent chemical-potential difference. Water potential expresses the relevant potential in pressure-equivalent units relative to a chosen reference. In a dilute ideal model, pressure and solute contributions can be added when other terms are negligible. Added impermeant solute lowers the solute contribution, whereas pressure can raise the total. The movement tendency is therefore a comparison of totals, not concentrations alone."
+        },
+        {
+          "heading": "Construct a consistent potential ledger",
+          "text": "In a fictional two-compartment system, A has solute contribution −0.6 and pressure +0.4, while B has solute contribution −0.3 and zero pressure. The totals are −0.2 and −0.3 respectively. A has the higher total, so the ideal initial tendency is from A to B. Reducing A pressure to +0.3 gives equal totals. Equality removes the modeled net driving difference without implying that individual water molecules cease crossing the membrane."
+        },
+        {
+          "heading": "Recognize changes in the state variables",
+          "text": "As water moves between compartments, the volume and dissolved-solute concentration may change. Pressure contributions can also respond to changing volume, and a membrane may permit some solutes to cross over a longer time interval. Active biological regulation introduces additional mechanisms not represented by the passive model. A rigorous interpretation states the reference units, species and membrane assumptions, distinguishes initial tendency from long-run behavior, and avoids drawing clinical or physiological conclusions from stipulated compartment values."
+        }
+      ],
+      "exercise": "Compare A with solute −0.8 and pressure +0.5 with B having total −0.4; find A pressure at equality.",
+      "answer": "A total −0.3 is higher, giving modeled movement toward B. A pressure +0.4 equalizes the totals. This is an ideal initial-direction calculation."
+    },
+    {
+      "id": "inquiry-radiative-forcing-response",
+      "field": "Earth & environmental systems",
+      "title": "Transient energy storage and equilibrium temperature response",
+      "intro": "Distinguish modeled equilibrium warming from transient response and effective heat capacity. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A global energy-balance model represents temperature response through a simplified energy budget. Let T be a temperature anomaly, F a prescribed radiative forcing, λ a positive restoring coefficient and C an effective heat capacity per unit area. The linear model C dT/dt=F−λT describes storage of energy when forcing exceeds the modeled increase in outgoing flux. Its parameters summarize processes rather than resolve geographical variation, atmospheric circulation or ocean layers. For constant F and initial T=0, the model solution is T(t)=F/λ[1−exp(−λt/C)]. The equilibrium anomaly is F/λ and the characteristic time is C/λ. A hypothetical forcing of 2 W/m² and restoring coefficient 1 W/(m² K) give equilibrium 2 K. After one time constant the model reaches about 1.264 K. Increasing effective heat capacity delays the approach without changing equilibrium in this model, whereas changing λ alters both quantities."
+        },
+        {
+          "heading": "Write an ideal energy balance",
+          "text": "A global mean temperature anomaly T can be represented by C dT/dt=F−λT with positive effective heat capacity C and restoring coefficient λ. Constant forcing F and the restoring term share energy-flux units. The left side represents the rate of heat storage per unit area. This is a deliberately reduced model: it combines complex processes into a few parameters and does not resolve weather, regional variation, ocean circulation or multiple layers of heat storage."
+        },
+        {
+          "heading": "Solve the step response",
+          "text": "At equilibrium T*=F/λ because the derivative is zero. Subtract that equilibrium from the differential equation to obtain d(T−T*)/dt=−(λ/C)(T−T*). Starting with zero anomaly, the solution is T(t)=T*[1−exp(−t/τ)] with τ=C/λ. One time constant gives about 63.2 percent of the equilibrium anomaly. Increasing heat capacity alone delays approach, while changing the restoring coefficient changes both the equilibrium and the time constant in this model."
+        },
+        {
+          "heading": "Compare models without inventing observations",
+          "text": "Let F=3, λ=1.5 and compare C=3 with C=6 in consistent units. Equilibrium is two kelvin in both cases; time constants are two and four time units. At t=2 the predicted anomalies are about 1.264 and 0.787 kelvin. This conditional comparison explains why transient and equilibrium response need separate analysis. Actual evaluation would require measured observations, uncertainty estimates and more complete representations of forcing and feedback; the example does not provide a climate forecast."
+        }
+      ],
+      "exercise": "For F=4 and C=8, compare equilibrium and time constants at λ=1 and λ=2.",
+      "answer": "Equilibria 4 and 2; time constants 8 and 4 respectively. Both halve for the stated change in restoring coefficient."
+    },
+    {
+      "id": "inquiry-monopoly-markup",
+      "field": "Economics & decision science",
+      "title": "Marginal revenue, constrained profit and a welfare comparison",
+      "intro": "Derive linear-demand marginal revenue and compare ideal output benchmarks. The extended chapter develops the derivation, independent checks and limits.",
+      "sections": [
+        {
+          "heading": "Conceptual foundations",
+          "text": "A simple single-price monopoly model represents a seller facing a downward-sloping demand curve. Revenue is price times quantity, so increasing quantity can lower the price received on earlier units. Marginal revenue is the derivative of total revenue with respect to quantity, not generally the demand price. If price is P(q)=a−bq with b positive, total revenue is aq−bq² and marginal revenue is a−2bq. With constant marginal cost c and no additional binding constraint, an interior profit maximum satisfies a−2bq=c, giving q=(a−c)/(2b) when a>c. The competitive benchmark under the same simplified assumptions satisfies price equal to marginal cost, q=(a−c)/b. For a=20,b=1,c=4, monopoly output is 8 with price 12, while the benchmark quantity is 16 with price 4. These are stipulated model outcomes, not a forecast for actual firms or an assessment of market legality."
+        },
+        {
+          "heading": "Differentiate the total revenue function",
+          "text": "A single-price seller facing the stipulated inverse demand P(q)=a−bq receives the same price for all units at each chosen output. Total revenue is aq−bq² and marginal revenue is a−2bq. For positive output, marginal revenue is below price because lowering price changes revenue on existing units as well as the new unit. This model assumes a specified demand relation and uniform pricing; other market structures or pricing mechanisms require different analysis."
+        },
+        {
+          "heading": "Verify the profit optimum",
+          "text": "At constant marginal cost c, variable profit is (a−c)q−bq². The derivative is a−c−2bq and the second derivative is −2b, which is negative for b>0. When a>c and no capacity constraint binds, the interior maximum is q=(a−c)/(2b) with price (a+c)/2. When a≤c, the nonnegative optimum is zero under these assumptions. Fixed costs may separately determine whether operating is worthwhile."
+        },
+        {
+          "heading": "Compare the welfare benchmark and its limitations",
+          "text": "For a=30, b=2 and c=6, the monopoly output is six and price eighteen. The marginal-cost benchmark quantity is twelve. The triangle between demand and marginal cost from six to twelve has area 36 tokens. This is a conditional welfare measure, not an estimate of a real market or proof of fair distribution. A credible economic investigation must examine market definition, costs, entry, demand uncertainty and distributional consequences before applying a simplified benchmark to actual institutions."
+        }
+      ],
+      "exercise": "For a=24,b=2,c=8 compute monopoly output and price, marginal-cost output and welfare loss.",
+      "answer": "Monopoly q=4, P=16; benchmark q=8. Triangle area=½×4×8=16 tokens."
     }
   ],
   "projects": [
@@ -3318,6 +3526,580 @@
         "Chance reference explicit",
         "Reliability distinguished from validity",
         "No real-person evaluation"
+      ]
+    },
+    {
+      "id": "consolidation-time-scale-project",
+      "anchor": "inquiry-competing-time-scales",
+      "title": "Multi-time-scale model reduction",
+      "fields": "Systems · Mathematics · Physics",
+      "brief": "Compare independent decay modes and justify a bounded reduction.",
+      "links": [
+        "inquiry-competing-time-scales",
+        "research-fixed-point-stability",
+        "theory-rc-time-constant"
+      ],
+      "evidence": [
+        "x₀=2,y₀=1,a=1,b=0.25.",
+        "Times 0,1,2,4,8.",
+        "Omit fast mode only when its ratio to slow is at most 0.1."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define equations and tolerance."
+        ],
+        [
+          "Investigation",
+          "Tabulate both modes and sum."
+        ],
+        [
+          "Independent verification",
+          "Derive crossover and threshold independently."
+        ],
+        [
+          "Research memorandum",
+          "Explain effects of observation weights and coupling."
+        ]
+      ],
+      "rubric": [
+        "Correct time units",
+        "Complete table",
+        "Threshold derived",
+        "Conditional interpretation"
+      ]
+    },
+    {
+      "id": "consolidation-gibbs-project",
+      "anchor": "inquiry-gibbs-equilibrium",
+      "title": "Thermodynamic composition audit",
+      "fields": "Chemistry · Mathematics · Research",
+      "brief": "Audit fictional quotients and reaction conventions through paper-only calculation.",
+      "links": [
+        "inquiry-gibbs-equilibrium",
+        "analysis-hess-enthalpy",
+        "depth-reaction-order"
+      ],
+      "evidence": [
+        "K=4; Q=1,4,16.",
+        "Compare reciprocal quotients and constants.",
+        "No physical reaction procedures."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Specify reaction conventions and normalized energy."
+        ],
+        [
+          "Investigation",
+          "Calculate all three changes."
+        ],
+        [
+          "Independent verification",
+          "Verify sign reversal under reciprocal values."
+        ],
+        [
+          "Research memorandum",
+          "Distinguish equilibrium tendency, speed and safety."
+        ]
+      ],
+      "rubric": [
+        "Correct logarithms",
+        "Reversal checked",
+        "Kinetics distinguished",
+        "Paper-only scope"
+      ]
+    },
+    {
+      "id": "consolidation-virtue-project",
+      "anchor": "inquiry-virtue-practical-wisdom",
+      "title": "Practical wisdom and scholarly integrity",
+      "fields": "Philosophy · Ethics · Research",
+      "brief": "Compare ethical reasons in a fictional academic correction.",
+      "links": [
+        "inquiry-virtue-practical-wisdom",
+        "research-moral-framing",
+        "analysis-distributive-justice"
+      ],
+      "evidence": [
+        "Consequential error before submission.",
+        "Collaborator initially reachable.",
+        "Alternative case: correction repeatedly refused."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Identify parties, facts and responsibilities."
+        ],
+        [
+          "Investigation",
+          "Compare virtue, duty and consequence-based reasons."
+        ],
+        [
+          "Independent verification",
+          "Test the argument in the altered case."
+        ],
+        [
+          "Research memorandum",
+          "Defend a proportionate response and address an objection."
+        ]
+      ],
+      "rubric": [
+        "Frameworks distinct",
+        "Context considered",
+        "Counterexample relevant",
+        "No universal claim"
+      ]
+    },
+    {
+      "id": "consolidation-polarization-project",
+      "anchor": "inquiry-polarization-intensity",
+      "title": "Virtual optical measurement",
+      "fields": "Physics · Mathematics · Engineering",
+      "brief": "Derive and verify ideal successive light projections.",
+      "links": [
+        "inquiry-polarization-intensity",
+        "depth-orthogonal-basis",
+        "research-standing-wave-modes"
+      ],
+      "evidence": [
+        "Linear input intensity 100.",
+        "Angles 0°,45°,60°,90°.",
+        "Insert 45° analyzer before crossed analyzer."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Derive squared projection law."
+        ],
+        [
+          "Investigation",
+          "Compute transmission table."
+        ],
+        [
+          "Independent verification",
+          "Track relative angles and verify sequence."
+        ],
+        [
+          "Research memorandum",
+          "Discuss losses and partial polarization."
+        ]
+      ],
+      "rubric": [
+        "Correct ratios",
+        "Relative angles checked",
+        "Amplitude distinct",
+        "No actual measurements"
+      ]
+    },
+    {
+      "id": "consolidation-osmosis-project",
+      "anchor": "inquiry-osmotic-potential",
+      "title": "Membrane potential investigation",
+      "fields": "Biology · Chemistry · Systems",
+      "brief": "Compare hypothetical pressure and solute contributions.",
+      "links": [
+        "inquiry-osmotic-potential",
+        "research-buffer-equilibrium",
+        "research-reservoir-residence"
+      ],
+      "evidence": [
+        "A solute −0.6, B solute −0.3.",
+        "B pressure zero; vary A pressure 0,0.3,0.5.",
+        "Ideal passive membrane."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define units and sign convention."
+        ],
+        [
+          "Investigation",
+          "Compute totals and initial tendencies."
+        ],
+        [
+          "Independent verification",
+          "Derive equal-potential condition."
+        ],
+        [
+          "Research memorandum",
+          "Discuss changing volumes and permeability."
+        ]
+      ],
+      "rubric": [
+        "Totals correct",
+        "Directions verified",
+        "Equality derived",
+        "No clinical claim"
+      ]
+    },
+    {
+      "id": "consolidation-climate-project",
+      "anchor": "inquiry-radiative-forcing-response",
+      "title": "Global energy-balance modeling",
+      "fields": "Earth science · Physics · Systems",
+      "brief": "Compare hypothetical transient and equilibrium responses.",
+      "links": [
+        "inquiry-radiative-forcing-response",
+        "inquiry-competing-time-scales",
+        "depth-thermal-conduction"
+      ],
+      "evidence": [
+        "F=3, λ=1.5; C=3 or 6.",
+        "Times 0,2,4,8.",
+        "Zero initial anomaly."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define equation and units."
+        ],
+        [
+          "Investigation",
+          "Calculate equilibria and response table."
+        ],
+        [
+          "Independent verification",
+          "Verify initial and limiting conditions."
+        ],
+        [
+          "Research memorandum",
+          "Discuss omitted feedback and spatial variation."
+        ]
+      ],
+      "rubric": [
+        "Equation correct",
+        "All scenarios checked",
+        "Limits verified",
+        "No forecast"
+      ]
+    },
+    {
+      "id": "consolidation-monopoly-project",
+      "anchor": "inquiry-monopoly-markup",
+      "title": "Market-structure benchmark audit",
+      "fields": "Economics · Mathematics · Ethics",
+      "brief": "Compare ideal single-price and marginal-cost benchmarks.",
+      "links": [
+        "inquiry-monopoly-markup",
+        "analysis-social-marginal-cost",
+        "analysis-constrained-optimization"
+      ],
+      "evidence": [
+        "Demand P=30−2q.",
+        "Costs c=6 or 10.",
+        "Continuous quantities and no fixed cost."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Specify revenue and profit."
+        ],
+        [
+          "Investigation",
+          "Compute both optima and prices."
+        ],
+        [
+          "Independent verification",
+          "Check curvature and lost surplus."
+        ],
+        [
+          "Research memorandum",
+          "Discuss institutions and distribution."
+        ]
+      ],
+      "rubric": [
+        "Optimization correct",
+        "Both cases complete",
+        "Welfare verified",
+        "No real market finding"
+      ]
+    },
+    {
+      "id": "consolidation-covariance-project",
+      "anchor": "inquiry-covariance-correlation",
+      "title": "Dependence and geometry dossier",
+      "fields": "Statistics · Computing · Research",
+      "brief": "Contrast linear and nonlinear synthetic relationships.",
+      "links": [
+        "inquiry-covariance-correlation",
+        "depth-orthogonal-basis",
+        "inquiry-conditional-independence"
+      ],
+      "evidence": [
+        "x=(−2,0,2); y=x².",
+        "Second y=−3x+5.",
+        "Equal population weights."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define centered deviations and covariance."
+        ],
+        [
+          "Investigation",
+          "Compute both population correlations."
+        ],
+        [
+          "Independent verification",
+          "Check using centered vector dot products."
+        ],
+        [
+          "Research memorandum",
+          "Distinguish zero correlation, independence and causation."
+        ]
+      ],
+      "rubric": [
+        "Correct denominator",
+        "Both datasets computed",
+        "Independent check",
+        "No causal overclaim"
+      ]
+    },
+    {
+      "id": "consolidation-least-squares-project",
+      "anchor": "research-least-squares",
+      "title": "Calibration and residual analysis",
+      "fields": "Mathematics · Engineering · Research",
+      "brief": "Fit a fictional zero-intercept model and compare held-out error.",
+      "links": [
+        "research-least-squares",
+        "depth-orthogonal-basis",
+        "inquiry-covariance-correlation"
+      ],
+      "evidence": [
+        "Training x=(1,2,3), y=(2,3,5).",
+        "Hold-out x=4,y=5.",
+        "Compare slopes 1.5 and 23/14."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Specify objective and split."
+        ],
+        [
+          "Investigation",
+          "Compute fitted slope and residuals."
+        ],
+        [
+          "Independent verification",
+          "Check orthogonality and held-out error."
+        ],
+        [
+          "Research memorandum",
+          "Explain why training loss is not generalization."
+        ]
+      ],
+      "rubric": [
+        "Correct slope",
+        "Residuals verified",
+        "Holdout reported",
+        "No causal finding"
+      ]
+    },
+    {
+      "id": "consolidation-buffer-project",
+      "anchor": "research-buffer-equilibrium",
+      "title": "Ideal equilibrium capacity comparison",
+      "fields": "Chemistry · Mathematics · Research",
+      "brief": "Investigate stipulated buffer ratios using paper-only mass accounting.",
+      "links": [
+        "research-buffer-equilibrium",
+        "inquiry-gibbs-equilibrium",
+        "analysis-hess-enthalpy"
+      ],
+      "evidence": [
+        "pKa=5; equal amounts 0.1 or 0.2 mol.",
+        "Stipulated conversion 0,0.01,0.02 mol.",
+        "No physical preparation."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "State ratio formula and bounds."
+        ],
+        [
+          "Investigation",
+          "Tabulate both reservoirs."
+        ],
+        [
+          "Independent verification",
+          "Verify conserved total and one logarithm."
+        ],
+        [
+          "Research memorandum",
+          "Discuss depletion and ideal assumptions."
+        ]
+      ],
+      "rubric": [
+        "Correct mass balance",
+        "Both cases compared",
+        "Logarithm verified",
+        "No handling instructions"
+      ]
+    },
+    {
+      "id": "consolidation-tolerance-project",
+      "anchor": "research-design-tolerance-stack",
+      "title": "Worst-case tolerance verification",
+      "fields": "Engineering · Mathematics · Research",
+      "brief": "Audit hypothetical clearance bounds against an explicit criterion.",
+      "links": [
+        "research-design-tolerance-stack",
+        "depth-elastic-deformation",
+        "analysis-dimensional-similarity"
+      ],
+      "evidence": [
+        "Opening 30±0.1 mm; insert 29.8±0.15 mm.",
+        "Required clearance 0.05 mm.",
+        "Compare opening 30.1 and insert tolerance 0.05."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define acceptance criterion."
+        ],
+        [
+          "Investigation",
+          "Calculate all interval bounds."
+        ],
+        [
+          "Independent verification",
+          "Enumerate extreme combinations."
+        ],
+        [
+          "Research memorandum",
+          "Compare margins without inventing cost or safety data."
+        ]
+      ],
+      "rubric": [
+        "Correct bounds",
+        "Extremes verified",
+        "Criteria applied",
+        "No certification"
+      ]
+    },
+    {
+      "id": "consolidation-framing-project",
+      "anchor": "research-moral-framing",
+      "title": "Framing and normative consistency",
+      "fields": "Philosophy · Psychology · Research",
+      "brief": "Separate fictional response differences from a normative argument.",
+      "links": [
+        "research-moral-framing",
+        "inquiry-virtue-practical-wisdom",
+        "inquiry-interrater-agreement"
+      ],
+      "evidence": [
+        "Equivalent descriptions: 80 retain access or 20 lose access.",
+        "Synthetic agreement 65/100 and 45/100.",
+        "No observed participants."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Specify descriptive and normative claims."
+        ],
+        [
+          "Investigation",
+          "Calculate difference and compare equivalent outcomes."
+        ],
+        [
+          "Independent verification",
+          "Construct a case with a relevant distributional change."
+        ],
+        [
+          "Research memorandum",
+          "Explain study-design and ethical limits."
+        ]
+      ],
+      "rubric": [
+        "Correct percentage points",
+        "Normative reason clear",
+        "Counterexample justified",
+        "No empirical claim"
+      ]
+    },
+    {
+      "id": "consolidation-reservoir-project",
+      "anchor": "research-reservoir-residence",
+      "title": "Reservoir tracer mass-balance audit",
+      "fields": "Environment · Systems · Mathematics",
+      "brief": "Calculate fictional conservative tracer response and independently verify limits.",
+      "links": [
+        "research-reservoir-residence",
+        "depth-sediment-budget",
+        "inquiry-competing-time-scales"
+      ],
+      "evidence": [
+        "V=600; Q=60 or 120 per day.",
+        "Initial concentration 8; inlet 2.",
+        "Times 0,10,20 days."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Write conservation boundary and units."
+        ],
+        [
+          "Investigation",
+          "Compute concentration and total mass table."
+        ],
+        [
+          "Independent verification",
+          "Check initial and final limits and time constants."
+        ],
+        [
+          "Research memorandum",
+          "Explain incomplete mixing and absent evidence."
+        ]
+      ],
+      "rubric": [
+        "Correct units",
+        "Both flows calculated",
+        "Limits verified",
+        "No water-safety inference"
+      ]
+    },
+    {
+      "id": "consolidation-precision-project",
+      "anchor": "research-power-and-effects",
+      "title": "Precision planning and estimand review",
+      "fields": "Research · Statistics · Ethics",
+      "brief": "Design a fictional comparison around meaningful effect and uncertainty.",
+      "links": [
+        "research-power-and-effects",
+        "analysis-randomization-inference",
+        "inquiry-interrater-agreement"
+      ],
+      "evidence": [
+        "Known σ=12; independent groups.",
+        "n=36 or 144 per group.",
+        "Minimally important difference 4 units."
+      ],
+      "milestones": [
+        [
+          "Specification",
+          "Define estimand and assumptions."
+        ],
+        [
+          "Investigation",
+          "Compute standard errors and half-widths."
+        ],
+        [
+          "Independent verification",
+          "Verify fourfold-size scaling."
+        ],
+        [
+          "Research memorandum",
+          "Separate precision, power and causal design."
+        ]
+      ],
+      "rubric": [
+        "Correct precision",
+        "Scaling verified",
+        "Estimand explicit",
+        "No actual study claim"
       ]
     }
   ]
